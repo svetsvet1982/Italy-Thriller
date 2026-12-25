@@ -168,6 +168,8 @@ DAVIDE: Perché proprio Svevo? Di tutti i libri di quella bottega, avrai avuto u
 NADIA: Perché parla di un uomo che vuole smettere di fumare e non ci riesce. Mi sembrava adatto a noi due.
 DAVIDE: Io non fumo, lo sai benissimo. Ho smesso a vent'anni, e da allora non ho più toccato una sigaretta.
 NADIA: Tu menti, invece, e non riesci a smettere nemmeno con me. È uguale, credimi, è lo stesso vizio.
+DAVIDE: Allora una domanda prima delle condizioni. Il tovagliolo al bar dell'albergo: martedì ventinove settembre sapevi già il nome Sironi e il giorno del mio arrivo. La copertura l'hanno registrata il ventitré. Come facevi a saperlo, se eri sparita da aprile?
+NADIA: Perché a quindici anni, oltre al quattro in latino, ho imparato a lasciare sempre una finestra aperta. Nel registro delle coperture c'è un vecchio account di prova che ho creato io nel 2019 e che nessuno ha mai chiuso. Ogni notte guardo chi nasce. Il ventitré è nato un perito di Genova con la tua data di nascita: non serviva essere un genio.
 DAVIDE: Allora ascolta un'ultima condizione, la mia. Se scopro che sei stata tu, anche solo in parte, ti porto a Roma io. Con le mie mani.
 NADIA: Mi sembra giusto, e me lo aspettavo. Ma dimmi anche l'altra metà: e se scopri che non sono stata io?
 DAVIDE: Allora trovo chi è stato, chiunque sia e qualunque ufficio abbia. E porto a Roma lui, con le stesse mani.

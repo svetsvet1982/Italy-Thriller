@@ -120,6 +120,9 @@ DAVIDE (con un mezzo sorriso): È una penitenza dura, padre, più dura di quanto
 ANSELMO: Lo so. Sono un gesuita. (Alza la mano dietro la grata.) Ego te absolvo a peccatis tuis, in nomine Patris, et Filii, et Spiritus Sancti.
 DAVIDE: Amen.
 ANSELMO: Questa volta vale, sa? Lei non è vestito da niente.
+(Davide fruga nella tasca del giaccone. Fa passare sotto la grata un collarino bianco piegato in due e un rosario di legno chiaro.)
+DAVIDE: Allora prenda anche questi, padre, perché non sono più miei. Il collarino l'ho tenuto dentro un breviario da aprile. Il rosario è del caporale Meier: lo tengo dalla notte in cui l'hanno aggredito, e non ho mai trovato il coraggio di spedirglielo ad Altdorf.
+ANSELMO: Il collarino lo tengo io, per ricordarmi che anche un abito falso può portare un uomo vero in confessionale. Il rosario lo spedisco io, con due righe mie. E l'ulivo che le ho dato a Roma non me lo restituisca: quello lo metta vicino a sua madre.
 
 ---
 

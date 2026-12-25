@@ -44,7 +44,7 @@
 | 02 | [Il Perito](3부_La_Bora/E02_Il_Perito.md) | 144 |
 | 03 | [La Libreria](3부_La_Bora/E03_La_Libreria.md) | 142 |
 | 04 | [Il Carso](3부_La_Bora/E04_Il_Carso.md) | 137 |
-| 05 | [Nadia](3부_La_Bora/E05_Nadia.md) | 143 |
+| 05 | [Nadia](3부_La_Bora/E05_Nadia.md) | 145 |
 | 06 | [Il Porto Vecchio](3부_La_Bora/E06_Il_Porto_Vecchio.md) | 145 |
 | 07 | [Miramare](3부_La_Bora/E07_Miramare.md) | 136 |
 | 08 | [Il Confine](3부_La_Bora/E08_Il_Confine.md) | 138 |
@@ -65,9 +65,9 @@
 | 06 | [Paolo Sarpi](4부_La_Nebbia_di_SantAmbrogio/E06_Paolo_Sarpi.md) | 140 |
 | 07 | [Il Restauro](4부_La_Nebbia_di_SantAmbrogio/E07_Il_Restauro.md) | 138 |
 | 08 | [Il Derby](4부_La_Nebbia_di_SantAmbrogio/E08_Il_Derby.md) | 136 |
-| 09 | [Sant'Ambrogio](4부_La_Nebbia_di_SantAmbrogio/E09_Sant_Ambrogio.md) | 143 |
+| 09 | [Sant'Ambrogio](4부_La_Nebbia_di_SantAmbrogio/E09_Sant_Ambrogio.md) | 145 |
 | 10 | [Piazza Affari](4부_La_Nebbia_di_SantAmbrogio/E10_Piazza_Affari.md) | 142 |
 | 11 | [La Prima della Scala](4부_La_Nebbia_di_SantAmbrogio/E11_La_Prima_della_Scala.md) | 145 |
 | 12 | [La Madonnina](4부_La_Nebbia_di_SantAmbrogio/E12_La_Madonnina.md) | 149 |
 
-**총 턴 수: 6769**
+**총 턴 수: 6773**

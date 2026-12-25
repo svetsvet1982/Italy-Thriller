@@ -154,7 +154,7 @@ DAVIDE: Chiama Ciro. Digli di preparare le sfogliatelle. Arriva una napoletana c
 
 ---
 
-[SCENA 7 — Epilogo. Porta Romana, la cucina di Ernesto. Giovedì 24 dicembre, sera. La finestra appannata. Una pentola di brodo che sobbolle. Sul tavolo, un panettone ancora chiuso, una busta, una cartolina, un telefono.]
+[SCENA 7 — Epilogo. Porta Romana, la cucina di Ernesto. Giovedì 24 dicembre, sera. La finestra appannata. Una pentola di brodo che sobbolle. Sul tavolo, un panettone ancora chiuso, una busta, una cartolina, un telefono. Sulla credenza, infilato nella cornice della foto di Rosa, un ramoscello d'ulivo secco.]
 
 (Davide, in maglione, sta davanti ai fornelli con un mestolo di legno. Ernesto è seduto vicino, su una sedia alta, come un direttore d'orchestra. Giulia gratta il grana su un tagliere, con le cuffie al collo.)
 ERNESTO: Il burro prima. Poi la cipolla. Tritata fine, non a pezzi. E il midollo. Senza midollo non è risotto, è riso con le pretese.
@@ -186,7 +186,7 @@ ERNESTO: Il blu buono è grosso. Questa donna ascolta. Mi piace.
 (Il telefono sul tavolo vibra. Un messaggio vocale. Davide fa segno a Giulia. Lei preme il tasto. Rumore di una pasticceria affollata, voci napoletane, un forno.)
 NADIA (messaggio vocale): Buon Natale, Meneghino. Sono da Ciro. Ciro ti saluta e dice che sei magro. Notizie: mi hanno ridato il badge. Pulito. Con le scuse scritte, pensa. E un ufficio con la finestra. Ho detto che ci penso. Ci penso qui, con una sfogliatella. Vitali testimonia a gennaio, a Milano. Conte ti manda i cannoli e dice che il prossimo arresto è per amicizia. E Wang ha trovato un altro conto del Nido a Singapore. Tu non pensarci, eh. Almeno stasera. Gira il risotto.
 GIULIA: Ok, ma chi è Ciro? Perché qui tutti parlano di gente che non conosco, e io devo far finta di capire.
-DAVIDE: Un pasticcere di Napoli. Fa le sfogliatelle migliori del mondo. Un giorno ti ci porto.
+DAVIDE: Un pasticcere napoletano che sta a Roma, a Primavalle. Fa le sfogliatelle migliori del mondo. Un giorno ti ci porto.
 GIULIA: Tipo promesso? Promesso sul serio, non come quando dicevi "torno" e poi sparivi per tre mesi?
 DAVIDE: Promesso sul serio, stavolta. E senza portachiavi, giuro, solo sfogliatelle e un treno lento.
 GIULIA: E il Nido? Tipo, i cattivi? La mamma ieri ha detto che ne hanno presi solo alcuni.
@@ -197,7 +197,7 @@ DAVIDE: Un po' d'ansia, sì, ce l'ho anch'io. Ma stasera no, stasera non ci pens
 ERNESTO: Chi ti scrive, con la carta? Ormai scrivono solo i preti e le banche.
 DAVIDE: Il prete, papà, non la banca. È padre Anselmo, il gesuita di Como. (Legge ad alta voce.) "Caro Davide. Sono andato a San Vittore a trovare il suo generale. Mi ha chiesto di nuovo la confessione. Questa volta si è inginocchiato senza dire niente. Per la prima volta, credo, non ha vinto. Non le dirò cosa gli ho risposto: è un segreto, e io sono un gesuita, non un giornalista."
 BEPPE: Un prete simpatico, allora. Esistono davvero, pensa un po'. Io credevo che fossero tutti come quello che ci faceva il catechismo.
-DAVIDE (continua): "Si ricordi la penitenza. Natale è arrivato. Le ginocchia di un vecchio di Como le mandano gli auguri. Anselmo."
+DAVIDE (continua): "Si ricordi la penitenza. Natale è arrivato. Le ginocchia di un vecchio di Como le mandano gli auguri. P.S. Il caporale Meier ha ricevuto il rosario e mi ha risposto con una cartolina di montagne: dice che lo porterà sotto la corazza. E suor Benedetta mi prega di dirle che il registro del Banco di Santo Spirito è tornato al suo posto, armadio sessantaquattro: l'hanno trovato nella cassaforte di Forte Braschi. Dice che lei aveva promesso «domattina», e che in Archivio otto mesi sono una mattina. Anselmo."
 ERNESTO: Quale penitenza, Davide? Non mi dire che alla tua età ti sei messo a fare i fioretti come da bambino.
 DAVIDE: È una cosa tra me e lui, papà. Una promessa fatta in un confessionale col legno scuro, e la sto mantenendo.
 GIULIA: Davide, guarda che il riso si attacca.

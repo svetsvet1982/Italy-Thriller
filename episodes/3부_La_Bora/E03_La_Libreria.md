@@ -207,7 +207,7 @@ MILO: Il suo. Di casa sua. Qualcosa che dica chi è lei meglio di un biglietto d
 DAVIDE: Grazie, Milo. Per la storia, per la partita e anche per la bugia, che alla fine mi ha detto la verità.
 MILO: Hvala, si dice. E non mi ringrazi, perché ancora non sa dove la mando. Joyce lo fa dire a un suo personaggio: "La storia è un incubo da cui cerco di svegliarmi." Io mi sono svegliato tardi. Lei si svegli prima.
 (Il gatto si infila dentro. La porta verde si chiude. La lampadina gialla si spegne.)
-MILO (da dietro la porta): Lahko noč, signor Davide. Buona notte, e stia attento alle cucine: non tutte hanno un Silvano.
+MILO (da dietro la porta): Lahko noč, signor Davide. Buonanotte, e stia attento alle cucine: non tutte hanno un Silvano.
 
 — FINE DELL'EPISODIO 3 —
 

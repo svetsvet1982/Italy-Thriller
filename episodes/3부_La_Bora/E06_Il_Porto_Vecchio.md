@@ -20,7 +20,7 @@ NADIA (in cuffia): Dragan Ilić, cinquantadue anni. Negli anni Novanta ha fatto 
 (Un gabbiano si alza da un tetto sfondato. Davide si ferma all'ombra di un magazzino.)
 NADIA (in cuffia): Quattordici container della sua ditta erano sulla Marianne K. Chiede due milioni e trecentomila euro. Avaria generale. Una cifra enorme, per merce che in parte non ha nemmeno toccato l'acqua.
 DAVIDE: Avaria generale, addirittura. Allora gli serve un perito, e soprattutto un perito che non legga le clausole.
-NADIA (in cuffia): Gli serve un perito che firma in fretta. Tu sei un perito che firma piano. Vai, e ricordati di sorridere ogni tanto.
+NADIA (in cuffia): Gli serve un perito che firmi in fretta. Tu sei un perito che firma piano. Vai, e ricordati di sorridere ogni tanto.
 
 ---
 

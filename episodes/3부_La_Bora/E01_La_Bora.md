@@ -9,7 +9,7 @@
 (Il vento urla tra i palazzi. Il mare, oltre la piazza, è bianco di schiuma. Davide trascina un trolley e cammina piegato in avanti. Davanti a lui, una signora anziana avanza aggrappata alla corda, il foulard che le frusta la faccia.)
 SIGNORA: Ciò, giovanotto! Non molli la corda per nessun motivo, che con questo vento la porta via come un foglio di giornale!
 DAVIDE: Giovanotto è un complimento generoso, signora, ma lo accetto volentieri. Vuole appoggiarsi al mio braccio finché non arriviamo all'angolo?
-SIGNORA: Il braccio no, grazie, che i bracci degli uomini vanno e vengono. La corda sì: in ottant'anni la corda non mi ha mai tradito.
+SIGNORA: Il braccio no, grazie, che le braccia degli uomini vanno e vengono. La corda sì: in ottant'anni la corda non mi ha mai tradito.
 (Una raffica. Il trolley di Davide si rovescia e scivola sulla pietra bagnata, verso il mare.)
 DAVIDE: Ué! Ferma… ferma! Lì dentro ci sono tutti i miei documenti!
 SIGNORA: Lo lasci andare, mona! Meglio la valigia che lei: le valigie si ricomprano, le teste rotte no.
@@ -132,7 +132,7 @@ DAVIDE: Detto così, sembro un idiota che ha buttato via dieci anni per una donn
 LENZI: Detto così, sembra un uomo leale. Per il mio ufficio è peggio. Io la sorveglio, Colombo. Non è personale.
 DAVIDE: Tutto è personale, dottore. Anche il regolamento. Qualcuno lo ha scritto, con una penna, una sera.
 (Si fermano accanto alla statua di bronzo. Davide la guarda.)
-DAVIDE: Lo conosce, questo signore di bronzo? Sembra l'unico in città che riesce a camminare dritto con la bora.
+DAVIDE: Lo conosce, questo signore di bronzo? Sembra l'unico in città che riesca a camminare dritto con la bora.
 LENZI: Joyce. Ha vissuto qui più di dieci anni. Insegnava inglese, beveva, non pagava l'affitto.
 DAVIDE: Un uomo che non pagava l'affitto e scriveva libri che nessuno capiva. Lei lo avrebbe arrestato, dottore?
 LENZI: No. Lo avrei sorvegliato. È diverso, e molto più utile, anche se nessuno lo apprezza mai.

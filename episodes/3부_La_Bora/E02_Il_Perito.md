@@ -147,7 +147,7 @@ FURLAN: Due. E un gatto. So come funziona, e so anche che il gatto, di solito, �
 DAVIDE: Che cosa ha fatto con questo video, dopo averlo visto? Immagino che non l'abbia tenuto nel cassetto.
 FURLAN: L'ho mandato al mio comando, ieri alle undici. Il comando mi ha risposto: aspetti, non tocchi niente, arrivano istruzioni.
 DAVIDE: E le istruzioni sono arrivate, alla fine? O sta ancora aspettando davanti al telefono, come si aspetta un treno che hanno già soppresso?
-FURLAN: No. Per questo lo faccio vedere a un perito di Genova che ha fatto l'alpino e si fa confermare in quattro minuti. Non so chi è lei. Ma ha la faccia di uno a cui hanno detto "aspetti" molte volte.
+FURLAN: No. Per questo lo faccio vedere a un perito di Genova che ha fatto l'alpino e si fa confermare in quattro minuti. Non so chi sia lei. Ma ha la faccia di uno a cui hanno detto "aspetti" molte volte.
 DAVIDE: Troppe volte, comandante. E ogni volta, mentre aspettavo, qualcun altro faceva le cose al posto mio.
 FURLAN: Allora siamo in due, e due sono già più di quanti ne servono per cominciare. Mandi, Sironi.
 DAVIDE: Mandi? Mi scusi, ma il friulano non rientrava nel corso degli alpini, e al Morbegno eravamo quasi tutti lombardi.

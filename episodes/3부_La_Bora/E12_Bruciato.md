@@ -32,7 +32,7 @@ MARINAIO: Signorsì. Nessun avvistamento, pattuglia in rientro. Lo dico con la v
 
 FURLAN: Beva. È tè con la grappa. Più grappa che tè. Se tra cinque minuti trema ancora così, la porto all'ospedale io, e al diavolo tutti.
 DAVIDE: Come sapeva dove trovarmi, comandante? A parte Nadia, nessuno sapeva che sarei andato su quel molo.
-FURLAN: Me l'ha detto la sua amica napoletana. Mi ha chiamata cinque minuti dopo che lei è entrato sul molo. Mi ha detto: "Se lo buttano in mare, lo ripeschi." Non mi ha chiesto il permesso.
+FURLAN: Me l'ha detto la sua amica napoletana. Mi ha chiamata cinque minuti dopo che lei era entrato sul molo. Mi ha detto: "Se lo buttano in mare, lo ripeschi." Non mi ha chiesto il permesso.
 DAVIDE: Non lo chiede mai, a nessuno. È per questo che è ancora viva, e forse è per questo che lo sono anch'io.
 FURLAN: Ho sentito la polizia sul canale. Qualcuno li ha chiamati alle undici e mezza. Prima che lei arrivasse sul molo. Sapevano già il suo nome.
 DAVIDE: Lui li ha chiamati prima. Così poteva parlarmi in pace, e poi andarsene a piedi lasciandomi nella luce dei fari.
@@ -69,7 +69,7 @@ NADIA: Ho promesso. Ho mentito. Siamo pari. E comunque una napoletana non lascia
 (Lui si avvicina. Lei lo guarda dalla testa ai piedi: i vestiti della Marina, troppo grandi, i capelli ancora pieni di sale.)
 NADIA: Sembri un pescatore sfortunato, con quei vestiti della Marina e il sale nei capelli. Ti manca soltanto la barca, e un gatto che ti aspetta al porto.
 DAVIDE: Sono un pescatore sfortunato. Stanotte il mare mi ha preso, mi ha sputato fuori e non mi ha lasciato nemmeno un pesce.
-NADIA: Ho sentito la sua voce fino all'auricolare. Poi un tonfo, il mare per un secondo, e niente. Per sei ore, niente. Credevo che quel tonfo fosse l'ultima cosa che mi restava di te.
+NADIA: Ho sentito la sua voce finché avevi l'auricolare. Poi un tonfo, il mare per un secondo, e niente. Per sei ore, niente. Credevo che quel tonfo fosse l'ultima cosa che mi restava di te.
 DAVIDE: È stato lui, Nadia. Tutto. Venezia, Roma, Trieste. Lenzi, Milo. Il tuo fascicolo. Me l'ha raccontato come si racconta una vacanza.
 NADIA: Lo so. L'avevo capito prima ancora che buttassi l'auricolare: ti ha detto in quale orecchio lo portavi, e solo lui poteva saperlo.
 (Lei tira fuori dalla tasca il vecchio telefono di Lenzi. Glielo mette in mano.)
@@ -82,7 +82,7 @@ DAVIDE: Vieni con me, in Istria, nella casa di Milo. Lì nessuno ci cerca, e pos
 NADIA: No. Due ricercati insieme sono il doppio della faccia. E io devo fare una cosa da sola. Gli accessi, i registri di Roma. Se lui ha toccato i miei file, ha lasciato le impronte. Come tutti.
 DAVIDE: Dove vai? Dimmelo almeno in generale, una città, una regione, qualunque cosa. Ho bisogno di sapere che esisti ancora, da qualche parte.
 NADIA: Non te lo dico. Così, se ti prendono, non lo sai, e non devi nemmeno fingere di non saperlo.
-DAVIDE: Allora anche io non ti dico una cosa, e così siamo pari un'altra volta. Tu hai il tuo segreto, io il mio, e nessuno dei due parla.
+DAVIDE: Allora neanch'io ti dico una cosa, e così siamo pari un'altra volta. Tu hai il tuo segreto, io il mio, e nessuno dei due parla.
 NADIA: Il sasso. Lo so. È tuo padre, vero? Lo capisco da come lo nomini, e soprattutto da come non lo nomini.
 (Davide non risponde. Lei gli tocca la guancia, dove c'è un taglio della pietra del molo.)
 NADIA: Non dirmelo. Tienilo. Serve più a te che a me. Quando sarà il momento, me lo dirai guardandomi in faccia.
@@ -172,7 +172,7 @@ DAVIDE: Aveva ragione. Mio padre la tagliava per me, ogni inverno, finché le ma
 ZORA: E adesso, chi la taglia per lui? Lei è qui, in mezzo ai nostri boschi, e lui dov'è?
 (Davide non risponde. Riprende l'accetta.)
 (Settimana tre. La radio a valvole, di sera. Una voce italiana, disturbata.)
-RADIO: …operazione della Marina militare nel Porto Vecchio di Trieste. Arrestato Dragan Ilić, titolare di una società di logistica. Sequestrati documenti e materiale informatico…
+RADIO: …operazione della Marina Militare nel Porto Vecchio di Trieste. Arrestato Dragan Ilić, titolare di una società di logistica. Sequestrati documenti e materiale informatico…
 DAVIDE (tra sé): Brava, comandante. Ha mantenuto la parola, come un vero soldato. Ilić in manette, e il magazzino ventisei finalmente aperto.
 RADIO: …nessuna notizia del funzionario ricercato Davide Colombo. Il generale Ruggero Malaspina ha espresso a nome del servizio "dolore e vergogna per un tradimento che nessuno poteva prevedere"…
 (Davide spegne la radio. Resta seduto al buio. Zora, sulla porta, ha sentito.)

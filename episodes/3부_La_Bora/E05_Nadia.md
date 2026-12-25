@@ -12,7 +12,7 @@ DAVIDE: Ciao, Nadia. Ho riconosciuto la tua voce prima ancora del clic, e ti giu
 NADIA: Le mani, ti ho detto, non i saluti e non i sentimenti. Spegni la torcia e buttala davanti a te, piano, dove posso vederla.
 (Davide obbedisce. La torcia rotola tra le foglie e si spegne. Resta solo la luna, a pezzi, tra le querce.)
 DAVIDE: Posso almeno girarmi? Sono sei mesi che non ti vedo in faccia, e vorrei sapere se sei ancora tu o soltanto la tua voce.
-NADIA: No, resti girato finché non decido io. Prima dimmi se sei armato, e pensa bene alla risposta, perché la controllo.
+NADIA: No, resta girato finché non decido io. Prima dimmi se sei armato, e pensa bene alla risposta, perché la controllo.
 DAVIDE: Sono un perito assicurativo. Ho una penna e un modulo di constatazione amichevole. La pistola è in albergo, sotto il materasso: Lenzi conta anche i proiettili.
 NADIA: Adesso il telefono. Tiralo fuori con due dita, lentamente, e mettilo lì dentro senza nemmeno guardare lo schermo.
 (Una scatola di latta atterra ai piedi di Davide, con un rumore secco.)

@@ -9,7 +9,7 @@
 (Davide è seduto sul bordo del pontile, il bavero alzato. Il telefono vibra. Sul display: TONI.)
 NADIA (in cuffia): Davide, svegliati. Il telefono di Toni si è appena riacceso, dopo dodici ore di silenzio, e ti ha mandato una posizione.
 DAVIDE: La vedo anch'io, Nadia, è la stessa di stamattina. Poveglia, di nuovo, come se qualcuno volesse essere sicuro che ho capito.
-NADIA (in cuffia): L'isola della peste. Chiusa da cinquant'anni. Non ci va nessuno, nemmeno i pescatori di frodo, che di solito non hanno paura di niente.
+NADIA (in cuffia): L'isola della peste. Chiusa da quasi sessant'anni. Non ci va nessuno, nemmeno i pescatori di frodo, che di solito non hanno paura di niente.
 (Arriva una foto. Toni legato a una sedia, un occhio gonfio. Dietro di lui, seduto su una cassa, un vecchio in cappotto: Vianello.)
 DAVIDE: È vivo. Ha un occhio nero, ma è vivo. C'è anche Vianello. E un messaggio: "Mezanote. Vien solo, restaurador. Porta i feri del mestier."
 NADIA (in cuffia): I ferri del mestiere, hai sentito? Non vogliono l'agente, Davide. Vogliono il restauratore, quello che sa leggere un quadro.
@@ -35,7 +35,7 @@ CLAIRE (radio): Colombo, sono io. Mi senti, o la nebbia si è mangiata anche le 
 DAVIDE: Ti sento, Claire, anche se non ci speravo più. Dopo ieri sera pensavo che non mi avresti parlato per un bel pezzo.
 CLAIRE (radio): Infatti non ti parlo. Ti informo, che è diverso. Anche il signor Keller ha ricevuto un invito: un'asta privata, con un solo altro offerente.
 DAVIDE: Fammi indovinare chi è l'altro offerente. Un signore che legge Tolstoj e dorme su uno yacht.
-NADIA (in cuffia): L'«Anastasia» ha lasciato la riva dei Sette Martiri alle undici. Adesso è ferma al largo di Malamocco. Luci spente.
+NADIA (in cuffia): L'«Anastasia» ha lasciato la Riva dei Sette Martiri alle undici. Adesso è ferma al largo di Malamocco. Luci spente.
 DAVIDE: Senza luci, come la notte di Ferrin all'Accademia. Ho appena passato il Lido, e da qui vedo già il campanile.
 (Dalla nebbia emerge il campanile di Poveglia, nero, senza campana. Accanto, la sagoma del vecchio ospedale.)
 CLAIRE (radio): Io sono dietro l'ottagono, con una barca a noleggio che puzza di pesce. Arrivo da sud, fra dieci minuti, e mi faccio portare dentro come un'ospite.
@@ -56,13 +56,13 @@ CLAIRE (radio): Ricevuto, Davide. Ci vediamo dentro, e cerca di non fare l'eroe.
 [SCENA 3 — Poveglia, la riva davanti al vecchio ospedale. Mezzanotte. Torce elettriche. Un generatore ronza dietro un muro crollato.]
 
 (Due uomini aspettano sul pontile marcio. Il più grosso, Momi, punta una pistola.)
-MOMI: Fermo là, ti go dito, e man alte. Se te move un dito, te buto in acqua co' le scarpe.
+MOMI: Fermo là, ti go dito, e man alte. Se ti te movi un deo, te buto in acqua co le scarpe.
 (Davide alza le mani. Momi lo perquisisce. Trova la borsa: bisturi, lampada di Wood, lenti, tamponi.)
 MOMI: El bisturi lo tegno mi, restaurador. No se sa mai cossa che te ghe in testa, a ti milanese.
 DAVIDE: Allora il quadro lo autentica lei, con le sue mani. Io senza bisturi posso solo guardarlo da lontano e dire che è bello.
 SCARPA: Lassa star, Momi. Un restaurador col bisturi xe come un prete col rosario. Fa paura solo a sé stesso.
 (Bepi Scarpa scende i gradini dell'ospedale. Cappotto di cammello, stivali di gomma.)
-SCARPA: Ben tornà, Brambilla. A Chioggia te ne sei andato senza salutare, e mi xe una roba che no me piase.
+SCARPA: Ben tornà, Brambilla. A Chioggia ti xe andà via senza saludar, e questa xe una roba che no me piase.
 DAVIDE: C'era l'acqua alta, signor Scarpa, si ricorderà. Non volevo bagnarle il pavimento uscendo dalla porta principale.
 (Scarpa ride, senza allegria, e gli fa cenno di seguirlo. Sala grande dell'ospedale. Muri scrostati, letti di ferro arrugginiti, vetri rotti. Toni è legato a una sedia. Vianello è seduto su una cassa, le mani legate davanti.)
 TONI: Sior! Ho scommesso con loro che non veniva. Ho perso cinquanta euro. E un occhio, quasi.
@@ -70,14 +70,14 @@ DAVIDE: Te li rimborso io, Toni, stai tranquillo. I cinquanta euro, almeno. Per 
 VIANELLO: Buonasera, Davide. Non dovevi venire. Te l'avevo detto, a Burano, che certi capitoli è meglio lasciarli chiusi.
 DAVIDE: Me l'hanno detto in tanti, stanotte. Professore, le hanno fatto male? Mi dica la verità, non faccia l'eroe anche lei.
 VIANELLO: Alla mia età il male è un vecchio amico. Non bussa più, entra e basta. Questi signori hanno solo fatto un po' di rumore, come i ragazzi.
-SCARPA: Basta poesia. Stanotte vengono due clienti, un russo e una francese. Io ho il quadro, quello vero. Loro hanno i schei, e tu fai il notaio: dici a tutti che il quadro è buono.
+SCARPA: Basta poesia. Stanote vien do clienti, un rus e una francese. Mi go el quadro, quel vero. Lori ga i schei, e ti ti fa el nodaro: ti ghe disi a tuti che el quadro xe bon.
 DAVIDE: E dopo cosa succede al notaio, signor Scarpa? A Venezia i notai finiscono in canale, quando hanno finito di firmare?
-SCARPA: Dipende da come leggi il testamento, Brambilla. Se lo leggi ben, torni a casa. Se lo leggi mal, te fai el bagno.
+SCARPA: Dipende da come ti lezi el testamento, Brambilla. Se ti lo lezi ben, ti torni a casa. Se ti lo lezi mal, ti te fa el bagno.
 (Scarpa si avvicina. Abbassa la voce.)
-SCARPA: E ricordati una roba, milanese. Tua figlia, a Milano. Bella fia. La foto ce l'ho ancora in testa.
+SCARPA: E ricordite una roba, milanese. To fia, a Milan. Bela fia. La foto la go ancora in testa.
 (Davide resta immobile. Poi parla piano, senza alzare la voce.)
 DAVIDE: Signor Scarpa. Se nomina ancora mia figlia, il quadro glielo autentica il Calabrese. Per telefono.
-SCARPA: Ciò. Il milanese ha i denti. Va ben, va ben, no te rabiar. Vieni a vedere la Madonna, che i clienti stanno per arrivare.
+SCARPA: Ciò. El milanese ga i denti. Va ben, va ben, no te rabiar. Vien a vardar la Madona, che i clienti xe drio rivar.
 
 ---
 
@@ -90,14 +90,14 @@ OSTROVSKIJ: Sa che Puškin ha scritto un piccolo dramma, «Il banchetto durante 
 (Entra Claire da una porta laterale, scortata da un uomo di Scarpa. Ha i capelli bagnati dalla nebbia.)
 CLAIRE: Monsieur Ostrovskij, che sorpresa. Lei arriva sempre in anticipo, anche sulle isole dove non c'è niente da mangiare.
 OSTROVSKIJ: Madame Duval, buonasera. E lei arriva sempre un po' sotto la mia offerta, come sabato sera. È quasi una tradizione.
-SCARPA: Bene, siamo tutti. Regole semplici. Prima il restaurador dice se il quadro è buono. Poi parlano i soldi. Chi alza la mano per ultimo, porta a casa la Madonna. E il vecchio va con lei: senza di lui, mi dicono, la Madonna è muta.
+SCARPA: Ben, ghe semo tuti. Regole semplici. Prima el restaurador dise se el quadro xe bon. Po parla i schei. Chi alza la man per ultimo, porta a casa la Madona. E el vecio va co ela: senza de lu, i me dise, la Madona xe muta.
 VIANELLO: Io non vado da nessuna parte, signor Scarpa. Ho settantanove anni e ho viaggiato abbastanza per tre vite.
 (Davide accende la lampada di Wood. Spegne la luce del cantiere. Il manto della Madonna si accende di un riflesso violaceo, irregolare.)
 DAVIDE: Fluorescenza anomala sul manto. Una ridipintura moderna sopra il lapislazzuli antico. L'aveva scritto Paolo Ferrin, la sera prima di morire. La mia copia non ce l'ha: io ho dipinto un blu onesto, tutto in una volta.
 OSTROVSKIJ: Non mi basta, signor Brambilla, mi perdoni. Anche un buon falsario conosce i difetti dell'originale, e sa copiarli.
 (Davide annuisce. Gira la tavola con cautela. Punta la lampada sul retro. Sulla parchettatura, il taglio lungo, ormai scurito.)
 DAVIDE: Qui. Un taglio di lama sulla parchettatura. L'ho visto io, nel laboratorio Morosini, la notte del dodici febbraio. Alle cinque del mattino il legno era ancora chiaro.
-SCARPA: E quindi, restaurador? Parla come mangi, che qua nessuno ha studiato le tavole di legno.
+SCARPA: E quindi, restaurador? Parla come ti magni, che qua nissun ga studià le tole de legno.
 DAVIDE: Quindi questa è la tavola che stava nel laboratorio quella notte. Nessuna copia ha questa ferita. Il quadro è l'originale, signor Scarpa.
 (Lev accende la sigaretta. Un odore acre, forte, riempie l'aria umida.)
 DAVIDE: E quella notte, al buio, qualcuno mi ha spinto contro il muro. Non gli ho visto la faccia. Ho sentito solo un odore. Tabacco russo, forte. Di quello col bocchino di cartone.
@@ -105,20 +105,20 @@ OSTROVSKIJ: Belomorkanal. Lev è un uomo all'antica, signor Brambilla. Non si fi
 DAVIDE: Allora Lev è l'uomo che ha tagliato questa tavola. Ed è l'uomo col cappotto lungo che fumava su un motoscafo senza luci, vicino all'Accademia, la notte in cui Paolo Ferrin è finito in acqua.
 (Silenzio. Lev guarda Davide. Soffia il fumo verso il soffitto.)
 LEV: Restauratori. Fanno sempre troppe domande. E di solito non vivono abbastanza per sentire le risposte.
-SCARPA: Ciò. Il rus ga copà el restaurador? A Venezia? Senza chiedermi niente? In casa mia, sotto il mio naso?
+SCARPA: Ciò. El rus ga copà el restaurador? A Venezia? Senza domandarme gnente? In casa mia, soto el mio naso?
 OSTROVSKIJ: Signor Brambilla, lei è un uomo curioso. Mi dica, per favore: lei autentica quadri o uomini?
 DAVIDE: Tutti e due hanno una firma, signor Ostrovskij, basta saperla leggere. Quella di Lev è il tabacco.
 OSTROVSKIJ: Signori, la morte è un argomento triste e un argomento lungo. Stanotte abbiamo poco tempo. Parliamo di cifre?
-SCARPA: Ecco, finalmente. Questa è una lingua che capisco anche mi. Si parte da un milione, e chi no ga schei pol tornar a casa.
+SCARPA: Eco, finalmente. Questa xe una lengua che capisso anca mi. Se parte da un milion, e chi no ga schei pol tornar a casa.
 CLAIRE: Il signor Keller offre due milioni, signor Scarpa. In franchi svizzeri, che sono più solidi della sua parola.
 OSTROVSKIJ: Io offro tre milioni. In euro, che sono più simpatici dei franchi, e meno noiosi da contare.
 CLAIRE: Tre milioni e mezzo, per conto del signor Keller. E le assicuro che il signor Keller non ama perdere.
 OSTROVSKIJ: Cinque milioni, allora. E la mia ammirazione, madame, che non è compresa nel prezzo. Un quadro che ha visto la peste merita una cifra rotonda.
 (Claire esita. Guarda Davide, poi il telefono.)
 CLAIRE: Devo parlare con Ginevra, prima di andare oltre. Una cifra così non la posso decidere da sola, su un'isola senza corrente.
-SCARPA: Ti do dieci minuti, francese, non uno di più. Poi il quadro va al russo, e buonanotte al signor Keller.
+SCARPA: Te dago diese minuti, francese, no uno de più. Po el quadro va al rus, e bonanote al sior Keller.
 DAVIDE: Signor Scarpa, mi tolga una curiosità. Il Calabrese sa che lei vende stanotte? E sa a che prezzo, soprattutto?
-SCARPA: Il Calabrese sa quello che gli dico io, milanese. In laguna comando io, non uno che telefona da Reggio.
+SCARPA: El Calabrese sa quel che ghe digo mi, milanese. In laguna comando mi, no uno che telefona da Reggio.
 (Ostrovskij sorride appena. Si allontana verso una finestra rotta e tira fuori il telefono, come chi ha già la risposta.)
 
 ---
@@ -154,11 +154,11 @@ DAVIDE: Non posso prometterle niente, professore, e mi dispiace. Sono legato qua
 OSTROVSKIJ: Signor Scarpa, mi scusi l'interruzione. È per lei. Il suo socio di Reggio Calabria, un uomo molto cortese.
 (Scarpa prende il telefono. Lo accosta all'orecchio.)
 CALABRESE (al telefono): Bepi, ascoltami bene, perché non te lo ripeto. Il quadro lo consegni al signore russo. Senza soldi.
-SCARPA: Senza soldi? Ma xe roba mia! L'ho pagata io, quella contessa, con i miei debiti e con la mia pazienza!
+SCARPA: Senza schei? Ma xe roba mia! La go pagada mi, quela contessa, coi so debiti e co la mia pazienza!
 CALABRESE (al telefono): Niente è tuo, Bepi. Nemmeno tu. Il signore ha già pagato me. Te l'avevo detto di non fare il furbo con la contessa. Buonanotte.
 (La linea si chiude. Scarpa si volta. Momi e gli altri due uomini hanno abbassato le pistole verso di lui.)
 SCARPA: Momi. Cossa fai? Momi! Te conosso da quando te gavevi i calzoni curti, e adesso me punti una pistola?
-MOMI: Mi dispiace, capo, davvero. Ma il Calabrese paga meglio, e mi go tre fioi da mantegner.
+MOMI: Me dispiase, capo, dasseno. Ma el Calabrese paga mejo, e mi go tre fioi da mantegner.
 OSTROVSKIJ: Il suo Calabrese è un uomo pratico. Ha venduto il quadro due volte: a lei la merce, a me la sua parola. Lei, signor Scarpa, era compreso nel prezzo.
 CLAIRE: Et voilà, un'asta truccata, come immaginavo. E il signor Keller, monsieur? Cosa devo dire al mio cliente, a Ginevra?
 OSTROVSKIJ: Il signor Keller, madame, riceverà una lettera di scuse. Lei torna a Parigi con una bella storia da raccontare.
@@ -167,7 +167,7 @@ OSTROVSKIJ: Lev. Il quadro. E il professore, con delicatezza. È un uomo prezios
 DAVIDE: Sono le dodici e ventotto. Fra due minuti la Squadra Mobile entra in quest'isola. Il commissario Dandolo è un uomo puntuale. E molto offeso.
 OSTROVSKIJ: Lei ha chiamato la polizia. Che gesto poco artistico, signor Brambilla. Mi delude un po', lo confesso.
 DAVIDE: Lei ha un tender e uno yacht a luci spente. Un vecchio di settantanove anni da portare in braccio le fa perdere cinque minuti. Stanotte cinque minuti sono la differenza fra le acque internazionali e una cella a Santa Maria Maggiore.
-OSTROVSKIJ: Continui, signor Brambilla, la ascolto con molto interesse. Fino adesso il suo ragionamento non fa una piega.
+OSTROVSKIJ: Continui, signor Brambilla, la ascolto con molto interesse. Finora il suo ragionamento non fa una piega.
 DAVIDE: Prenda il quadro, se vuole. Lasci le persone. Un uomo che cita Puškin su un'isola di appestati non ammazza un vecchio per risparmiare tempo.
 (Ostrovskij lo guarda a lungo. Poi sorride, quasi divertito.)
 OSTROVSKIJ: Lei negozia con una merce che non ha. Mi ricorda me stesso, da giovane. A Leningrado. Anch'io, allora, vendevo cose che non possedevo ancora, e qualche volta funzionava.
@@ -203,12 +203,12 @@ DAVIDE: Sono tre assi di pioppo incollate insieme, e il manto è tutto su quella
 CLAIRE: Davide, brucia tutto! Lascialo, non vale la tua vita, e nemmeno le tue mani!
 DAVIDE: No, Claire, non adesso. La parchettatura è già tagliata. Qualcuno ha fatto metà del lavoro per me.
 (Davide infila il bisturi nella giuntura annerita. Fa leva. La colla vecchia cede. Pianta il ginocchio sull'asse e la spezza dove il fuoco l'ha indebolita.)
-DAVIDE: Il pioppo brucia male, per fortuna. Ma si rompe bene, quando sai dove colpirlo. Mio padre me l'ha insegnato a dodici anni, in bottega.
+DAVIDE: Il pioppo brucia male, per fortuna. Ma si rompe bene, quando sai dove colpirlo. Mio padre me l'ha insegnato quando avevo dodici anni, in bottega.
 (Si alza con un pezzo di tavola fumante, grande come un libro: il manto azzurro, una mano della Madonna, il bordo della barca. Il resto del quadro brucia sul pavimento.)
 (Ha le dita rosse, la pelle dei palmi lucida. Non sembra accorgersene.)
 (Fuori, sul pontile, le torce della polizia. La voce di Dandolo, più vicina.)
 DANDOLO: Bepi Scarpa, buonasera. Era tanto tempo che volevo conoscerla da vicino, e non pensavo che sarebbe stato così facile.
-SCARPA: Voglio il mio avvocato, commissario. Non dico niente, non firmo niente, finché non arriva l'avvocato. E voglio sapere chi xe che ga venduto Bepi Scarpa a un russo.
+SCARPA: Vogio el mio avocato, comissario. No digo gnente, no firmo gnente, fin che no riva l'avocato. E vogio saver chi xe che ga vendù Bepi Scarpa a un rus.
 DANDOLO: Gliene serviranno due. Sequestro di persona, ricettazione. E stanotte è anche un po' antipatico. Caricatelo sulla barca, e attenti che non scivoli: il pontile è marcio come lui.
 (Claire tiene Lev a terra, il ginocchio sulla schiena, la pistola puntata. Lontano, nella nebbia, le luci di un tender si allontanano verso Malamocco.)
 CLAIRE: Va' da lui, Davide. Vai, il professore ha bisogno di te. Lev lo tengo io, non si muove di qui.

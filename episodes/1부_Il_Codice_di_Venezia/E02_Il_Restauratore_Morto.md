@@ -59,7 +59,7 @@ DANDOLO: Ci siamo già stati: una stanza da scapolo e molte bottiglie vuote. La 
 
 [SCENA 3 — Cannaregio, Calle del Forno. La cucina della siora Elsa: un fornello, una credenza, una piccola Madonna dipinta su tavola appesa al muro.]
 
-SIORA ELSA: Chi xe? Se xe ancora la polizia, mi no go gnente da dir. I me ga za fato perder tuta la matina, ieri.
+SIORA ELSA: Chi xe? Se xe ancora la polizia, mi no go gnente da dir. I me ga za fato perder tuta la matina de mercoledì.
 DAVIDE: Non sono la polizia, signora, glielo giuro. Sono il restauratore nuovo, quello che deve finire il quadro del signor Ferrin.
 SIORA ELSA: El sostituto. (Lo squadra da capo a piedi.) El xe più zovane, ma anca più magro. El sior Paolo almanco el magnava. Vegna dentro, che fa fredo.
 DAVIDE: Grazie, è gentile. Mi dica una cosa: il signor Ferrin, nelle ultime settimane, le era sembrato cambiato?
@@ -71,7 +71,7 @@ DAVIDE: Lei sa che cosa cercava? Non glielo chiedo per curiosità, signora, ma p
 SIORA ELSA: Forse. Ma no lo digo al primo che passa. Gnanca se el xe magro e el ga la facia da bravo puteo.
 (Davide sorride. I suoi occhi tornano alla piccola Madonna sopra la credenza.)
 DAVIDE: Quella Madonnina l'ha restaurata lui, vero? La vernice è nuova. E la cornice l'ha rifatta un doratore bravo, di quelli che non esistono più.
-SIORA ELSA: Per i mii otant'ani. La gera de mia mama, tuta nera. Lui la ga fata tornar come nova. Gratis, sa, e no tuti fa robe cussì.
+SIORA ELSA: Per i me otant'ani. La gera de mia mama, tuta nera. Lui la ga fata tornar come nova. Gratis, sa, e no tuti fa robe cussì.
 DAVIDE: Posso vederla da vicino? Le prometto che la tratto con più rispetto di qualsiasi quadro da museo.
 (Lei esita. Poi la stacca dal muro e gliela porge con due mani, come un neonato.)
 DAVIDE: Sul retro la tavola è stata aperta e incollata da poco, la colla è ancora chiara. Vede questa fessura, qui sotto?
@@ -155,7 +155,7 @@ DAVIDE: Sono milanese. Curioso per difetto di fabbrica, e lo sono sempre stato, 
 LUDOVICA: Mio padre diceva che un palazzo veneziano è una nave che affonda lentamente. Sul ponte si può ancora ballare. Basta non guardare in basso.
 DAVIDE: E lei guarda in basso? Ho l'impressione che lei sia l'unica, in questa casa, che non riesce a smettere.
 LUDOVICA: Ogni notte, alle cinque. (Si alza.) Oggi alle cinque, invece, viene la consulente di Ginevra. Madame Duval. Copra bene il retro.
-DAVIDE: Ginevra. La città che il signor Ferrin chiamava tre volte a sera. Mi domando che cosa avesse da dire a qualcuno laggiù, a quell'ora.
+DAVIDE: Ginevra. La città che il signor Ferrin ha chiamato tre volte in una sera. Mi domando che cosa avesse da dire a qualcuno laggiù, a quell'ora.
 LUDOVICA: Paolo era solo. Gli uomini soli telefonano, signor Brambilla. Le donne sole ascoltano l'acqua.
 
 ---
@@ -182,7 +182,7 @@ NADIA (in cuffia): Ma che fai? La contessa ti ammazza, e poi io devo spiegare al
 CLAIRE: E lei pensa che fossi io? Mi lusinga, ma non salto sulle barche di notte con un coltello in mano.
 DAVIDE: Penso che lei non fumi tabacco russo. È l'unica cosa di cui sono sicuro, per adesso.
 (Una pausa minima. Claire sorride e rimette a posto il telo.)
-CLAIRE: Mai. Rovina la voce. Dicono che i francesi fumano poco e mentono molto, e gli italiani il contrario. Mi offre un caffè sulle Zattere, così vediamo chi ha ragione?
+CLAIRE: Mai. Rovina la voce. Si dice che i francesi fumino poco e mentano molto, e gli italiani il contrario. Mi offre un caffè sulle Zattere, così vediamo chi ha ragione?
 
 ---
 

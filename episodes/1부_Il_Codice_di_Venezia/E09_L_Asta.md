@@ -9,7 +9,7 @@
 DAVIDE: Lei ha detto "tuo padre", professore, l'ho sentito benissimo. Lei conosce mio padre, e non mi ha guardato le mani in quel modo per caso.
 VIANELLO: Ho detto "tuo"? Alla mia età si sbagliano i pronomi, caro mio, e qualche volta anche i nomi. Non dia troppo peso alle parole di un vecchio stanco.
 DAVIDE: Lei non sbaglia niente, e lo sappiamo tutti e due. Ha passato la vita intera a non sbagliare una sola cifra, nemmeno quando nessuno controllava.
-VIANELLO: Appunto, una vita intera senza un errore. Adesso che ho quasi ottant'anni credo di avere diritto a qualche sbaglio, come a una pensione che nessuno mi ha mai pagato.
+VIANELLO: Appunto, una vita intera senza un errore. Adesso che ho quasi ottant'anni credo di avere diritto a qualche sbaglio, come a una pensione che mi spetta da anni.
 DAVIDE: Signor Vianello, la prego, mi dica solo questo e poi me ne vado. Come si chiama mio padre? Se lo conosce davvero, il suo nome lo sa.
 (Vianello lascia le mani di Davide. Sorride, stanco.)
 VIANELLO: Vada a fare la sua asta, signor Brambilla. Sabato sera, se siamo vivi tutti e due, le offro un'altra grappa. E forse un altro capitolo.
@@ -19,7 +19,7 @@ VIANELLO: Allora vorrà dire che il capitolo non era importante. Chiuda bene il 
 NADIA (in cuffia): Davide? Cosa ti ha detto il vecchio sulla porta? Il microfono ha preso solo il vento e le campane, e io sono rimasta qui ad ascoltare il nulla.
 DAVIDE: Niente di utile per noi, Nadia, te lo assicuro. Una cosa da vecchi, ricordi di gioventù che con il quadro non c'entrano niente.
 NADIA (in cuffia): Hai visto almeno il motoscafo in fondo al canale? È partito a luci spente appena si è chiusa la porta, e a me questa cosa non piace per niente.
-DAVIDE: L'ho visto, è lo stesso di stamattina a Chioggia. Ma se mi metto a inseguire barche adesso, sabato non c'è nessuno davanti a quel quadro. Torniamo a Venezia.
+DAVIDE: L'ho visto, è lo stesso di stamattina, quello di Chioggia. Ma se mi metto a inseguire barche adesso, sabato non c'è nessuno davanti a quel quadro. Torniamo a Venezia.
 
 ---
 
@@ -42,9 +42,9 @@ CLAIRE: Alors. Tieni i tuoi segreti, Davide. Ma tienili meglio. Un uomo che dice
 DAVIDE: Ne terrò conto, te lo prometto. Ma adesso tocca a me fare una domanda: tu stasera, quando si alzano le palette, da che parte stai?
 CLAIRE: Dalla parte di chi esce vivo da questa sala. È l'unica squadra che conosco davvero, dopo tanti anni. Spero di trovarti lì, alla fine.
 DAVIDE: Quando sarà finita, torno a Milano. Devo portare una maschera di cartapesta a mia figlia, una vera, non di plastica. Gliel'ho promessa al telefono.
-CLAIRE: E l'hai già comprata, questa maschera? Conoscendoti, l'hai lasciata per ultima, come le cose che contano davvero.
-DAVIDE: Non ancora, in effetti. Ogni volta che passo davanti a una bottega succede qualcosa, e la maschera resta in vetrina.
-CLAIRE: Allora devi uscire vivo da questa storia. Per la maschera, almeno, se non per te. Una ragazza di quindici anni non perdona una promessa mancata.
+CLAIRE: E l'hai già comprata, questa maschera? Conoscendoti, l'avrai lasciata per ultima, come le cose che contano davvero.
+DAVIDE: Stavolta no. L'ho comprata martedì, prima del ballo: una Colombina azzurra e oro. È chiusa in una scatola, nel mio appartamento, e aspetta solo il treno.
+CLAIRE: Allora devi uscire vivo da questa storia. Per la maschera, almeno, se non per te. Una ragazza di quindici anni non perdona un regalo che non arriva.
 (Lui sorride. Lei no. Riprende il suo caffè ed esce senza voltarsi.)
 
 ---
@@ -53,7 +53,7 @@ CLAIRE: Allora devi uscire vivo da questa storia. Per la maschera, almeno, se no
 
 NADIA (in cuffia): Sei solo, adesso? Ho bisogno di parlarti senza nessuno intorno, almeno per un minuto, prima che cominci il circo.
 DAVIDE: Per tre minuti sono solo, poi arriva il mio facchino con il carrello. Dimmi pure quello che devi dirmi.
-NADIA (in cuffia): Hai richiamato tuo padre, alla fine? Me l'avevi detto mercoledì che lo avresti fatto, e poi non ne hai più parlato.
+NADIA (in cuffia): Hai richiamato tuo padre, alla fine? Giovedì mi avevi detto che lo avresti fatto, e poi non ne hai più parlato.
 DAVIDE: L'ho chiamato due volte, ieri, una la mattina e una la sera. Segreteria tutte e due le volte, e non mi ha richiamato.
 NADIA (in cuffia): Vuoi che controlli io? Una telefonata all'ospedale, alla farmacia, al bar sotto casa… Ci metto dieci minuti, e nessuno se ne accorge.
 DAVIDE: No, Nadia. Non mio padre, per favore. Lui resta fuori da tutto, da questa storia e da qualsiasi altra.
@@ -116,8 +116,8 @@ MARCO: Il cliente chiede se il retro della tavola è integro. Vuole sapere se la
 (Silenzio in sala. Ostrovskij si volta verso Davide, con interesse cortese.)
 DAVIDE: La parchettatura presenta un'incisione recente, superficiale. Non tocca la pellicola pittorica. È documentata e fotografata nella relazione tecnica.
 MARCO: Il cliente ringrazia il restauratore per la franchezza. Offre due milioni e seicento.
-NADIA (in cuffia): Davide, aspetta un momento. Chi poteva sapere di quel taglio sul retro, a parte noi due? Non è uscito su nessun giornale.
-DAVIDE (a bassa voce): Lo sapevamo in quattro: io, Ludovica, la polizia. E chi l'ha fatto, quella notte, con il coltello in mano.
+NADIA (in cuffia): Davide, aspetta un momento. Chi poteva sapere di quel taglio sul retro, a parte noi? Non è uscito su nessun giornale.
+DAVIDE (a bassa voce): Lo sapevano in pochi: tu, io, Ludovica, Claire che l'ha visto, Scarpa e il suo calabrese. E chi l'ha fatto, quella notte, con il coltello in mano.
 BANDITORE: Due milioni e otto dalla signora in terza fila, signori. Ci avviciniamo a una cifra importante. Chi offre tre milioni?
 (Claire esita. Poi alza la paletta.)
 BANDITORE: Tre milioni dalla signora in terza fila, che si è presa un momento per pensarci. Tre milioni e due, al telefono?
@@ -202,7 +202,7 @@ NADIA (in cuffia): Novanta secondi, Davide. Fra un minuto e mezzo la telecamera 
 DAVIDE: Toni, pensaci bene prima di rispondere. Quando l'hai presa dal cavalletto, dopo il martello, era già sigillata?
 TONI: Sigillata, sior, col nastro dell'assicurazione su tutti e quattro i lati. L'ho visto io, l'ho toccato con queste mani.
 DAVIDE: Allora era già una copia in sala, prima del martello. Era una copia anche sotto le luci. Ecco perché il blu mi sembrava freddo.
-NADIA (in cuffia): Sessanta secondi. Davide, cosa stai dicendo? Se il quadro venduto è falso, dov'è finito quello che abbiamo studiato per due settimane?
+NADIA (in cuffia): Sessanta secondi. Davide, cosa stai dicendo? Se il quadro venduto è falso, dov'è finito quello che abbiamo studiato per dieci giorni?
 (Davide posa la torcia. Guarda le due Madonne, una accanto all'altra. Due volti identici, due falsi.)
 DAVIDE: Nadia, ascoltami bene. Qui sotto ci sono due copie, una accanto all'altra. Tutte e due false.
 NADIA (in cuffia): E l'originale? Non dirmi che non lo sai, perché è l'unica domanda che il generale mi farà domattina.
@@ -213,16 +213,16 @@ DAVIDE: L'originale non è qui, e forse non c'era nemmeno stasera. Qualcuno l'ha
 <!-- 연속성 메모:
 - E09 콜드 오픈: 목요일 해질녘 Vianello는 "tuo"를 '대명사 실수'로 넘기고 아버지 이름을 말하지 않음. "Sabato sera… un'altra grappa. E forse un altro capitolo." Davide는 Nadia에게 이 대화를 말하지 않음("Una cosa da vecchi") → 3부 Davide가 Nadia에게 아버지 사진을 숨기는 것과 일관.
 - 키오자 모터보트는 목요일 밤 Davide가 떠날 때 소등한 채 이동.
-- Claire: Keller의 상한 300만 유로(초과 시 파리에 전화). 리알토 뒤 바에서 나폴리 커피를 사 옴. Davide가 부라노에 갔다는 사실을 Claire가 알게 됨(Davide의 말실수). Davide는 Claire에게 Giulia의 카니발 가면 약속을 말함 — 아직 사지 않음.
+- Claire: Keller의 상한 300만 유로(초과 시 파리에 전화). 리알토 뒤 바에서 나폴리 커피를 사 옴. Davide가 부라노에 갔다는 사실을 Claire가 알게 됨(Davide의 말실수). Davide는 Claire에게 Giulia의 카니발 가면 약속을 말함 — 화요일(E06)에 산 Colombina가 숙소 상자 안에 있음.
 - Davide는 금요일(2/20) 아버지에게 두 번 전화했으나 음성사서함. Nadia에게 "아버지는 모든 것에서 빼 둔다"고 함.
 - Toni의 위장: 메스트레의 운송업체 **«Trasporti d'Arte Rizzo»** 작업복·사원증. Dandolo가 "곤돌리에의 손"이라고 지적.
 - 경매: 토요일 17시, **lotto 42**, 시작가 90만 유로. 낙찰가 **420만 유로**, 전화 2번(Marco 담당). 경매사(banditore)는 이름 없음. 전화 담당 Silvia(전화 1)·Marco(전화 2).
   - 전화 1 = 밀라노 변호사(Scarpa/칼라브리아 측 추정) — 150만에서 일찍 포기(원본을 이미 가졌기 때문, 미공개).
   - 온라인 = 홍콩 화랑(잡음). Ostrovskij 패들 7, 400만에서 멈춤("Il prezzo giusto è volgare"). Claire 패들 112, 320만에서 포기.
   - 낙찰자: **Fondazione Rinascenza**(리히텐슈타인 파두츠, 변호사 이사 2명), 스위스 번호 → 몰타 서버 경유 착신전환. (La Fenice라는 이름은 나오지 않음)
-  - 낙찰자 측이 경매 중 "패널 뒷면이 온전한가"를 질문 → Davide가 공개적으로 최근의 얕은 칼집(E01)을 언급. 그 칼집을 아는 자: Davide, Ludovica, 경찰, 칼을 댄 자.
+  - 낙찰자 측이 경매 중 "패널 뒷면이 온전한가"를 질문 → Davide가 공개적으로 최근의 얕은 칼집(E01)을 언급. 그 칼집을 아는 자(Davide의 대사): Nadia, Davide, Ludovica, Claire(E02에서 직접 봄), Scarpa와 il Calabrese(E04), 칼을 댄 자. (경찰은 모름 — E02에서 신고 안 함.)
 - Ostrovskij가 "내일 아침 San Michele의 브로드스키 묘에 담배를 가져간다(러시아 관습)"고 예고 → E10.
-- 금고 경비: 보험사 경비원(사촌이 로디의 Brambilla). 프로토콜 4쪽 '인도 전 보존 상태 점검'. Nadia가 금고 카메라를 180초 루프.
+- 금고 경비: 보험사 경비원(cognato가 로디의 Brambilla). 프로토콜 4쪽 '인도 전 보존 상태 점검'. Nadia가 금고 카메라를 180초 루프.
 - Davide의 위작 식별 표시: 액자 턱(battuta) 아래 작은 **"M"**(Meneghino).
 - 금고 속 '낙찰품'은 급히 만든 조잡한 사본: 오래된 포플러 판, 붓으로 그린 균열, 뒷면 칼집 없음, UV 형광 없음. 경매장에 걸린 순간부터 이미 사본이었음(보험 봉인 테이프 상태로 이동). 원본 행방은 E10에서.
 -->

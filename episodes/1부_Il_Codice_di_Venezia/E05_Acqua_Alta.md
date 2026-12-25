@@ -7,43 +7,43 @@
 [SCENA 1 — Chioggia, magazzino del mercato del pesce. Domenica notte. Odore di ghiaccio sporco e di gasolio.]
 
 (Per la notte, il Moro ha legato di nuovo i polsi di Davide alla sedia. Scarpa, seduto su una cassa di polistirolo, scorre il telefono di Davide. Si ferma su una foto.)
-SCARPA: Bella fia. Milano, vero? Ha una faccia da liceo buono, di quelle che qui a Chioggia vediamo solo quando arrivano le gite scolastiche.
+SCARPA: Bella fia. Milano, vero? La ga una facia da liceo bon, de quele che qua a Chioggia vedemo solo co riva le gite de scola.
 DAVIDE: È mia figlia, ha quindici anni e non sa nemmeno in che città sono stasera. Lasci stare quel telefono, lei non ha niente a che fare con questa storia.
-SCARPA: Ciò, il restauratore alza la voce. (Gira lo schermo verso di lui.) Guarda che smorfia, varda. Ha le stesse sopracciglia del papà, e scommetto che si arrabbia anche nello stesso modo.
+SCARPA: Ciò, el restauratore alza la vose. (Gira lo schermo verso di lui.) Varda che smorfia, varda. La ga le stesse sopraciglie del papà, e scometo che la se rabia anca nel stesso modo.
 DAVIDE: Lei vuole un quadro, e quel quadro lo tocco io, ogni giorno, con le mie mani. Mia figlia non c'entra, e se la lascia fuori lavoreremo meglio tutti e due.
-SCARPA: Tutti c'entrano, sior Brambilla. Anche i fioi. Soprattutto i fioi. È così che la gente diventa onesta. Uno che ha una figlia mantiene le promesse; uno che non ha niente scappa alla prima occasione.
+SCARPA: Tuti c'entra, sior Brambilla. Anca i fioi. Sopratuto i fioi. Xe cussì che la gente diventa onesta. Uno che ga una fia mantien le promesse; uno che no ga gnente scampa a la prima ocasion.
 (Gli uomini ridono. Scarpa posa il telefono sul tavolo, accanto a una lampada da cantiere.)
-SCARPA: Ho letto anche i messaggi, sai? La versione di greco, Platone, con tutti quegli accenti. Che fortuna, studiare. Io a quindici anni scaricavo cassette di seppie alle quattro del mattino, e nessuno mi chiedeva cosa pensavo di Platone.
+SCARPA: Go leto anca i messagi, ti sa? La version de greco, Platon, co tuti quei acenti. Che fortuna, studiar. Mi a quindese ani scaricavo casse de sepe a le quatro de matina, e nissun me domandava cossa che pensavo de Platon.
 DAVIDE: Gliel'ho già detto prima e glielo ripeto adesso: farò quello che mi chiede. Non c'è bisogno di guardare le foto di una ragazzina per convincermi.
-SCARPA: Ripetilo, che i milanesi imparano in fretta ma dimenticano ancora più in fretta. Voglio sentirlo bene, parola per parola, davanti ai miei ragazzi.
+SCARPA: Ripetilo, che i milanesi i impara in pressa ma i se desmentega ancora più in pressa. Vogio sentirlo ben, parola per parola, davanti ai mii putei.
 DAVIDE: Prima dell'asta faccio il cambio. Il quadro vero va a lei, e sul cavalletto della signora Morosini resta una copia, così nessuno se ne accorge finché non è troppo tardi.
 DAVIDE: Ma deve sapere una cosa, perché questo è il mio mestiere: una copia credibile si fa in un mese, non in sei giorni. Il legno, la vernice, le crepe della superficie, tutto ha bisogno di tempo.
-SCARPA: Allora non dormi. In sei giorni Dio ha fatto il mondo, e non era nemmeno veneziano. Tu sei solo un milanese con i pennelli, vedrai che ce la fai anche tu.
-SCARPA: Il Calabrese ha detto sì, almeno per stasera. Ma il Calabrese cambia idea come il vento, e io sono solo il fattorino. Domattina richiama, e fino ad allora tu resti qua con noi.
-(Lontano, poi sempre più forte, comincia a suonare una sirena. Un suono lungo e piatto, poi quattro note che salgono.)
-UOMO DI SCARPA: Bepi, ascolta la sirena: sono quattro note, quindi fa centoquaranta. Tra un'ora il mercato è tutto sotto l'acqua, e anche la strada per le barche.
-SCARPA: Centoquaranta… Ciò. Alzate le casse dal pavimento, prima che il pesce torni a nuoto. E qualcuno vada a guardare le barche sulla riva, che con questa marea le cime saltano.
+SCARPA: Alora no ti dormi. In sie zorni Dio ga fato el mondo, e no el gera gnanca venezian. Ti ti xe solo un milanese coi penei, ti vedarà che ti ghe la fa anca ti.
+SCARPA: El Calabrese ga dito de sì, almanco per stasera. Ma el Calabrese cambia idea come el vento, e mi son solo el fatorin. Doman matina el richiama, e fin alora ti resti qua con nualtri.
+(La sirena, che prima era lontana, si fa sempre più forte. Un suono lungo e piatto, poi quattro note che salgono.)
+UOMO DI SCARPA: Bepi, scolta la sirena: xe quatro note, quindi fa centoquaranta. Tra un'ora el mercato xe tuto soto acqua, e anca la strada per le barche.
+SCARPA: Centoquaranta… Ciò. Alzé le casse dal pavimento, prima che el pesse torna a nuoto. E qualchedun vada a vardar le barche su la riva, che co sta marea le cime salta.
 (Le luci del magazzino si spengono di colpo. Buio totale. Solo la sirena.)
 
 ---
 
 [SCENA 2 — Il magazzino al buio, poi la riva sul canale Vena. Pochi secondi dopo.]
 
-SCARPA: La luce! Chi ha toccato la luce? Se è uno scherzo, giuro che lo butto in canale insieme alle seppie!
-UOMO DI SCARPA: Xe la corrente, Bepi! Xe tutto il quartiere, anche i lampioni della riva sono spenti!
+SCARPA: La luce! Chi ga tocà la luce? Se xe un scherzo, zuro che lo buto in canal insieme a le sepe!
+UOMO DI SCARPA: Xe la corrente, Bepi! Xe tuto el quartier, anca i lampioni de la riva i xe stuai!
 (Una mano fredda si posa sulla spalla di Davide. Una lama taglia le corde ai polsi.)
-CLAIRE (in un sussurro): Non parli e si alzi piano, senza far cadere la sedia. La porta sul canale è tre metri a sinistra, e io sono proprio dietro di Lei.
+CLAIRE (in un sussurro): Non parli e si alzi piano, senza far cadere la sedia. La porta sul canale è tre metri a sinistra, e io sono proprio dietro di lei.
 DAVIDE (in un sussurro): Il telefono è ancora sul tavolo, accanto alla lampada. Non posso lasciarlo qui, mi creda.
 CLAIRE (in un sussurro): Lasci perdere il telefono, domani ne compriamo un altro. Abbiamo forse venti secondi prima che trovino una torcia.
 DAVIDE (in un sussurro): Minga. C'è mia figlia, lì dentro, con le sue foto e i suoi messaggi. Non lo lascio nelle mani di quell'uomo.
 (Davide allunga la mano sul tavolo, nel buio. Trova il telefono. Lo infila in tasca.)
-SCARPA: Accendete le torce, svelti! Il milanese! Qualcuno tenga d'occhio il milanese, che quello scappa!
+SCARPA: Impizzé le torce, svelti! El milanese! Qualchedun tegna d'ocio el milanese, che quel lì scampa!
 (Un fascio di luce taglia il magazzino. Colpisce la sedia vuota, le corde a terra.)
-SCARPA: La riva! Correte alla riva, mone! Se scappa dal canale, lo prendiamo con la barca grande prima della laguna!
+SCARPA: La riva! Coré a la riva, mone! Se el scampa dal canal, lo ciapemo co la barca granda prima de la laguna!
 (Davide e Claire escono da una porticina. Fuori, l'acqua è già alta sulla fondamenta. Un barchino a motore è legato a un palo.)
-CLAIRE: Salga e si sieda in fondo, svelto. Se cade in acqua con questa corrente, non torno indietro a prenderLa.
+CLAIRE: Salga e si sieda in fondo, svelto. Se cade in acqua con questa corrente, non torno indietro a prenderla.
 DAVIDE: Ma sa guidare questa cosa, almeno? A me sembra una vasca da bagno con un motore attaccato dietro.
-CLAIRE: Meglio di Lei, sicuramente. Si abbassi e tenga la testa sotto il bordo, adesso.
+CLAIRE: Meglio di lei, sicuramente. Si abbassi e tenga la testa sotto il bordo, adesso.
 (Il motore parte al secondo tentativo. Un colpo di pistola. L'acqua schizza a un metro dalla barca.)
 DAVIDE: Sparano!
 CLAIRE: Sparano male, per fortuna. Sono veneziani, non marsigliesi: a Marsiglia saremmo già in fondo al canale.
@@ -60,8 +60,8 @@ DAVIDE (a bassa voce): Sono a cinquanta metri, forse anche meno. Se girano il fa
 CLAIRE (a bassa voce): Con questa marea, a cinquanta metri le bricole sono tutte uguali. Non respiri troppo forte, e non si muova finché non glielo dico io.
 (Il faro passa sopra le loro teste, sfiora i pali, si allontana. Il rumore del motore svanisce verso nord.)
 DAVIDE: Come mi ha trovato? Non credo che a Parigi abbiano un satellite puntato sui magazzini del pesce di Chioggia.
-CLAIRE: Non ho trovato Lei. Seguivo Scarpa da due giorni. Lei è stato una sorpresa. Quando l'ho vista entrare con un sacco in testa, ho dovuto cambiare tutti i miei piani della serata.
-DAVIDE: Una sorpresa piacevole, spero. Almeno un po', visto che adesso Le devo la vita.
+CLAIRE: Non ho trovato lei. Seguivo Scarpa da due giorni. Lei è stato una sorpresa. Quando l'ho vista entrare con un sacco in testa, ho dovuto cambiare tutti i miei piani della serata.
+DAVIDE: Una sorpresa piacevole, spero. Almeno un po', visto che adesso le devo la vita.
 CLAIRE: Una sorpresa legata a una sedia. Non è il mio genere preferito. Di solito preferisco gli uomini che mi aspettano al bar, possibilmente senza corde ai polsi.
 DAVIDE: E la corrente del quartiere? Anche quella era una sorpresa, oppure la DGSE adesso si occupa anche di manutenzione elettrica?
 CLAIRE: Una cabina elettrica dietro il mercato, e un cacciavite. A Chioggia non chiudono niente a chiave. Adesso andiamo verso San Marco: con l'acqua alta è pieno di polizia, Scarpa non oserà.
@@ -83,7 +83,7 @@ VOCE: Ehi! Voi due! Fermi! Fermatevi subito, che tanto con quest'acqua non andat
 DAVIDE: Di qua, sotto l'arco. Andiamo al Bacino Orseolo, dove dormono le gondole: conosco un ragazzo che abita proprio lì sopra.
 (Davide tira fuori il telefono, lo schermo crepato. Compone un numero correndo.)
 DAVIDE (al telefono): Toni, sono io, Brambilla. Scusa l'ora, ma è un'emergenza vera. Dove sei adesso?
-TONI (al telefono): Sior! A quest'ora? Sono a casa, con l'acqua in cucina, ciò! Mia nonna sta salvando le pentole, e io le tengo la torcia.
+TONI (al telefono): Sior! A quest'ora? Sono a casa, e l'acqua è già entrata al piano terra, ciò! Mia nonna sta salvando le pentole della cantina, e io le tengo la torcia.
 DAVIDE (al telefono): Tu dormi sopra lo stazio, al Bacino Orseolo, giusto? Scendi subito, mi serve una gondola adesso, non fra dieci minuti.
 TONI (al telefono): Con centoquaranta di marea? Lei è matto, sior. Sotto i ponti stanotte non ci passa nemmeno un gatto.
 DAVIDE (al telefono): Ottocento in più, Toni, in contanti, e domani ti spiego tutto. Ma adesso devi scendere, ti prego.
@@ -117,7 +117,7 @@ TONI: Oggi è lunedì di Carnevale, sior. Con i turisti, io faccio la stagione. 
 (Claire accende una sola lampada. Davide è seduto sul bordo di un divano, i pantaloni fradici fino alle cosce. Ha un taglio sul sopracciglio.)
 CLAIRE: Si tolga le scarpe. E le calze. Nell'armadio c'è un maglione da uomo. In questi appartamenti ce n'è sempre uno. Nessuno sa chi l'ha lasciato.
 (Claire apre una cassetta del pronto soccorso. Bagna una garza di disinfettante.)
-CLAIRE: Questo brucerà, La avverto. Il disinfettante che usiamo noi non è gentile come la vostra acqua ossigenata.
+CLAIRE: Questo brucerà, la avverto. Il disinfettante che usiamo noi non è gentile come la vostra acqua ossigenata.
 DAVIDE: Me l'hanno fatto con un anello. Scarpa porta un anello con il leone di San Marco. Che patriottismo, sulla faccia di un milanese.
 (Lei preme la garza sul taglio. Lui non si muove.)
 CLAIRE: Lei è bravo a non lamentarsi. La maggior parte degli uomini, a questo punto, mi avrebbe già raccontato tutta la sua infanzia.
@@ -136,10 +136,10 @@ DAVIDE: Il numero di Ginevra, vero? Quello che Ferrin ha chiamato tre volte la s
 CLAIRE: Il numero di Ginevra. È l'ufficio di Hubert Keller, il collezionista per cui lavoro. Ufficialmente. In pratica è una linea mia. Le chiamate arrivano sul mio telefono, ovunque io sia.
 DAVIDE: Quindi Ferrin non chiamava un collezionista svizzero. Ferrin chiamava te, direttamente, a qualunque ora e in qualunque città tu fossi.
 CLAIRE: Ferrin era una mia fonte. Lo coltivavo da ottobre. Un restauratore stanco, pieno di debiti, che vedeva passare quadri di tutta Europa. Per noi era prezioso.
-DAVIDE: E la mail che ha mandato dieci giorni fa? "Pigmenti anomali sotto il manto"? Anche quella è arrivata sulla tua scrivania?
+DAVIDE: E la mail che ha mandato due settimane fa? "Pigmenti anomali sotto il manto"? Anche quella è arrivata sulla tua scrivania?
 CLAIRE: L'ho ricevuta io. A Parigi ci hanno messo una settimana per capire che era importante. Una settimana. E in quella settimana lui aveva sempre più paura.
-DAVIDE: La sera prima di morire ti ha chiamato tre volte. Dimmi dov'eri, mentre il telefono suonava.
-CLAIRE: Le prime due non ho risposto. Ero a cena con un banchiere di Lugano, molto noioso, molto utile. La terza volta sono uscita sul balcone.
+DAVIDE: La sera prima di morire ti ha chiamata tre volte. Dimmi dov'eri, mentre il telefono suonava.
+CLAIRE: Alle prime due non ho risposto. Ero a cena con un banchiere di Lugano, molto noioso, molto utile. La terza volta sono uscita sul balcone.
 DAVIDE: E cosa ti ha detto, quella terza volta? Ti ricordi le parole esatte, o soltanto il tono?
 CLAIRE: Era ubriaco. Felice e spaventato insieme. Ha detto: "Sotto il blu c'è una griglia. Non è pittura. Domani le porto le foto."
 DAVIDE: E tu cosa gli hai risposto? Immagino che tu gli abbia detto di stare tranquillo, come si fa sempre.
@@ -188,7 +188,7 @@ CLAIRE: È caffè italiano. L'ho fatto io. Quindi sì, è terribile. Ma è caldo
 (Davide è solo, avvolto nel maglione di nessuno. Claire dorme dentro. Lui chiama dal telefono crepato.)
 NADIA (al telefono): Madonna mia. Madonna mia, Davide. Dimmi che sei proprio tu e non uno di quelli di Scarpa che ha trovato il tuo telefono.
 DAVIDE: Buongiorno anche a te, Nadia. Sì, sono io, sono vivo e sono soltanto molto bagnato.
-NADIA (al telefono): Ti ho perso per tutta la notte. Il telefono spento, la cuffia muta. Ho già scritto mezzo rapporto sulla tua morte. Era anche commovente. Dove sei?
+NADIA (al telefono): Ti ho perso da ieri mattina. Il telefono spento, la cuffia muta. Ho già scritto mezzo rapporto sulla tua morte. Era anche commovente. Dove sei?
 DAVIDE: Sopra un tetto. A Castello. Ascoltami, Nadia. Scarpa ha visto la foto di Giulia. Ha letto i suoi messaggi. Sa che fa il liceo classico.
 (Silenzio dall'altra parte.)
 NADIA (al telefono): Ho capito. Non serve che tu mi dica altro, dimmi solo cosa vuoi che faccia e lo faccio adesso.

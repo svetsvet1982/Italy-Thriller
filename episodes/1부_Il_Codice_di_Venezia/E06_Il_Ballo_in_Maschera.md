@@ -8,7 +8,7 @@
 
 DAVIDE (a bassa voce): Nadia, ragioniamo con calma. Chi può scrivere su quella scheda, da noi? Non dirmi "tutti", perché non è vero.
 NADIA (al telefono): Tanta gente. Ma solo con credenziali di servizio. Livello alto. E chi entra lascia sempre una firma, anche senza volerlo: un orario, un terminale, un nome utente.
-NADIA (al telefono): Questa volta, invece, niente. È come se l'indirizzo si fosse scritto da solo. Tre giorni fa. Il giorno in cui sei arrivato tu.
+NADIA (al telefono): Questa volta, invece, niente. È come se l'indirizzo si fosse scritto da solo. Giovedì sera, il giorno in cui sei arrivato tu.
 NADIA (al telefono): Devo segnalarlo. Al generale, alla sicurezza interna. È la procedura, e se non la seguo io, la prossima scheda senza firma la scrivono su di me.
 DAVIDE: Dammi due giorni, Nadia, solo due. Poi fai tutto quello che dice la procedura, e io ti copro davanti a chiunque.
 NADIA (al telefono): Mi stai chiedendo di nascondere una cosa al generale? Ti rendi conto di cosa mi stai chiedendo, alle sei del mattino?
@@ -38,7 +38,7 @@ MASCHERAIO: Per lei, una bauta. Bianca, liscia, con il mento lungo. Con la bauta
 DAVIDE: Mia madre è morta, purtroppo, molti anni fa. Ma capisco cosa vuole dire, e la prendo lo stesso.
 MASCHERAIO: Allora non la riconoscerà nemmeno sua moglie, che a volte è anche meglio, mi creda.
 DAVIDE: Sono divorziato, quindi anche quel problema l'ho già risolto da solo, senza bisogno di maschere.
-MASCHERAIO: Ciò, sior. Lei la bauta non ne ha bisogno: è già invisibile per conto suo.
+MASCHERAIO: Ciò, sior. Lei della bauta non ha bisogno: è già invisibile per conto suo.
 (Davide paga. Il mascheraio avvolge la Colombina in carta velina e la mette in una scatola.)
 NADIA (in cuffia): Ultime notizie dalla lista degli invitati. La signora Morosini ti ha messo in lista come "il restauratore". Ostrovskij ha confermato. La francese anche. E il commissario Dandolo ha chiesto tre agenti in borghese.
 DAVIDE: E Scarpa? Uno come lui non si perde una festa dove tutti hanno qualcosa da nascondere.
@@ -56,15 +56,15 @@ DAVIDE: In effetti ce l'ho, un appuntamento. Con un quadro, che non arriva mai i
 UOMO IN BAUTA: Ah, i quadri. Io non ci capisco niente. Ma conosco gente che li paga molto. E gente che li deve pagare.
 DAVIDE: Lei invece è veneziano, si sente anche questo. Avete tutti quella musica nella voce, anche quando dite cose brutte.
 UOMO IN BAUTA: Della terraferma. Del Brenta. Là si respira meglio. Qua dentro c'è troppa nobiltà, e la nobiltà puzza di debiti.
-(L'uomo appoggia la mano guantata sulla balaustra. Si sfila il guanto. Sull'anulare, un anello con il leone di San Marco.)
+(L'uomo appoggia la mano guantata sulla balaustra. Si sfila il guanto. Sul mignolo, l'anello d'oro con il leone di San Marco.)
 DAVIDE (a bassa voce): Nadia. È lui. Ha lo stesso anello con cui mi ha aperto il sopracciglio. Non avvisare nessuno, voglio sentire cosa ha da dire.
-SCARPA: Il sopracciglio, sior Brambilla? Guarisce? Mi dispiacerebbe averle rovinato la faccia proprio prima del Carnevale.
+SCARPA: El sopraciglio, sior Brambilla? El guarisse? Me dispiaseria averte rovinà la facia proprio prima del Carneval.
 DAVIDE: Guarisce, grazie dell'interesse. Il resto, invece, vedremo: dipende molto da come si comporterà lei.
-SCARPA: Il Calabrese ha telefonato. Si fida. Ma ha fretta. Venerdì notte voglio il quadro. Tutto il resto lo lascio a te.
+SCARPA: El Calabrese ga telefonà. El se fida, ma el ga pressa. Vènere note vogio el quadro. Tuto el resto lo lasso a ti.
 DAVIDE: E se la copia non è pronta per venerdì? Gliel'ho già spiegato: la pittura ha i suoi tempi, anche quando qualcuno ha fretta.
-SCARPA: Allora la bella fia di Milano impara un'altra lingua. Quella del dolore. È una lingua antica, come il greco.
+SCARPA: Alora la bela fia de Milan la impara un'altra lengua. Quela del dolor. Xe una lengua antica, come el greco.
 DAVIDE: Lei tocchi mia figlia, e il quadro lo brucio. Con me dentro. Così il suo Calabrese resta con un pugno di cenere, giusto in tempo per domani.
-SCARPA: Ciò, che caratteraccio. Ma stasera non sono venuto per te. Sono venuto per la padrona di casa. La contessa me deve tanti schei. E stasera, che è l'ultima sera, se paga i debiti. Xe tradizione.
+SCARPA: Ciò, che caratteraccio. Ma stasera no son vegnù per ti. Son vegnù per la to parona. La contessa me deve tanti schei. E stasera, che xe l'ultima sera, se paga i debiti. Xe tradizion.
 (Si rimette il guanto. Sale le scale, si perde tra le maschere.)
 NADIA (in cuffia): La contessa gli deve dei soldi? Questa non me l'aspettavo, nei nostri fascicoli il palazzo risulta pulito.
 DAVIDE: Non è contessa da duecento anni. Ma i debiti, a quanto pare, li ha, e non con una banca.
@@ -74,11 +74,11 @@ DAVIDE: Non è contessa da duecento anni. Ma i debiti, a quanto pare, li ha, e n
 [SCENA 4 — Palazzo Pisani, la biblioteca e poi la loggia sul Canal Grande. Più tardi. Dalla sala arriva un valzer.]
 
 (Davide, dietro una tenda, vede Ludovica e Scarpa in piedi tra gli scaffali. Ludovica non porta la maschera. Scarpa sì.)
-SCARPA: Un milione e ottocentomila, contessa. Con gli interessi, due. Mi aveva detto: dopo l'asta. Ma io comincio a pensare che l'asta sia una favola.
+SCARPA: Un milion e otocentomila, contessa. Coi interessi, do. La me gaveva dito: dopo l'asta. Ma mi scomincio a pensar che l'asta la sia una fola.
 LUDOVICA: E dopo l'asta li avrà. Sabato. Non stasera, non qui, non davanti a mezza Venezia. Abbassi la voce. Questa è una biblioteca.
-SCARPA: Mezza Venezia è qua per bere il suo champagne. Champagne pagato con i miei schei, che lei versa come se fosse acqua della laguna.
+SCARPA: Mezza Venezia xe qua a bever el so champagne. Champagne pagà coi mii schei, che ela la versa come se el fusse acqua de laguna.
 LUDOVICA: Esca da casa dei Pisani, signor Scarpa. Lei non è stato invitato. E i Pisani, a differenza di me, non le devono niente.
-SCARPA: Ciò. Nemmeno i debiti vengono invitati. Ma arrivano lo stesso, contessa, e di solito restano fino alla fine della festa.
+SCARPA: Ciò. Gnanca i debiti i vien invitai. Ma i riva lo stesso, contessa, e de solito i resta fin a la fine de la festa.
 (Scarpa esce da una porta laterale. Ludovica resta sola. Apre la portafinestra sulla loggia. Davide aspetta, poi la segue.)
 LUDOVICA: Ha sentito tutto, immagino. Le tende dei Pisani sono belle, ma non sono mai state spesse.
 DAVIDE: Abbastanza per capire che quell'uomo non è un suo amico. Ma non abbastanza per capire perché lei gli deve dei soldi.
@@ -115,7 +115,7 @@ CLAIRE: Parigi vuole sapere una cosa sola, e poi la lascio al suo champagne. Lei
 OSTROVSKIJ: Io compro quello che amo. Ma pago con il denaro di chi ama altre cose. Dica a Parigi che i miei amici sono molto pazienti. E molto antichi.
 CLAIRE: E questi suoi amici così pazienti hanno un nome? Oppure devo scrivere "amici antichi" nel mio rapporto?
 OSTROVSKIJ: I nomi sono per le lapidi, madame. Noi ci chiamiamo per cifre. È più elegante, e soprattutto non resta scritto da nessuna parte.
-(Ostrovskij abbassa il becco. Si allontana lungo il mezzanino. L'uomo alto lo segue. Passando davanti alla scala, lascia nell'aria un odore di tabacco forte, acre.)
+(Ostrovskij abbassa il becco. Si allontana lungo il mezzanino. L'uomo alto lo segue. Passando davanti alla scala, lascia nell'aria un odore di tabacco forte, dolciastro.)
 DAVIDE (tra sé): Questo odore… L'ho già sentito, al buio, nel laboratorio, la notte in cui qualcuno ha tagliato il legno.
 NADIA (in cuffia): Cosa hai visto? Parla, adesso puoi, ti sento troppo silenzioso. Quando stai zitto così, di solito è perché qualcosa ti ha fatto male.
 DAVIDE (in un sussurro): La nostra alleata francese. A colloquio privato con il russo. Senza di me. E con una certa familiarità.
@@ -210,7 +210,7 @@ LUDOVICA: Non… non vedo bene… le candele…
 (Le gambe le cedono. Davide la prende prima che tocchi terra. Intorno, la gente ride ancora, pensa a uno scherzo di Carnevale.)
 DAVIDE: Un medico! C'è un medico?
 CLAIRE: Davide! Che succede? L'ho vista cadere dal fondo della sala, ma pensavo che fosse uno scherzo!
-DAVIDE: Ha il polso a pezzi. Lento, poi veloce. Le labbra…
+DAVIDE: Ha il polso impazzito, prima lento e poi veloce. Le labbra…
 DANDOLO: Fate largo! Polizia! Chiamate l'idroambulanza! Nessuno esca dalla sala, e nessuno tocchi i bicchieri sui tavoli!
 (Davide raccoglie un pezzo della flûte. Lo annusa. Un odore amaro, quasi di erba.)
 NADIA (in cuffia): Davide, cosa succede? Dimmi qualcosa! Sento solo urla e campane, non capisco niente! Sei ferito tu, o è qualcun altro?
@@ -221,8 +221,8 @@ DAVIDE: Qualcuno ha appena cercato di uccidere la nostra venditrice. Davanti a t
 
 <!-- 연속성 메모:
 - E05 유출 건: Nadia는 '높은 등급 업무 자격증명'으로만 기록 가능하며 작성자 서명이 없다고 확인. 등록 시점 = Davide가 베네치아에 도착한 날(2/12). Davide가 Nadia에게 "이틀만"(2/18 아침까지) 보고 보류를 부탁 → Nadia는 이틀 뒤 보고서에 "Davide의 요청"까지 기록하겠다고 함. Davide는 Claire에게 이 사실을 숨김. Claire 말로는 은신처를 아는 건 "나, 파리, 그리고 너"뿐.
-- Nadia가 새 이어피스를 택배로 보냄(2/16 아침 도착).
-- 산 폴로 가면 공방: Giulia 선물로 파랑(합성 울트라마린)·금색 Colombina(cartapesta, 반가면)를 삼. Davide 본인은 흰 bauta + 검은 tabarro.
+- Nadia가 새 이어피스를 택배로 보냄(2/17 아침 도착 — 2/16엔 휴대전화로만 통신).
+- 산 폴로 가면 공방: Giulia 선물로 파랑(울트라마린)·금색 Colombina(cartapesta, 반가면)를 삼. Davide 본인은 흰 bauta + 검은 tabarro.
 - Palazzo Pisani 무도회(2/17 Martedì grasso 밤): Ludovica가 Davide를 "il restauratore"로 초대 명단에 올림. Dandolo는 사복 경찰 3명 요청, 본인은 가면 없음.
 - Scarpa는 bauta 차림, 장갑을 벗어 산 마르코 사자 반지로 정체 확인. 'il Calabrese'가 승인 → **바꿔치기 마감: 금요일(2/20) 밤**. Scarpa는 Giulia를 다시 위협.
 - **Ludovica의 빚**: Scarpa에게 180만 유로(이자 포함 약 200만), 6년 전부터. 부친이 남긴 은행 빚이 원인. 저택에 이중 저당. 경매 예상가(좋은 감정서 전제) 최대 300만 유로. 경매(토) 후 상환 약속.

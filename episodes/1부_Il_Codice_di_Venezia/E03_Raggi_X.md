@@ -10,7 +10,7 @@ NADIA (in cuffia): Davide. Rispondimi. Ha detto Colombo. Non fare finta di non a
 DAVIDE (piano): Ho sentito, Nadia. L'ha detto piano, ma l'ha detto in modo che lo sentissi bene.
 NADIA (in cuffia): Copertura compromessa. Il protocollo dice esfiltrazione. C'è un treno per Milano alle nove e dieci.
 DAVIDE: No. Non salgo su nessun treno, almeno finché non capisco che cosa vuole da me quella donna.
-NADIA (in cuffia): Come no? È un protocollo, non un menù. Non puoi scegliere il secondo e lasciare il contorno.
+NADIA (in cuffia): Come sarebbe a dire no? È un protocollo, non un menù. Non puoi scegliere il secondo e lasciare il contorno.
 (Davide lascia cinque euro sul tavolino e si alza. Raggiunge Claire ai piedi di un ponte. Lei si ferma, senza sorpresa.)
 DAVIDE: Madame Duval. Credo che mi abbia scambiato per un altro, ma vorrei capire per chi, prima che lei prenda il vaporetto.
 CLAIRE: È possibile. A Carnevale, a Venezia, tutti sono qualcun altro. È il periodo dell'anno in cui sbagliare un nome è quasi obbligatorio.
@@ -30,7 +30,7 @@ DAVIDE: Si dice. Ma con l'accento giusto, e tu sembri una napoletana che ordina 
 
 [SCENA 2 — Università Ca' Foscari, laboratorio di scienze della conservazione. Sabato mattina. Banconi, computer, strumenti chiusi in valigette nere.]
 
-IRENE: Lei è Brambilla? La Soprintendenza mi ha chiamato ieri sera alle undici. Di venerdì. Pensavo che fosse morto qualcuno.
+IRENE: Lei è Brambilla? La Soprintendenza mi ha chiamata ieri sera alle undici. Di venerdì. Pensavo che fosse morto qualcuno.
 DAVIDE: Purtroppo qualcuno è morto davvero, e mi dispiace che sia toccato a lei saperlo così. La dottoressa Tosato, giusto?
 IRENE: Irene. Qui siamo tutti precari, i titoli li lasciamo ai professori. Allora: le serve l'XRF portatile, per una tavola del Cinquecento.
 DAVIDE: Sì, e anche il sistema a scansione, se ce l'avete. Una misura puntuale non mi basta, ho bisogno di vedere tutto il manto.
@@ -40,7 +40,7 @@ IRENE: Non è difficile. (Apre una valigetta: un piccolo braccio motorizzato, un
 DAVIDE: E se qualcuno avesse nascosto qualcosa sotto la pittura? Una cosa piccola, intendo, che a occhio nudo non si vede.
 IRENE: Dipende di che cosa è fatto. Se c'è un metallo, lo vediamo. Se è carta o colla, no. (Lo guarda, curiosa.) È strano. Me l'hanno già chiesto.
 DAVIDE: Chi gliel'ha chiesto? Mi scusi la franchezza, ma potrebbe essere importante per il mio lavoro.
-IRENE: Paolo Ferrin. Aveva prenotato lo strumento per mercoledì scorso, l'undici. Non è mai venuto a prenderlo.
+IRENE: Paolo Ferrin. Aveva prenotato lo strumento per mercoledì, l'undici. Non è mai venuto a prenderlo.
 (Silenzio. Irene chiude la valigetta lentamente.)
 IRENE: L'ho letto sul Gazzettino. Lui lo voleva per martedì, e io gli ho detto di no: c'era un'altra prenotazione. Continuo a pensare che se gliel'avessi dato un giorno prima…
 DAVIDE: Non è colpa sua, Irene. Chi l'ha ucciso, o chi l'ha fatto cadere, non aspettava certo la sua agenda.
@@ -148,7 +148,7 @@ NADIA (in cuffia): Ti passo il generale. Ha chiesto lui di parlarti, dopo la sto
 (Un clic. Poi un silenzio diverso, più pulito.)
 MALASPINA (al telefono): Colombo. Buonasera. Spero che abbia trovato un posto tranquillo, perché questa telefonata non dovrebbe sentirla nessuno.
 DAVIDE: Signor generale, buonasera. Sono in un giardino chiuso, e gli unici testimoni sono i gatti della Biennale.
-MALASPINA (al telefono): La signorina Rinaldi mi dice che una signora francese conosce il suo vero nome. E che Lei ha deciso di restare. Senza chiedermelo.
+MALASPINA (al telefono): La signorina Rinaldi mi dice che una signora francese conosce il suo vero nome. E che lei ha deciso di restare. Senza chiedermelo.
 DAVIDE: Se la DGSE avesse voluto bruciarmi, l'avrebbe fatto ieri. Invece me l'ha sussurrato. È un invito, generale, non una minaccia.
 MALASPINA (al telefono): Lei ha sempre avuto un debole per le interpretazioni ottimistiche delle donne. (Pausa.) Va bene, resti. Una DGSE che crede di saperne più di noi lavora per noi senza saperlo.
 DAVIDE: E i russi? Il loro uomo è entrato nel laboratorio. Probabilmente ha ucciso Ferrin, e stasera mi ha perquisito con un sorriso.
@@ -174,12 +174,12 @@ DAVIDE: Si sono visti una volta, al mio giuramento. Vent'anni fa. Il generale no
 NADIA (in cuffia): Lui no. Io sì: ho dimenticato che oggi è San Valentino. Me l'ha ricordato la macchinetta del caffè. Qualcuno ci ha attaccato sopra un cuore di carta.
 DAVIDE: Sei ancora in ufficio? Di sabato sera, con tutta Roma che esce a cena?
 NADIA (in cuffia): Sabato sera, a Forte Braschi, con tre monitor e un panino al tonno. Mia madre a Napoli ha acceso un cero a San Gennaro perché mi trovi un marito. Io ho acceso un server. Vediamo chi vince.
-DAVIDE: Scommetto su San Gennaro. Ha più esperienza, e in duemila anni di miracoli non ha mai avuto un blackout.
+DAVIDE: Scommetto su San Gennaro. Ha più esperienza, e in diciassette secoli di miracoli non ha mai avuto un blackout.
 NADIA (in cuffia): Uàglio', con San Gennaro non si scherza. Se mia madre ti sente, ti mette nella lista delle intenzioni di preghiera, e non in quella buona.
 (Il vaporetto passa sotto il Ponte di Rialto. Le luci tremano sull'acqua nera.)
 DAVIDE: Nadia. Posso dirti una cosa che non scrivi nel rapporto? Solo una, e poi ti lascio al tuo panino.
 NADIA (in cuffia): Se è una dichiarazione d'amore, no. Ho già abbastanza problemi con San Gennaro e con mia madre.
-DAVIDE: Sullo yacht, quando ha detto che Ferrin non sapeva nuotare, ho voluto rovesciargli la scacchiera in faccia. Non il re. Tutta la scacchiera.
+DAVIDE: Sullo yacht, quando ha detto che Ferrin non sapeva nuotare, avrei voluto rovesciargli la scacchiera in faccia. Non il re. Tutta la scacchiera.
 NADIA (in cuffia): E non l'hai fatto. Lo so perché sei ancora vivo e perché nessuno mi ha chiamato dalla Questura.
 DAVIDE: No. Ho perso con eleganza. Brambilla perde con eleganza. Colombo, invece… non so più che cosa farebbe, Colombo.
 NADIA (in cuffia): Colombo farebbe quello che fai tu. Solo con l'accento milanese più forte, e forse con un pugno in più. Ma il pugno lo tiene in tasca anche lui.
@@ -190,7 +190,7 @@ NADIA (in cuffia): Buon San Valentino, Meneghino. Va' a casa, mangia qualcosa di
 
 [SCENA 8 — Appartamento in affitto, Cannaregio. Mezzanotte meno un quarto. La porta d'ingresso è accostata.]
 
-DAVIDE (tra sé): L'avevo chiusa, ne sono sicuro. Ho girato la chiave due volte, come mi ha detto Nadia stamattina.
+DAVIDE (tra sé): L'avevo chiusa, ne sono sicuro. Stamattina ho girato la chiave due volte, come faccio sempre in una casa che non conosco.
 NADIA (in cuffia): Che c'è? Ti sei fermato sulle scale, sento che non respiri più.
 DAVIDE: La porta di casa è aperta. La serratura è intatta, senza un graffio, come se avessero avuto la chiave.
 NADIA (in cuffia): Non entrare. Aspetta almeno che ti dica chi c'è nel palazzo, o resta sul pianerottolo.

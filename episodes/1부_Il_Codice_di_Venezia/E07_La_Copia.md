@@ -31,7 +31,7 @@ DANDOLO: Va bene. Il quadro resta dov'è. Ma metto un agente davanti al palazzo,
 (Il telefono vibra. Numero sconosciuto. Linea sicura.)
 MALASPINA (al telefono): Colombo. Buongiorno. Ha dormito? Dalla voce direi di no, ma a Roma siamo abituati a sentire uomini che non dormono.
 DAVIDE: Un'ora, generale, forse meno, su una sedia d'ospedale. Ma sono abituato anch'io, e il caffè delle macchinette aiuta.
-MALASPINA (al telefono): Ho letto il rapporto della notte. La signora Morosini? Mi dicono che è viva, ma vorrei sentirlo da Lei.
+MALASPINA (al telefono): Ho letto il rapporto della notte. La signora Morosini? Mi dicono che è viva, ma vorrei sentirlo da lei.
 DAVIDE: È viva, sì. Le hanno messo la digitale nello champagne, al brindisi di mezzanotte. Ancora non sappiamo chi sia stato.
 MALASPINA (al telefono): Lo sapremo. Lei ha preso la cenere, stamattina? Sento le campane.
 DAVIDE: Mi è sembrato prudente. Oggi tutta Venezia ce l'ha in fronte. Senza, mi avrebbero notato.
@@ -73,7 +73,7 @@ LUDOVICA: Io non ho detto niente. Lei non ha sentito niente. Sono ancora sotto f
 LUDOVICA: Perché è venuto, Davide? Non per portarmi i fiori. Non ne vedo.
 DAVIDE: Per farle una proposta. Lei ha bisogno che sabato il quadro arrivi all'asta, e arrivi bene. Io ho bisogno di lavorarci tre giorni senza nessuno intorno. Né i suoi impiegati, né il suo portiere, né i suoi creditori.
 LUDOVICA: E in cambio cosa mi offre? Non mi dica la sua amicizia, perché in questo momento non la posso mettere all'asta.
-DAVIDE: In cambio, il commissario non saprà niente dei due milioni. E lei avrà una relazione tecnica che le fa arrivare a tre.
+DAVIDE: In cambio, il commissario non saprà niente dei due milioni. E lei avrà una relazione tecnica che le farà incassare tre.
 LUDOVICA: Mi sta ricattando, signor Brambilla? In un letto d'ospedale, con la flebo al braccio? Non me l'aspettavo da un milanese.
 DAVIDE: Le sto facendo un favore che assomiglia a un ricatto. A Milano li facciamo così.
 LUDOVICA: A Venezia li chiamiamo con il loro nome. Ma accetto. Non sono in condizione di rifiutare niente, nemmeno i favori.
@@ -89,7 +89,7 @@ LUDOVICA: Non mi ringrazi. Nessuno entrerà nel laboratorio fino a sabato. Gliel
 (Toni entra spingendo un carrello. Sopra, una tavola avvolta in una coperta, e la cornice dorata del quadro.)
 TONI: Sior, la prossima volta mi faccia portare un frigorifero. Pesa meno. E almeno un frigorifero, se cade, non costa quanto la mia casa.
 DAVIDE: Attento alla cornice, Toni, ti prego. È del Settecento, e se si rompe un angolo non c'è nessuno a Venezia che sappia rifarlo uguale.
-TONI: Anche mia nonna è del Settecento, e nessuno le dice "attento". (Posa il carrello.) La tavola l'ha portata un signore di Roma, in un furgone di pesce surgelato. Non ha detto il nome. Ha detto solo: "Per il restauratore. Con i saluti dello zio."
+TONI: Anche mia nonna è del Settecento, e nessuno le dice "attento". (Posa il carrello.) La tavola l'ha portata un signore di Roma, su un barcone del pesce surgelato. Non ha detto il nome. Ha detto solo: "Per il restauratore. Con i saluti dello zio."
 NADIA (in cuffia): Lo "zio" è la centrale. Il generale ha fatto in fretta, per una volta. Deve tenerci davvero, a questa storia.
 (Davide toglie la coperta. Una tavola di pioppo scura, crepata. Sopra, una Sacra Famiglia rovinata, quasi illeggibile.)
 DAVIDE: È un Cinquecento veneto, un pittore di bottega. Nessun nome, nessuna firma, e quasi nessuno che l'abbia mai guardato davvero.
@@ -117,7 +117,7 @@ DAVIDE: Da un vecchio che puliva i quadri meglio di tutti, a Milano. Un cliente 
 (Silenzio. Si sente il respiro di Ernesto, e una radio lontana.)
 ERNESTO (al telefono): Per una perizia. O per fare un falso? Dimmelo chiaro, che alla mia età non ho più tempo per gli indovinelli.
 DAVIDE: Per riconoscerne uno, papà. Te lo giuro, è solo per capire come lavora chi li fa.
-ERNESTO (al telefono): Va bene, va bene. Fai finta che ci creda. (Pausa.) La crettatura non si disegna, Davide. Te l'ho detto a dodici anni. Si provoca. Gesso sottile, colla di coniglio, poca. Poi il calore. Basso, per ore. E dopo il freddo, all'improvviso. La colla tira, il gesso si rompe. Come la gente.
+ERNESTO (al telefono): Va bene, va bene. Fai finta che ci creda. (Pausa.) La crettatura non si disegna, Davide. Te l'ho detto quando avevi dodici anni. Si provoca. Gesso sottile, colla di coniglio, poca. Poi il calore. Basso, per ore. E dopo il freddo, all'improvviso. La colla tira, il gesso si rompe. Come la gente.
 DAVIDE: E il blu, papà? Un oltremare vero, di lapislazzuli. Come lo tratteresti, se fosse tuo?
 ERNESTO (al telefono): Ah. Il blu. Non macinarlo troppo fine. È l'errore di tutti i giovani. Se lo macini troppo, diventa grigio, diventa triste. Il blu buono è grosso. Brilla perché è un po' rozzo.
 DAVIDE: Me lo ricordavo, sai. Ma volevo sentirtelo dire, con la tua voce, come quando ero in bottega.
@@ -143,7 +143,7 @@ DAVIDE: Il blu buono è grosso. Brilla perché è un po' rozzo. Se lo macino tro
 NADIA (in cuffia): Questa frase è di tuo padre, vero? Non è roba tua, tu non parli mai così dei colori.
 DAVIDE: Si sente così tanto? Pensavo di averla detta con la mia voce, non con la sua.
 NADIA (in cuffia): Si sente che parli più piano. Come in chiesa. Come stamattina con la cenere.
-DAVIDE: Non gli ho mai detto cosa faccio. Trent'anni di bugie, Nadia. E stasera ha capito tutto, e ha fatto finta di niente. Per farmi un favore.
+DAVIDE: Non gli ho mai detto cosa faccio. Vent'anni di bugie, Nadia. E stasera ha capito tutto, e ha fatto finta di niente. Per farmi un favore.
 NADIA (in cuffia): Forse è da lui che hai imparato. A mentire bene, intendo, ma anche a lasciare che gli altri mentano in pace.
 DAVIDE: Forse hai ragione. È un'eredità strana, ma è l'unica che non mi ha mai chiesto di restituire.
 (Pausa. Il pestello continua a girare.)
@@ -170,7 +170,7 @@ DAVIDE: Un biglietto, scritto a matita, nascosto dentro la cornice da qualcuno c
 NADIA (in cuffia): Leggilo ad alta voce, piano, parola per parola. Io intanto registro tutto.
 DAVIDE (legge): "A chi toglierà questa carta: se il blu ti ha parlato, non fidarti di chi te l'ha fatto ascoltare. Vieni a trovarmi. E. V. Burano, via San Mauro, numero 312. Ottobre 1994."
 NADIA (in cuffia): E. V. Ettore Vianello. Il nome che chiude l'archivio della signora Morosini.
-DAVIDE: Il restauratore del '94. Il "Chiamare V." di Ferrin, nell'ultima pagina del suo diario di lavoro.
+DAVIDE: Il restauratore del '94. Il "Chiamare V." di Ferrin, nell'ultima pagina del suo registro di lavoro.
 NADIA (in cuffia): Aspetta. Cerco. (Si sente digitare.) Il nostro crittografo fantasma. Nato a Venezia nel 1946, settantanove anni. Residente a Burano, via San Mauro: è ancora lì. Il resto della scheda è classificato. Livello che io non vedo.
 DAVIDE: Quindi un restauratore che lavorava per la Difesa. Questo spiegherebbe molte cose, compresa la calligrafia.
 NADIA (in cuffia): O uno della Difesa che restaurava quadri. Come qualcuno che conosco. Il mestiere cambia, Meneghino, ma il travestimento resta lo stesso.
@@ -209,7 +209,7 @@ ERNESTO (al telefono, piano): Vianello… quel nome. Stai attento, Davide.
 - Nadia가 2/18 아침 서버 이상(Claire 주소) 보고 → Malaspina가 17시 직접 전화: "내가 직접 처리한다. Colombo에게도 말하지 말라." Nadia는 Davide에게 알림.
 - Nadia 배경: 15세 때 학교 컴퓨터를 해킹해 라틴어 4점을 고치려다 걸려, 정보기관에 장학생으로 스카우트(성적은 그대로 4점). 장군은 이 사실을 모름.
 - Ludovica 거래: Davide는 Scarpa 빚(약 200만)을 Dandolo에게 말하지 않고 300만짜리 감정서를 써 주는 대신, 토요일까지 복원실에 아무도 들이지 않기로 약속받음 + 18세기 액자(cornice)와 1994년 기록 상자(부친의 아카이브, 복원실 장 위)를 받음. Ludovica: "Il russo"를 암시만 함, "Scarpa는 아니다. 죽은 사람은 돈을 못 갚는다." Ludovica의 수상한 복선: "Nessuno sa tutto di una Morosini." Morosini 가문 묘는 1978년에 팔았음.
-- 비밀 작업실: 주데카섬, Redentore 근처 옛 어망 창고(센터가 마련). 위작용 패널 = 로마 '친구 골동상'에게서 온 16세기 베네토 공방 작 『성가족』(무명, 심하게 손상) 위에 젯소를 덮어 그림. 냉동 생선 트럭으로 배달, "Con i saluti dello zio"(zio = 센터).
+- 비밀 작업실: 주데카섬, Redentore 근처 옛 어망 창고(센터가 마련). 위작용 패널 = 로마 '친구 골동상'에게서 온 16세기 베네토 공방 작 『성가족』(무명, 심하게 손상) 위에 젯소를 덮어 그림. 냉동 생선 운반선(barcone)으로 배달, "Con i saluti dello zio"(zio = 센터).
 - Ernesto(전화, 밀라노): Davide는 보통 일요일에 아버지에게 전화함. 기법 조언 — 균열은 "그리는 게 아니라 유발": 얇은 젯소+토끼아교, 저온 장시간 가열 후 급랭 / 라피스는 너무 곱게 갈면 회색이 됨 — "Il blu buono è grosso" / 새벽 3시 추가 조언: 울트라마린 밑에 흑을 약간 섞은 연백 한 겹("동료가 가르쳐 줬다" — Vianello 복선). 오른손 떨림, 붓을 못 잡음. "Davide는 스무 살 때 나보다 손이 좋았다." 어머니가 "왜 그만뒀는지 묻지 말라"고 했었음. 만초니 인용: "Il coraggio, uno non se lo può dare."(Don Abbondio) → Ernesto: "용기는 매일 아침 스스로 주는 것, 커피처럼."
 - **부라노 주소**: 액자 안쪽 홈(battuta)에 붙은 1994년 종이 띠 밑 작은 홈 속 노란 카드. 연필 글씨: "A chi toglierà questa carta: se il blu ti ha parlato, non fidarti di chi te l'ha fatto ascoltare. Vieni a trovarmi. E. V. Burano, via San Mauro, numero 312. Ottobre 1994." 뒷면: "Del senno di poi son piene le fosse."(속담).
 - Nadia 조회: Vianello Ettore, 1946년 베네치아생, 79세, 부라노 via San Mauro 거주, "전 국방부 직원", 나머지는 Nadia 권한 밖 기밀.

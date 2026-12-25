@@ -38,7 +38,7 @@ LUDOVICA: Lei ha un modo molto milanese di dire le cose sgradevoli. Anche noi ve
 DAVIDE: Mi scusi, sono stato brutale. L'ho saputo stamattina, dal tassista, e non ho ancora digerito la notizia. Conosceva bene il signor Ferrin?
 LUDOVICA: Lavorava per noi da quindici anni. Era bravo. Era lento. Beveva un po'. Ma non sarebbe mai caduto in acqua. Paolo camminava sulle fondamenta come un gatto.
 DAVIDE: E la polizia cosa dice? Immagino che sia già passata di qui a fare domande, dopo quello che è successo.
-LUDOVICA: La polizia dice "incidente" con la voce di chi pensa il contrario. Ma non l'ho chiamata per parlare di Paolo. L'asta è sabato prossimo. Nove giorni. Il quadro deve essere pulito, consolidato, e accompagnato da una relazione tecnica che convinca gli acquirenti. Paolo si era fermato a metà. Ma prima, una domanda. Lotto, nel periodo veneziano, dipingeva su tela o su tavola?
+LUDOVICA: La polizia dice "incidente" con la voce di chi pensa il contrario. Ma non l'ho chiamata per parlare di Paolo. L'asta è sabato della settimana prossima. Nove giorni. Il quadro deve essere pulito, consolidato, e accompagnato da una relazione tecnica che convinca gli acquirenti. Paolo si era fermato a metà. Ma prima, una domanda. Lotto, nel periodo veneziano, dipingeva su tela o su tavola?
 DAVIDE: Le pale d'altare quasi sempre su tavola. La tela arriva più tardi, soprattutto nelle Marche. Ma lei lo sa meglio di me. Mi sta facendo un esame.
 LUDOVICA: Da ieri faccio un esame a tutti. Anche al mio portiere. Un'altra: la nostra Madonna, secondo lei, su che legno è dipinta?
 DAVIDE: Pioppo. In Veneto, nel Cinquecento, pioppo. Se mi dice noce, prendo il primo treno e torno a casa.
@@ -77,7 +77,7 @@ NADIA (in cuffia): Un blu obbediente. Lo scrivo nel rapporto, il generale sarà 
 DAVIDE: C'è anche il registro di lavoro di Ferrin. Ultima pagina, dieci febbraio. Martedì. "Manto: fluorescenza anomala sotto la lampada UV. Chiamare V."
 NADIA (in cuffia): V. Come Vianello? Sarebbe troppo comodo, ma ogni tanto la vita è pigra e ci regala le risposte facili.
 DAVIDE: O come Venezia. O come vino. Qui tutto comincia per V, e Ferrin, a quanto pare, non disprezzava il terzo.
-(Davide passa le dita, senza toccarlo, sopra il bordo della tavola.)
+(Davide passa le dita sopra il bordo della tavola, senza toccarla.)
 NADIA (in cuffia): Ti sento respirare in modo strano. Stai bene, o devo cominciare a preoccuparmi per la tua pressione?
 DAVIDE: Pensavo a mio padre. Davanti a un quadro così avrebbe pianto, e poi avrebbe giurato di avere solo un po' di raffreddore.
 NADIA (in cuffia): Tuo padre sa che sei qui? Te lo chiedo perché in questo mestiere la famiglia è sempre la parte più complicata della copertura.
@@ -163,13 +163,13 @@ DAVIDE: Papà. Si dice "ciao, papà". E in bocca al lupo per Platone, tesoro, ve
 NADIA (in cuffia): Ti ha chiamato Davide. Pronto per il briefing, o vuoi piangere ancora un po'?
 NADIA (in cuffia): Tre settimane fa abbiamo intercettato comunicazioni russe. SVR. Due parole che tornano sempre: "Lotto" e "laguna".
 DAVIDE: Il pittore, non il gioco. Anche se a Napoli, immagino, tu avresti pensato subito ai numeri da giocare.
-NADIA (in cuffia): Forse tutti e due. Poi, dieci giorni fa, Ferrin manda una mail a un indirizzo di Ginevra. Oggetto: "pigmenti anomali sotto il manto". Due giorni dopo è morto.
+NADIA (in cuffia): Forse tutti e due. Poi, dieci giorni fa, Ferrin manda una mail a un indirizzo di Ginevra. Oggetto: "pigmenti anomali sotto il manto". Otto giorni dopo è morto.
 DAVIDE: E il generale cosa pensa che ci sia, sotto quel manto?
 NADIA (in cuffia): Il generale pensa che ci sia una chiave crittografica. Vecchia. Forse dei tempi della NATO, forse della guerra fredda. I russi la chiamano "Chiave Lotto".
 DAVIDE: Una chiave di cosa? Un archivio, un conto in banca, un sistema d'arma? Mi piacerebbe sapere per che cosa sto rischiando la pelle.
 NADIA (in cuffia): Non lo sappiamo. Il generale dice: prima la troviamo, poi ci chiediamo cosa apre.
 DAVIDE: Il generale dice sempre così. E poi, quando scopriamo che cosa apre, è sempre troppo tardi per fare finta di niente.
-NADIA (in cuffia): E di solito ha ragione. Ora la lista degli ospiti. Ieri uno yacht russo, l'«Anastasia», ha attraccato in riva dei Sette Martiri. Proprietario: Grigorij Ostrovskij. Collezionista, dicono.
+NADIA (in cuffia): E di solito ha ragione. Ora la lista degli ospiti. Ieri uno yacht russo, l'«Anastasia», ha attraccato alla Riva dei Sette Martiri. Proprietario: Grigorij Ostrovskij. Collezionista, dicono.
 NADIA (in cuffia): Poi una consulente d'arte francese, registrata all'asta per conto di un collezionista svizzero. Di Ginevra, guarda caso. E infine i nostri amici della Mala del Brenta, che da una settimana girano intorno al palazzo come gabbiani.
 DAVIDE: Russi, francesi, mafiosi. E un morto. Tutto per un quadro attribuito. Domani vado a casa di Ferrin. Se cercavano il suo telefono, forse non hanno trovato tutto il resto.
 NADIA (in cuffia): Va bene. Adesso dormi, Meneghino. Domani avrai bisogno di tutta la tua testa, anche della parte che usi poco.
@@ -180,7 +180,7 @@ NADIA (in cuffia): Allora conta i ponti. A Venezia sono più di quattrocento. Ar
 
 [SCENA 7 — Palazzo Morosini, piano terra. Le cinque del mattino. Buio. Il rumore dell'acqua contro la riva.]
 
-(Davide apre la porta del laboratorio con la chiave dal nastro rosso. La serratura è chiusa, come l'aveva lasciata.)
+(Davide infila nella serratura del laboratorio la chiave dal nastro rosso. La porta è chiusa, come l'aveva lasciata.)
 DAVIDE (tra sé): Chiusa a doppia mandata, esattamente come l'avevo lasciata ieri sera. Bene, almeno questa è una buona notizia.
 (Accende la luce. Il cavalletto è al suo posto. Il telo anche. Ma il telo è piegato in modo diverso.)
 DAVIDE (tra sé): No. Io l'avevo piegato al contrario, con la cucitura verso il muro, come faccio da vent'anni.

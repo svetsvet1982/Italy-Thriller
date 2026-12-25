@@ -12,7 +12,7 @@ DAVIDE: Scambiare un falso con un falso non ha nessun senso, Toni. Rimettila nel
 TONI: E la sua, sior? Quella con la M sotto la cornice, che ha dipinto per tre notti di fila senza dormire?
 DAVIDE: La mia esce con te, sul carrello, come cornici di ricambio. È scritto così anche sulla bolla di accompagnamento, nessuno farà domande.
 NADIA (in cuffia): Venti secondi. Chiudete quelle casse, e per l'amor di Dio non lasciate impronte sul nastro.
-(Toni chiude le casse a colpi di martello leggeri, precisi. Davide richiude la torcia nella borsa.)
+(Toni chiude le casse a colpi di martello leggeri, precisi. Davide rimette la torcia nella borsa.)
 NADIA (in cuffia): Dieci. Il loop finisce adesso, da qui in poi siete di nuovo in diretta.
 (La porta blindata si apre. Il vigilante si affaccia.)
 GUARDIA: Allora, signor Brambilla, tutto a posto qua dentro? Ha fatto prima del previsto, mi sembra.
@@ -32,11 +32,11 @@ DAVIDE: Non c'era niente da prendere, in quel caveau. Il quadro venduto stasera 
 CLAIRE: Ah, certo, un falso. Che comodo. E il tuo, quello che hai dipinto per tre notti, adesso sarebbe il vero?
 DAVIDE: Il mio è il mio, e lo sappiamo tutti e due. Quello venduto per quattro milioni è una crosta, Claire. Non c'è niente sotto il blu.
 CLAIRE: E io dovrei crederti sulla parola. Tu, che stamattina mi hai detto "un'isola, dei biscotti" guardandomi negli occhi.
-DAVIDE: E io dovrei credere a te? Martedì grasso, a Palazzo Pisani, ti ho vista parlare con Ostrovskij. Da sola, senza maschera, per dieci minuti.
+DAVIDE: E io dovrei credere a te? Martedì grasso, a Palazzo Pisani, ti ho vista parlare con Ostrovskij. Da sola, senza maschera, per cinque minuti buoni.
 (Claire ride, una risata breve, senza allegria.)
-CLAIRE: Mi hai vista, bravo, sei un ottimo osservatore. E cosa credi che ci siamo detti, io e lui, in quei dieci minuti?
+CLAIRE: Mi hai vista, bravo, sei un ottimo osservatore. E cosa credi che ci siamo detti, io e lui, in quei cinque minuti?
 DAVIDE: Immagino che abbiate parlato di prezzi. Quanto vale un quadro, e quanto vale un alleato disposto a cambiare squadra.
-CLAIRE: Gli ho chiesto chi altro cercava la Madonna. Mi ha risposto: "Tutti, signora. Anche il suo amico milanese." Ecco cosa ci siamo detti. E non mi ha chiesto niente in cambio. È questo che mi fa paura. Gli uomini come lui non regalano niente.
+CLAIRE: Gli ho chiesto per chi compra. Mi ha parlato dei suoi "amici pazienti, e molto antichi": te l'ho raccontato quella sera stessa, mentre ballavamo. E non mi ha chiesto niente in cambio. È questo che mi fa paura. Gli uomini come lui non regalano niente.
 DAVIDE: Il quadro nel caveau era già una copia in sala, Claire. Prima del martello, prima del mio scambio, prima di qualsiasi cosa abbia fatto io.
 CLAIRE: Allora l'hanno cambiato i francesi, è questo che vuoi dire? Mon Dieu. Tu menti anche quando dici la verità.
 DAVIDE: Appunto, ed è proprio per questo che adesso dovresti credermi. Stasera non ho più niente da guadagnare, ho già perso tutto.
@@ -63,13 +63,13 @@ LUDOVICA: L'ho capito dalla sua faccia, quando è risalito dalle scale. Ha la fa
 DAVIDE: Dov'è l'originale, signora? Non mi interessa giudicarla, mi interessa sapere dove si trova quella tavola stanotte.
 LUDOVICA: Lei sa cosa ha venduto mio padre, nel 1994? Due Tiepolo, un Guardi e la villa sul Brenta. Io, oggi, ho venduto la Madonna. Noi Morosini vendiamo tutto. Tranne il nome. Il nome non lo vuole nessuno.
 DAVIDE: A chi l'ha data, signora? A Scarpa, immagino, all'uomo che da mesi le gira intorno al palazzo con le sue barche.
-LUDOVICA: Venerdì mattina, alle sei. Prima che arrivassero quelli dell'assicurazione a mettere i sigilli. I suoi uomini sono entrati dalla riva d'acqua. Io ho aperto. Con la mia chiave.
+LUDOVICA: Venerdì mattina, alle sei. Prima che arrivassero quelli dell'assicurazione a mettere i sigilli. I suoi uomini sono entrati dalla riva d'acqua. Io ho aperto. Con la mia chiave. L'agente del commissario, a quell'ora, prendeva il caffè in campo: a Scarpa sono bastati quattro minuti.
 DAVIDE: E la copia che stasera è andata all'asta? Una copia così non si fa in una notte, nemmeno la più brutta.
 LUDOVICA: L'avevo fatta fare a novembre. Da un copista di Mestre, uno che fa Canaletto per gli alberghi. "Per l'assicurazione", mi dicevo. Ci si dice tante cose, a cinquantadue anni, per dormire.
 DAVIDE: Quindi lei sapeva già a novembre che l'avrebbe consegnata a Scarpa? Ha preparato tutto con tre mesi di anticipo?
 LUDOVICA: A novembre sapevo soltanto che Scarpa mi avrebbe tolto il palazzo. Il resto l'ho capito strada facendo, una bugia alla volta.
 DAVIDE: E in cambio cosa le ha promesso? Un uomo come Scarpa non fa favori, nemmeno a una Morosini.
-LUDOVICA: Il debito cancellato. Tutto, interessi compresi. E i soldi dell'asta per me. Lui voleva il quadro, io volevo il palazzo. Tutti e due abbiamo avuto quello che volevamo. Per sei ore.
+LUDOVICA: Il debito cancellato. Tutto, interessi compresi. E i soldi dell'asta per me. Lui voleva il quadro, io volevo il palazzo. Tutti e due abbiamo avuto quello che volevamo. Fino a stasera.
 DAVIDE: Il compratore ha pagato quattro milioni per una crosta. Quando se ne accorgerà, signora, non le manderà un avvocato.
 LUDOVICA: Lo so benissimo. Ma il compratore non se ne accorgerà subito. Nessuno guarda davvero un quadro che ha pagato così tanto. Lo guarda solo per dire di averlo.
 (Pausa. Davide si avvicina alla finestra. Sotto, l'acqua nera.)
@@ -103,7 +103,7 @@ DAVIDE: Sono un restauratore molto scrupoloso, commissario. I miei clienti lo ap
 DANDOLO: E il facchino? La ditta Rizzo di Mestre mi dice che oggi non ha mandato nessuno. Né facchini, né camion, né niente.
 DAVIDE: Allora la ditta Rizzo ha un serio problema di organizzazione interna. Glielo segnalo volentieri, se vuole.
 (Dandolo si alza. Fa il giro del tavolo, lentamente, le mani dietro la schiena.)
-DANDOLO: Le racconto una cosa, signor Brambilla. Questo bicchiere, da cui lei ha bevuto mezz'ora fa. L'ho mandato giù alla Scientifica. Le impronte.
+DANDOLO: Le racconto una cosa, signor Brambilla. Il primo bicchiere d'acqua, quello che le hanno dato all'ingresso, l'ho mandato giù alla Scientifica. Le impronte.
 DAVIDE: E cosa dicono, le mie impronte? Spero niente di grave, perché sono le uniche che ho.
 DANDOLO: Niente. Non esistono. Da nessuna parte. Nemmeno una multa, nemmeno un passaporto. Un uomo di quarantasei anni senza impronte da nessuna parte. Nemmeno le persone oneste sono così pulite.
 DAVIDE: Forse sono più onesto di quanto lei pensa, commissario. Capita, ogni tanto, anche a Venezia.
@@ -180,7 +180,7 @@ TONI: Ciò, lei ha ragione, sior, non si scusi. Torno a casa da mia nonna. Fra u
 
 (Davide si toglie l'auricolare. Lo mette in tasca. Per la prima volta in dieci giorni, nessuna voce nell'orecchio.)
 DAVIDE (tra sé): Ciao, Paolo. Non ci siamo mai conosciuti. Ho usato la tua chiave, il tuo laboratorio, il tuo cavalletto. Ho persino seguito i tuoi appunti. È strano, conoscere un uomo solo dalla sua calligrafia.
-DAVIDE (tra sé): "Chiamare V." L'hai scritto il giorno prima di morire. Io V. l'ho trovato. Abbiamo bevuto una grappa. Mi ha guardato le mani. E adesso l'ho perso, come te.
+DAVIDE (tra sé): "Chiamare V." L'hai scritto l'ultimo giorno della tua vita. Io V. l'ho trovato. Abbiamo bevuto una grappa. Mi ha guardato le mani. E adesso l'ho perso, come te.
 DAVIDE (tra sé): Mi chiamo Davide. Questo te lo posso dire, tanto tu non lo racconti a nessuno. Davide Colombo. Mio padre fa il tuo mestiere. Lo faceva. Adesso gli tremano le mani.
 DAVIDE (tra sé): Tu sei morto per un blu obbediente. Io lavoro per uno che mi tira fuori di galera in quaranta minuti. E non so più se dovrei ringraziarlo o avere paura.
 (Arriva un custode anziano con una carriola e un rastrello.)
@@ -213,8 +213,8 @@ NADIA (in cuffia): Su un'isola. Chiusa dal 1968. Nessuno ci va, nemmeno i pescat
 <!-- 연속성 메모:
 - 금고실에서 Davide는 바꿔치기를 포기: Ludovica의 사본은 원래 상자에 그대로(낙찰자에게 인도될 예정), Davide의 위작은 Toni가 '예비 액자'로 반출 → **Toni 할머니 집 침대 밑**에 보관("Madonna della Salute에 바칠 선물"이라고 둘러댐).
 - 보험사가 금고에 SD 카드식 독립 소형 카메라를 별도 설치(트리에스테 감정인의 아이디어). Nadia의 루프에 걸리지 않음 → 18:41 영상이 Dandolo 손에.
-- Claire–Davide 언쟁: Claire는 6화 Palazzo Pisani에서 Ostrovskij에게 "누가 또 그림을 찾느냐"고 물었고, 그는 "모두요. 당신의 밀라노 친구도"라고 답했으며 대가를 요구하지 않았다고 주장. 둘은 서로를 완전히 믿지 않은 채 휴전.
-- **Ludovica 자백**: 금요일(2/20) 새벽 6시, 보험 봉인 전에 수상 출입구로 Scarpa 일당에게 원본을 넘김(자기 열쇠로 문을 엶). 사본은 작년 11월 메스트레의 호텔용 카날레토 복제화가에게 주문("보험용"이라 자신을 속임). 대가: 빚 전액(이자 포함) 탕감 + 경매 대금은 Ludovica 몫. 그녀 아버지는 1994년 티에폴로 2점·과르디 1점·브렌타 별장을 팖. "Scarpa minaccia, non avvelena" — 독살은 '더 먼 곳에서 온 자'의 짓이라 암시(Lev, 미공개).
+- Claire–Davide 언쟁: Claire는 6화 Palazzo Pisani에서 Ostrovskij에게 "누구를 위해 사느냐"고 물었고 그는 "인내심 많고 아주 오래된 친구들"이라고만 답했으며(E06에서 Davide가 엿들은 내용과 일치) 대가를 요구하지 않았다고 주장. 둘은 서로를 완전히 믿지 않은 채 휴전.
+- **Ludovica 자백**: 금요일(2/20) 새벽 6시, 보험 봉인 전에 수상 출입구로 Scarpa 일당에게 원본을 넘김(자기 열쇠로 문을 엶; Dandolo의 경찰관은 그 시각 campo에서 커피 중 — 4분). 사본은 작년 11월 메스트레의 호텔용 카날레토 복제화가에게 주문("보험용"이라 자신을 속임). 대가: 빚 전액(이자 포함) 탕감 + 경매 대금은 Ludovica 몫. 그녀 아버지는 1994년 티에폴로 2점·과르디 1점·브렌타 별장을 팖. "Scarpa minaccia, non avvelena" — 독살은 '더 먼 곳에서 온 자'의 짓이라 암시(Lev, 미공개).
 - Scarpa 일당이 원본을 배로 남쪽으로 옮기며 전화로 "Malamocco"라고 말함.
 - Ludovica는 Davide가 진짜 복원가가 아님을 첫날부터 눈치챘다고 말함(정체는 모름).
 - Dandolo: 토 22:15 Davide를 산타 키아라 경찰청으로 연행(정식 체포·구금 전 단계). 물컵 지문 → 어디에도 기록 없음. Rizzo 운송사는 그날 아무도 보내지 않았다고 확인. 22:55 Questore가 "로마"의 요청으로 석방 지시(40분). Davide는 Dandolo에게 "Ferrin을 죽인 자는 러시아 papirosy를 피운다"는 단서를 줌.

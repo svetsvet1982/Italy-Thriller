@@ -120,7 +120,7 @@ SCARPA: Alora, parlemo de afari. Un restauratore vero sa far le copie, no?
 DAVIDE: Un restauratore vero sa riconoscerle. Farle è un altro mestiere. Si chiama falsario.
 SCARPA: I nomi no me interessa. Ti pituri una copia de la Madona, bela, precisa, col blu e tuto. Prima de l'asta ti fa el cambio: la copia va all'asta, l'original vien da mi. E ti torni a Milan vivo, co un bel regaleto.
 DAVIDE: Signor Scarpa, per una copia credibile di un Lotto servono settimane. Una tavola di pioppo vecchia, i pigmenti giusti, mesi di asciugatura. L'asta è sabato.
-SCARPA: Sete zorni, sior, e no uno de più. Dio ga fato el mondo in sete zorni, e ti ti xe solo un restauratore, no ti ga da far le stele.
+SCARPA: Sie zorni, sior, e no uno de più. Dio ga fato el mondo in sie zorni, e ti ti xe solo un restauratore, no ti ga da far le stele.
 DAVIDE: Dio non aveva una perizia da superare. Né la signora Morosini che gli guardava le crepe. E nemmeno un esperto di Ginevra con la lente in tasca.
 SCARPA: (Ride.) Dio no gaveva la Morosini, xe vero. Fortunà lui. Quela dona la varda i quadri come mi vardo i conti del pesse.
 DAVIDE: E poi c'è un commissario che mi guarda come un pesce sul banco. Un russo con uno yacht. Una francese che sa tutto prima di tutti. E lei mi chiede di rubare un quadro sotto gli occhi di tutti loro.
@@ -182,7 +182,7 @@ DAVIDE: La maestra non capisce niente di orizzonti. Dica a Martina una cosa, da 
 SANDRO: El mar no xe blu… (Ride piano.) Xe vero. Lo vardo da quarant'ani, e no xe mai stà blu. Gnanca una volta, gnanca d'istà.
 DAVIDE: Se il prossimo lo fa grigio e verde, vince il concorso. Glielo garantisco. Sono un professionista.
 (Silenzio. Sandro si siede su un'altra cassa, lontano.)
-SANDRO: Lei ga fioi? Me par de sì, da come el gaveva i oci sul disegno de Martina.
+SANDRO: Lu el ga fioi? Me par de sì, da come el gaveva i oci sul disegno de Martina.
 DAVIDE: Una figlia. Quindici anni. Studia greco e mi chiama per nome, per farmi arrabbiare.
 SANDRO: Alora el capisse, el sa cossa vol dir aver paura per una fia. (Abbassa la voce.) Ghe digo una roba, sior. Stanote xe prevista l'acqua alta, centoquaranta. Co sona la sirena, qua i omeni i core tuti a tirar su le casse e a ligar le barche. Per mezz'ora no varda nissun.
 DAVIDE: Perché me lo dice? Se Scarpa lo viene a sapere, lei rischia più di me, e Martina resta senza padre.
@@ -234,7 +234,7 @@ SCARPA: Bella fia. Milano, vero?
 - **가짜 카날레토 시험**: Scarpa가 파도바 남자에게 3만 유로에 산 대운하 풍경화. Davide 판정: 18세기 진품이지만 카날레토 아님(원근선 각인 없음, 종탑 기울어짐, 인물 서툼, 자연 균열), 베네치아 공방 제자 작품, 시가 8천~1만 유로. **Ferrin도 예전에 거의 같은 판정을 했음** → Scarpa와 Ferrin은 이전부터 접촉이 있었음.
 - **Scarpa의 제안**: 위작을 그려 경매 전 바꿔치기, 원본은 Scarpa에게, Davide는 살려서 밀라노로 + 사례금. Davide의 조건 3가지: ①미행·위협 중단 ②재료는 Davide가 고르고 Scarpa가 지불 ③의뢰인 공개 → 'il Calabrese'가 ①②만 수락, ③ 거부. Davide는 밤에 **'수락'**(전략적 거짓 수락 — 위작 아이디어가 이때 처음 나옴).
 - **il Calabrese**(전화·스피커폰만, 차분한 남부 억양, Davide를 "dottore"라 부름, Scarpa는 그를 "compare"라 부르며 복종). 위계: **정체불명의 의뢰인 → il Calabrese → Scarpa → 졸개들**("냉장 유통 사슬" 비유, Davide = "얼음"). 의뢰인은 그림을 **흠집·절단·세척 없이 '통째로'** 원함. Calabrese는 **뒷면 칼자국을 러시아인 소행으로 앎**("달러로 지불하고 루블로 쏜다").
-- 로마: Nadia가 Toni에게 첫 직접 통화(Toni는 Nadia의 나폴리 억양을 알아챔, 삼촌 Bortolo가 '로마 사람들'과 일했다는 사실 확인). **Toni의 사촌이 키오자 어시장 하역 인부** — 수소문 부탁, 14시까지 회신 약속(결과는 E05에서). **Malaspina 내부 메시지: "Nessun intervento. Attendere. Una squadra lo brucerebbe."** → Nadia 불만.
+- 로마: Nadia가 Toni에게 첫 직접 통화(Toni는 Nadia의 나폴리 억양을 알아챔, 삼촌 Bortolo가 '로마 사람들'과 일했다는 사실 확인). **Toni의 사촌이 키오자 어시장 하역 인부** — 수소문 부탁, 14시까지 회신 약속(E05에서 Claire가 먼저 구출하므로 결과는 언급되지 않음). **Malaspina 내부 메시지: "Nessun intervento. Attendere. Una squadra lo brucerebbe."** → Nadia 불만.
 - **Sandro**(약 50세, 키오자/펠레스트리나 출신 전직 조개잡이, 배 할부금 때문에 Scarpa 밑에서 일함). 딸 **Martina(9세)**, 학교 그림 대회 출품작 "La mia laguna"(파란 바다). Davide의 조언: "바다는 결코 파랗지 않다 — 회색·초록·진흙색·은색". Sandro가 **오늘 밤 아쿠아 알타 140cm 예보, 사이렌이 울리면 30분간 아무도 감시하지 않는다**고 흘림(E05 탈출 복선). "Moro를 조심하라, 보기보다 더 나쁘다."
 - 감금 장소: 창고 안쪽 **꺼진 냉동실(cella frigorifera)**, 군용 담요. Davide 독백: 만초니 『약혼자들』 "Quel cielo di Lombardia, così bello quand'è bello…" — 아버지가 비 오는 tangenziale에서 차 안에서 읊던 구절.
 - Scarpa: Davide를 밤새 붙잡아 두고 **다음 날 아침 썰물 때 Moro가 베네치아로 데려다주겠다**고 함. 휴대전화 사진첩에서 Giulia 셀카(찡그린 얼굴, 잠옷)를 봄 — "Bella fia. Milano, vero?" 직후 **아쿠아 알타 사이렌이 울리기 시작**(E05 cold open 연결).

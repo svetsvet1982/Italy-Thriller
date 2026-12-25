@@ -10,7 +10,7 @@
 NADIA (in cuffia): Ti vedo, cioè, vedo il blu sul mio schermo. Sei sicuro che si possa ancora leggere qualcosa, dopo quello che ha passato quel legno stanotte?
 DAVIDE: No, non ne sono sicuro per niente. Per questo ti ho chiamato alle sei, prima che il coraggio mi passi.
 NADIA (in cuffia): Romantico, come sempre. E le mani, invece? Non fare il duro con me, ho visto come tenevi il microscopio.
-DAVIDE: Ustioni di secondo grado, dice il medico del pronto soccorso. Ha detto anche che i restauratori sono gente strana, e non ho trovato argomenti per contraddirlo.
+DAVIDE: Ustioni di secondo grado, dice il medico del pronto soccorso. Dice anche che i restauratori sono gente strana, e non ho trovato argomenti per contraddirlo.
 (Davide intinge un tampone nel solvente. Lo passa sul manto con movimenti minimi, circolari. Il blu della ridipintura si scioglie piano.)
 DAVIDE: Il blu obbediente se ne va, strato dopo strato. Sotto c'è il lapislazzuli vero. E sopra il lapislazzuli… eccoli.
 NADIA (in cuffia): Madonna mia, li vedo anch'io. Sembrano granelli di polvere caduti sul colore, niente di più. Se non me lo dicevi tu, li avrei puliti con un soffio.
@@ -27,12 +27,12 @@ NADIA (in cuffia): Un terzo, arrotondato. Poi c'è un'ultima fila. Ma non è esa
 NADIA (in cuffia): T. U. Spazio. E, S. Spazio. P, E, T, R, U, S. "Tu es Petrus".
 (Silenzio. Davide si toglie gli occhiali da lavoro.)
 DAVIDE: "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam."
-NADIA (in cuffia): Uagliò. Da quando parli latino? Mi hai sempre detto che al liceo copiavi le versioni dal compagno di banco.
+NADIA (in cuffia): Uàglio'. Da quando parli latino? Mi hai sempre detto che al liceo copiavi le versioni dal compagno di banco.
 DAVIDE: Da quando avevo nove anni. Facevo il chierichetto a Sant'Ambrogio. Mia madre si alzava alle sei per portarmi alla messa.
 NADIA (in cuffia): Tu? Chierichetto? Con la tonaca bianca e le mani giunte? Questa me la segno, Meneghino, e la racconto a tutto l'ufficio.
 DAVIDE: Con la tonaca bianca e le ginocchia sbucciate. Il versetto continua: "E a te darò le chiavi del regno dei cieli."
 NADIA (in cuffia): Le chiavi. Come quella in mano al Bambino, nel quadro. Non può essere un caso, nemmeno per uno scettico come me.
-DAVIDE: E come diceva Vianello, a Burano, davanti alla grappa. Il resto lo custodisce Pietro. Allora pensavo che fosse una frase da vecchio, adesso so che era un indirizzo.
+DAVIDE: È quello che diceva Vianello, a Burano, davanti alla grappa: il resto lo custodisce Pietro. Allora pensavo che fosse una frase da vecchio, adesso so che era un indirizzo.
 
 ---
 
@@ -41,8 +41,8 @@ DAVIDE: E come diceva Vianello, a Burano, davanti alla grappa. Il resto lo custo
 (Davide copre il frammento con un foglio di carta giapponese. Si siede, stanco.)
 NADIA (in cuffia): Mando tutto a Roma. Il generale sarà contento. Un terzo di chiave e un indovinello in latino. Il suo genere preferito.
 DAVIDE: Il generale ha un genere preferito per ogni cosa, Nadia. Basta aspettare, e prima o poi lo cita in latino.
-NADIA (in cuffia): Davide, posso chiederti una cosa? Ieri notte, sull'isola, te l'ho chiesto e non mi hai risposto.
-DAVIDE: Cosa mi hai chiesto? Scusa, ieri notte c'erano tante voci, e la tua era una delle poche che non urlava.
+NADIA (in cuffia): Davide, posso chiederti una cosa? Stanotte, sull'isola, te l'ho chiesto e non mi hai risposto.
+DAVIDE: Cosa mi hai chiesto? Scusa, stanotte c'erano tante voci, e la tua era una delle poche che non urlava.
 NADIA (in cuffia): Vianello, prima di morire. Ha detto qualcosa? Una parola, un nome, qualsiasi cosa ti abbia lasciato.
 (Davide guarda il telefono sul tavolo. Sullo schermo, tra i contatti recenti: «Papà». Il pollice resta sospeso.)
 DAVIDE (tra sé): "Chiedi a Ernesto." Tre parole, e adesso pesano più di tutto il quadro.
@@ -50,7 +50,7 @@ NADIA (in cuffia): Ti ho perso? Davide? Se la linea cade, dimmelo, perché da qu
 (Davide gira il telefono a faccia in giù. Respira.)
 DAVIDE: Ha citato Manzoni, Nadia. Fino alla fine, con il fumo dappertutto, ha trovato la forza di citare Manzoni.
 NADIA (in cuffia): Manzoni, certo, era il suo autore. Quale pezzo ha scelto, per andarsene? Sono curiosa, perché io all'ultimo momento citerei solo mia madre.
-DAVIDE: "La c'è la Provvidenza." Renzo, alla fine. Era un vecchio che amava le belle frasi, Nadia. Anche quando moriva.
+DAVIDE: "La c'è la Provvidenza." Renzo, quando arriva all'Adda. Era un vecchio che amava le belle frasi, Nadia. Anche quando moriva.
 NADIA (in cuffia): Mi dispiace, davvero, Davide. Ti piaceva, quel vecchio, si capiva da come gli parlavi. Con lui avevi una voce che non ti sentivo da anni.
 DAVIDE: Mi piaceva, sì. Conosceva mio padre meglio di me, e non ho fatto in tempo a chiedergli come.
 NADIA (in cuffia): Dormi due ore, adesso, è un ordine. Poi Dandolo ti vuole vedere, alle tre. Riva degli Schiavoni, al ponte della Paglia.
@@ -63,7 +63,7 @@ DAVIDE (tra sé): "Ciao papà. Tutto bene. Torno presto a Milano."
 
 [SCENA 3 — Riva degli Schiavoni, sul ponte della Paglia. Lunedì, le tre del pomeriggio. Turisti, piccioni, cielo bianco. Davanti a loro, il Ponte dei Sospiri.]
 
-(Dandolo è appoggiato al parapetto, le mani in tasca. Guarda il ponte di pietra chiuso tra il palazzo Ducale e le prigioni.)
+(Dandolo è appoggiato al parapetto, le mani in tasca. Guarda il ponte di pietra chiuso tra Palazzo Ducale e le prigioni.)
 DANDOLO: Lei lo sa perché lo chiamano Ponte dei Sospiri, signor Brambilla? Me lo chiedono tutti i turisti, ma nessuno ascolta la risposta.
 DAVIDE: Per gli innamorati, credo. Almeno così dicono le guide, e i gondolieri che chiedono il doppio per passarci sotto.
 DANDOLO: Le guide dicono tante cose. Il nome l'ha inventato un inglese, Byron. Prima era solo un corridoio. Dal tribunale alle celle. I condannati vedevano la laguna dalle finestrelle, per l'ultima volta. E sospiravano.
@@ -120,10 +120,10 @@ CLAIRE: Non sei stato tu, lo so. Ma qualcuno, a Roma, sapeva dove dormivo. E l'h
 DAVIDE: Mi guardo sempre le spalle, Claire, è il mio mestiere. È la faccia che dimentico, ogni tanto, quando mi guardo allo specchio.
 TONI: Riva degli Schiavoni, signori. Fine della corsa. Il bacio era compreso nel prezzo, ma lo tengo come credito.
 (La gondola accosta. Claire sale sulla riva. Si volta. Il tono cambia: più formale, quasi freddo.)
-CLAIRE: Arrivederci, signor Colombo. È stato un onore lavorare con Lei.
+CLAIRE: Arrivederci, signor Colombo. È stato un onore lavorare con lei.
 (Davide la guarda. Capisce. Esita un istante.)
 DAVIDE: L'onore è stato mio, madame Duval. Buon viaggio, e saluti Parigi da parte di un restauratore milanese.
-CLAIRE: Ci rivedremo. Non so dove, non so quando. Ma Lei ha una faccia che torna.
+CLAIRE: Ci rivedremo. Non so dove, non so quando. Ma lei ha una faccia che torna.
 (Si allontana tra la folla, senza voltarsi più.)
 TONI: Sior, scusi, eh, non sono affari miei. Ma una donna così la lascia andare con una stretta di mano? Lei è proprio milanese.
 
@@ -143,7 +143,7 @@ DAVIDE: No, Toni, hai detto la cosa giusta. È una storia di famiglia. Un giorno
 MASCHERERA: Ciò, questa la conosco: l'ha venduta mio marito. Ma quell'azzurro l'ho fatto io, con il lapislazzuli. Un blu onesto.
 DAVIDE: Lo vedo, signora, si riconosce subito. È un blu che non obbedisce a nessuno, e si vede anche senza lampada.
 (Fuori, nel campo. Il sole è pallido. Davide tira fuori dalla borsa un pacco lungo, avvolto in carta marrone.)
-DAVIDE: Questo invece è per te, Toni. Non dire niente prima di averlo aperto, per favore. L'ho fatto fare apposta, e ci ho messo tre giorni a trovarlo.
+DAVIDE: Questo invece è per te, Toni. Non dire niente prima di averlo aperto, per favore. L'ho ordinato apposta, e ci ho messo tre giorni a trovare chi lo facesse come si deve.
 TONI: Per mi? Sior, no, non posso accettare. Mi ha già pagato, ottocento a settimana, avevamo detto, e io sono un uomo di parola.
 DAVIDE: Quelli sono soldi, Toni, e i soldi si spendono. Questo è un'altra cosa, una cosa che resta. Aprilo.
 (Toni scarta il pacco. È una forcola di noce, scolpita a mano, lucida, con le curve morbide come una scultura.)
@@ -200,7 +200,7 @@ MALASPINA: Davvero? Dieci minuti prima? La burocrazia italiana. Dopo quarant'ann
 (Malaspina apre la valigetta. Solleva appena la carta giapponese. Guarda il frammento azzurro, annerito ai bordi.)
 MALASPINA: Che strano odore ha il pioppo bruciato. Quasi d'incenso. Il professor Vianello, mi dica: prima di morire, ha detto qualcosa?
 (Un attimo. Davide guarda i binari.)
-DAVIDE: Ha citato Manzoni, generale. "La c'è la Provvidenza." Le ultime parole di Renzo, o quasi.
+DAVIDE: Ha citato Manzoni, generale. "La c'è la Provvidenza." Quello che dice Renzo quando passa l'Adda e si sente salvo.
 MALASPINA: Un veneziano che muore con Manzoni in bocca. Curioso. Di solito i veneziani citano Goldoni. O bestemmiano, che in fondo è la stessa cosa.
 DAVIDE: Aveva letto molto, nella sua vita, e non solo i veneziani. E aveva paura del fuoco, credo, fino all'ultimo.
 MALASPINA: Peccato. I morti dicono sempre la cosa più importante, Colombo. Bisogna solo saperli ascoltare. E qualche volta, Colombo, i vivi li ascoltano per conto nostro.
@@ -228,7 +228,7 @@ MALASPINA: Colombo, ha mai pensato di farsi prete?
 - Davide는 9살부터 산탐브로조 복사(어머니가 새벽 6시에 데려감). 마태 16,18 라틴어 암송.
 - Davide는 Nadia와 Malaspina 모두에게 Vianello의 유언을 숨기고 **"La c'è la Provvidenza"(Renzo)를 인용했다고 거짓말**. Nadia는 그가 뭔가 숨긴다는 것을 눈치챔("Quando vuoi, io ci sono"). Davide는 아버지에게 "Papà, chi era Ettore Vianello?"를 썼다 지우고 "Ciao papà. Tutto bene. Torno presto a Milano."만 보냄.
 - Dandolo(2/23 15시, 파리아 다리): Scarpa는 감형을 노리고 칼라브리아 쪽 이름들을 불고 있음. Lev = 여권명 **Lev Sorokin**(위조 추정), 묵비. **Lev 코트 안감에서 Ferrin의 휴대전화** 발견. Ferrin 뒤통수 멍 = 권총 손잡이. Ludovica: 사기·장물 혐의 입건, 협조 중, 저택 매각 예상. Anastasia는 01:40 Malamocco 항구 통과, 03시 공해. **해안경비대 경비정이 10분 전 '다른 긴급 상황'으로 철수 — 누가 전화했는지 불명**(내부 유출 복선; Malaspina는 "관료주의"라고 넘김). Dandolo는 2/23 아침 로마에서 두 번째 전화("질문하지 말 것")를 받음. Ferrin의 누나/여동생이 트레비소에 있음. Vianello 장례: 목요일(2/26) 부라노, siora Nina가 꽃 준비. Davide가 빨간 리본 열쇠를 Dandolo에게 반납.
-- Claire(2/23 18시, 탄식의 다리 아래 곤돌라, Toni가 노 저음): 2/24 아침 첫 비행기로 파리. 보고서엔 "그림은 포벨리아에서 불탔다"고 씀. 조각을 요구하지 않음. 5화 은신처 주소 유출을 다시 언급하며 "로마의 누군가" 경고. 해 진 뒤라 전설(키스) 불성립, 키스 없음. 하선 후 **Lei**로 복귀: "Arrivederci, signor Colombo. È stato un onore lavorare con Lei." / "Lei ha una faccia che torna."
+- Claire(2/23 18시, 탄식의 다리 아래 곤돌라, Toni가 노 저음): 2/24 아침 첫 비행기로 파리. 보고서엔 "그림은 포벨리아에서 불탔다"고 씀. 조각을 요구하지 않음. 5화 은신처 주소 유출을 다시 언급하며 "로마의 누군가" 경고. 해 진 뒤라 전설(키스) 불성립, 키스 없음. 하선 후 **Lei**로 복귀: "Arrivederci, signor Colombo. È stato un onore lavorare con lei." / "Ma lei ha una faccia che torna."
 - Giulia 선물: 프라리 근처 가면 공방(노부인 mascherera)의 **Colombina 반가면(금색·하늘색, 라피스라줄리 안료)** — 'Colombo/Colombina' 사적 농담.
 - Toni 선물: Dorsoduro 장인(remèr)의 **호두나무 forcola** + 쪽지 "Per il gondoliere Toni Zanon. Da montare il giorno dell'esame." + 곤돌리에 자격 과정 등록비를 Davide가 대납. Toni는 포벨리아에서 Davide의 이름을 묻는 질문에 "il milanese"라고만 답함. Toni는 Davide의 본명(Colombo)을 모름.
 - 2/24(화) 17시, 산타 루치아 4번 플랫폼: Malaspina 첫 대면 등장(회색 로덴 코트, 모자, 『Il Gazzettino』). **물리적 조각(가방째)은 Malaspina가 로마로 가져감.** Davide는 17:20 Frecciarossa(밀라노 첸트랄레행, 8호차 창가석)로 밀라노 귀환. Malaspina는 그날 밤 라 페니체에서 「라 트라비아타」 관람 예정("두 번 불탔고 늘 재로부터 다시 태어난 극장"). Malaspina는 Davide의 복사 경력과 어머니의 신앙을 알고 있음. 라틴어: "Otium", "Nomen omen"(Colombo–Colomba–성령). 마지막 대사 "Colombo, ha mai pensato di farsi prete?"

@@ -12,7 +12,7 @@ DAVIDE: Era mio padre, sì. Ha riattaccato lui, senza salutare, e non l'aveva ma
 NADIA (in cuffia): E cosa ti ha detto, alla fine, prima di riattaccare? Ti ho sentito chiedergli di Vianello, poi più niente.
 DAVIDE: "Stai attento." In quarantasei anni non me l'aveva mai detto. Nemmeno quando sono partito per gli alpini. Il nome l'ha riconosciuto, Nadia. Poi ha cambiato discorso, come fa sempre: mi ha chiesto se mangio.
 (Davide prende il foglietto trovato dentro la cornice. Lo gira sotto la lampada.)
-DAVIDE: Un indirizzo di Burano. Nascosto nel telaio da trent'anni. Chi l'ha messo lì voleva che lo trovasse un restauratore. Non un ladro.
+DAVIDE: Un indirizzo di Burano. Nascosto nella cornice da trent'anni. Chi l'ha messo lì voleva che lo trovasse un restauratore. Non un ladro.
 NADIA (in cuffia): Allora ascolta. Ho completato la scheda del tuo V. Ettore Vianello, settantanove anni. Ministero della Difesa dal 1971 al 1996. Ufficio cifra.
 DAVIDE: Quindi era un crittografo, non un restauratore. O almeno, non soltanto un restauratore.
 NADIA (in cuffia): Un crittografo che a un certo punto si mette a restaurare Madonne. Il resto del fascicolo è coperto da omissis: pagine intere nere, sembra un quadro di Burri. Oggi? Pensione minima. Una casa a Burano. Niente cellulare, niente mail, niente conto online. Un fantasma con la bolletta della luce.
@@ -53,9 +53,9 @@ NINA: Gaveva ragione, sua madre. Io sono Nina. Siora Nina, per quelli che non co
 DAVIDE: Cerco il signor Ettore Vianello. Mi hanno detto che abita qui, e che non riceve quasi nessuno.
 (L'ago si ferma a metà del punto.)
 NINA: No lo conosco. Mai sentito questo nome, né qua né in piazza. Avrà sbagliato calle.
-DAVIDE: Abita qui accanto. Ha le persiane chiuse anche di giorno. E lei lavora davanti alla sua porta, non davanti alla sua.
+DAVIDE: Abita qui accanto. Ha le persiane chiuse anche di giorno. E lei lavora davanti alla porta di lui, non davanti alla sua.
 NINA: Ciò, lei è furbo. E i furbi, a Burano, non hanno mai portato niente di buono.
-DAVIDE: Lei fa bene a non fidarsi. Due settimane fa ha telefonato un altro restauratore, vero? Paolo Ferrin. È morto, signora. Martedì scorso, in Canal Grande.
+DAVIDE: Lei fa bene a non fidarsi. Due settimane fa ha telefonato un altro restauratore, vero? Paolo Ferrin. È morto, signora. Martedì della settimana scorsa, in Canal Grande.
 (Nina si fa il segno della croce. Posa il merletto in grembo.)
 NINA: Il sior Ettore non ha il telefono. Ha chiamato da me. Io gli ho passato la cornetta. Lui ha detto: "Non so niente, non conosco nessuno." Poi è stato tre giorni senza parlare. Nemmeno col gatto.
 DAVIDE: Io non voglio fargli del male, signora. Voglio che nessuno gliene faccia, ed è per questo che sono venuto fin qui.
@@ -102,7 +102,7 @@ DAVIDE: Non l'ha fatto da solo. Restaurare una tavola, nascondere un pezzo, spar
 VIANELLO: Chi mi ha aiutato ha diritto al suo silenzio. Lei, che di silenzi se ne intende, dovrebbe capirlo.
 DAVIDE: E se qualcuno trova la griglia sotto il manto? Se la fotografa ai raggi, la ingrandisce, la dà a un computer?
 VIANELLO: Trova dei puntini. Migliaia di puntini. Senza l'ordine giusto sono rumore, come una partitura senza chiave.
-DAVIDE: E l'ordine giusto lo conosce soltanto lei. È per questo che quel motoscafo, prima o poi, verrà a cercarla.
+DAVIDE: E l'ordine giusto lo conosce soltanto lei. È per questo che qualcuno, prima o poi, verrà a cercarla.
 VIANELLO: L'ordine lo conosco io. Per questo ho settantanove anni e le persiane chiuse.
 (Vianello lo guarda a lungo. Poi guarda le sue mani, appoggiate sul tavolo.)
 VIANELLO: E lei, per chi lavora? Per Forte Braschi? Per i francesi, che sono più eleganti? Non risponda. Le mani hanno già risposto per lei.
@@ -138,7 +138,7 @@ DAVIDE: E il resto della chiave, allora? Gli altri due pezzi dove sono finiti, i
 VIANELLO: Il resto è nascosto dove sta Pietro. Pietro lo custodisce. Non mi chieda di più: certe cose, a dirle ad alta voce, smettono di essere al sicuro.
 DAVIDE: Pietro. Il Bambino tiene una chiave in mano. San Pietro, le chiavi del cielo…
 VIANELLO: Lei è un restauratore. Guardi meglio i quadri. Pietro ha sempre le chiavi, ma non le consegna mai senza una domanda.
-DAVIDE: Venga via con me, signor Vianello. Stasera stessa posso portarla in un posto sicuro, lontano da qui e da quel motoscafo.
+DAVIDE: Venga via con me, signor Vianello. Stasera stessa posso portarla in un posto sicuro, lontano da qui e da chi ha ucciso Ferrin.
 VIANELLO: Alla mia età, il posto sicuro è il proprio letto. E poi Cesare non viaggia. Soffre la barca.
 
 ---
@@ -146,9 +146,9 @@ VIANELLO: Alla mia età, il posto sicuro è il proprio letto. E poi Cesare non v
 [SCENA 6 — Burano, la fondamenta sotto il campanile storto. Mezzogiorno. Davide è solo, appoggiato a una ringhiera. Un sacchetto di bussolà in mano.]
 
 NADIA (in cuffia): Pietro. Nel database ho quattromila Pietro e un papa. Se mi dai un cognome, almeno, posso cominciare a escluderne qualcuno.
-DAVIDE: Due papi, se conti anche quello con le chiavi, il primo di tutti. Ma ho paura che sia proprio lui quello giusto.
+DAVIDE: Il papa, temo. Quello con le chiavi, il primo di tutti. Ho paura che sia proprio lui quello giusto.
 NADIA (in cuffia): Faccio finta di non aver sentito. Il generale vuole un aggiornamento entro stasera. Cosa gli dico?
-DAVIDE: Digli Pietro. Digli tre pezzi. Non digli che mi ha riconosciuto. Non come Brambilla: come qualcun altro.
+DAVIDE: Digli Pietro. Digli tre pezzi. Non dirgli che mi ha riconosciuto. Non come Brambilla: come qualcun altro.
 NADIA (in cuffia): Come chi, allora? Come Colombo? Ha letto anche lui il tuo fascicolo, quel vecchio?
 DAVIDE: Mi ha guardato come mi guardava mio padre, quando sbagliavo un ritocco. Senza dire niente. Aspettando che me ne accorgessi da solo. E io ho avuto voglia di dirgli il mio nome. Per la prima volta in vent'anni.
 NADIA (in cuffia): Non farlo, Davide. Te lo dico da amica, non da collega: un nome detto a un vecchio solo resta nell'aria per sempre.
@@ -204,7 +204,7 @@ VIANELLO: Tuo padre aveva le stesse mani.
 — FINE DELL'EPISODIO 8 —
 
 <!-- 연속성 메모:
-- E07에서 찾은 부라노 주소의 구체적 지번/거리명은 쓰지 않음(“un indirizzo di Burano”, 쪽지). Nina가 Vianello의 필체를 알아봄: "e"를 숫자 3처럼 씀.
+- E07 카드의 주소(via San Mauro 312)는 E08 대사에서 반복하지 않음(“un indirizzo di Burano”, 쪽지). Nina가 Vianello의 필체를 알아봄: "e"를 숫자 3처럼 씀.
 - Nadia의 조사: Vianello, 국방부 1971~1996 ufficio cifra(암호과). 파일 대부분 omissis. 휴대전화·메일 없음.
 - 부라노 배치: Nina의 집은 하늘색, 바로 옆 Vianello의 집은 녹색 덧창(낮에도 닫힘). Nina는 그의 문 앞에 앉아 바늘 레이스(punto in aria)를 뜸.
 - Ferrin은 약 2주 전 Nina의 전화로 Vianello에게 연락 → Vianello는 "Non so niente" 하고 끊음(“Chiamare V.”와 연결). Vianello의 죄책감.
@@ -214,7 +214,7 @@ VIANELLO: Tuo padre aveva le stesse mani.
 - 조력자는 이름 없이 "Chi mi ha aiutato ha diritto al suo silenzio."(Ernesto 암시만, 명시 없음)
 - 마이크로도트 격자는 '읽는 순서'를 모르면 잡음 → 순서는 Vianello만 앎(→ 납치 이유).
 - Vianello: "Forte Braschi?"로 Davide의 소속을 짐작. Davide는 답하지 않음.
-- 만초니 대결 인용: Carneade(입장 암호), "Il coraggio, uno non se lo può dare", "La sventurata rispose", "Il buon senso c'era…"(32장), "Questo matrimonio non s'ha da fare", "Quel cielo di Lombardia…". Ernesto는 Davide에게 저녁마다 소리 내어 읽어 줬고 페스트 장은 "너무 진짜라서" 건너뜀.
+- 만초니 대결 인용: Carneade(입장 암호), "Il coraggio, uno non se lo può dare", "Il buon senso c'era…"(32장), "Questo matrimonio non s'ha da fare", "Quel cielo di Lombardia…". Ernesto는 Davide에게 저녁마다 소리 내어 읽어 줬고 페스트 장은 "너무 진짜라서" 건너뜀.
 - "Il resto è nascosto dove sta Pietro. Pietro lo custodisce." / "Pietro ha sempre le chiavi, ma non le consegna mai senza una domanda."
 - Nadia의 로마 단골 빵집 주인 **Ciro**(그녀 이름을 아는 유일한 사람). Davide: "Quando torno, mi porti da Ciro."
 - Toni: 삼촌 Bortolo 장례식에 정장 차림의 두 남자가 와서 카드 없는 화환만 두고 떠남.

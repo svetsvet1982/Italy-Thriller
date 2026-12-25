@@ -6,7 +6,7 @@
 
 [SCENA 1 — Appartamento sicuro, Trastevere. Domenica delle Palme, ore 21.55. Pochi minuti dopo.]
 
-DAVIDE: Diecimila candele, ha detto. Cosa vuol dire, don Matteo? Non mi risponda con un'altra immagine da predica, perché stasera non ho pazienza.
+DAVIDE: Diecimila candele, ha detto. Cosa vuol dire, Don Matteo? Non mi risponda con un'altra immagine da predica, perché stasera non ho pazienza.
 SALA: Vuol dire esattamente quello che dice, né più né meno. È Pasqua, e a Pasqua la gente accende le candele.
 DAVIDE: E chi le porta, le candele, in piazza? Un camion, un fornitore, una ditta con un nome? Mi dia un nome, Matteo.
 SALA: Adesso mi chiama per nome, come un vecchio compagno di seminario. Vede? Quando ha paura, diventa umano.
@@ -115,7 +115,7 @@ DAVIDE: Lo so. Sono le sei e quarantasei e ho le mani piene di sangue di prete. 
 FERRANTE: Lei stamattina non era alla Messa del Crisma. Saggio. I sacerdoti di Roma rinnovano le promesse sacerdotali. Lei cosa avrebbe rinnovato?
 DAVIDE: Niente, Eminenza, perché non ho mai promesso niente su quell'altare. Per questo non c'ero, e mi è sembrato l'unico gesto onesto della settimana.
 (Ferrante annuisce piano. Indica una sedia.)
-FERRANTE: Ho saputo di don Sala. Ieri mattina. Sul Passetto, dove scappavano i papi. Lei crede alle coincidenze, Don Davide?
+FERRANTE: Ho saputo di Don Sala. Ieri mattina. Sul Passetto, dove scappavano i papi. Lei crede alle coincidenze, Don Davide?
 DAVIDE: E lei ci crede, Eminenza? Me lo dica prima lei, visto che conosce questa città da molto più tempo di me.
 FERRANTE: Io credo alla Provvidenza. È una coincidenza con un ufficio stampa migliore. E qui dentro, mi creda, gli uffici stampa non mancano mai.
 DAVIDE: Lei mi ha scritto: "Sono ricattato. Mi aiuti." Ho letto il biglietto tre volte, e adesso sono qui.
@@ -127,7 +127,7 @@ DAVIDE: Pesa ogni giorno un po' di più, Eminenza. Stamattina, allo specchio, mi
 FERRANTE: Dove si nasconde un libro? Tra i libri. Me l'ha insegnato un vecchio archivista, cinquant'anni fa. Diceva che nessun ladro ha la pazienza di leggere Sant'Agostino.
 (Apre la cassetta. Dentro, un registro rilegato in pelle consumata, con fermagli di ottone.)
 FERRANTE: Banco di Santo Spirito. Libro mastro, dal 1605 al 1610. Lo cercava, vero?
-DAVIDE: Lo cercavo, sì. E so che l'ha firmato lei, all'uscita dall'Archivio, perché ho visto il registro dei prestiti.
+DAVIDE: Lo cercavo, sì. E so che l'ha firmato lei, all'uscita dall'Archivio, perché ho visto la scheda di estrazione con la sua firma.
 FERRANTE: Ho firmato l'uscita. Non ho mai firmato la consegna. C'è una differenza, no? Dovevo darlo a gente che non ha volto. Mi hanno scritto a gennaio. Una busta senza mittente, con dentro fotocopie di trent'anni fa.
 (Ferrante si siede di nuovo. Le mani incrociate sul ventre. Parla lento, come in una lettura.)
 FERRANTE: Mio fratello Arturo. Costruiva case, negli anni Novanta. Molte case. Troppe, per i soldi che dichiarava. I soldi passavano dalla banca, qui dentro. Io ero un giovane monsignore, con una firma che contava. Ho chiuso un occhio. Poi tutti e due. Arturo è morto nel 2009, nel suo letto, con il crocifisso in mano. Io sono ancora qui, con i suoi conti.
@@ -152,14 +152,14 @@ DAVIDE: Scriveva meglio di qualunque revisore che abbia conosciuto, me compreso.
 (Benedetta torna all'inizio. Sul retro della copertina, una controguardia di pergamena chiara. La sfiora con il dito.)
 BENEDETTA: Questa non è del Seicento. Cioè, la pergamena sì. Ma la colla no. È colla di coniglio, moderna. Qualcuno l'ha staccata e riattaccata. Con molta cura.
 DAVIDE: È successo nel 1994, vero? Lo dico perché è l'anno in cui Ettore Vianello ha firmato come lettore dell'Archivio.
-BENEDETTA: Nel novembre del 1994, per l'esattezza. Avevo ventotto anni, e un cappotto rosso che mia madre odiava.
+BENEDETTA: Il nove giugno del 1994, per l'esattezza: l'ultimo giovedì. Avevo ventotto anni, e un vestito rosso che mia madre odiava.
 (Silenzio. Lei sorride, senza guardarlo.)
-BENEDETTA: Ettore aveva le mani più delicate che abbia mai visto. Mi disse: "Benedetta, un giorno qualcuno verrà a chiedere questo libro. Non darglielo subito."
+BENEDETTA: Ettore aveva le mani più delicate che abbia mai visto. Mi disse: "Marta, un giorno qualcuno verrà a chiedere questo libro. Non darglielo subito."
 DAVIDE: Lui diceva anche un'altra cosa, a chi voleva ascoltarlo: "Pietro ha sempre le chiavi, ma non le consegna mai senza una domanda."
 BENEDETTA: Allora lo conosceva bene, se ricorda le sue frasi. Ettore non le ripeteva a tutti.
 DAVIDE: Lo conoscevo abbastanza da volergli bene, sorella. Ma non abbastanza da averlo salvato.
-BENEDETTA: Non mi racconti come è morto. L'ho letto a febbraio, su un giornale veneziano. Cinque righe. Mi dica solo una cosa: aveva freddo?
-DAVIDE: Sì, aveva freddo. Era una notte di febbraio, in laguna, con la nebbia. Ma non era solo, questo posso giurarlo.
+BENEDETTA: Non mi racconti di nuovo come è morto. Dopo quella sera nel chiostro ho cercato il giornale veneziano di febbraio: cinque righe. Mi dica solo una cosa: aveva freddo?
+DAVIDE: Sì, aveva freddo. Era una notte di febbraio, in laguna, con la nebbia. Ma non era solo, gliel'ho già detto, e glielo ripeto.
 BENEDETTA: Bene. Allora, la domanda. Me la faccia. Quella che lei vuole fare da quando è entrato qui, e non ha il coraggio di fare.
 (Davide la guarda. Esita.)
 DAVIDE: Gliela faccio, anche se non ho nessun diritto di farla. Lei gli voleva bene?
@@ -178,7 +178,7 @@ NADIA (in cuffia): Più a sinistra. Fermo. Ecco, così. Dio benedica Ettore Vian
 DAVIDE (piano): "Et portae inferi non praevalebunt adversum eam." Matteo, sedici, diciotto. La frase che viene subito dopo "Tu es Petrus".
 NADIA (in cuffia): Quindi è il seguito della prima frase. È il secondo pezzo, Davide. Lo abbiamo davvero, dopo tutto questo.
 DAVIDE: Trent'anni, Nadia. Ettore l'ha nascosto qui, e una suora l'ha custodito senza dire niente a nessuno.
-NADIA (in cuffia): Senza dire niente non vuol dire senza sapere niente, uàglio'. Le donne sanno sempre. Fanno finta di no per gentilezza. Mia nonna lo faceva con tutto il quartiere.
+NADIA (in cuffia): Senza dire niente non vuol dire senza sapere niente, uagliò. Le donne sanno sempre. Fanno finta di no per gentilezza. Mia nonna lo faceva con tutto il quartiere.
 (Bussano alla porta. Tre colpi, poi uno. Davide chiude il portatile a metà. Va ad aprire.)
 MALASPINA: Buonasera, Colombo. Non si spaventi, sono venuto da solo. Certe cose non si affidano ai corrieri.
 DAVIDE: Generale, non l'aspettavo, e soprattutto non qui. Pensavo che lei non salisse mai le scale di un appartamento sicuro.
@@ -211,4 +211,4 @@ NADIA (in cuffia): Di un punto in mare. Alto Adriatico. Davanti alla costa, sopr
 
 — FINE DELL'EPISODIO 10 —
 
-<!-- 연속성 메모: 4/1(수) 06:35 Sala 이송(아지트→Forte Braschi) 중 보르고 경유 — 경로 지시는 Forte Braschi 단말에서 서명 없이 발송, 실제로 Ponte Vittorio는 공사 중 아님. 흰 밴이 길을 막고 Sala 쪽 뒷문 잠금이 '저절로' 해제, Passetto 아치의 작은 나무 문이 열려 있었음(탈출 각본 = 표적화). 운전 Ferri, 동승 Bruno. 06:41 파세토 상부 통로(산탄젤로성 쪽)에서 Sala가 처음 'La Fenice'를 언급("Come il teatro di Venezia… rinascono dalle ceneri degli altri"), 자금 일부 = Fenix Capital. "Lo chieda a chi l'ha mandata qui… a chi sapeva che lei era stato un chierichetto… al vostro—" 직후 오른쪽 지붕 방향에서 저격(2발, 저격수 미상). Davide는 가짜 사죄경을 거부하고 Sala와 함께 '통회의 기도(Atto di dolore)'를 바침. Ferrante 거처 = Palazzo del Sant'Uffizio, 장부는 아우구스티누스 전집(마우리니 판) 뒤 나무 상자에 숨김. 협박 내용: 형 Arturo(건설업, 1990년대 IOR 경유 세탁, 2009년 사망) — Ferrante가 젊은 몬시뇰로서 서명·묵인. 1월 발신인 없는 봉투로 30년 전 복사본 받음. 이 비밀을 알던 사람은 Ferrante의 고해 신부(사망)뿐이었음. Ferrante: "Ho firmato l'uscita. Non ho mai firmato la consegna." Davide는 성목요일 주님 만찬 미사 공동집전하지 않음. Benedetta: 1994년 11월, 당시 28세(빨간 코트), Vianello가 양피지 속표지(controguardia)를 떼었다 현대 토끼아교로 다시 붙임. 마이크로도트 = 좀벌레 구멍처럼 보이는 일렬 3점. '올바른 질문' = "Lei gli voleva bene?" 2조각 = 16진수 22자 + 11자(연속) + 평문 "NON PRAEVALEBUNT"(마태 16,18 후반부), 끝에 좌표 45°43'N 13°41'E(트리에스테 Santa Croce 앞바다). Malaspina가 4/2 21시경 직접 아지트에 와서 장부 회수(Forte Braschi 금고), Nadia에게 판독값을 '자신에게만, 비공개 채널로' 보내라고 지시. Nadia는 좌표를 Malaspina 앞에서 말하지 않음. Malaspina 라틴어: "Habent sua fata libelli". -->
+<!-- 연속성 메모: 4/1(수) 06:35 Sala 이송(아지트→Forte Braschi) 중 보르고 경유 — 경로 지시는 Forte Braschi 단말에서 서명 없이 발송, 실제로 Ponte Vittorio는 공사 중 아님. 흰 밴이 길을 막고 Sala 쪽 뒷문 잠금이 '저절로' 해제, Passetto 아치의 작은 나무 문이 열려 있었음(탈출 각본 = 표적화). 운전 Ferri, 동승 Bruno. 06:41 파세토 상부 통로(산탄젤로성 쪽)에서 Sala가 처음 'La Fenice'를 언급("Come il teatro di Venezia… rinascono dalle ceneri degli altri"), 자금 일부 = Fenix Capital. "Lo chieda a chi l'ha mandata qui… a chi sapeva che lei era stato un chierichetto… al vostro—" 직후 오른쪽 지붕 방향에서 저격(2발, 저격수 미상). Davide는 가짜 사죄경을 거부하고 Sala와 함께 '통회의 기도(Atto di dolore)'를 바침. Ferrante 거처 = Palazzo del Sant'Uffizio, 장부는 아우구스티누스 전집(마우리니 판) 뒤 나무 상자에 숨김. 협박 내용: 형 Arturo(건설업, 1990년대 IOR 경유 세탁, 2009년 사망) — Ferrante가 젊은 몬시뇰로서 서명·묵인. 1월 발신인 없는 봉투로 30년 전 복사본 받음. 이 비밀을 알던 사람은 Ferrante의 고해 신부(사망)뿐이었음. Ferrante: "Ho firmato l'uscita. Non ho mai firmato la consegna." Davide는 성목요일 주님 만찬 미사 공동집전하지 않음. Benedetta: 1994년 6월 9일(마지막 목요일 열람, E05와 일치), 당시 28세(빨간 원피스), Vianello가 양피지 속표지(controguardia)를 떼었다 현대 토끼아교로 다시 붙임. 마이크로도트 = 좀벌레 구멍처럼 보이는 일렬 3점. '올바른 질문' = "Lei gli voleva bene?" 2조각 = 16진수 22자 + 11자(연속) + 평문 "NON PRAEVALEBUNT"(마태 16,18 후반부), 끝에 좌표 45°43'N 13°41'E(트리에스테 Santa Croce 앞바다). Malaspina가 4/2 21시경 직접 아지트에 와서 장부 회수(Forte Braschi 금고), Nadia에게 판독값을 '자신에게만, 비공개 채널로' 보내라고 지시. Nadia는 좌표를 Malaspina 앞에서 말하지 않음. Malaspina 라틴어: "Habent sua fata libelli". -->

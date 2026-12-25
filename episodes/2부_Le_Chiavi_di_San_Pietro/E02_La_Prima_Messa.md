@@ -43,7 +43,7 @@ DAVIDE: Non era una faccia da scemo, era una faccia da santo. C'è una bella dif
 GIULIA: Era una faccia da scemo, fidati. Il nonno dice che la nonna voleva farti prete. Pensa che ridere, tu prete, con tutte le parolacce che dici in macchina.
 (Davide non ride. Con la mano sinistra tocca il colletto, nascosto sotto il fascicolo.)
 DAVIDE: Pensa che ridere, sì. Ma dimmi del nonno, piuttosto: come sta davvero, non come dice lui al telefono?
-GIULIA: Gli tremava la mano, mentre teneva la foto. Ha detto che era il freddo. Fa sempre finta che è il freddo, anche quando i termosifoni sono accesi.
+GIULIA: Gli tremava la mano, mentre teneva la foto. Ha detto che era il freddo. Fa sempre finta che sia il freddo, anche quando i termosifoni sono accesi.
 DAVIDE: Domenica lo chiamo io, te lo prometto, e mi faccio raccontare tutto, anche quello che non vuole dire a te.
 GIULIA: Tu prometti sempre, papà, e poi te ne dimentichi. Ciao, papà. Vedi? Stavolta l'ho detto giusto, senza sbagliare niente.
 
@@ -73,7 +73,7 @@ DAVIDE: Nadia, ascolta. Se ti chiedo di spegnere l'audio, durante la parte centr
 NADIA (in cuffia): Lo faccio, ma una domanda te la faccio lo stesso: perché? Se succede qualcosa, là dentro, io resto cieca e sorda.
 DAVIDE: Perché in quel momento non voglio testimoni. Non per la copertura, Nadia, ma per me. È l'unica cosa che ti chiedo.
 NADIA (in cuffia): Va bene. Dal Santo fino al Padre Nostro. Poi riaccendo, e se non sento la tua voce mando qualcuno.
-DAVIDE: Come fai a sapere la messa a memoria, tu che sei a teatro? Dal Santo al Padre Nostro, senza neanche guardare un foglio.
+DAVIDE: Come fai a sapere la messa a memoria, tu che dici che è teatro? Dal Santo al Padre Nostro, senza neanche guardare un foglio.
 NADIA (in cuffia): Mia madre, Davide. Mia madre, tutte le domeniche fino ai diciotto anni. Adesso vai, che ti aspettano.
 
 ---
@@ -108,7 +108,7 @@ FEDELI: È cosa buona e giusta.
 (Il prefazio. Il Santo, cantato da una suora con voce sottile. Nell'orecchio di Davide, un piccolo clic. Silenzio totale.)
 DAVIDE: Veramente santo sei tu, o Padre, fonte di ogni santità.
 (Davide abbassa lo sguardo sul Messale. Le mani sono stese sopra il pane e il vino. Le labbra si muovono, ma non esce niente. Un secondo. Due. Poi riprende, una riga più in basso.)
-DAVIDE: Egli, offrendosi liberamente alla sua passione, prese il pane e rese grazie, lo spezzò, lo diede ai suoi discepoli, e disse…
+DAVIDE: Egli, consegnandosi volontariamente alla passione, prese il pane e rese grazie, lo spezzò, lo diede ai suoi discepoli, e disse…
 (Si ferma. Come gli ha insegnato Ferrario. In cappella nessuno respira. Davide pronuncia le parole a voce bassissima, una per una, come chi chiede scusa.)
 DAVIDE: Prendete, e mangiatene tutti: questo è il mio Corpo offerto in sacrificio per voi.
 (Alza l'ostia. Ottorino suona il campanello. Le suore chinano la testa. Davide guarda il pane sopra di sé, e per un istante non sa cosa sta guardando.)
@@ -130,7 +130,7 @@ DAVIDE: Non ne ha fatto nemmeno uno, sorella, glielo assicuro. Ha letto meglio d
 BENEDETTA: Lei invece sì, uno l'ha fatto. Lei ha saltato una riga. E una riga, in quel punto, non è una virgola.
 (Davide piega la stola. Le mani si fermano a metà.)
 DAVIDE: Una riga, dice? Mi scusi, sorella, ma non mi sono accorto di niente. Mi dica quale, così domani non la ripeto.
-BENEDETTA: Preghiera eucaristica seconda. "Ti preghiamo: santifica questi doni con la rugiada del tuo Spirito." Lei è passato da "fonte di ogni santità" direttamente a "Egli, offrendosi liberamente".
+BENEDETTA: Preghiera eucaristica seconda. "Ti preghiamo: santifica questi doni con la rugiada del tuo Spirito." Lei è passato da "fonte di ogni santità" direttamente a "Egli, consegnandosi volontariamente".
 DAVIDE: Lei ha un orecchio notevole, sorella. In seconda fila, alle sette del mattino, sentire una riga che manca non è da tutti.
 BENEDETTA: Ho trentadue anni di Archivio. Trovare le righe saltate è il mio mestiere. Di solito le saltano i copisti del Seicento. Non i preti di oggi.
 DAVIDE: Ero emozionato, glielo confesso. Era la mia prima messa a Roma, e a un certo punto mi si è annebbiata la vista sulla pagina.
@@ -165,7 +165,7 @@ NADIA (in cuffia): E poi hai preso le ostie dal tabernacolo, invece di quelle su
 DAVIDE: Quelle le aveva consacrate un prete vero. Domenica. Così almeno quelle sette persone hanno ricevuto qualcosa di vero. Da mani false, ma vero.
 (Lungo silenzio sulla linea.)
 NADIA (in cuffia): Davide, ascoltami bene. Questa cosa non la scrivo nel rapporto, né oggi né mai, e il generale non la saprà da me.
-NADIA (in cuffia): E non lo faccio per te. Per mia madre. Se lo legge un giorno, mi ammazza. E poi ammazza te.
+NADIA (in cuffia): E non lo faccio per te, lo faccio per mia madre. Se lo legge un giorno, mi ammazza. E poi ammazza te.
 DAVIDE: La suora, Benedetta, mi preoccupa più del generale. Ascolta come ascolti tu, Nadia: non le parole, ma i buchi tra le parole.
 NADIA (in cuffia): Allora è un problema. O un'amica. Di solito, all'inizio, non si capisce la differenza.
 

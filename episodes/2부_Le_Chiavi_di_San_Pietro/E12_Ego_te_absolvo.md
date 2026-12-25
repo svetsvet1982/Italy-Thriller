@@ -20,7 +20,7 @@ NADIA (in cuffia): Nel tuo fascicolo, sì. A Forte Braschi. Livello Direzione, c
 (Silenzio lungo.)
 DAVIDE: Parliamo d'altro, prima che io dica qualcosa di cui mi pento. Anselmo è andato da lui, stasera?
 NADIA (in cuffia): Alle otto, in Questura. È rimasto due ore. Quando è uscito ha detto solo: "Il ragazzo stanotte dorme." Poi ha chiesto un taxi e si è lamentato del prezzo.
-DAVIDE: Domani vado da Anselmo anch'io. Per l'unica cosa che non ho ancora fatto qui dentro. Dire la verità a qualcuno.
+DAVIDE: Domani vado da Anselmo anch'io, per fare l'unica cosa che non ho ancora fatto qui dentro: dire la verità a qualcuno.
 
 ---
 
@@ -33,8 +33,8 @@ ANSELMO: Allora cominci come si comincia, con le parole di sempre. Se se lo rico
 DAVIDE: Mi benedica, padre, perché ho peccato. La mia ultima confessione… era il 1994. La cresima. Avevo quattordici anni.
 ANSELMO: Trentadue anni. Si metta comodo, neh. Abbiamo tempo. Dio ne ha anche di più.
 DAVIDE: Non sono un prete. Lei lo sa. Non sono mai stato ordinato. Sono qui per un lavoro. Non le posso dire quale.
-ANSELMO: Questo lo so da quella prima mattina, quando ha sbagliato a fare la genuflessione. Mi dica quello che non so.
-DAVIDE: Ho celebrato sette Messe. Ho detto le parole sopra il pane. Non tutte: una riga l'ho sempre saltata. Ma ho dato la comunione. A centoquarantadue persone. Le ho contate.
+ANSELMO: Questo lo so da quel primo pomeriggio, quando si è inginocchiato come un ragazzo. Mi dica quello che non so.
+DAVIDE: Ho celebrato sette messe. Ho detto le parole sopra il pane. Non tutte: una riga l'ho sempre saltata. Ma ho dato la comunione. A centoquarantadue persone. Le ho contate.
 ANSELMO: E perché le ha contate, figliolo? Non è una cosa che si fa, contare le persone che si comunicano.
 DAVIDE: Perché sono un contabile. E perché volevo sapere quante persone avevo ingannato. Si inginocchiavano, padre. Una vecchia piangeva.
 DAVIDE: Ho ascoltato le confessioni. Tredici. Una era di un uomo che si chiamava Gianni Ruffo. Mi ha detto che aveva spostato dei soldi, che sarebbe morta della gente. Io l'ho riferito ai miei capi. Due giorni dopo l'hanno tirato fuori dal Tevere.
@@ -70,23 +70,23 @@ ANSELMO: Allora non la dica a me. La chieda a lui. Prima a lui, poi a Dio. Dio �
 
 ---
 
-[SCENA 3 — Ospedale di Santo Spirito in Sassia, reparto di terapia intensiva, una stanza singola. Lunedì, ore 15.30. Finestra sul Tevere. Il caporale Jonas Meier, pallido, ha gli occhi aperti.]
+[SCENA 3 — Ospedale di Santo Spirito in Sassia, reparto di neurologia, una stanza singola. Lunedì, ore 15.30. Finestra sul Tevere. Il caporale Jonas Meier, trasferito qui dal Gemelli, pallido, ha gli occhi aperti.]
 
 MEIER: Don… Colombo. È venuto davvero. Huber mi aveva detto che sarebbe passato, ma non ci credevo.
-DAVIDE: Non parli troppo, Meier, si stanca. I medici mi hanno dato dieci minuti, e una suora all'ingresso li conta.
+DAVIDE: Non parlare troppo, Jonas, che ti stanchi. I medici mi hanno dato dieci minuti, e una suora all'ingresso li conta.
 MEIER: Svizzeri. Puntuali. Anche i medici di Roma, quando ci curano, diventano svizzeri. Le candele. Mi dica delle candele. Huber non mi dice niente, dice che devo riposare. Ja, ja, riposare.
-DAVIDE: La sua lista era giusta. Il terzo camion aveva un doppio fondo. Ieri, in piazza, nessuno è morto. Nessuno, Jonas.
+DAVIDE: La tua lista era giusta. Il terzo camion aveva un doppio fondo. Ieri, in piazza, nessuno è morto. Nessuno, Jonas.
 (Meier chiude gli occhi. Una lacrima gli scende verso l'orecchio.)
 MEIER: Genau. Allora è servito a qualcosa, quello che ho fatto. Allora non ho preso le botte per niente.
-DAVIDE: È servito, sì. Lei ha salvato sessantamila persone mentre dormiva. È un record anche per la Guardia.
+DAVIDE: È servito, sì. Hai salvato sessantamila persone mentre dormivi. È un record anche per la Guardia.
 MEIER: Quella sera, l'uomo che mi ha colpito. Mi ricordo una cosa sola. La voce. Niente di speciale. "Fermo, ragazzo." Ma l'italiano… era perfetto. Senza dialetto. Come uno che lavora in un ufficio, a Roma. Non un criminale. Un funzionario.
 (Davide non risponde. Guarda il fiume.)
-MEIER: Don Colombo. Quella sera, prima. Io le ho parlato di mia sorella e di Dio. E lei mi ha risposto. Erano vere, le cose che mi ha detto?
+MEIER: Don Colombo. Quella sera, prima. Io le ho parlato di Dio e del niente. E lei mi ha risposto. Erano vere, le cose che mi ha detto?
 DAVIDE: Erano vere, Jonas, ogni parola. Anche se io, che le dicevo, non lo sono del tutto.
 MEIER: Ja. L'avevo capito. Un prete vero non guarda le porte quando entra in una stanza. Lei guarda sempre le porte.
-DAVIDE: Allora deve fare rapporto, immagino. Lo capirei, Jonas, e non le chiederò di fare diversamente.
+DAVIDE: Allora devi fare rapporto, immagino. Lo capirei, Jonas, e non ti chiederò di fare diversamente.
 MEIER: Il regolamento dice che devo fare rapporto su tutto ciò che minaccia la sicurezza del Santo Padre.
-DAVIDE: E lei cosa farà, caporale? Lei è l'uomo più ligio al regolamento che abbia conosciuto a Roma.
+DAVIDE: E tu cosa farai, caporale? Sei l'uomo più ligio al regolamento che abbia conosciuto a Roma.
 MEIER: Lei non minaccia il Santo Padre. Lei minaccia solo se stesso. Questo non è nel regolamento.
 DAVIDE: Grazie, Jonas. Non so cosa dire, per una volta, e per uno come me è una cosa rara.
 MEIER: Non mi ringrazi. Preghi per me. Anche se lei non è… ja. Preghi lo stesso. Male non fa.
@@ -97,13 +97,13 @@ MEIER: Non mi ringrazi. Preghi per me. Anche se lei non è… ja. Preghi lo stes
 
 FERRANTE: Le piacciono i traslochi, Don Davide? Io li trovo sempre un piccolo esame di coscienza, fatto con lo scotch.
 DAVIDE: Li ho fatti spesso, Eminenza, per lavoro. Non mi sono mai piaciuti, e ogni volta ho lasciato indietro qualcosa.
-FERRANTE: Neanche a me. In cinquant'anni di sacerdozio ho cambiato casa quattro volte. Questa è l'ultima. Si va in un convento sul lago di Bolsena. Le suore cucinano bene, dicono. Lei crede alle suore che cucinano bene?
+FERRANTE: Neanche a me. In quarantasei anni di sacerdozio ho cambiato casa quattro volte. Questa è l'ultima. Si va in un convento sul lago di Bolsena. Le suore cucinano bene, dicono. Lei crede alle suore che cucinano bene?
 DAVIDE: E lei crede alle dimissioni per motivi di salute, Eminenza? Me lo chiedo da ieri sera, da quando ho letto il comunicato.
-FERRANTE: Ah. Lei ha imparato. Risponde con una domanda. Fra cinque settimane sarebbe diventato un ottimo monsignore.
+FERRANTE: Ah. Lei ha imparato. Risponde con una domanda. Ancora cinque settimane, e sarebbe diventato un ottimo monsignore.
 DAVIDE: Il Santo Padre ha già accettato, allora? Pensavo che queste cose richiedessero mesi, qui dentro.
 FERRANTE: Ieri sera. Per motivi di salute. La salute dell'anima, ma questo non lo scrivono sul comunicato.
 (Ferrante prende dalla scrivania un piccolo santino ingiallito. Glielo porge.)
-FERRANTE: Sant'Ambrogio. L'ho trovato nel mio breviario dei primi anni. Milano, 1989. Io ero un giovane prete della diocesi, e c'era un ragazzino che teneva la navicella dell'incenso come se fosse un uccellino vivo. Aveva paura di farlo scappare.
+FERRANTE: Sant'Ambrogio. L'ho trovato nel mio breviario dei primi anni. Milano, 1989. Io ero un prete in prestito alla diocesi, e c'era un ragazzino che teneva il turibolo come una bomba e la navicella dell'incenso come un uccellino vivo. Aveva paura di farlo scappare.
 DAVIDE: Non si ricorda di me, Eminenza. Non può ricordarsi di me, eravamo in cento bambini in cotta bianca.
 FERRANTE: Forse no. Forse ricordo solo il modo di tenere le mani. Lei lo fa ancora, sa? Quando tiene una cosa preziosa. Lo ha fatto con quel libro.
 DAVIDE: Eminenza, allora mi dica perché. Perché il primo giorno, a cena, mi ha parlato proprio di quel ragazzo?
@@ -137,15 +137,15 @@ NADIA (in cuffia): Ho trovato il nome del referente. Di chi ha gestito Sala per 
 DAVIDE: Chi?
 NADIA (in cuffia): Io. Rinaldi, Nadia. Matricola, credenziali, firma digitale. Tutte mie. Centoquattro accessi. Tutti con le mie chiavi.
 DAVIDE: Non è possibile, Nadia. Ti conosco da anni, e so benissimo che non è possibile.
-NADIA (in cuffia): No. Non è possibile. Ascolta le date. Il ventiquattro dicembre, alle undici di sera, qualcuno apre il fascicolo con le mie credenziali da un terminale di Forte Braschi. Io il ventiquattro dicembre ero a Napoli. Da Ciro. Con mia madre e i pastori del presepe.
-DAVIDE: Allora è un falso, ed è un falso grossolano. Lo puoi dimostrare con una sola testimonianza, quella di Ciro.
+NADIA (in cuffia): No. Non è possibile. Ascolta le date. Il ventiquattro dicembre, alle undici di sera, qualcuno apre il fascicolo con le mie credenziali da un terminale di Forte Braschi. Io il ventiquattro dicembre ero a Napoli, da mia madre, con i pastori del presepe e mezzo quartiere a cena.
+DAVIDE: Allora è un falso, ed è un falso grossolano. Lo puoi dimostrare con una sola testimonianza, quella di tua madre.
 NADIA (in cuffia): Un'altra. Una sera di febbraio, a Venezia. Io ero in cuffia con te, dalle nove a mezzanotte. Te lo ricordi? Quella sera mi hai parlato di tuo padre e dei quadri. E alla stessa ora, con le mie chiavi, qualcuno scaricava un rapporto di Sala.
 DAVIDE: Allora posso testimoniare io, Nadia. Ero con te in linea per tutte quelle tre ore, e i registri delle chiamate lo dimostrano.
 NADIA (in cuffia): Tu? Il mio partner. Quello che parla con me ogni notte. Davide, la tua testimonianza vale quanto la mia firma, per loro. Cioè zero.
 DAVIDE: Per chi, "loro"? Dimmi chi sono, perché comincio a non capire più chi sta da quale parte.
 NADIA (in cuffia): L'Ispettorato interno. Mi hanno convocata per oggi alle quattro. Un certo Lenzi. Uno della mia età, più o meno, gentile, che non sorride mai. Ha già una cartella con il mio nome sopra.
 (Davide si appoggia al tavolo. Le tende a quadretti si muovono nel vento.)
-DAVIDE: Vado dal generale, adesso, prima delle quattro. Gli racconto tutto, le date, Ciro, la notte di Venezia.
+DAVIDE: Vado dal generale, adesso, prima delle quattro. Gli racconto tutto, le date, la Vigilia a Napoli, la notte di Venezia.
 NADIA (in cuffia): No. Ti prego. Non dire niente a nessuno, per ora. Neanche a lui. Prima devo capire chi ha le chiavi più grandi delle mie.
 DAVIDE: Nadia, non chiedermi questo. Non posso stare zitto mentre ti fanno a pezzi con le tue stesse chiavi.
 NADIA (in cuffia): Ricordi la cosa che ti ho detto domenica? A Napoli la routine di notte non esiste. Qualcuno ha pensato a me per sette anni, Davide. Per sette anni ha preparato questo.
@@ -160,14 +160,14 @@ NADIA (in cuffia): Tu prendi il treno per Milano e vai da tua figlia. E poi, qua
 BRENNAN: I won't stay long, Don Davide, glielo prometto. Volevo solo… salutarla, prima che parta per Milano.
 DAVIDE: Entri pure, monsignore, si sieda sulla sedia. Il letto è occupato dalla valigia, come vede.
 BRENNAN: Ho lavorato con Matteo sei anni. Sei anni, Don Davide. Gli lasciavo le chiavi di casa quando andavo a Dublino. Look, come ho fatto a non vedere?
-DAVIDE: Lei ha visto quello che le ha fatto vedere. Era molto bravo. La colpa è di Matteo, non sua.
+DAVIDE: Lei ha visto quello che lui le ha fatto vedere. Era molto bravo. La colpa è di Matteo, non sua.
 BRENNAN: Lei è gentile. Pregherò per lui. È strano, vero? Pregare per l'uomo che ti ha usato.
 DAVIDE: Non è strano, monsignore, è il suo mestiere. Lei lo fa bene, meglio di molti che ho visto qui dentro.
 BRENNAN: And you? Pregherà anche lei, a Milano, quando avrà tolto l'abito?
 DAVIDE: Ci proverò, monsignore, non le prometto di più. Comincerò da lei, se non le dispiace.
 (Brennan sorride, commosso. Gli stringe la mano con tutte e due le mani, all'irlandese. Esce.)
 (Davide resta solo. Si mette davanti allo specchio. Il collarino bianco, rigido, nella sua fessura nera.)
-DAVIDE (tra sé): Due settimane, a Milano, per imparare a metterlo. Mi tremavano le dita. Il primo giorno l'ho messo storto e il rettore ha riso.
+DAVIDE (tra sé): Due settimane, a Milano, a imparare i gesti. E l'ultima mattina non riuscivo nemmeno a infilarlo: Nadia ha guardato tre tutorial per me.
 DAVIDE (tra sé): Mamma. Tu mi avresti voluto così. Lo so. Ma non così, non con una bugia cucita addosso.
 (Sfila il collarino. Un piccolo rumore di plastica. Il collo è nudo. Sembra più vecchio.)
 DAVIDE (tra sé): Ecco. Un secondo. Ci vuole un secondo per smettere di essere un altro. È tornare se stessi che non so quanto ci vuole.
@@ -197,7 +197,7 @@ DAVIDE: È vero, amore, questa volta è vero. Arrivo alle undici. Domani ti port
 GIULIA (al telefono): Quello vero è solo quello del nonno. Lo dici sempre tu, quando ti lamenti dei ristoranti.
 DAVIDE: Hai ragione, l'ho detto io e non posso rimangiarmelo. Allora domani andiamo dal nonno, tutti e due.
 (Davide chiude la chiamata. Guarda fuori: la periferia di Roma, i pini, il tramonto. Pensa a suo padre. Alle tre parole di Venezia che non ha mai detto a nessuno. Non le dice nemmeno adesso.)
-(Ore 21.02. Dopo Firenze. Il telefono vecchio vibra una volta. Un messaggio. Numero sconosciuto. Nessuna firma. Ma la punteggiatura è quella di Nadia.)
+(Ore 21.15. Dopo Firenze. Il telefono vecchio vibra una volta. Un messaggio. Numero sconosciuto. Nessuna firma. Ma la punteggiatura è quella di Nadia.)
 NADIA (messaggio): Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui.
 (Davide fissa lo schermo. Chiama. Squilla una volta, due. Poi una voce registrata: "Il numero selezionato non è al momento raggiungibile.")
 DAVIDE (tra sé): Nemmeno di lui. Lui chi, Nadia? Lui chi? Il generale, mio padre, o qualcuno che non ho ancora incontrato?
@@ -205,4 +205,4 @@ DAVIDE (tra sé): Nemmeno di lui. Lui chi, Nadia? Lui chi? Il generale, mio padr
 
 — FINE DELL'EPISODIO 12 —
 
-<!-- 연속성 메모: Elia를 포섭한 프로필은 2월부터 Davide에 대해 씀("Ha servito messa da bambino a Sant'Ambrogio. Sua madre era una santa. Lui non crede più.") — 정보 출처는 Forte Braschi의 Davide 개인 파일(디렉션 등급)뿐 → Malaspina 측 암시. 4/5 20시 Anselmo가 Questura에서 Elia를 2시간 만남("Il ragazzo stanotte dorme"). 4/6(월) 08:15 Davide의 진짜 고해(이어피스 끔): 마지막 고해는 1994년 견진 때(14세), 집전한 '미사' 7회·영성체 142명·들은 고해 13건, Ruffo의 고해 누설, Sala에게 거짓 사죄경 거부, Elia. Anselmo는 '통회는 있으나 결심(proposito)이 없고, 누구에게 용서를 구하는지 모르므로' 사죄경을 보류("Le parole dell'assoluzione le tengo da parte") 대신 강복 "Benedicat te omnipotens Deus…". Davide는 "chiedi a Ernesto"를 끝내 말하지 않음("È di mio padre… non l'ho ancora chiesta neanche a lui"). Anselmo 말버릇 'neh'(코모). 4/6 15:30 산토 스피리토 인 사시아 병원에서 Meier 깨어남 — 습격자는 사투리 없는 완벽한 이탈리아어, "로마 사무실 공무원 같은" 목소리("Fermo, ragazzo"). Meier는 Davide가 가짜임을 눈치챘으나 보고하지 않기로. 4/7 09:00 Ferrante 사임(교황 4/6 밤 수리, 공식 사유 '건강'), 볼세나 호숫가 수녀원으로 은퇴. 1989년 밀라노 교구 젊은 사제 시절 향 그릇(navicella)을 든 복사 Davide를 본 기억, Sant'Ambrogio 상본을 Davide에게 줌. Ferrante: "Chi, a Roma, conosce i chierichetti di Milano di quasi quarant'anni fa?" / "Di chi è la cassaforte." 4/7 12:40 Nadia가 ORGANISTA 시스템 로그에서 referente = 자신의 계정(Rinaldi, 7년간 104회 접속) 발견 — 2025/12/24 23시(그녀는 나폴리 Ciro 빵집·어머니와 함께) 및 2월 베네치아 작전 중 Davide와 통신하던 밤에 Forte Braschi 단말에서 접속. 4/7 16시 내부감찰 Lenzi(젊고 정중, 웃지 않음) 소환. Nadia: "Non dire niente a nessuno… Neanche a lui." Brennan: Sala와 6년 근무, 작별 인사. Davide는 로만 칼라를 성무일도서 만과 페이지에 끼우고, Anselmo의 마른 올리브 가지를 손수건에 싸서 밀라노로 가져감. 4/7 19:35 테르미니 12번 플랫폼 Frecciarossa(밀라노 23시 도착). Malaspina: "Finis coronat opus", 1주 밀라노 휴가 후 로마 본부 내근(수개월, Nadia 감찰 종료 시까지 '셀' 전원 현장 배제). Davide는 Malaspina에게 Nadia와 오늘 통화했다는 사실을 숨김("Ieri. Di lavoro."). Giulia: Colombina 가면을 책상 위에 걸어 둠, "진짜 리조또는 할아버지 것". 21:02 피렌체 지나 Davide의 '오래된 개인 휴대폰'으로 발신자 불명 메시지 "Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui." 이후 Nadia 번호 연결 불가. -->
+<!-- 연속성 메모: Elia를 포섭한 프로필은 2월부터 Davide에 대해 씀("Ha servito messa da bambino a Sant'Ambrogio. Sua madre era una santa. Lui non crede più.") — 정보 출처는 Forte Braschi의 Davide 개인 파일(디렉션 등급)뿐 → Malaspina 측 암시. 4/5 20시 Anselmo가 Questura에서 Elia를 2시간 만남("Il ragazzo stanotte dorme"). 4/6(월) 08:15 Davide의 진짜 고해(이어피스 끔): 마지막 고해는 1994년 견진 때(14세), 집전한 '미사' 7회·영성체 142명·들은 고해 13건, Ruffo의 고해 누설, Sala에게 거짓 사죄경 거부, Elia. Anselmo는 '통회는 있으나 결심(proposito)이 없고, 누구에게 용서를 구하는지 모르므로' 사죄경을 보류("Le parole dell'assoluzione le tengo da parte") 대신 강복 "Benedicat te omnipotens Deus…". Davide는 "chiedi a Ernesto"를 끝내 말하지 않음("È di mio padre… non l'ho ancora chiesta neanche a lui"). Anselmo 말버릇 'neh'(코모). 4/6 15:30 산토 스피리토 인 사시아 병원(제멜리에서 이송)에서 Meier 깨어남(Davide는 Meier에게 tu) — 습격자는 사투리 없는 완벽한 이탈리아어, "로마 사무실 공무원 같은" 목소리("Fermo, ragazzo"). Meier는 Davide가 가짜임을 눈치챘으나 보고하지 않기로. 4/7 09:00 Ferrante 사임(교황 4/6 밤 수리, 공식 사유 '건강'), 볼세나 호숫가 수녀원으로 은퇴. 1989년 밀라노 viceparroco 시절 향로(E06)와 향 그릇(navicella)을 든 복사 Davide를 본 기억, Sant'Ambrogio 상본을 Davide에게 줌. Ferrante: "Chi, a Roma, conosce i chierichetti di Milano di quasi quarant'anni fa?" / "Di chi è la cassaforte." 4/7 12:40 Nadia가 ORGANISTA 시스템 로그에서 referente = 자신의 계정(Rinaldi, 7년간 104회 접속) 발견 — 2025/12/24 23시(그녀는 나폴리 어머니 집에서 이웃들과 크리스마스이브 — Ciro 빵집은 로마 프리마발레이므로 무관) 및 2월 베네치아 작전 중 Davide와 통신하던 밤에 Forte Braschi 단말에서 접속. 4/7 16시 내부감찰 Lenzi(젊고 정중, 웃지 않음) 소환. Nadia: "Non dire niente a nessuno… Neanche a lui." Brennan: Sala와 6년 근무, 작별 인사. Davide는 로만 칼라를 성무일도서 만과 페이지에 끼우고, Anselmo의 마른 올리브 가지를 손수건에 싸서 밀라노로 가져감. 4/7 19:35 테르미니 12번 플랫폼 Frecciarossa(밀라노 23시 도착). Malaspina: "Finis coronat opus", 1주 밀라노 휴가 후 로마 본부 내근(수개월, Nadia 감찰 종료 시까지 '셀' 전원 현장 배제). Davide는 Malaspina에게 Nadia와 오늘 통화했다는 사실을 숨김("Ieri. Di lavoro."). Giulia: Colombina 가면을 책상 위에 걸어 둠, "진짜 리조또는 할아버지 것". 21:15 피렌체 지나 Davide의 '오래된 개인 휴대폰'으로 발신자 불명 메시지 "Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui." 이후 Nadia 번호 연결 불가. -->

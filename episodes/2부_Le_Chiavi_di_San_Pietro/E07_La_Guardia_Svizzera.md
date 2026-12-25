@@ -8,7 +8,7 @@
 
 NADIA (in cuffia): Ricattato. Un cardinale di Santa Romana Chiesa ricattato, come un assessore di provincia. E fra tutti i preti di Roma chiede aiuto proprio a te.
 DAVIDE: Non a me, Nadia. A un prete che non esiste, e che lui ha già smascherato a metà, in un giardino.
-NADIA (in cuffia): Questo lo sai tu. Lui forse pensa di sì. Forse proprio per questo ha scritto a te: con un vero prete avrebbe dovuto confessarsi.
+NADIA (in cuffia): Questo lo dici tu. Forse lui ha capito tutto, e proprio per questo ha scritto a te: con un vero prete avrebbe dovuto confessarsi.
 DAVIDE: Ricattato da chi vuole il registro, è l'unica spiegazione che regge. E lui non gliel'ha dato. "Dove nessuno lo può vendere." Me l'ha detto in giardino, e adesso capisco perché tremava.
 NADIA (in cuffia): Devo scriverlo nel rapporto, e lo sai benissimo. Un cardinale che chiede aiuto a un nostro agente non è un dettaglio da tacere.
 DAVIDE: Dammi fino a mercoledì mattina, solo questo. Voglio capire che cosa vuole da me prima che lo sappia il generale.
@@ -25,7 +25,7 @@ NADIA (in cuffia): Mercoledì mattina. Poi lo scrivo. E se mi licenziano, vengo 
 (Entra un ragazzo alto e biondo, in giacca a vento e jeans, con un berretto in mano. Si mette quasi sull'attenti.)
 MEIER: Padre Colombo, buongiorno. Sono Jonas Meier, non so se si ricorda di me: martedì scorso, nel corridoio della Pigna.
 DAVIDE: Me lo ricordo benissimo, caporale. Lei è quello del rapporto scritto a mano, con la penna e non al computer.
-MEIER: Ja. Proprio per quello sono qui. Oggi sono libero dal servizio e volevo parlare con un sacerdote. Lei è l'unico che, quando l'ho fermato, non si è arrabbiato. Gli altri mi dicono: "Lei non sa chi sono io."
+MEIER: Ja, sono io. E sono qui proprio per una questione di carte. Oggi sono libero dal servizio e volevo parlare con un sacerdote. Lei è l'unico che, quando l'ho fermato, non si è arrabbiato. Gli altri mi dicono: "Lei non sa chi sono io."
 DAVIDE: E lei che cosa risponde, a quel punto? Immagino che non tutti la prendano bene, quella frase.
 MEIER: Rispondo: "Infatti, padre. Per questo le chiedo il documento." E di solito, dopo, il documento me lo danno.
 (Davide ride. Gli indica un divanetto. Meier si siede sul bordo, la schiena dritta.)
@@ -78,7 +78,7 @@ CLAIRE: Bonsoir, mon père. Lei cammina sotto la pioggia come un milanese. Senza
 DAVIDE: Madame Duval. Avevo il sospetto che prima o poi l'avrei rivista, ma speravo non proprio a Roma.
 CLAIRE: Gliel'avevo detto, a Venezia. Lei ha una faccia che torna. Ma non pensavo di ritrovarla con il colletto bianco. Le sta bene. La rende quasi onesto.
 DAVIDE: Quasi, appunto: il colletto fa i miracoli solo a metà. Che cosa ci fa a Roma, madame?
-CLAIRE: Pellegrinaggio. Quaresima. Penitenza. Scelga lei la parola. Ma la verità è che stiamo seguendo gli stessi soldi, signor Colombo. Pardon: padre Colombo.
+CLAIRE: Pellegrinaggio. Quaresima. Penitenza. Scelga lei la parola. Ma la verità è che stiamo seguendo gli stessi soldi, signor Colombo. Pardon: Padre Colombo.
 (Si fermano dietro una colonna. Claire abbassa la voce.)
 CLAIRE: Una società di Cipro. Caritas Orientis. Da un anno manda denaro a gruppi armati nel Sahel. Gruppi che sparano ai nostri soldati. Abbiamo seguito i soldi a ritroso. Cipro, poi Malta, poi un'opera pia con un nome latino.
 DAVIDE: Opera Fides, a Malta. È un nome che conosco già, purtroppo, e non da ieri.
@@ -125,10 +125,10 @@ CLAIRE: Promesso, caporale, parola di francese. Le mie armi sono tutte fuori dal
 [SCENA 6 — Chiesa di Sant'Anna dei Palafrenieri, accanto alla porta omonima. Martedì, le cinque del pomeriggio. Penombra, poche candele accese, una vecchia che dice il rosario in fondo. Meier è inginocchiato al primo banco. Davide entra e si siede accanto a lui.]
 
 MEIER: Padre, grazie di essere venuto. Prima del turno vengo sempre qui, dieci minuti, da solo con la Madonna.
-DAVIDE: Stamattina mi ha detto che voleva parlare con un sacerdote. Non era solo per le candele, vero?
+DAVIDE: Ieri mattina mi hai detto che volevi parlare con un sacerdote. Non era solo per le candele, vero?
 MEIER: No, padre, non era solo per le candele, e lei l'aveva capito subito. Posso confessarmi?
 (Un silenzio lungo. Davide guarda l'altare. Le mani gli si stringono sulle ginocchia.)
-DAVIDE: Non adesso, Jonas. Non con me. Quello che porti dentro merita un sacerdote migliore di me. In basilica c'è padre Anselmo, un gesuita di Como. Confessa in italiano e in tedesco. Ha ottantun anni e non si scandalizza di niente. Va' da lui.
+DAVIDE: Non adesso, Jonas. Non con me. Quello che porti dentro merita un sacerdote migliore di me. In basilica c'è Padre Anselmo, un gesuita di Como. Confessa in italiano e in tedesco. Ha ottantun anni e non si scandalizza di niente. Va' da lui.
 MEIER: Ci andrò. Ma adesso posso parlare con lei? Non come confessione. Come… come si parla a un fratello più grande.
 DAVIDE: Questo sì, Jonas, questo posso farlo. Parla pure, senza fretta: siamo soli, a parte la signora del rosario.
 (Meier guarda le sue mani, grandi, da contadino.)
@@ -220,9 +220,9 @@ DAVIDE (piano): Se si sveglia.
 <!-- 연속성 메모:
 - Ferrante 쪽지는 Davide의 성무일도(저녁기도 페이지)에 보관. Nadia는 보고 유예에 동의(3/25 수요일 아침까지). "해고되면 당신 집 perpetua(가정부)로 가겠다."
 - **Meier** 신상: 26세, 복무 2년 중 6개월 남음 → 고향에서 칸톤 경찰 시험 예정. 할아버지·증조부도 근위대 서약. 교대 전 매일 Sant'Anna dei Palafrenieri 성당에서 10분 기도. 1년째 "기도할 때 아무것도 느끼지 못함". 밝은 색 나무 묵주(메달에 스위스 십자가) — 습격 현장에서 Davide가 주워 보관 중.
-- Davide: 알피니 시절 **브레사노네** 주둔. 어머니 Rosa의 말 "La fede non è sentire. È restare."(12살 때). Davide는 Meier의 고해를 **거절**하고 Anselmo에게 보냄, 대신 어머니처럼 엄지로 이마에 십자 표시(평신도의 축복) "Il Signore ti custodisca, Jonas." Meier에게는 tu.
+- Davide: 알피니 시절 **브레사노네** 주둔. 어머니 Rosa의 말 "La fede non è sentire. È restare."(12살 때). Davide는 Meier의 고해를 **거절**하고 Anselmo에게 보냄, 대신 어머니처럼 엄지로 이마에 십자 표시(평신도의 축복) "Il Signore ti custodisca, Jonas." Davide는 Meier에게 3/24(화)부터 tu(3/23 첫 방문 때는 Lei).
 - **Cereria Santa Lucia s.r.l.**: 설립 5주 전, 법인 주소 = via Tiburtina의 2년째 빈 창고, 대표 = 프로시노네 요양원의 91세 여성, 자본금은 몰타 **Opera Fides Onlus** 송금. 30년간 양초는 브레시아 업체가 납품했으나 올해 교체. 트럭 2대, **성토요일 4/4 05:00 성 안나 문** 반입 예정(부활 성야·부활절 미사용 부활초·등잔). 서류가 "너무 완벽". Meier 상관(comandante)은 "서류 문제없음" 하며 승인. 사전답사용 **임시 출입증 2장**(3/23~부활절, 24시간), 승인 서명 판독 불가·Governatorato 사무실 도장.
-- **Claire 재등장**(3/23 19시, 베르니니 회랑 북쪽, 빨간 우산, 베이지 트렌치): DGSE는 키프로스 **Caritas Orientis** → 사헬 무장단체(프랑스군 공격) 자금 추적 중, Malta Opera Fides까지 역추적. 사헬 감청 대상 번호가 지난주 로마의 Cereria 번호로 3회 통화. Claire는 Lei로 시작("padre Colombo"), 8장 추격 중 처음 **tu**로 미끄러짐("tu non sei…"), 9장에서 계속 tu. 다시 "로마의 누군가가 내 주소를 먼저 알았다"고 경고. Claire 차: 회색 푸조, 부하 2명(프랑스어만) via Tiburtina 창고 감시. Toni 근황: 면허 과정 중, 새 forcola 장착, 노래는 여전히 못함.
+- **Claire 재등장**(3/23 19시, 베르니니 회랑 북쪽, 빨간 우산, 베이지 트렌치): DGSE는 키프로스 **Caritas Orientis** → 사헬 무장단체(프랑스군 공격) 자금 추적 중, Malta Opera Fides까지 역추적. 사헬 감청 대상 번호가 지난주 로마의 Cereria 번호로 3회 통화. Claire는 Lei로 시작("Padre Colombo"), 8장 추격 중 처음 **tu**로 미끄러짐("tu non sei…"), 9장에서 계속 tu. 다시 "로마의 누군가가 내 주소를 먼저 알았다"고 경고. Claire 차: 회색 푸조, 부하 2명(프랑스어만) via Tiburtina 창고 감시. Toni 근황: 면허 과정 중, 새 forcola 장착, 노래는 여전히 못함.
 - 3자 공조(3/24 정오, Campo Santo Teutonico): Meier "총기 금지, 교황의 집". Claire: "무기는 성벽 밖 2미터에."
 - Malaspina가 Nadia에게 DGSE 접촉을 "기록하지 말라, 내가 처리한다(Me ne occupo io)"고 지시.
 - **Meier 습격**: 3/24(화) 23:31 Cereria 출입증 1장이 성 안나 문으로 입장(작업복·모자·공구가방). 남자는 Governatorato 쪽 **바티칸 역 옆 창고**로. Meier가 통화하며 미행 → 안에 2명, 이탈리아어, "Sabato, alle cinque." Meier: "이 얼굴을 여기 안에서 본 적 있다, ...와 함께(con…)" 말하다 습격(뒤통수 둔기). 헌병대가 창고 뒤에서 발견, Davide는 30초 뒤 도착.

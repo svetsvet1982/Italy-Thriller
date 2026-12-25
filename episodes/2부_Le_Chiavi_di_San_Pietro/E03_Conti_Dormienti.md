@@ -55,7 +55,7 @@ DAVIDE: E le capita mai di leggere quello che stampa, signor Ruffo? Anche solo p
 (Ruffo tossisce di nuovo. Una tosse secca, da fumatore.)
 RUFFO: Leggo i numeri. Le parole no. Le parole sono per i preti. Scusi, Don. Non intendevo…
 DAVIDE: Non si scusi, perché ha ragione lei. Le parole sono il nostro problema, e spesso non le sappiamo usare meglio di voi.
-RUFFO: Lei confessa a San Pietro, Don? Il sabato pomeriggio c'è sempre la fila. Io ci vado ogni tanto. È l'unico giorno che ho tempo.
+RUFFO: Lei confessa a San Pietro, Don? Il sabato pomeriggio c'è sempre la fila. Io ci vado ogni tanto. È l'unico giorno in cui ho tempo.
 DAVIDE: Il sabato? Non credo proprio, signor Ruffo. Sono qui per i conti, non per le anime, e i conti mi bastano.
 RUFFO: Peccato. Le facce nuove fanno bene. Con le facce vecchie uno si vergogna, e poi finisce che non dice niente.
 (Ruffo posa la cartella ed esce, senza guardare nessuno. Lanza lo segue con gli occhi.)
@@ -99,7 +99,7 @@ BRENNAN: Allora? Teresa le ha fatto paura? Lei fa paura a tutti. Anche al cardin
 DAVIDE: Mi ha fatto vedere i conti di San Zaccaria, con molta precisione. Lei li conosce bene, monsignore, quei conti e quella congregazione?
 BRENNAN: Oh, i Piccoli Fratelli! Santi uomini. Scavavano pozzi in Mali, insegnavano a leggere. Padre Zaccaria Mori, l'ultimo superiore, era un mio amico. È morto nel 2003, in Burkina. Di malaria.
 DAVIDE: Mi dispiace per il suo amico, monsignore. E dopo la sua morte, cosa è successo ai loro conti, secondo lei?
-BRENNAN: Dopo, la loro opera continua. L'Opera Fides, a Malta. Gli stessi pozzi, le stesse scuole. È una cosa bella, Don Davide. I soldi dei morti che danno acqua ai vivi.
+BRENNAN: Dopo, la loro opera è andata avanti. L'Opera Fides, a Malta. Gli stessi pozzi, le stesse scuole. È una cosa bella, Don Davide. I soldi dei morti che danno acqua ai vivi.
 (Davide beve il tè. Non risponde subito.)
 DAVIDE: Chi firma le autorizzazioni, ogni trimestre? Glielo chiedo per il verbale, monsignore, perché devo scrivere un nome nella colonna giusta.
 BRENNAN: Io. Le firmo io. Matteo mi porta le carte, io leggo l'intestazione, firmo. Look, mi fido delle persone. È il mio peccato. Mia madre diceva che ero nato senza la serratura.
@@ -114,7 +114,7 @@ BRENNAN: Ah, Sandro. Poveretto. La madre è malata, a Viterbo. Me l'ha detto Mat
 DAVIDE: Lavora al terzo piano, se non sbaglio? Vorrei vedere i suoi appunti, perché mi pare che fosse arrivato prima di me su questi conti.
 BRENNAN: Terzo piano, scrivania vicino alla finestra. Quella con la sciarpa giallorossa sulla sedia. Nessuno l'ha toccata. In Vaticano nessuno tocca niente, finché non muore qualcuno.
 (Silenzio. Brennan si accorge di quello che ha detto. Ride male.)
-BRENNAN: Oh, scusi. Modo di dire. Ah, quasi dimenticavo! La Penitenzieria cerca confessori per i sabati di Quaresima. In Basilica c'è la fila fino alla Pietà. Ho dato il suo nome. Il cardinale ha già firmato le facoltà.
+BRENNAN: Oh, scusi. Modo di dire. Ah, quasi dimenticavo! La Penitenzieria cerca confessori per i sabati di Quaresima. In Basilica c'è la fila fino alla Pietà. Ho dato il suo nome, il cardinale ci ha messo una buona parola, e le facoltà sono già firmate.
 DAVIDE (dopo un attimo): Sabato, dice? Questo sabato? Monsignore, io sono qui per i conti, e non so se sono pronto a sedermi in un confessionale.
 BRENNAN: Dalle tre alle sei. Un'ora di vecchiette e di turisti pentiti. Lei sarà bravissimo. Ha una faccia che fa venire voglia di confessarsi.
 
@@ -140,7 +140,7 @@ LIVIA: La madre di Sandro è morta nel 2019. L'ho accompagnato io al funerale. A
 (Davide non risponde. La pioggia si fa più fitta.)
 LIVIA: Venerdì 27 è uscito alle sette per comprare il pane. Il pane è ancora lì, sul bancone del fornaio, pagato. Lui no.
 DAVIDE: Mi dispiace davvero, Livia. Non lo dico perché lo dicono tutti, glielo assicuro: lo dico perché lo penso.
-LIVIA: Non mi serve che ti dispiace. Mi serve che lo trovi. Se sei prete, prega. Se non lo sei, fai qualcosa di più utile.
+LIVIA: Non mi serve che ti dispiaccia. Mi serve che lo trovi. Se sei prete, prega. Se non lo sei, fai qualcosa di più utile.
 DAVIDE: E cosa vuole da me, Livia, di preciso? Se mi ferma per strada, sotto la pioggia, ci sarà una ragione concreta.
 LIVIA: La scrivania di Sandro. Non l'hanno svuotata, lo so. Sandro nascondeva tutto sotto. Le chiavi sotto lo zerbino, i soldi sotto il materasso, le sigarette sotto il cuscino del divano. "Sotto" era la sua religione.
 DAVIDE: Perché lo dice proprio a me, che sono arrivato da tre giorni? Ci sono persone là dentro che lo conoscevano da anni.
@@ -189,7 +189,7 @@ NADIA (in cuffia): Quello non era nel loop. Sette minuti.
 (Davide tira fuori del tutto il terzo cassetto. Lo appoggia sulla scrivania. Prende una penna e la usa come metro.)
 DAVIDE: Fuori è alto dodici centimetri. Dentro, otto. Mancano quattro centimetri, e quattro centimetri in un cassetto sono tanti.
 NADIA (in cuffia): Parlano tutti così, i restauratori? Misuri un cassetto come se fosse una tela del Cinquecento.
-DAVIDE: È come una parchettatura. Sul retro dei quadri si nascondono sempre i soldi delle famiglie. Qui c'è un doppio fondo, Nadia.
+DAVIDE: È come una parchettatura. Dietro, sul retro dei quadri, le vecchie famiglie nascondevano lettere e soldi. Qui c'è un doppio fondo, Nadia.
 (Con il tagliacarte solleva il fondo del cassetto. Viene via con un piccolo scricchiolio. Sotto, una busta di plastica. Dentro, un foglio piegato in quattro.)
 NADIA (in cuffia): Cos'è? Dimmi cosa vedi, Davide, perché da qui ho solo il rumore della plastica.
 DAVIDE: È una lista scritta a matita. Ci sono diciassette numeri di conto, i nostri. E accanto, delle date. L'ultima è il 25 febbraio.
@@ -210,7 +210,7 @@ DAVIDE (piano): È una fenice.
 - **Gianni Ruffo**(55세 전후): 송금부, 6월이면 근속 30년, 기침하는 흡연자, 아내의 말 "una stampante con la cravatta". 토요일 오후 가끔 성 베드로에서 고해함. "Con le facce vecchie uno si vergogna."
 - Brennan: 몰타·키프로스 구조를 선교로 믿음. **분기별 승인서에 Brennan이 직접 서명, 서류는 Sala가 가져옴**. 마지막 장상 **P. Zaccaria Mori**(2003년 부르키나파소에서 말라리아로 사망, Brennan의 친구). Brennan은 비행기 공포로 말리에 가 본 적 없음. "nato senza la serratura"(어머니 말). 사무실: 모허 절벽 사진, 아일랜드 홍차.
 - Pace 부재 공식 설명: "어머니가 비테르보에서 아픔"(Sala가 Brennan에게 전함) → Livia: **Pace 어머니는 2019년 사망**(Livia가 장례 동행). Pace는 AS Roma 팬, 3층 창가 책상, 의자에 노랑·빨강 머플러, 머그 «Er mejo contabile de Roma», 쿠르바 수드 사진.
-- Brennan을 통해 **Penitenzieria가 사순절 토요일 고해 사제로 Davide 지명, Ferrante가 권한(facoltà) 서명**. 3/14(토) 15~18시 대성당.
+- Brennan을 통해 **Penitenzieria가 사순절 토요일 고해 사제로 Davide 지명(Ferrante가 추천), 권한(facoltà)은 이미 서명됨**. 3/14(토) 15~18시 대성당.
 - **Livia Carrà**: 초록 비옷, 짧은 머리, 프리랜서, 명함을 줌. Davide의 정체를 의심하지만 확인 못 함. Pace 실종: **2/27(금) 07시 빵 사러 나감, 빵은 계산된 채 빵집 카운터에 남음**. "Sotto era la sua religione." Pace의 말: "al Torrione nessuno è quello che sembra. Manco i preti."
 - 숙소 옥상 테라스(빨래 금지 안내에도 시트가 널려 있음). Nadia 어머니: "lavorare per la Madonna". Davide 어머니는 도둑을 위해서도 기도. Davide가 Ciro 빵집에서 "말해 주겠다"고 약속(스폴리아텔라). Ciro는 새벽 2시에 닫음.
 - 3/13(금) 20:40, 3층: Nadia가 복도 CCTV를 전날 밤 1시간 루프로 대체(10분). 노년 경비원이 순찰. **세 번째 서랍 이중 바닥**(외부 12cm/내부 8cm, Davide가 펜으로 측정, '파르케타투라' 비유). 비닐봉투 속 연필 메모: 17개 계좌번호 + 날짜(마지막 **2/25**) + 모서리에 **불길에서 날아오르는 새(불사조) 그림**. Davide가 사진 촬영.

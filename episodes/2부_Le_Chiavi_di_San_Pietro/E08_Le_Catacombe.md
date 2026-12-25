@@ -123,18 +123,18 @@ PACE (dal buio): I preti non hanno mai pistole. È per questo che muoiono i cont
 DAVIDE: Livia sta bene, non si preoccupi per lei. È qui fuori, sulla Salaria, e la aspetta con il motore acceso.
 PACE (dal buio): Lo so. Ho sentito la Panda. Fa un rumore come una lavatrice vecchia. Io gliel'ho sempre detto di cambiarla.
 DAVIDE: Sandro, abbiamo poco tempo, e lei lo sa meglio di me. Mi racconti tutto, dall'inizio, senza saltare niente.
-PACE (dal buio): Diciassette conti. Piccoli Fratelli di San Zaccaria. Una congregazione morta nel 1998, con i conti ancora vivi. Due anni fa, all'improvviso, si risvegliano. Entrate da tutta Europa, piccole, regolari. Uscite grandi, rare.
+PACE (dal buio): Diciassette conti. Piccoli Fratelli di San Zaccaria. Una congregazione morta nel 1998, con i conti ancora vivi. Qualche anno fa, all'improvviso, si risvegliano. Entrate da tutta Europa, piccole, regolari. Uscite sempre sotto la soglia, a gocce, ma tante.
 PACE (dal buio): Le uscite vanno a Malta, all'Opera Fides. Da Malta a Cipro, alla Caritas Orientis. Da Cipro… in posti dove i soldi diventano armi. Il Sahel. I Balcani. Ho seguito i numeri fino a dove i numeri finiscono e cominciano i morti.
 DAVIDE: E tutto finisce lì, in quelle armi? Non c'è niente che si perde per strada?
-PACE (dal buio): No. È questo il punto. Non tutto. Ogni volta, un dieci per cento va da un'altra parte. Una finanziaria in Lussemburgo. Pulita, elegante. Sul logo c'è un uccello. Un uccello che brucia.
-DAVIDE: Quell'uccello l'ha disegnato su un foglio. L'abbiamo trovato nel cassetto del suo ufficio, in banca, sotto una pila di estratti conto.
-PACE (dal buio): Allora l'avete trovato. Bene. Quel dieci per cento non compra armi, padre. Compra qualcos'altro. Non so cosa. So solo che chi lo prende non ha bisogno di soldi. Ha bisogno di potere.
+PACE (dal buio): No. È questo il punto. Non tutto. Ogni volta, quasi un terzo va da un'altra parte. Una finanziaria in Lussemburgo. Pulita, elegante. Sul logo c'è un uccello. Un uccello che brucia.
+DAVIDE: Quell'uccello l'ha disegnato su un foglio. L'abbiamo trovato nel doppio fondo del terzo cassetto, alla sua scrivania del Torrione.
+PACE (dal buio): Allora l'avete trovato. Bene. Quel terzo non compra armi, padre. Compra qualcos'altro. Non so cosa. So solo che chi lo prende non ha bisogno di soldi. Ha bisogno di potere.
 DAVIDE: E a chi ha detto tutto questo, prima di sparire? Qualcuno deve averlo saputo, se poi sono venuti a cercarla sotto casa.
 PACE (dal buio): A uno di dentro. Lo chiamavo il Chierico. Firmava i biglietti così: "Cl." Me li lasciava nel libretto dei canti, sul leggio del coro, alla messa della domenica.
 DAVIDE: E non l'ha mai visto in faccia? Neanche una volta, in chiesa, tra i banchi della domenica?
 PACE (dal buio): Mai. Al telefono parlava con una voce cambiata da una macchina. Citava sant'Agostino. Mi ha detto: "Io parlo con lo Stato italiano. Lo Stato sa. Lo Stato la protegge." Io mi sono fidato. Come ci si fida di un confessore.
 DAVIDE: E poi che cosa è successo? Perché a un certo punto ha smesso di fidarsi di lui?
-PACE (dal buio): Il ventisei febbraio mi lascia un biglietto: "Tutto a posto. Domani è finita." Il ventisette, sotto casa mia, c'è una macchina con due uomini. Non erano dello Stato. O forse sì. Ho preso il motorino e non sono più tornato.
+PACE (dal buio): Il ventisei febbraio mi chiama, con quella voce di macchina: "Tutto a posto. Domani è finita." Il ventisette esco a comprare il pane, e davanti al forno c'è la macchina grigia, con due uomini dentro. Non erano dello Stato. O forse sì. Ho lasciato il pane sul bancone, ho preso il motorino e non sono più tornato.
 (Un rumore. Lontano, verso l'ingresso, un clic metallico. Poi un secondo.)
 PACE (dal buio, in un soffio): Ha sentito?
 DAVIDE (in un soffio): Il cancelletto.
@@ -204,7 +204,7 @@ DAVIDE: …perché peccando ho meritato i tuoi castighi, e molto più perché ho
 (Pace ripete, ancora più piano: «…sopra ogni cosa…»)
 DAVIDE: Propongo con il tuo santo aiuto di non offenderti mai più. Signore, misericordia. Perdonami.
 PACE: Perdonami. (Sorride appena.) Lei la sa a memoria, come un chierichetto della prima comunione. Senza sbagliare nemmeno una parola, anche adesso.
-DAVIDE: La so da quando avevo sette anni, me l'ha insegnata mia madre in cucina. Non l'avevo più detta da trenta.
+DAVIDE: La so da quando avevo sette anni, me l'ha insegnata mia madre in cucina. Non la dicevo da più di trent'anni.
 PACE: Allora l'ha detta anche per sé. Non faccia finta di no, padre: me ne sono accorto dalla voce.
 (Davide non risponde. Gli occhi gli si riempiono. Da lontano, voci, passi diversi, una radio dei carabinieri.)
 PACE: Dica a Livia… dica alla mia stella che il coro, domenica… che il basso lo trovino un altro.
@@ -223,10 +223,10 @@ PACE: Il Chierico… è uno dei vostri. Non della Chiesa. Dei vostri.
 - Pace 신상: 소년 시절 스카우트로 프리실라 자원봉사 안내인 → **빌라 아다 쪽 녹색 통용문**(고고학자용)을 앎. 몬테베르데 본당 성가대 **베이스**, 포레 「레퀴엠」. 안경, 가르마, 어머니가 다린 셔츠. 첫 데이트 때 성모 프레스코 앞 어둠에서 Livia에게 키스("미안, 거룩한 곳인데"). Livia의 차 = 낡은 **피아트 판다**("낡은 세탁기 소리").
 - Nadia는 3/25 아침 Ferrante 쪽지를 보고서에 기록(Malaspina 무반응). Nadia의 요청으로 **Davide는 Malaspina에게 '녹색 통용문'을 말하지 않음**(살라리아 정문, 02시 차량만 요청). 그런데 추적자는 녹색 문으로 들어옴 → 녹색 문을 아는 사람: Davide, Livia, Nadia(+Pace). 추적 경로 미해결(Livia 미행 가능성 포함) — Nadia 의심의 씨앗으로 쓸 수 있음.
 - Malaspina(3/27 17시): 살라리아 정문 02시 "30년 아는 믿을 만한 두 사람"의 차. "I morti non si contano: si pesano." "Verba volant, scripta manent." Pace의 서류를 가져오라 함.
-- **Pace 증언**: 17개 계좌(Piccoli Fratelli di San Zaccaria) 2년 전 재가동 — 유럽 각지 소액 정기 입금, 드문 대액 출금 → Malta Opera Fides → Cyprus Caritas Orientis → 사헬·발칸. 매번 **약 10%는 룩셈부르크 금융사**(불타는 새 로고)로 — "무기가 아니라 권력을 산다". 이름(Fenix/La Fenice)은 말하지 않음.
-- **'Il Chierico'**: 얼굴 본 적 없음. 쪽지 서명 "**Cl.**", 일요일 미사 때 성가대 독서대의 성가집 안에 쪽지를 둠. 전화는 음성 변조, 성 아우구스티누스 인용. "Io parlo con lo Stato italiano. Lo Stato sa. Lo Stato la protegge." 2/26 쪽지 "Tutto a posto. Domani è finita." → 2/27 집 앞 2인조 차량 → Pace 오토바이로 도주. 전화에서 "il nostro ufficio", "la nostra centrale"이라 말함.
+- **Pace 증언**: 17개 계좌(Piccoli Fratelli di San Zaccaria) 몇 년 전 재가동 — 유럽 각지 소액 정기 입금, 기준액 이하로 쪼갠 잦은 출금(E03와 일치) → Malta Opera Fides → Cyprus Caritas Orientis → 사헬·발칸. 매번 **약 3분의 1(E03의 30%)은 룩셈부르크 금융사**(불타는 새 로고)로 — "무기가 아니라 권력을 산다". 이름(Fenix/La Fenice)은 말하지 않음.
+- **'Il Chierico'**: 얼굴 본 적 없음. 쪽지 서명 "**Cl.**", 일요일 미사 때 성가대 독서대의 성가집 안에 쪽지를 둠. 전화는 음성 변조, 성 아우구스티누스 인용. "Io parlo con lo Stato italiano. Lo Stato sa. Lo Stato la protegge." 2/26 음성 변조 전화 "Tutto a posto. Domani è finita." → 2/27 아침 빵 사러 간 빵집 앞에 회색 차·2인조 → 빵을 계산대에 둔 채 오토바이로 도주(E03 Livia 증언과 일치). 전화에서 "il nostro ufficio", "la nostra centrale"이라 말함.
 - **증거물**: Pace의 **성가집(마분지 표지) 안 USB 메모리** — 계좌, 날짜, Chierico 쪽지 사진. 현재 Davide 소지(Malaspina에게 넘길지 미정).
 - **마지막 대액 송금**: 성토요일(4/4) 이른 아침 예약.
 - 추적자 2명(이탈리아어, 소음기 권총), "Ci manda chi ti protegge." 그리스 경당 앞에서 Pace 옆구리 피격. Davide는 무기 없이 시편 130(De profundis) 라틴어 낭송 + "밖에 카라비니에리" 허세로 퇴각시킴. Livia의 112 신고로 사이렌. 추적자 얼굴 미확인.
-- Pace 임종: 베일 쓴 여인(Velata) 프레스코 방. Davide는 "Io non sono un prete"라고 Pace에게 **처음으로 정체를 고백**, 가짜 사죄경 대신 **통회의 기도(Atto di dolore)**를 함께 바침(7살 때 배움, 30년 만). Pace: "자신을 위해서도 바친 것." Livia에게: "성가대 베이스는 다른 사람을 찾으라고." Davide의 Livia 맹세는 깨짐.
+- Pace 임종: 베일 쓴 여인(Velata) 프레스코 방. Davide는 "Io non sono un prete"라고 Pace에게 **처음으로 정체를 고백**, 가짜 사죄경 대신 **통회의 기도(Atto di dolore)**를 함께 바침(7살 때 배움, 30여 년 만 — 마지막 고해는 1994년 14세, E12). Pace: "자신을 위해서도 바친 것." Livia에게: "성가대 베이스는 다른 사람을 찾으라고." Davide의 Livia 맹세는 깨짐.
 -->

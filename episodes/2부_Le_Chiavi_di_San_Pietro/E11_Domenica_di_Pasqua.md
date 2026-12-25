@@ -6,7 +6,7 @@
 
 [SCENA 1 — Piazza San Pietro. Domenica di Pasqua, ore 6.30. La piazza è ancora vuota. I giardinieri sistemano migliaia di fiori sul sagrato: tulipani, giacinti, rose. Transenne, metal detector, furgoni della Polizia.]
 
-NADIA (in cuffia): Buona Pasqua, Meneghino. Ti sento camminare sui sampietrini, quindi immagino che sei già in piazza da un pezzo.
+NADIA (in cuffia): Buona Pasqua, Meneghino. Ti sento camminare sui sampietrini, quindi immagino che tu sia già in piazza da un pezzo.
 DAVIDE: Buona Pasqua anche a te, Nadia. Sono qui da mezz'ora a guardare i fiori. Tu hai dormito almeno un po', stanotte?
 NADIA (in cuffia): Ho dormito con le coordinate. Tre notti. È un rapporto stabile, ormai. E non mi dicono niente di bello. Lì sotto, sulle carte nautiche, c'è solo mare. Mare e cavi. Passano dei cavi sul fondale, Davide. Telefonia. Dati.
 DAVIDE: Un vecchio crittografo non nasconde coordinate per indicarci un bel posto per fare il bagno. Se Ettore ha scelto quel punto, c'è un motivo preciso.
@@ -14,13 +14,13 @@ NADIA (in cuffia): Lo so, ma Trieste può aspettare qualche giorno. Oggi abbiamo
 (Davide guarda i fiori. Un giardiniere gli sorride, si toglie il cappello: "Buongiorno, padre." Davide risponde con un cenno.)
 NADIA (in cuffia): Ti dico una cosa e poi non ne parliamo più. Stanotte, alle due, l'Ispettorato interno ha chiesto il registro dei miei accessi. Controllo di routine, dicono.
 DAVIDE: Un controllo di routine il giorno di Pasqua, alle due di notte? Nadia, questa è la cosa meno di routine che abbia sentito da mesi.
-NADIA (in cuffia): Appunto. A Napoli diciamo che la routine, di notte, non esiste. Esiste solo chi non dorme e pensa a te. Ne parliamo dopo pranzo, se c'è un pranzo. Va' al varco. I camion arrivano alle sette.
+NADIA (in cuffia): Appunto. A Napoli diciamo che la routine, di notte, non esiste. Ne parliamo dopo pranzo, se c'è un pranzo. Adesso va' al varco: la Cereria ha spostato la consegna da ieri mattina a stamattina alle sette, e ha aggiunto un terzo camion.
 
 ---
 
 [SCENA 2 — Varco di Porta Sant'Anna, area di controllo dei mezzi. Ore 7.05. Tre camion bianchi con la scritta "Cereria Santa Lucia s.r.l. — dal 1958". Guardie svizzere, gendarmi vaticani, un cane antiesplosivo.]
 
-HUBER: Don Colombo. Sergente Huber. Il caporale Meier ci ha lasciato la sua lista, prima di… ja. Prima. Dorme ancora. I medici dicono che sente le voci. Io gli ho detto che oggi controlliamo i suoi camion. Spero che abbia sentito.
+HUBER: Don Colombo. Sergente Huber. Il caporale Meier ci ha lasciato la sua lista, prima di… ja. Prima. Dorme ancora. I medici dicono che forse sente quando gli parliamo. Io gli ho detto che oggi controlliamo i suoi camion. Spero che abbia sentito.
 CORSI: Ispettore Corsi, Gendarmeria vaticana. Padre, con tutto il rispetto per l'abito, mi spiega che cosa fa lei qui, a un varco di sicurezza?
 DAVIDE: Conto le candele, ispettore, perché è il mio mestiere. Sono un revisore dei conti, e quelle candele sono state pagate da una banca che conosco bene.
 CORSI: Le candele le contiamo noi, padre, ne abbiamo l'elenco completo. Lei, se vuole rendersi utile, vada in basilica e preghi.
@@ -58,7 +58,7 @@ DAVIDE: No, commissario, non lo faccia. Se cominciate a svuotare, lui se ne acco
 DE ANGELIS (radio): Qui De Angelis. Chi sta parlando su questo canale? Non ho nessun nominativo registrato con questa voce.
 CORSI (radio): Qui Corsi, commissario. È il prete che era con noi al varco, il revisore milanese.
 DE ANGELIS (radio): Ah, benissimo, ricevuto. Adesso anche i preti dirigono le operazioni di ordine pubblico, ci mancava solo questo.
-MALASPINA (al telefono): Commissario De Angelis, buongiorno. Qui Malaspina. Il prete ha ragione. Lo ascolti come ascolterebbe me.
+MALASPINA (radio): Commissario De Angelis, buongiorno. Qui Malaspina. Il prete ha ragione. Lo ascolti come ascolterebbe me.
 (Silenzio sulla radio. Poi un brusio.)
 DE ANGELIS (radio): Ricevuto, generale. Mando agenti in borghese in tutti i settori, e per ora non procediamo con nessuna evacuazione.
 MALASPINA (al telefono): Colombo. Decida lei. Lei è sul campo, e io da qui vedo soltanto le mappe.
@@ -93,14 +93,14 @@ CLAIRE: Respira, Davide. Ogni falso allarme è un'ora di vita in più, per lui e
 
 ---
 
-[SCENA 5 — Settore D, lato destro, verso il Braccio di Carlo Magno. Ore 10.15. La Messa è cominciata. Dagli altoparlanti la voce del diacono canta la sequenza pasquale: "Victimae paschali laudes immolent christiani…"]
+[SCENA 5 — Settore D, lato destro, verso il Braccio di Carlo Magno. Ore 10.35. La messa è cominciata. Dagli altoparlanti la voce del diacono canta la sequenza pasquale: "Victimae paschali laudes immolent christiani…"]
 
 PELLEGRINA: Padre! Padre, scusi. Me la benedice 'sta coroncina? L'ho comprata ieri, a via della Conciliazione.
 (Una donna anziana, romana, gli tende un rosario di legno ancora nella bustina.)
 DAVIDE: Signora, mi scusi, io adesso sto cercando una persona, e non so se è il momento giusto per…
 PELLEGRINA: È per mi' nipote, padre. È in ospedale da un mese. Una benedizione sola, padre. Ce mette un secondo.
 (Davide guarda il rosario. La mano gli si alza, si ferma a metà.)
-DAVIDE: Signora, alla fine della Messa il Santo Padre benedice tutti. Anche i rosari. Tenga la bustina aperta, verso la loggia. Vale molto più della mia.
+DAVIDE: Signora, alla fine della messa il Santo Padre benedice tutti. Anche i rosari. Tenga la bustina aperta, verso la loggia. Vale molto più della mia.
 PELLEGRINA: Davvero, padre? Pure da qua in fondo, che il balcone manco se vede bene?
 DAVIDE: Sì, anche da qui in fondo, glielo assicuro. La benedizione non conosce le transenne, e arriva fino all'ultima fila.
 PELLEGRINA: Grazie, padre. Lei è bravo. Se vede che è un prete buono. Glielo dico pure a mi' nipote, che ho incontrato un prete onesto.
@@ -137,7 +137,7 @@ ELIA: L'ha scelto mia nonna. Lei andava in chiesa tutte le domeniche. Io no, mai
 DAVIDE: Elia è quello che sale in cielo su un carro di fuoco. Te l'avrà raccontato, tua nonna.
 ELIA: Appunto, padre. Proprio quello, il carro di fuoco.
 (Davide sente la parola cadere come una pietra. Respira.)
-DAVIDE: Sì. Ma Elia sale vivo, Elia. Non muore. È l'unico, in tutta la Bibbia. Quelli del fuoco non te l'hanno raccontato, questo dettaglio.
+DAVIDE: Sì. Ma Elia sale vivo, Elia. Non muore. È quasi l'unico, in tutta la Bibbia. Quelli del fuoco non te l'hanno raccontato, questo dettaglio.
 ELIA: Lei non sa niente di loro. Non sa chi sono e non sa cosa mi hanno dato.
 DAVIDE: È vero, non lo so, e non faccio finta di saperlo. Raccontami tu chi sono, se vuoi.
 ELIA: Sono gli unici che mi hanno risposto. Due anni, padre. Due anni in camera. Mia madre fa le pulizie, torna alle nove di sera, non mi vede. Io scrivevo alle quattro di notte e loro rispondevano. Sempre.
@@ -164,7 +164,7 @@ ELIA: Mi confessa, padre? Prima di tutto il resto. Prima di decidere qualsiasi c
 (Davide chiude gli occhi. Silenzio lungo. In cuffia, solo il respiro di Nadia.)
 DAVIDE: Ti ascolto, Elia. Tutto quello che vuoi dire, lo ascolto. Ma il perdono vero non è mio. Non è di nessun prete, in realtà. Noi lo portiamo soltanto. E io te lo voglio portare da uno che lo porta meglio di me. Oggi stesso.
 ELIA: Me lo giura?
-DAVIDE: Non giuro mai, Elia, l'ho detto anche stamattina a un autista. Te lo prometto, che è meglio di un giuramento.
+DAVIDE: Ho giurato una volta sola, a Roma, e non sono riuscito a mantenerlo. Te lo prometto, Elia, che per me adesso vale di più.
 ELIA: Ho paura che se mollo il telefono loro… loro lo sanno. Mi hanno detto che vedono tutto.
 DAVIDE: Loro non sanno niente di te, Elia. Lo hai detto tu: ti rispondevano alle quattro di notte. Ma oggi, quando avevi freddo alle sei, dov'erano?
 ELIA: E mia madre, padre? Cosa le diranno, a mia madre, quando la chiameranno?
@@ -177,7 +177,7 @@ NADIA (in cuffia, con la voce rotta): Ti ho sentito, Davide. Dio santo, ti ho se
 
 ---
 
-[SCENA 7 — Braccio di Carlo Magno, retro, area chiusa. Ore 11.58. Artificieri in tuta, transenne. La Messa è finita. La folla, a cento metri, non sa niente: guarda la loggia e aspetta.]
+[SCENA 7 — Braccio di Carlo Magno, retro, area chiusa. Ore 11.58. Artificieri in tuta, transenne. La messa è finita. La folla, a cento metri, non sa niente: guarda la loggia e aspetta.]
 
 ARTIFICIERE: Padre, il telefono. Lo appoggi qui, piano. Bravo. Adesso si allontani di almeno venti metri e non si volti.
 DE ANGELIS: Il ragazzo è con noi, padre, in un furgone qui dietro. È ammanettato, ma tranquillo, e non dice una parola.
@@ -205,7 +205,7 @@ AGENTE: Non si può, padre, mi dispiace. Il ragazzo è in stato di fermo e non p
 DAVIDE: Mi dia due minuti soltanto. Resto qui fuori, sulla strada, e non lo tocco nemmeno con un dito.
 (L'agente esita. Poi si scosta. Davide si avvicina al portellone.)
 ELIA: Lei me l'ha promesso, padre, non se lo dimentichi. Il prete che porta il perdono meglio di lei.
-DAVIDE: Te lo porto stasera, te lo prometto ancora. Si chiama padre Anselmo. Ha ottantun anni e non ha paura di niente.
+DAVIDE: Te lo porto stasera, te lo prometto ancora. Si chiama Padre Anselmo. Ha ottantun anni e non ha paura di niente.
 (Elia annuisce. Guarda le campane, lassù, oltre il muro. Poi abbassa la voce, come in un confessionale.)
 ELIA: Padre, devo dirle un'ultima cosa, e poi basta. Loro mi avevano parlato di lei, prima di oggi.
 DAVIDE: Di me?
@@ -214,4 +214,4 @@ ELIA: Sì. Mi hanno detto che lei avrebbe capito. Che anche lei non crede.
 
 — FINE DELL'EPISODIO 11 —
 
-<!-- 연속성 메모: 부활절 4/5. 06:30 텅 빈 광장, 꽃 장식. Nadia: 좌표 지점은 해도상 바다와 해저 케이블(통신·데이터)뿐 — 3부 예고. 4/5 새벽 2시 AISE 내부감찰(Ispettorato interno)이 Nadia의 접속 기록을 요청("controllo di routine") — 12화 혐의의 첫 징후. Cereria Santa Lucia s.r.l.("dal 1958") 흰 트럭 3대 07:05 성 안나 문 도착: 1·2호차는 정상 양초, 3호차 이중 바닥은 비어 있음(탐지견 반응, 회색 테이프). 운전사 Mario Tosi(로마니스타). 일용직 청년이 06:00 Porta Cavalleggeri에서 하차. 근위대 Sergente Huber, 바티칸 헌병대 Ispettore Corsi, 경찰(Questura) Commissario De Angelis. Meier는 여전히 혼수(“소리는 듣는다”). Claire는 프랑스 기자 위장(언론 패스), 둘은 tu로 대화. 실행자 Elia R.(19세, 투시아 지방의 작은 마을, 일용직 3개월, 2년간 방에 고립, 어머니는 청소부, 할머니가 이름 지음, 암호화 채팅에서 '그들'이 새벽 4시에 답해 줌 — 특정 종교·단체와 무관). 목표 시각 = 정오 Urbi et Orbi. 10:50~11:55 Davide가 카를로 마뇨 회랑 계단에서 약 1시간 설득, 휴대폰(기폭 장치)을 '빵 한 조각 건네듯' 손에 받음, 배낭은 계단에 둠. Davide는 고해(사죄)를 하지 않고 "Ti ascolto… il perdono vero non è mio"라며 진짜 사제(Anselmo)에게 데려가겠다고 약속 — 4/5 저녁 Anselmo가 Elia를 만나러 감. Davide는 노부인의 묵주 축복도 거절하고 교황 강복으로 돌림. Davide의 어머니 일화: "Allora siamo qui per questo signore che tossisce in prima fila." Elia의 마지막 말: 그들이 Davide에 대해 말해 줬다 — "Mi hanno detto che lei avrebbe capito. Che anche lei non crede." Malaspina는 전화로 De Angelis에게 "il prete ha ragione"라 지원, "Vivo, se può." 같은 날 15시 Malaspina가 Davide 면담 요청. 11:58 폭발물 처리반이 휴대폰 회수, Claire가 떨리는 Davide의 손을 잡아 줌. 경찰 보고서에는 '한 사제가 소년과 대화했다'고만 기재. -->
+<!-- 연속성 메모: 부활절 4/5. 06:30 텅 빈 광장, 꽃 장식. Nadia: 좌표 지점은 해도상 바다와 해저 케이블(통신·데이터)뿐 — 3부 예고. 4/5 새벽 2시 AISE 내부감찰(Ispettorato interno)이 Nadia의 접속 기록을 요청("controllo di routine") — 12화 혐의의 첫 징후. Cereria Santa Lucia s.r.l.("dal 1958" — 가짜 연혁) 흰 트럭 3대 07:05 성 안나 문 도착(원래 E07의 '성토요일 05시 2대'였으나 Meier 습격 후 일요일 07시로 연기, 3호차 추가 — Nadia 설명): 1·2호차는 정상 양초, 3호차 이중 바닥은 비어 있음(탐지견 반응, 회색 테이프). 운전사 Mario Tosi(로마니스타). 일용직 청년이 06:00 Porta Cavalleggeri에서 하차. 근위대 Sergente Huber, 바티칸 헌병대 Ispettore Corsi, 경찰(Questura) Commissario De Angelis. Meier는 여전히 혼수(“소리는 듣는다”). Claire는 프랑스 기자 위장(언론 패스), 둘은 tu로 대화. 실행자 Elia R.(19세, 투시아 지방의 작은 마을, 일용직 3개월, 2년간 방에 고립, 어머니는 청소부, 할머니가 이름 지음, 암호화 채팅에서 '그들'이 새벽 4시에 답해 줌 — 특정 종교·단체와 무관). 목표 시각 = 정오 Urbi et Orbi. 10:50~11:55 Davide가 카를로 마뇨 회랑 계단에서 약 1시간 설득, 휴대폰(기폭 장치)을 '빵 한 조각 건네듯' 손에 받음, 배낭은 계단에 둠. Davide는 고해(사죄)를 하지 않고 "Ti ascolto… il perdono vero non è mio"라며 진짜 사제(Anselmo)에게 데려가겠다고 약속 — 4/5 저녁 Anselmo가 Elia를 만나러 감. Davide는 노부인의 묵주 축복도 거절하고 교황 강복으로 돌림. Davide의 어머니 일화: "Allora siamo qui per questo signore che tossisce in prima fila." Elia의 마지막 말: 그들이 Davide에 대해 말해 줬다 — "Mi hanno detto che lei avrebbe capito. Che anche lei non crede." Malaspina는 전화로 De Angelis에게 "il prete ha ragione"라 지원, "Vivo, se può." 같은 날 15시 Malaspina가 Davide 면담 요청. 11:58 폭발물 처리반이 휴대폰 회수, Claire가 떨리는 Davide의 손을 잡아 줌. 경찰 보고서에는 '한 사제가 소년과 대화했다'고만 기재. -->

@@ -50,7 +50,7 @@ MALASPINA (al telefono): Tutto quello che serve. "Dum Romae consulitur, Saguntum
 [SCENA 3 — Basilica di San Pietro, navata sinistra. Sabato, quindici e dieci. Una fila lunga davanti ai confessionali. Sul cartellino di uno: «Don Davide Colombo — Italiano».]
 
 (Dentro il confessionale, Davide indossa la stola viola. La grata di legno davanti a lui. Una vecchia signora romana, cappotto di astrakan, si inginocchia sbuffando.)
-SORA INES: Sia lodato Gesù Cristo. Lei è nuovo, se sente subito. Che fine ha fatto padre Gregorio, che stava sempre qua il sabato?
+SORA INES: Sia lodato Gesù Cristo. Lei è nuovo, se sente subito. Che fine ha fatto Padre Gregorio, che stava sempre qua il sabato?
 DAVIDE: Sempre sia lodato. Non lo so, signora, mi dispiace. Io sono qui solo per oggi, a dare una mano per la Quaresima.
 SORA INES: Peccato. Padre Gregorio è sordo, ce se confessava bene. Allora. Ho detto a mi' nuora che cucina come 'na capra.
 DAVIDE: Ah, capisco. E mi dica la verità, signora, visto che siamo qui per questo: sua nuora cucina davvero come una capra?
@@ -157,7 +157,7 @@ ANSELMO: E vuole sapere se il sigillo vale anche per lei, che non è prete. È q
 DAVIDE: Sì, è proprio questa. Me l'hanno già risolta in due parole stamattina, ma la risposta non mi è piaciuta.
 ANSELMO: Allora scelga lei: vuole la risposta del teologo o quella del vecchio? Sono diverse, e di solito la gente sceglie quella sbagliata.
 DAVIDE: Le voglio tutte e due, padre, se ha la pazienza di darmele. Prima il teologo, e poi il vecchio.
-ANSELMO: Il teologo dice: lei non è sacerdote. Non c'è stato sacramento. Quindi non c'è sigillo. Il diritto canonico non le chiederà conto di quel silenzio. Gliene chiederà, e duramente, di tutto il resto.
+ANSELMO: Il teologo dice: lei non è sacerdote. Non c'è stato sacramento. Quindi non c'è sigillo. Il diritto canonico non le chiederà conto di quel silenzio. Le chiederà conto, e duramente, di tutto il resto.
 DAVIDE: E il vecchio, invece, cosa dice? Perché il teologo l'ho già sentito, con un'altra voce e molto meno garbo.
 ANSELMO: Il vecchio le fa una domanda. Se lei non è un prete, quella confessione a chi è stata fatta?
 DAVIDE: L'ha fatta a me, padre. A un bugiardo con il colletto, che non aveva nessun diritto di sedersi in quel posto.
@@ -165,7 +165,7 @@ ANSELMO: No. Quell'uomo non si è inginocchiato davanti a lei. Si è inginocchia
 DAVIDE: Allora il segreto appartiene a Dio, e io dovrei soltanto tacere, come se non avessi sentito niente?
 ANSELMO: Il segreto è di quell'uomo. E Dio non tradisce nessuno. Ma lei non è Dio, figliolo. E nemmeno il legno. Lei è un uomo che ha saputo una cosa.
 DAVIDE: E lei, padre, al mio posto, cosa farebbe? Me lo dica senza teologia, come lo direbbe a un nipote.
-ANSELMO: Io sono un prete. Io starei zitto, e porterei quel peso fino alla tomba. L'ho fatto altre volte. È il mio voto, ed è anche il mio privilegio. Lei non ha fatto voti. Ha fatto un giuramento, immagino. A qualcun altro.
+ANSELMO: Io sono un prete. Io starei zitto, e porterei quel peso fino alla tomba. L'ho fatto altre volte. È il mio dovere, ed è anche il mio privilegio. Lei non ha ricevuto l'ordine sacro. Ha fatto un giuramento, immagino. A qualcun altro.
 DAVIDE: Ho giurato allo Stato, padre, molti anni fa, con mio padre in prima fila che non capiva bene cosa stessi facendo.
 ANSELMO: Ah. E lo Stato lo proteggerà, quell'uomo? Me lo dica lei, che lo conosce meglio di me.
 DAVIDE: Dovrebbe proteggerlo, sì. È scritto nelle regole, ed è per questo che esistiamo, almeno sulla carta.
@@ -197,7 +197,7 @@ DAVIDE: Neutralizzata, ha scritto? Che parola è, Nadia, per un uomo con tre fig
 NADIA (in cuffia): Nel nostro gergo vuol dire messa al sicuro. Fuori gioco. Lo prelevano stanotte, lo portano in un appartamento protetto, lontano dal Torrione.
 DAVIDE: Già fatto, in quaranta minuti, di sabato notte? A Venezia, per una macchina di scorta, abbiamo aspettato mezza giornata.
 NADIA (in cuffia): Il generale è veloce quando vuole, lo sai anche tu. Dormi, Davide. Stavolta hai fatto la cosa giusta.
-(Davide si toglie il colletto. Lo posa sul comodino, accanto al breviario che non sa leggere. Spegne la luce. Non dorme.)
+(Davide si toglie il colletto. Lo posa sul comodino, accanto al breviario che non sa usare. Spegne la luce. Non dorme.)
 
 ---
 
@@ -211,7 +211,7 @@ LIVIA (al telefono): Dalla portineria della Casa del Clero. Ho detto che ero tua
 LIVIA (al telefono): Lavorava al Torrione. Cinquantacinque anni, tre figli. Si chiamava Gianni Ruffo. Tu lo conoscevi?
 (Davide scende i gradini, lentamente. Sulla pietra bagnata, accanto al telo, un pacchetto di sigarette fradicio, mezzo aperto.)
 LIVIA (al telefono): Prete? Ci sei? Dicono che si è buttato. Uno che fa la cresima al figlio a maggio non si butta. Mi senti?
-DAVIDE (piano): Ti sento.
+DAVIDE (piano): La sento, Livia. Lo vedo da qui.
 (Il vento solleva un angolo del telo. Davide vede una cravatta allentata, una giacca sformata, una mano bianca. Chiude gli occhi.)
 DAVIDE (tra sé): "Neutralizzata."
 
@@ -220,7 +220,7 @@ DAVIDE (tra sé): "Neutralizzata."
 <!-- 연속성 메모:
 - 3/13(금) 20:47: Ruffo가 담배를 가지러 돌아와 **Pace 책상에 있는 Davide를 목격**. Davide 핑계: 계산기(첫 서랍에 3개). Ruffo: "Sandro non prestava mai niente… le penne tornano sempre sbagliate." 복도 게시판에 Penitenzieria 고해 사제 명단(Davide 이름, 15~18시).
 - 3/14(토) 08시 Malaspina 통화: 불사조 그림은 "증거 아님, 보관하라, 로마의 새는 갈매기"라고 일축(짧은 침묵). "Un prete che rifiuta il confessionale in Quaresima è un prete che si fa notare." **"Lei non è un prete. Il sigillo non la riguarda. Mi riferisca tutto."** 라틴어: "Dum Romae consulitur, Saguntum expugnatur."
-- 3/14 고해소(대성당 왼쪽 측랑, 명패 "Don Davide Colombo — Italiano"): Davide는 첫 고해 후 **이어피스를 빼고 Nadia를 고해소에서 차단**(3시간). 고해자: ① **Sora Ines**(로마 노부인, 아스트라칸 코트, 귀먹은 'padre Gregorio'의 단골) — 며느리에게 "cucina come 'na capra", 보속: 소스가 맛있었다고 말하기 ② **Tommaso**(8세) — 할머니의 파란 꽃병을 공으로 깨고 고양이 탓, 고양이에게도 사과하라 ③ **과부**(50대) — 남편 1월 Gemelli 병원에서 사망, 하느님께 화남. Davide가 처음으로 위장 아닌 목소리로 어머니의 병원 사망을 말함. Davide는 사죄경을 말하지만 **"io"에서 매번 목소리가 낮아짐**.
+- 3/14 고해소(대성당 왼쪽 측랑, 명패 "Don Davide Colombo — Italiano"): Davide는 첫 고해 후 **이어피스를 빼고 Nadia를 고해소에서 차단**(3시간). 고해자: ① **Sora Ines**(로마 노부인, 아스트라칸 코트, 귀먹은 'Padre Gregorio'의 단골) — 며느리에게 "cucina come 'na capra", 보속: 소스가 맛있었다고 말하기 ② **Tommaso**(8세) — 할머니의 파란 꽃병을 공으로 깨고 고양이 탓, 고양이에게도 사과하라 ③ **과부**(50대) — 남편 1월 Gemelli 병원에서 사망, 하느님께 화남. Davide가 처음으로 위장 아닌 목소리로 어머니의 병원 사망을 말함. Davide는 사죄경을 말하지만 **"io"에서 매번 목소리가 낮아짐**.
 - 17:50 익명 고해자 = **Gianni Ruffo**(기침·"Io eseguo e basta"·옷차림으로 Davide가 식별): 산 차카리아 계좌에서 수년간 송금, **지난 화요일(3/10) 약 40만 유로 분할 송금**. 지시자(이름 밝히지 않음, "Lei lo conosce. Lo vede tutti i giorni")의 말: "i soldi non ammazzano nessuno. Sono le persone", "presto si vedrà dove vanno… in tutte le televisioni." Ruffo: 자녀 3명, 막내 5월 견진. Pace의 행방 모름. Davide는 "Il sigillo è inviolabile"라고 말하고, 개선 의지가 없으므로 **사죄를 주지 않음**("preghi per me").
 - 19시 산탄젤로 다리: Nadia는 Davide가 베네치아(포벨리아 후 Vianello에 대해) 거짓말했던 것을 지적. Davide 혼자 "Chiedi a Ernesto"를 한순간 떠올림(아무에게도 말하지 않음 유지).
 - 20:30 폐관 후 대성당, 피에타 옆 플라스틱 의자의 Anselmo(sampietrino가 안내). 핵심 대사: "Se lei non è un prete, quella confessione a chi è stata fatta?", "Lei era il legno. La grata.", "parli per proteggerlo, non per usarlo… l'unica differenza tra un confessore e una spia", "torni a dirmi chi ha protetto". Davide 어머니의 말: "il confessionale è l'unico posto dove nessuno mente"("Sua madre era un'ottimista").

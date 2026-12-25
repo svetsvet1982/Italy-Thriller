@@ -153,7 +153,7 @@ OSTROVSKIJ: Che bella frase, davvero, gliela invidio. Peccato che non valga per 
 NADIA (in cuffia): Il loop parte fra due minuti, Davide. Liberati di lui in fretta, con gentilezza o senza.
 DAVIDE: Mi tolga una curiosità, prima che vada. Perché si è fermato a quattro milioni? Poteva arrivare a dieci senza nemmeno sudare.
 OSTROVSKIJ: Perché un uomo intelligente, a un certo punto, smette di comprare. E comincia ad aspettare, che è un'arte molto più difficile.
-DAVIDE: Aspettare cosa, esattamente? Il quadro è appena stato venduto a un altro, e lei non mi sembra un uomo che si accontenta delle fotografie.
+DAVIDE: Aspettare cosa, esattamente? Il quadro è appena stato venduto a un altro, e lei non mi sembra un uomo che si accontenti delle fotografie.
 OSTROVSKIJ: Aspetto che le cose arrivino da sole. Le cose belle trovano sempre la strada di casa. Lo diceva anche Brodskij, di Venezia.
 DAVIDE: Brodskij amava l'acqua di questa città, l'ha scritto in ogni pagina. Non credo che pensasse ai quadri all'asta.
 OSTROVSKIJ: Amava l'acqua e il freddo. E adesso dorme a San Michele, tra due isole e nessuna patria. Domattina vado a portargli una sigaretta. È un'abitudine russa: ai poeti si porta da fumare, non i fiori.

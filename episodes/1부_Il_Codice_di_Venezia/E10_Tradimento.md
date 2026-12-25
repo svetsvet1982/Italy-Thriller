@@ -106,7 +106,7 @@ DAVIDE: Allora la ditta Rizzo ha un serio problema di organizzazione interna. Gl
 DANDOLO: Le racconto una cosa, signor Brambilla. Il primo bicchiere d'acqua, quello che le hanno dato all'ingresso, l'ho mandato giù alla Scientifica. Le impronte.
 DAVIDE: E cosa dicono, le mie impronte? Spero niente di grave, perché sono le uniche che ho.
 DANDOLO: Niente. Non esistono. Da nessuna parte. Nemmeno una multa, nemmeno un passaporto. Un uomo di quarantasei anni senza impronte da nessuna parte. Nemmeno le persone oneste sono così pulite.
-DAVIDE: Forse sono più onesto di quanto lei pensa, commissario. Capita, ogni tanto, anche a Venezia.
+DAVIDE: Forse sono più onesto di quanto lei pensi, commissario. Capita, ogni tanto, anche a Venezia.
 DANDOLO: Forse. O forse lei è qualcosa che io non posso arrestare. Ed è questo che mi fa arrabbiare.
 DANDOLO: La signora Morosini dice che lei aveva il suo permesso per il caveau. Mente per lei. Il compratore non sa niente. L'assicurazione non sa niente. Nessuno denuncia niente. E io, intanto, ho un morto sottoterra.
 (Davide guarda il bicchiere. Rimane in silenzio a lungo.)
@@ -132,7 +132,7 @@ MALASPINA (al telefono): Le impronte gliele abbiamo tolte molti anni fa. Non si 
 DAVIDE: Quaranta minuti, generale. Lei di solito ci mette tre giorni a firmarmi una nota spese, e stanotte mi tira fuori in quaranta minuti.
 MALASPINA (al telefono): Amicus certus in re incerta cernitur. L'amico sicuro si riconosce nella situazione incerta. Si ricordi Cicerone, Colombo, non i miei ritardi.
 DAVIDE: Chi l'ha avvisata, generale? Mi hanno preso il telefono alle dieci, e io non ho chiamato nessuno.
-MALASPINA (al telefono): Abbiamo amici anche in laguna, più di quanti lei immagina. Ma parliamo di cose serie: il quadro?
+MALASPINA (al telefono): Abbiamo amici anche in laguna, più di quanti lei immagini. Ma parliamo di cose serie: il quadro?
 DAVIDE: Quello venduto all'asta è un falso, generale. L'originale ce l'ha Scarpa, e ce l'ha da venerdì mattina.
 MALASPINA (al telefono): Allora lo riprenda, prima che lo riprenda qualcun altro. Presto, ma pulito. Buonanotte, Colombo.
 (La linea si chiude. Davide rimette l'auricolare.)
@@ -154,7 +154,7 @@ DAVIDE: Non dormo, Nadia, tanto non ci riuscirei. Domattina vado a trovare un mo
 
 TONI: La sua copia è a casa di mia nonna, sior, sotto il letto. Le ho detto che è un regalo per la Madonna della Salute.
 DAVIDE: E lei ci ha creduto, così, senza fare domande? Una cassa di legno grande come una porta, sotto il letto?
-TONI: Mia nonna crede a tutto quello che riguarda la Madonna, sior. È il resto che non crede, compreso me.
+TONI: Mia nonna crede a tutto quello che riguarda la Madonna, sior. È al resto che non crede, compreso me.
 (Il telefono di Davide squilla. Un numero fisso di Burano.)
 DAVIDE: Pronto? Chi parla? A quest'ora della mattina non mi chiama mai nessuno, tranne quelli che portano cattive notizie.
 NINA (al telefono): Sior? Sono Nina, quella del merletto, la vicina del sior Ettore. Mi aveva lasciato il suo numero, si ricorda?
@@ -186,7 +186,7 @@ DAVIDE (tra sé): Tu sei morto per un blu obbediente. Io lavoro per uno che mi t
 (Arriva un custode anziano con una carriola e un rastrello.)
 CUSTODE: Buongiorno, signore. Mi scusi se la disturbo, ma qui vengono in pochi. È un parente del povero Ferrin?
 DAVIDE: No, non sono un parente. Diciamo che sono un collega, uno che ha preso il suo posto per qualche giorno.
-CUSTODE: L'hanno messo giù venerdì. Pochi, al funerale. La sorella da Treviso e due della Casa d'aste. Pioveva.
+CUSTODE: L'hanno messo giù venerdì. Pochi, al funerale. La sorella da Treviso e due della casa d'aste. Pioveva.
 DAVIDE: A Venezia, ai funerali, piove sempre? Ne ho visti pochi, qui, ma mi sembra che il cielo sappia quando piangere.
 CUSTODE: Piove solo per quelli giusti, signore, è un detto di qui. Stamattina, invece, ho già avuto due russi. Alle sette e mezza, all'apertura. Dal poeta.
 DAVIDE: Due russi, così presto? Si ricorda com'erano, questi due? Qualsiasi dettaglio, anche piccolo, mi sarebbe utile.

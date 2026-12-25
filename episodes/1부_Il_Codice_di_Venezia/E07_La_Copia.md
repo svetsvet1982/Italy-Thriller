@@ -145,7 +145,7 @@ DAVIDE: Si sente così tanto? Pensavo di averla detta con la mia voce, non con l
 NADIA (in cuffia): Si sente che parli più piano. Come in chiesa. Come stamattina con la cenere.
 DAVIDE: Non gli ho mai detto cosa faccio. Vent'anni di bugie, Nadia. E stasera ha capito tutto, e ha fatto finta di niente. Per farmi un favore.
 NADIA (in cuffia): Forse è da lui che hai imparato. A mentire bene, intendo, ma anche a lasciare che gli altri mentano in pace.
-DAVIDE: Forse hai ragione. È un'eredità strana, ma è l'unica che non mi ha mai chiesto di restituire.
+DAVIDE: Forse hai ragione. È un'eredità strana, ma è l'unica che non mi abbia mai chiesto di restituire.
 (Pausa. Il pestello continua a girare.)
 NADIA (in cuffia): Ti devo dire una cosa. I tuoi due giorni sono scaduti stamattina. Ho scritto il rapporto sull'indirizzo della francese.
 DAVIDE: E cosa è successo, dopo? Dal tono della tua voce, non mi sembra che sia andata come previsto.

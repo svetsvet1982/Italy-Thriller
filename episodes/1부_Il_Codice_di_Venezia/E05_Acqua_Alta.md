@@ -60,7 +60,7 @@ DAVIDE (a bassa voce): Sono a cinquanta metri, forse anche meno. Se girano il fa
 CLAIRE (a bassa voce): Con questa marea, a cinquanta metri le bricole sono tutte uguali. Non respiri troppo forte, e non si muova finché non glielo dico io.
 (Il faro passa sopra le loro teste, sfiora i pali, si allontana. Il rumore del motore svanisce verso nord.)
 DAVIDE: Come mi ha trovato? Non credo che a Parigi abbiano un satellite puntato sui magazzini del pesce di Chioggia.
-CLAIRE: Non ho trovato lei. Seguivo Scarpa da due giorni. Lei è stato una sorpresa. Quando l'ho vista entrare con un sacco in testa, ho dovuto cambiare tutti i miei piani della serata.
+CLAIRE: Non ho trovato lei. Seguivo Scarpa da due giorni. Lei è stato una sorpresa. Quando l'ho visto entrare con un sacco in testa, ho dovuto cambiare tutti i miei piani della serata.
 DAVIDE: Una sorpresa piacevole, spero. Almeno un po', visto che adesso le devo la vita.
 CLAIRE: Una sorpresa legata a una sedia. Non è il mio genere preferito. Di solito preferisco gli uomini che mi aspettano al bar, possibilmente senza corde ai polsi.
 DAVIDE: E la corrente del quartiere? Anche quella era una sorpresa, oppure la DGSE adesso si occupa anche di manutenzione elettrica?
@@ -145,7 +145,7 @@ CLAIRE: Era ubriaco. Felice e spaventato insieme. Ha detto: "Sotto il blu c'è u
 DAVIDE: E tu cosa gli hai risposto? Immagino che tu gli abbia detto di stare tranquillo, come si fa sempre.
 CLAIRE: Io gli ho detto di aspettare. "Non faccia niente, Paolo. Ne parliamo domani." È la frase che dico a tutte le mie fonti.
 (Pausa lunga. Fuori, l'acqua sciaborda contro la porta verde.)
-DAVIDE: La dico anch'io, ogni volta, con le stesse parole. Non avevo mai pensato che potesse essere l'ultima cosa che qualcuno sente.
+DAVIDE: La dico anch'io, ogni volta, con le stesse parole. Non avevo mai pensato che potesse essere l'ultima cosa che qualcuno sentisse.
 CLAIRE: Il giorno dopo l'hanno pescato sotto l'Accademia. Senza il telefono. Con le foto dentro. E io, quella mattina, aspettavo ancora le sue foto.
 DAVIDE: Perché me lo racconti adesso? Potevi tenerlo per te fino a sabato, e io non avrei mai saputo niente.
 CLAIRE: Perché stanotte ho visto Scarpa con la foto di tua figlia in mano. E ho pensato a Paolo. A chi tocca, dopo.
@@ -195,7 +195,7 @@ NADIA (al telefono): Ho capito. Non serve che tu mi dica altro, dimmi solo cosa 
 DAVIDE: Mi servono due persone, una sotto casa di Chiara e una davanti alla scuola di Giulia. Discrete, che non si facciano notare. Da oggi stesso.
 NADIA (al telefono): Chiamo la centrale di Milano adesso. Ma Chiara è un pubblico ministero dell'Antimafia. Due uomini sotto casa, li vede in mezz'ora.
 DAVIDE: Lo so. Chiara vede sempre tutto, tranne me. Se mi chiama, le dirò una bugia. Sono bravo con le bugie, con lei: per questo ha chiesto il divorzio.
-NADIA (al telefono): Uàglio'… stai bene? Davvero? Non la versione da rapporto, quella vera, che tanto me ne accorgo se menti.
+NADIA (al telefono): Uagliò… stai bene? Davvero? Non la versione da rapporto, quella vera, che tanto me ne accorgo se menti.
 DAVIDE: Ho freddo, ho un cerotto francese sulla faccia e un accordo con la DGSE in tasca. Sto benissimo.
 NADIA (al telefono): Un accordo con la DGSE. Il generale ti adorerà. Lo vedo già, con quel sorriso da prete e un proverbio latino pronto per l'occasione.
 DAVIDE: Il generale non deve saperlo ancora. Prima voglio capire quanto vale. Un accordo con i francesi si firma in un'ora e si paga per anni.

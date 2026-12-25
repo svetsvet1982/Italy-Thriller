@@ -154,7 +154,7 @@ DAVIDE: Mi ha guardato come mi guardava mio padre, quando sbagliavo un ritocco. 
 NADIA (in cuffia): Non farlo, Davide. Te lo dico da amica, non da collega: un nome detto a un vecchio solo resta nell'aria per sempre.
 DAVIDE: Non l'ho fatto, stai tranquilla. Ho bevuto la sua grappa e ho tenuto il nome in bocca.
 (Pausa. Le campane di San Martino battono le dodici, un po' stonate.)
-NADIA (in cuffia): Uàglio', vuoi sapere un segreto? A Roma il mio nome lo dico solo al panettiere. Così almeno uno, in tutta la città, lo sa.
+NADIA (in cuffia): Uagliò, vuoi sapere un segreto? A Roma il mio nome lo dico solo al panettiere. Così almeno uno, in tutta la città, lo sa.
 DAVIDE: E come si chiama il tuo panettiere, quello fortunato che conosce il tuo nome vero?
 NADIA (in cuffia): Ciro. Fa i cornetti peggiori di Roma. Ma mi chiama Nadia, e sorride.
 DAVIDE: Quando torno, mi porti da Ciro. Voglio assaggiare quei cornetti terribili e sentirlo dire il tuo nome.

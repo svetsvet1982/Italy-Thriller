@@ -13,7 +13,7 @@ NADIA (in cuffia): Romantico, come sempre. E le mani, invece? Non fare il duro c
 DAVIDE: Ustioni di secondo grado, dice il medico del pronto soccorso. Dice anche che i restauratori sono gente strana, e non ho trovato argomenti per contraddirlo.
 (Davide intinge un tampone nel solvente. Lo passa sul manto con movimenti minimi, circolari. Il blu della ridipintura si scioglie piano.)
 DAVIDE: Il blu obbediente se ne va, strato dopo strato. Sotto c'è il lapislazzuli vero. E sopra il lapislazzuli… eccoli.
-NADIA (in cuffia): Madonna mia, li vedo anch'io. Sembrano granelli di polvere caduti sul colore, niente di più. Se non me lo dicevi tu, li avrei puliti con un soffio.
+NADIA (in cuffia): Madonna mia, li vedo anch'io. Sembrano granelli di polvere caduti sul colore, niente di più. Se non me lo avessi detto tu, li avrei puliti con un soffio.
 DAVIDE: Non sono polvere, sono punti neri e regolari, una griglia. Vianello li ha messi uno per uno, nel novantaquattro, con un pennello da un pelo.
 (Sullo schermo, la griglia si allarga: file di punti, alcune intatte, altre spaccate dal calore.)
 NADIA (in cuffia): Il fuoco ne ha rovinati parecchi, però. Guarda il bordo destro: è andato quasi tutto, sembra una strada bombardata.
@@ -24,10 +24,10 @@ NADIA (in cuffia): Zitto, sto contando, non mi distrarre. Ventidue caratteri. Es
 DAVIDE: Quindi ne abbiamo un terzo, più o meno. Un terzo di una chiave che apre una porta che non conosciamo.
 NADIA (in cuffia): Un terzo, arrotondato. Poi c'è un'ultima fila. Ma non è esadecimale. Sono lettere. Codice ASCII, vecchio come mia nonna.
 (Nadia tace un secondo. Poi legge, lettera per lettera.)
-NADIA (in cuffia): T. U. Spazio. E, S. Spazio. P, E, T, R, U, S. "Tu es Petrus".
+NADIA (in cuffia): T, U. Spazio. E, S. Spazio. P, E, T, R, U, S. "Tu es Petrus".
 (Silenzio. Davide si toglie gli occhiali da lavoro.)
 DAVIDE: "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam."
-NADIA (in cuffia): Uàglio'. Da quando parli latino? Mi hai sempre detto che al liceo copiavi le versioni dal compagno di banco.
+NADIA (in cuffia): Uagliò. Da quando parli latino? Mi hai sempre detto che al liceo copiavi le versioni dal compagno di banco.
 DAVIDE: Da quando avevo nove anni. Facevo il chierichetto a Sant'Ambrogio. Mia madre si alzava alle sei per portarmi alla messa.
 NADIA (in cuffia): Tu? Chierichetto? Con la tonaca bianca e le mani giunte? Questa me la segno, Meneghino, e la racconto a tutto l'ufficio.
 DAVIDE: Con la tonaca bianca e le ginocchia sbucciate. Il versetto continua: "E a te darò le chiavi del regno dei cieli."
@@ -82,7 +82,7 @@ DAVIDE: E Ostrovskij? Mi dica che almeno lui l'avete fermato, prima che arrivass
 DANDOLO: L'«Anastasia» ha passato la bocca di porto di Malamocco all'una e quaranta. La Guardia Costiera aveva una motovedetta proprio lì, ma l'hanno richiamata dieci minuti prima. Un'altra emergenza, dicono. Nessuno sa chi ha telefonato.
 (Dandolo si volta verso di lui. Lo guarda negli occhi.)
 DANDOLO: Stamattina ho ricevuto un'altra telefonata da Roma. La seconda in tre giorni. Mi hanno detto di non farle domande.
-DAVIDE: E lei cosa ha risposto, commissario? Non mi sembra un uomo che accetta volentieri gli ordini da lontano.
+DAVIDE: E lei cosa ha risposto, commissario? Non mi sembra un uomo che accetti volentieri gli ordini da lontano.
 DANDOLO: Io obbedisco. Non le chiedo come si chiama davvero. Le chiedo solo questo: lei ha chiamato la polizia. Uno come lei non chiama mai la polizia. Perché?
 DAVIDE: Per un ragazzo di ventidue anni con un occhio nero, che si era fidato di me. E perché sapevo che lei sarebbe venuto.
 DANDOLO: Lo sapeva davvero, o ci sperava soltanto? Sono due cose diverse, nel mio mestiere e credo anche nel suo.
@@ -145,7 +145,7 @@ DAVIDE: Lo vedo, signora, si riconosce subito. È un blu che non obbedisce a nes
 (Fuori, nel campo. Il sole è pallido. Davide tira fuori dalla borsa un pacco lungo, avvolto in carta marrone.)
 DAVIDE: Questo invece è per te, Toni. Non dire niente prima di averlo aperto, per favore. L'ho ordinato apposta, e ci ho messo tre giorni a trovare chi lo facesse come si deve.
 TONI: Per mi? Sior, no, non posso accettare. Mi ha già pagato, ottocento a settimana, avevamo detto, e io sono un uomo di parola.
-DAVIDE: Quelli sono soldi, Toni, e i soldi si spendono. Questo è un'altra cosa, una cosa che resta. Aprilo.
+DAVIDE: Quelli sono soldi, Toni, e i soldi si spendono. Questa è un'altra cosa, una cosa che resta. Aprilo.
 (Toni scarta il pacco. È una forcola di noce, scolpita a mano, lucida, con le curve morbide come una scultura.)
 TONI: Una forcola… Questa è di un remèr vero. Di quelli di Dorsoduro. Sior, questa costa più della gondola.
 (Davide indica un biglietto legato alla forcola con uno spago.)

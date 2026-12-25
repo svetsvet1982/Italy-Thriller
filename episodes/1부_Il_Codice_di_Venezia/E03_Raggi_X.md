@@ -107,7 +107,7 @@ DAVIDE: Perché un Tiziano firmato lo vogliono tutti. Un Lotto attribuito lo vuo
 OSTROVSKIJ: Bravo. Molto bravo. Il suo predecessore ci ha messo più tempo a capirlo, e quando l'ha capito era già troppo tardi per lui.
 DAVIDE: Conosceva il signor Ferrin? Lo chiedo perché in questi giorni tutti sembrano averlo conosciuto un po', e nessuno abbastanza.
 OSTROVSKIJ: Conoscere è una parola grande. Abbiamo bevuto un Bellini all'Harry's Bar, la settimana scorsa. Ha pagato lui, ed era molto orgoglioso di pagare. Un uomo povero e orgoglioso: la combinazione più triste del mondo.
-DAVIDE: Di che cosa avete parlato, quella sera? Ferrin non mi sembra il tipo che si confidava con gli sconosciuti.
+DAVIDE: Di che cosa avete parlato, quella sera? Ferrin non mi sembra il tipo che si confidasse con gli sconosciuti.
 OSTROVSKIJ: Di blu. Mi ha detto che il blu del manto non era blu. Ho pensato che fosse ubriaco. Poi è morto, e ho pensato che fosse un poeta.
 (Davide muove un alfiere. La mano è ferma.)
 OSTROVSKIJ: Scacco. Lei è un giocatore coraggioso, signor Brambilla, ma il coraggio sulla scacchiera costa sempre qualche pezzo.
@@ -175,7 +175,7 @@ NADIA (in cuffia): Lui no. Io sì: ho dimenticato che oggi è San Valentino. Me 
 DAVIDE: Sei ancora in ufficio? Di sabato sera, con tutta Roma che esce a cena?
 NADIA (in cuffia): Sabato sera, a Forte Braschi, con tre monitor e un panino al tonno. Mia madre a Napoli ha acceso un cero a San Gennaro perché mi trovi un marito. Io ho acceso un server. Vediamo chi vince.
 DAVIDE: Scommetto su San Gennaro. Ha più esperienza, e in diciassette secoli di miracoli non ha mai avuto un blackout.
-NADIA (in cuffia): Uàglio', con San Gennaro non si scherza. Se mia madre ti sente, ti mette nella lista delle intenzioni di preghiera, e non in quella buona.
+NADIA (in cuffia): Uagliò, con San Gennaro non si scherza. Se mia madre ti sente, ti mette nella lista delle intenzioni di preghiera, e non in quella buona.
 (Il vaporetto passa sotto il Ponte di Rialto. Le luci tremano sull'acqua nera.)
 DAVIDE: Nadia. Posso dirti una cosa che non scrivi nel rapporto? Solo una, e poi ti lascio al tuo panino.
 NADIA (in cuffia): Se è una dichiarazione d'amore, no. Ho già abbastanza problemi con San Gennaro e con mia madre.

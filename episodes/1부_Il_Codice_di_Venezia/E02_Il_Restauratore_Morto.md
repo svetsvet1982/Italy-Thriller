@@ -153,7 +153,7 @@ DAVIDE: Prima delle quattro. Quindi è rimasto qui dentro più di un'ora, con tu
 LUDOVICA: A cercare. Il nostro Lotto è più interessante di quanto dica il catalogo. E lei, signor Brambilla, fa domande da commissario. Non da restauratore.
 DAVIDE: Sono milanese. Curioso per difetto di fabbrica, e lo sono sempre stato, anche da bambino.
 LUDOVICA: Mio padre diceva che un palazzo veneziano è una nave che affonda lentamente. Sul ponte si può ancora ballare. Basta non guardare in basso.
-DAVIDE: E lei guarda in basso? Ho l'impressione che lei sia l'unica, in questa casa, che non riesce a smettere.
+DAVIDE: E lei guarda in basso? Ho l'impressione che lei sia l'unica, in questa casa, che non riesca a smettere.
 LUDOVICA: Ogni notte, alle cinque. (Si alza.) Oggi alle cinque, invece, viene la consulente di Ginevra. Madame Duval. Copra bene il retro.
 DAVIDE: Ginevra. La città che il signor Ferrin ha chiamato tre volte in una sera. Mi domando che cosa avesse da dire a qualcuno laggiù, a quell'ora.
 LUDOVICA: Paolo era solo. Gli uomini soli telefonano, signor Brambilla. Le donne sole ascoltano l'acqua.

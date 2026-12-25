@@ -8,7 +8,7 @@
 
 (Davide è seduto sul bordo del pontile, il bavero alzato. Il telefono vibra. Sul display: TONI.)
 NADIA (in cuffia): Davide, svegliati. Il telefono di Toni si è appena riacceso, dopo dodici ore di silenzio, e ti ha mandato una posizione.
-DAVIDE: La vedo anch'io, Nadia, è la stessa di stamattina. Poveglia, di nuovo, come se qualcuno volesse essere sicuro che ho capito.
+DAVIDE: La vedo anch'io, Nadia, è la stessa di stamattina. Poveglia, di nuovo, come se qualcuno volesse essere sicuro che abbia capito.
 NADIA (in cuffia): L'isola della peste. Chiusa da quasi sessant'anni. Non ci va nessuno, nemmeno i pescatori di frodo, che di solito non hanno paura di niente.
 (Arriva una foto. Toni legato a una sedia, un occhio gonfio. Dietro di lui, seduto su una cassa, un vecchio in cappotto: Vianello.)
 DAVIDE: È vivo. Ha un occhio nero, ma è vivo. C'è anche Vianello. E un messaggio: "Mezanote. Vien solo, restaurador. Porta i feri del mestier."
@@ -135,7 +135,7 @@ TONI: Scusate, signori. Se parlate di morti, potete farlo un po' più piano? Io 
 DAVIDE: Nessuno è il prossimo della lista, Toni. Quando senti un motore grosso, ti butti per terra con la sedia e non ti muovi più.
 TONI: Un motore grosso? Lei ha chiamato la polizia, sior? Ciò, allora è proprio milanese, uno che si fida dello Stato.
 VIANELLO: Nel novantaquattro dovevo bruciarlo, questo quadro. L'avevo deciso. Avevo già comprato l'acquaragia. La tenevo in cantina, accanto al vino, e ogni sera scendevo a guardarla.
-DAVIDE: E perché non l'ha fatto, professore? Lei non mi sembra un uomo che cambia idea facilmente.
+DAVIDE: E perché non l'ha fatto, professore? Lei non mi sembra un uomo che cambi idea facilmente.
 VIANELLO: Paura. O forse vanità: era troppo bello. Ho pensato: lo nascondo sotto un blu obbediente, e nessuno lo cercherà mai. Trent'anni di pace. E poi un uomo gentile è finito in acqua.
 DAVIDE: Non è colpa sua, professore, la morte di Ferrin. L'ha ucciso un uomo con un cappotto lungo, non un pittore del 1994.
 VIANELLO: La colpa è come la vernice, Davide. Più strati ci metti, più si vede sotto la lampada. E io, di strati, ne ho messi tanti.
@@ -157,14 +157,14 @@ CALABRESE (al telefono): Bepi, ascoltami bene, perché non te lo ripeto. Il quad
 SCARPA: Senza schei? Ma xe roba mia! La go pagada mi, quela contessa, coi so debiti e co la mia pazienza!
 CALABRESE (al telefono): Niente è tuo, Bepi. Nemmeno tu. Il signore ha già pagato me. Te l'avevo detto di non fare il furbo con la contessa. Buonanotte.
 (La linea si chiude. Scarpa si volta. Momi e gli altri due uomini hanno abbassato le pistole verso di lui.)
-SCARPA: Momi. Cossa fai? Momi! Te conosso da quando te gavevi i calzoni curti, e adesso me punti una pistola?
+SCARPA: Momi. Cossa ti fa? Momi! Te conosso da quando te gavevi i calzoni curti, e adesso me punti una pistola?
 MOMI: Me dispiase, capo, dasseno. Ma el Calabrese paga mejo, e mi go tre fioi da mantegner.
 OSTROVSKIJ: Il suo Calabrese è un uomo pratico. Ha venduto il quadro due volte: a lei la merce, a me la sua parola. Lei, signor Scarpa, era compreso nel prezzo.
 CLAIRE: Et voilà, un'asta truccata, come immaginavo. E il signor Keller, monsieur? Cosa devo dire al mio cliente, a Ginevra?
 OSTROVSKIJ: Il signor Keller, madame, riceverà una lettera di scuse. Lei torna a Parigi con una bella storia da raccontare.
 (Lev sfila la pistola a Scarpa e lo spinge a sedere su un letto di ferro.)
 OSTROVSKIJ: Lev. Il quadro. E il professore, con delicatezza. È un uomo prezioso. Ha nella testa cose che non si trovano in nessun archivio, e io intendo leggerle tutte.
-DAVIDE: Sono le dodici e ventotto. Fra due minuti la Squadra Mobile entra in quest'isola. Il commissario Dandolo è un uomo puntuale. E molto offeso.
+DAVIDE: Sono le dodici e ventotto. Fra due minuti la Squadra Mobile sbarca su quest'isola. Il commissario Dandolo è un uomo puntuale. E molto offeso.
 OSTROVSKIJ: Lei ha chiamato la polizia. Che gesto poco artistico, signor Brambilla. Mi delude un po', lo confesso.
 DAVIDE: Lei ha un tender e uno yacht a luci spente. Un vecchio di settantanove anni da portare in braccio le fa perdere cinque minuti. Stanotte cinque minuti sono la differenza fra le acque internazionali e una cella a Santa Maria Maggiore.
 OSTROVSKIJ: Continui, signor Brambilla, la ascolto con molto interesse. Finora il suo ragionamento non fa una piega.

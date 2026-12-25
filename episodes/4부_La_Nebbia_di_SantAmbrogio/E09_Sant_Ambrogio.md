@@ -64,7 +64,7 @@ DAVIDE: No, oggi entro con il mio nome, quello vero. Ed è molto peggio, credimi
 [SCENA 3 — Basilica di Sant'Ambrogio, la navata. Le sette meno un quarto. La messa è appena finita. Una dozzina di anziani, tre suore, un senzatetto addormentato nell'ultima fila. Le candele tremano davanti all'altare d'oro.]
 
 (Davide è in piedi accanto a una colonna. Su un'altra colonna, a metà navata, un serpente di bronzo è attorcigliato su se stesso. Un vecchio prete con la stola viola esce dalla sagrestia, appoggiato a un bastone. Si ferma davanti a lui.)
-ANSELMO: Allora, Don Davide, ha deciso cosa crede?
+ANSELMO: Allora, don Davide, ha deciso cosa crede?
 DAVIDE: Padre Anselmo, buongiorno. Non ho ancora deciso cosa credo, a essere sincero. Ma ho deciso dove venire a chiederlo, e mi pare già un passo avanti.
 ANSELMO: È già qualcosa. A Roma non sapeva neanche quello. (Lo guarda dall'alto in basso.) È dimagrito. E ha la barba di un evaso.
 DAVIDE: Sono un evaso, padre, non è un modo di dire. Lo dicono i telegiornali tutte le sere, con la mia foto in un angolo dello schermo.
@@ -79,7 +79,7 @@ DAVIDE: Certo, è il serpente di Mosè. Dicono che scenderà dalla colonna alla 
 ANSELMO: E da bambino, quando lo guardava durante la messa invece di ascoltare la predica, cosa pensava? Sia sincero, tanto ormai è caduto in prescrizione.
 DAVIDE: Che la fine del mondo era una cosa che si poteva controllare. Bastava guardare se il serpente si muoveva.
 ANSELMO: E adesso, che di fini del mondo ne ha viste parecchie da vicino, cosa pensa? Il serpente le sembra ancora un buon sistema d'allarme?
-DAVIDE: Adesso penso che il mondo finisce tutti i giorni, per qualcuno. E il serpente resta sempre lì.
+DAVIDE: Adesso penso che il mondo finisca tutti i giorni, per qualcuno. E il serpente resta sempre lì.
 ANSELMO (sorride): Ecco. Adesso è pronto. Il confessionale a sinistra, quello col legno scuro. L'hanno restaurato male, nel '98. Lei se ne accorgerà subito: è il suo mestiere.
 DAVIDE: Padre, devo essere onesto con lei fin dall'inizio: non sono qui solo per confessarmi. C'è un uomo che vuole fermare il paese, e mi serve aiuto.
 ANSELMO: Nessuno viene mai solo per confessarsi. Si viene per una cosa e si confessa l'altra. Prima l'altra, Davide. Poi parliamo d'affari.
@@ -92,7 +92,7 @@ ANSELMO: Nessuno viene mai solo per confessarsi. Si viene per una cosa e si conf
 DAVIDE: Non mi ricordo più le parole, padre. Le sapevo a memoria, da bambino, e adesso nella testa ho solo protocolli e numeri di telefono.
 ANSELMO: Nessuno se le ricorda. Le dica a modo suo. Dio capisce anche il milanese, con un po' di sforzo.
 DAVIDE: Mi benedica, padre, perché ho peccato. L'ultima confessione è stata con lei, a Roma. Ma quella non valeva. Ero vestito da prete.
-ANSELMO: Valeva più di quanto crede, glielo assicuro, perché le cose vere le ha dette lo stesso. Vada avanti, e non abbia fretta: qui il tempo è nostro.
+ANSELMO: Valeva più di quanto creda, glielo assicuro, perché le cose vere le ha dette lo stesso. Vada avanti, e non abbia fretta: qui il tempo è nostro.
 DAVIDE: A Roma ho mandato un rapporto. Un nome. Gianni Ruffo, un impiegato. Il lunedì dopo l'hanno ripescato nel Tevere. Il rapporto l'avevo firmato io.
 ANSELMO: Mi dica una cosa sola, e la pensi bene prima di rispondere: quando l'ha scritto, quel rapporto, sapeva che quell'uomo sarebbe morto?
 DAVIDE: No, non lo sapevo. Ma avrei dovuto saperlo, ed è questo che non mi perdono. Il mio lavoro è proprio quello: sapere prima degli altri.
@@ -116,7 +116,7 @@ DAVIDE: …Non lo so. Forse sì. Per salvarne altre.
 ANSELMO: Ecco la differenza tra lei e il suo generale. Lei ha detto "non lo so". Lui non l'ha mai detto in vita sua. Il dubbio non è una debolezza, Davide. È la porta da cui entra la grazia. Gli uomini senza dubbi hanno le porte murate.
 DAVIDE: E per penitenza, padre? Mi dia qualcosa di pesante, la prego, perché se me la cavo con tre Ave Maria non ci crederò neanche io.
 ANSELMO: Per penitenza, a Natale, lei starà con sua figlia e si farà chiamare come vuole lei. Senza correggerla. Neanche una volta. Anche se la chiama "consulente".
-DAVIDE (con un mezzo sorriso): È una penitenza dura, padre, più dura di quanto pensa. Lei non ha mai sentito come pronuncia "consulente" una quindicenne arrabbiata.
+DAVIDE (con un mezzo sorriso): È una penitenza dura, padre, più dura di quanto pensi. Lei non ha mai sentito come pronuncia "consulente" una quindicenne arrabbiata.
 ANSELMO: Lo so. Sono un gesuita. (Alza la mano dietro la grata.) Ego te absolvo a peccatis tuis, in nomine Patris, et Filii, et Spiritus Sancti.
 DAVIDE: Amen.
 ANSELMO: Questa volta vale, sa? Lei non è vestito da niente.
@@ -177,7 +177,7 @@ MALASPINA: Si è inginocchiato. Penitenza pubblica, davanti a tutta Milano, con 
 ANSELMO: Ecco. Un imperatore in ginocchio davanti a un vescovo. Non per debolezza. Perché aveva capito che c'è qualcosa sopra lo Stato. Lei lo capisce, generale?
 MALASPINA: Io capisco che oggi, sopra lo Stato, ci sono i mercati. E i mercati non vanno a messa.
 DAVIDE: Lei non crede in niente, generale. Né in Dio, né nello Stato, né negli uomini che ha cresciuto. Crede soltanto nella sua scacchiera.
-MALASPINA: Credo nell'Italia. È più di quanto puoi dire tu. Tu hai creduto in me. Era più comodo.
+MALASPINA: Credo nell'Italia. È più di quanto possa dire tu. Tu hai creduto in me. Era più comodo.
 (Davide fa un passo avanti. Si ferma. Le mani gli si chiudono a pugno, poi si riaprono, lentamente.)
 DAVIDE: Sì. Era più comodo. Credere in lei era come credere in Dio senza andare a messa. Lei decideva cosa era giusto, e io eseguivo. "Presto, ma pulito." Per vent'anni non mi sono chiesto niente.
 MALASPINA: E adesso ti chiedi tutto. Vedi? Ti ho fatto un regalo.

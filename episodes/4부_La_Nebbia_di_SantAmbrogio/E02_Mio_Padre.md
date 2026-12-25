@@ -27,7 +27,7 @@ DAVIDE: Come hai fatto a trovarmi? Non l'ha saputo nemmeno la polizia, e la poli
 GIULIA: Raga, è stato facilissimo. Zio Beppe ieri sera ha messo una storia su Instagram. Una foto vecchia, voi due da piccoli sul Naviglio. Scritto sotto: "Certi ritorni…" Con tre puntini.
 (Davide si volta lentamente verso il bancone.)
 BEPPE: Era un post sulla nebbia! Sulla nebbia che ritorna, come ogni anno a novembre! E l'ho tolto dopo un'ora, giuro!
-GIULIA: L'hanno visto in ottantasette, zio, ho controllato. Io l'ho vista per terza, e ho capito subito.
+GIULIA: L'hanno vista in ottantasette, zio, ho controllato. Io l'ho vista per terza, e ho capito subito.
 DAVIDE: Te set un pirla, Beppe. (Si volta verso Giulia.) Giulia, ascoltami. Devi tornare a casa. Adesso. Prima che la mamma si svegli.
 GIULIA: Sono venuta fin qui in bici, nella nebbia, e tu mi rimandi a casa dopo cinque minuti?
 DAVIDE: Sì. Perché se ti hanno vista uscire, ti hanno seguita. E se ti hanno seguita, tu non sei più una ragazza che va in bici. Sei un'esca.
@@ -175,7 +175,7 @@ ERNESTO: Avevo capito che facevi il lavoro di Ettore. E ti ho insegnato il suo t
 (Pausa.)
 ERNESTO: A tua madre ho detto solo: lavora in un ufficio militare, a Roma. Lei non ha fatto domande. Ma mi diceva: "Non chiedergli perché ha smesso. Se glielo chiedi, dovrà mentirti. Non farlo mentire a casa sua."
 (Davide torna a sedersi. Prende il bicchierino. Lo beve tutto d'un fiato.)
-DAVIDE: Sono stato il suo cane da tartufo. Venezia, Roma, Trieste. Un pezzo alla volta. E l'ultimo pezzo era qui. Da te. Mi ha scelto per questo, papà. Non perché ero bravo. Perché ero tuo figlio. (Pausa.) E non ti perdono.
+DAVIDE: Sono stato il suo cane da tartufo. Venezia, Roma, Trieste. Un pezzo alla volta. E l'ultimo pezzo era qui. Da te. Mi ha scelto per questo, papà. Non perché fossi bravo. Perché ero tuo figlio. (Pausa.) E non ti perdono.
 ERNESTO: "Dio perdona tante cose, per un'opera di misericordia." Lo dice Lucia all'Innominato. Io non ti chiedo di perdonarmi, Davide. Ti chiedo di finire il lavoro.
 
 ---

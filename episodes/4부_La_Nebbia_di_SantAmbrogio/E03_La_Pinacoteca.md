@@ -70,7 +70,7 @@ CUSTODE: Di notte due guardie. Una ronda ogni quaranta minuti. E le telecamere n
 DAVIDE: Perché mi dice tutto questo, signor Galli? Lei rischia il posto, e forse anche qualcosa di più del posto.
 CUSTODE: Perché vado in pensione il trentuno dicembre. E perché suo padre, nel '94, ha salvato mio figlio da una brutta strada. Gli ha dato lavoro in bottega per due anni. Senza contratto, senza domande. (Si alza.) La Pinacoteca chiude alle sette e un quarto. Buona visita, signor Colombo.
 DAVIDE: Signor Galli, un'ultima cosa. Se qualcuno le chiede di me, se viene qualcuno da Roma a fare domande…
-CUSTODE: Le dirò che lei somigliava a quel tizio della televisione. Ma più vecchio. E più brutto.
+CUSTODE: Gli dirò che lei somigliava a quel tizio della televisione. Ma più vecchio. E più brutto.
 
 ---
 

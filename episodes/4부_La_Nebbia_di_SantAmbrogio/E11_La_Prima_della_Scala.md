@@ -115,7 +115,7 @@ CLAIRE (al telefono): Vous vous trompez, monsieur, et depuis longtemps. J'avais 
 (Torna da Davide. Gli prende il bicchiere dalla mano, beve anche il suo.)
 CLAIRE: Ho appena finito la mia carriera, in trenta secondi e senza nemmeno alzare la voce. Mi serviva un altro sorso, per il coraggio.
 DAVIDE: Claire, guardami. Cosa hai fatto? Dimmelo chiaro, perché da qui ti ho vista diventare bianca come quella tovaglia.
-CLAIRE: Niente. Ho detto una parola. Non. È corta, in francese. In italiano è quasi uguale. (Lo guarda.) A Venezia mi hai detto che avevo una faccia che torna. Ecco. È tornata. Ma non per Parigi. E non montarti la testa: non per te. Per quella vecchia signora che dorme nel tuo palco. Per il tuo amico con il bar. Per tua figlia che ti chiama Davide. Per una volta voglio fare la cosa che non è scritta in nessun ordine.
+CLAIRE: Niente. Ho detto una parola. Non. È corta, in francese. In italiano è quasi uguale. (Lo guarda.) A Venezia ti ho detto che avevi una faccia che torna. Ecco: a quanto pare anche la mia è tornata. Ma non per Parigi. E non montarti la testa: non per te. Per quella vecchia signora che dorme nel tuo palco. Per il tuo amico con il bar. Per tua figlia che ti chiama Davide. Per una volta voglio fare la cosa che non è scritta in nessun ordine.
 DAVIDE: Lo sai cosa ti faranno, adesso, quelli di Parigi? Non ti perdoneranno mai un "no" detto al telefono durante un intervallo.
 CLAIRE: Un ufficio senza finestre. Forse peggio. (Sorride.) Ma ho visto il tuo ufficio, a Roma. Anche quello non aveva finestre. E guarda come sei venuto bene.
 DAVIDE: Resta il problema della valigetta di Santoro, Claire. Non la posa mai, me l'ha confermato Vitali due volte.

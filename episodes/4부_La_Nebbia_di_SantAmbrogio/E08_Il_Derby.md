@@ -128,7 +128,7 @@ VITALI: Dodici parole, in stampatello, con la sua calligrafia di sempre. Al cors
 DAVIDE: Dodici, sì. Come voleva lui, né una di più né una di meno.
 VITALI: Le passo al generale. Tra un'ora le avrà. All'intervallo, suo padre esce dalla tribuna e va verso l'uscita sedici. A piedi. Lì lo lasciano.
 DAVIDE: Se gli succede qualcosa, Corrado, anche solo un graffio sulla mano, sai già cosa succede dopo.
-VITALI: Lo so. So cosa mi farebbe. Mi ha insegnato anche questo. Ma le chiedo di credere che io, quel graffio, non lo voglio più di lei.
+VITALI: Lo so. So cosa mi farebbe. Mi ha insegnato anche questo. Ma le chiedo di credere che io, quel graffio, non lo voglia più di lei.
 (Vitali si infila il foglietto nel giaccone. Fa due passi. Si ferma, senza voltarsi.)
 VITALI: Davide. (Pausa.) Il biondo e Ferri non prendono ordini da me. Prendono ordini da Roma. Io non posso garantirle niente.
 DAVIDE: Grazie, Corrado. È il primo regalo onesto che mi fai da quando ci siamo rivisti, e non lo dimentico.

@@ -81,7 +81,7 @@ DAVIDE: Il cortile di un palazzo, a Roma, vicino al suo ufficio di allora. Lì l
 WANG: Le fontane si possono togliere. Sono matematica. L'acqua è un rumore stupido: fa sempre la stessa cosa. Le voci no.
 (Batte qualche tasto. L'onda verde si assottiglia. Da sotto, come da un pozzo, emerge una voce d'uomo.)
 SALA (registrazione): …ha abboccato. Domani entra in archivio. Come voleva lei.
-MALASPINA (registrazione): Bravo, don Matteo. Il ragazzo è bravo, ma è curioso. I curiosi trovano sempre quello che cerchi tu, se gli lasci credere che lo cercano loro.
+MALASPINA (registrazione): Bravo, don Matteo. Il ragazzo è bravo, ma è curioso. I curiosi trovano sempre quello che cerchi tu, se gli lasci credere che lo cerchino loro.
 SALA (registrazione): E dopo Pasqua, generale? Che cosa facciamo, quando avrà trovato quello che deve trovare?
 MALASPINA (registrazione): Dopo Pasqua lei sparisce, don Matteo. E la signorina Rinaldi diventa la nostra talpa. È già tutto nel sistema. Festina lente.
 (Clic. Fine della registrazione. Nella cantina, solo il ronzio delle ventole.)
@@ -119,7 +119,7 @@ NADIA: Allora il fiammifero si accende la sera prima. Lunedì sette. Sant'Ambrog
 DAVIDE: La sera della Prima alla Scala. Mezzo governo in platea, tutte le televisioni puntate sul sipario. Nessuno guarda i server, quella sera. Nemmeno quelli che dovrebbero.
 WANG: E la notte tra il sette e l'otto, se il sistema dei pagamenti si blocca, la mattina dopo nessuna banca sa più quanti soldi ha. Panico. E il panico, alle nove, vale quattro miliardi.
 DAVIDE: Non mi dica come lo farebbero, la prego. Non voglio saperlo, e soprattutto non voglio che lo sappia questa cantina.
-WANG: Non lo so nemmeno io, sciur Colombo. So soltanto contare. E so che chi conta così, ha già deciso.
+WANG: Non lo so nemmeno io, sciur Colombo. So soltanto contare. E so che chi conta così ha già deciso.
 NADIA: Mancano quattro giorni, Davide. Quattro giorni, e noi abbiamo un audio, un raviolo e un fondo in Lussemburgo.
 DAVIDE: E a lui manca ancora una cosa. Quella che è sotto un cielo dipinto, a Brera.
 NADIA: E l'audio? Deve averlo qualcuno fuori da questa cantina. Qualcuno con una toga.

@@ -58,7 +58,7 @@ GIULIA (messaggio): tu non spieghi mai niente, lo sai vero? ok, salgo, ma dopo m
 (Davide si fa largo piano fino a mettersi accanto a Ferri, aggrappato alla stessa maniglia di cuoio.)
 DAVIDE (piano): Ciao, Sergio. Bel giaccone, anche se il blu non ti ha mai donato. Al corso te lo dicevo che in pedinamento si vestono i colori della città.
 FERRI (senza voltarsi): Colombo. Mi avevano detto che eri morto, da qualche parte in Istria, dentro un fosso.
-DAVIDE: Me l'hanno detto anche a me. Poi ho controllato con calma e ho scoperto che non è vero, almeno per oggi.
+DAVIDE: L'hanno detto anche a me. Poi ho controllato con calma e ho scoperto che non è vero, almeno per oggi.
 FERRI: Spostati e torna nel tuo fosso, Colombo. Questa non è una cosa tua, e non ti conviene farla diventare tua.
 DAVIDE: È mia figlia, Sergio. È la cosa più mia che ho.
 NADIA (in cuffia): Il furgone è fermo alla fermata Cairoli. Portellone laterale aperto. Hai due minuti.
@@ -170,7 +170,7 @@ GIULIA: Boh, non lo so neanche io, onestamente. Te lo dico io quando ci arrivi, 
 CHIARA: Giulia!
 GIULIA: Mamma, sto bene. Giuro. Sto benissimo. Ho solo freddo ai piedi.
 (Chiara la abbraccia forte, poi la allontana per guardarla, le tocca la faccia, i capelli.)
-CHIARA: Ti hanno toccata? Ti hanno fatto qualcosa? Guardami negli occhi e dimmi la verità, Giulia, non quella che pensi che voglio sentire.
+CHIARA: Ti hanno toccata? Ti hanno fatto qualcosa? Guardami negli occhi e dimmi la verità, Giulia, non quella che pensi che io voglia sentire.
 GIULIA: Un tizio mi ha "rubato il portafoglio". Cioè, no. Ho fatto finta. E una sciura l'ha preso a ombrellate. È stato abbastanza epico, ma.
 DAVIDE: Ha fatto la cosa più intelligente di tutto il tram. Io stavo ancora parlando. Lei ha agito.
 CHIARA: E adesso dove la porto, secondo te? A casa no, perché sanno anche quale citofono suonare.

@@ -190,7 +190,7 @@ VITALI: Colombo! So che è qui. Il film di ieri sera era bello, ma il segnale l'
 VITALI: Non voglio fare del male a nessuno. Esca. Esca con le mani alzate, e parliamo. Come mi ha insegnato lei.
 DAVIDE (sottovoce, al padre): Il montacarichi è a trenta metri, dietro l'ultima rastrelliera. Ce la fai, se ti tengo io per il braccio?
 ERNESTO (sottovoce): Trenta metri? Con queste gambe? Neanche se mi porta la Madonnina in braccio.
-DAVIDE (sottovoce): Allora ti porto io, sulle spalle, come facevi tu con me alla fiera degli Oh Bej.
+DAVIDE (sottovoce): Allora ti porto io, sulle spalle, come facevi tu con me alla fiera degli Oh bej.
 ERNESTO (sottovoce): No. Ascoltami. Se prendono te, prendono le parole. Se prendono me, prendono un vecchio che non sa leggere un salmo al contrario.
 DAVIDE (sottovoce): Papà, minga. Non ti lascio qui, non stanotte, non con lui. Ti ho già lasciato solo per vent'anni, e mi bastano.
 ERNESTO (sottovoce): Davide. Per una volta nella tua vita, ubbidisci a tuo padre. Io sono vecchio e le parole non le so: tu sì, e tu devi uscire.

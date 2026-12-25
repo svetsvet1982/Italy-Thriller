@@ -147,7 +147,7 @@ CHIARA: E chi sarebbe, questo avvocato Ferraris? Non l'ho mai sentito nominare, 
 DAVIDE: Nessuno. Ferraris non esiste. È un nome di copertura dei servizi. L'ha inventato Malaspina vent'anni fa per il numero d'emergenza. Lo usiamo… lo usavamo per fingere di chiamare un dentista.
 (Chiara rilegge il foglio. Lentamente. Cambia espressione: è la faccia che ha in aula, quando trova la crepa.)
 CHIARA: Quindi un'identità fittizia dello Stato compare come rappresentante legale in una società privata. Che ha vinto un appalto pubblico del Ministero della Cultura. A Milano.
-DAVIDE: Sì, esattamente. Detto con le tue parole sembra molto più grave di quanto sembrava sul portatile di Nadia.
+DAVIDE: Sì, esattamente. Detto con le tue parole sembra molto più grave di quanto sembrasse sul portatile di Nadia.
 CHIARA: Questo non è un romanzo da stazione, Davide. Questo è un falso ideologico. In un atto pubblico. Più turbativa d'asta, forse. (Batte un dito sul foglio.) È un reato piccolo. Stupido. Quasi milanese. Ed è proprio così che cadono i grandi. Mai per gli omicidi. Per una firma sbagliata.
 DAVIDE: Come Al Capone e le tasse. Lo dicevi sempre, quando eri ancora una praticante e io facevo finta di studiare.
 CHIARA: Al Capone e le tasse. (Prende la foto del '94.) E questa? Chi sono questi due, con quella faccia da carbonari?
@@ -175,7 +175,7 @@ DAVIDE: Ma le ho promesso che le avrei detto tutto. Sabato, al bar di Beppe, gua
 CHIARA: Glielo dirai dopo. Quando sarai di nuovo un uomo con un solo nome. (Pausa.) Quattro. Quando è finita, ti consegni. A me. Non alla Conte, non a Roma. A me. Davanti a un avvocato vero.
 DAVIDE: Va bene. Accetto tutte e quattro le condizioni, anche la terza, anche se mi costa più delle altre.
 CHIARA: Dici "va bene" troppo in fretta. Come sempre, come quando ti chiedevo se saresti tornato per il compleanno di Giulia.
-DAVIDE: Questa volta lo dico in fretta perché è vero. Non perché voglio chiudere il discorso.
+DAVIDE: Questa volta lo dico in fretta perché è vero. Non perché voglia chiudere il discorso.
 (Chiara lo guarda. Strappa il foglio dal blocco. Lo piega in due.)
 CHIARA: Sai qual è la cosa peggiore? Che ti credo. Ti ho creduto in chiesa, al secondo minuto. Mi sono arrabbiata per non crederti, e non ci sono riuscita.
 DAVIDE: Perché mi hai creduto? Ti ho detto le stesse cose che avrebbe detto un colpevole, più o meno con le stesse parole.

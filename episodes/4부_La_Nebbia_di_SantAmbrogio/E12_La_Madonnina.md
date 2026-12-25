@@ -86,7 +86,7 @@ DAVIDE: Lei non ha mai capito Meneghino, generale. Meneghino non vuole diventare
 MALASPINA: Poesia, dialetto, folclore da osteria. Sono cose che si raccontano ai turisti, Davide, non ai servizi segreti di tre paesi.
 DAVIDE: No, non è folclore, è Milano, e lei non l'ha mai capita. (Pausa.) Anzi, no. Adesso ti do del tu anch'io, Ruggero. Vent'anni di Lei. Basta.
 (Malaspina lo guarda. Per un attimo, qualcosa nel suo viso si incrina.)
-DAVIDE: Tu mi hai scelto perché ero il figlio di Ernesto. Mi hai fatto diventare tutti: Brambilla, Don Davide, Sironi. Un restauratore, un prete, un assicuratore. Ogni volta un altro. Chiara me l'ha detto anni fa: "Tu eri sempre un altro." E aveva ragione. Ma sai qual è la cosa che non hai previsto?
+DAVIDE: Tu mi hai scelto perché ero il figlio di Ernesto. Mi hai fatto diventare tutti: Brambilla, don Davide, Sironi. Un restauratore, un prete, un assicuratore. Ogni volta un altro. Chiara me l'ha detto anni fa: "Tu eri sempre un altro." E aveva ragione. Ma sai qual è la cosa che non hai previsto?
 MALASPINA: Dimmela, allora. Sono quarant'anni che prevedo tutto, e sono curioso di sapere dove ho sbagliato i conti.
 DAVIDE: Che a forza di essere tutti, uno si stufa. E vuole tornare a essere uno solo, con un nome solo e una faccia sola.
 (Davide si china. Tra due guglie, in una cassetta del cantiere, ci sono frammenti di marmo rosa e bianco. Ne prende uno, grande come un pugno.)

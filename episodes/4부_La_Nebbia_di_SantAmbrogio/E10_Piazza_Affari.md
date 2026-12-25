@@ -98,7 +98,7 @@ NADIA: Mi sudano le mani, e non riesco a fermarle. Nessuno mi aveva mai detto ch
 DAVIDE (in cuffia): È perché le tue mani di solito stanno su una tastiera. Adesso sanno che sono importanti.
 (Sulla panchina, accanto a Davide, si siede una donna. Cinquant'anni, cappotto di montone, capelli corti grigi. Prende una castagna dal suo sacchetto senza chiedere.)
 CONTE: Buone, queste castagne, anche se un po' bruciate. Come lei, Colombo, che a forza di stare sul fuoco ha preso lo stesso colore.
-DAVIDE (piano, alla cuffia): Nadia, ascoltami bene e non dire niente. Qualunque cosa senti adesso, tu continua a copiare.
+DAVIDE (piano, alla cuffia): Nadia, ascoltami bene e non dire niente. Qualunque cosa tu senta adesso, continua a copiare.
 CONTE: Non si giri. Ho due agenti dietro la scultura e uno sulla metro. Lei è un uomo intelligente: non mi faccia correre. Ho cinquant'anni e un ginocchio di ottanta.
 DAVIDE: Ispettore Conte, se non sbaglio. L'ho vista in televisione, alla conferenza stampa su di me. Dal vivo è più simpatica, glielo devo dire.
 CONTE: E lei dal vivo è più basso, Colombo, ma non gliene faccio una colpa. (Tira fuori le manette.) Le mani, per piacere. Davanti, che fa freddo.
@@ -148,7 +148,7 @@ NADIA (tra sé): Chi mente spiega. Chi lavora sbuffa. E io, stasera, ho sbuffato
 CONTE: Gliel'ho preso senza zucchero, come lo prende lei. Ho letto anche questo, nel fascicolo, tra le abitudini e le allergie.
 DAVIDE: Lo stesso fascicolo dice anche che sono un assassino, ispettore. Se crede alla parte sul caffè, deve decidere se credere anche al resto.
 CONTE: Il fascicolo dice tante cose. Io ne credo la metà. Il problema è capire quale metà. (Apre una cartella.) Le sue impronte, su un bicchierino da grappa e su un tagliacarte sporco di sangue, nella libreria di Kovačič. A Trieste. Il dodici ottobre.
-DAVIDE: Il bicchierino l'ho toccato, dieci giorni prima, bevendo una slivovka con Milo. Il tagliacarte no. Ma le mie impronte ce le hanno da vent'anni, in un archivio a Roma. Chi ha l'archivio, ha le mie mani.
+DAVIDE: Il bicchierino l'ho toccato, dieci giorni prima, bevendo una slivovka con Milo. Il tagliacarte no. Ma le mie impronte ce le hanno da vent'anni, in un archivio a Roma. Chi ha l'archivio ha le mie mani.
 CONTE: E chi ce l'ha, questo archivio così comodo? Me lo dica chiaro, Colombo, che qui dentro i giri di parole non piacciono a nessuno.
 DAVIDE: Ce l'ha il generale Ruggero Malaspina, direttore delle operazioni dell'AISE. È l'uomo che mi ha addestrato e che adesso mi vuole morto.
 (Conte non si muove. Beve un sorso di caffè.)

@@ -208,7 +208,7 @@ NADIA: Lo so. Ma a me sei mesi fa hanno fatto la stessa cosa. Un fascicolo perfe
 DAVIDE: Me l'ha chiesto lui. "Il mio telefono. Non quello." È spento, e ha un codice.
 NADIA: Dammelo, ci provo stanotte. Se Lenzi era paranoico come dici, il codice non sarà certo la sua data di nascita.
 DAVIDE: Sei sicura di saperlo fare? Non è il telefono di un turista, è quello di un ispettore dell'ufficio interno.
-NADIA: Uàglio', ho aperto il telefono di un monsignore in quaranta minuti. Un ispettore di Roma è una passeggiata.
+NADIA: Uagliò, ho aperto il telefono di un monsignore in quaranta minuti. Un ispettore di Roma è una passeggiata.
 DAVIDE: Nadia. Stamattina gli ho risposto male. Mi ha chiesto se mi fidavo del generale. Io ho fatto lo spiritoso.
 NADIA: Tu fai sempre lo spiritoso quando hai paura. È il tuo modo di pregare.
 (Lei gli prende la mano. Per un attimo nessuno dei due parla. Il vento spinge contro il vetro.)

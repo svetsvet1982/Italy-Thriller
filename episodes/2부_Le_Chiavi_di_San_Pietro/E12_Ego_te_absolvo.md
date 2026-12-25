@@ -24,7 +24,7 @@ DAVIDE: Domani vado da Anselmo anch'io, per fare l'unica cosa che non ho ancora 
 
 ---
 
-[SCENA 2 — Basilica di San Pietro, un confessionale di legno scuro in fondo alla navata sinistra. Lunedì dell'Angelo, 6 aprile, ore 8.15. La basilica è quasi vuota. Una lucina verde accesa sopra la grata: "Italiano".]
+[SCENA 2 — Basilica di San Pietro, un confessionale di legno scuro in fondo alla navata sinistra. Lunedì dell'Angelo, 6 aprile, ore 8.15. La basilica è quasi vuota. Una lucina verde accesa sopra la grata: «Italiano».]
 
 (Davide si inginocchia. Si toglie la cuffia dall'orecchio e la spegne. La mette in tasca.)
 ANSELMO: L'ho sentita arrivare dal fondo della navata. Ha un passo da milanese, anche in talare. Non va mai piano, neanche in chiesa.
@@ -45,7 +45,7 @@ ANSELMO: Lui ha parlato a Dio. Dio non ha rotto niente. Lei sì. Sono due cose d
 DAVIDE: Mercoledì un prete vero è morto tra le mie braccia. Mi ha chiesto l'assoluzione. Io non gliel'ho data. Sarebbe stata falsa. Lui stava morendo, e io non volevo dargli una cosa falsa proprio alla fine. Abbiamo detto l'atto di dolore insieme. L'ho finito da solo.
 (Silenzio. Poi la voce di Anselmo, più bassa.)
 ANSELMO: Sa che quella è stata la cosa più sacerdotale che lei abbia fatto in queste quattro settimane? Non risponda. Vada avanti.
-DAVIDE: Ieri un ragazzo mi ha chiesto di confessarlo. Avevo in mano la sua vita e quella di migliaia di persone. E non ho detto le parole. Gliel'ho mandato a lei.
+DAVIDE: Ieri un ragazzo mi ha chiesto di confessarlo. Avevo in mano la sua vita e quella di migliaia di persone. E non ho detto le parole. L'ho mandato da lei.
 ANSELMO: Il ragazzo l'ho visto. Di quello che mi ha detto non le dirò niente, nemmeno sotto tortura. Ma le dico questo: lei ha fatto bene a mandarmelo.
 DAVIDE: E poi c'è mia madre. Rosa. È morta nel 2011. Mi portava a Sant'Ambrogio alle sei del mattino. Io qui ho indossato il suo Dio come un vestito preso a noleggio.
 ANSELMO: E com'era, quel vestito, una volta addosso? Le stava largo, stretto, le pungeva sulle spalle?
@@ -93,9 +93,9 @@ MEIER: Non mi ringrazi. Preghi per me. Anche se lei non è… ja. Preghi lo stes
 
 ---
 
-[SCENA 4 — Palazzo del Sant'Uffizio, appartamento del cardinale Ferrante. Martedì 7 aprile, ore 9.00. Scatoloni pieni di libri. Le pareti già spoglie. Rimane solo un crocifisso, e la libreria vuota di Sant'Agostino.]
+[SCENA 4 — Palazzo del Sant'Uffizio, appartamento del cardinale Ferrante. Martedì 7 aprile, ore 9.00. Scatoloni pieni di libri. Le pareti già spoglie. Rimane solo un crocifisso, e la libreria vuota di sant'Agostino.]
 
-FERRANTE: Le piacciono i traslochi, Don Davide? Io li trovo sempre un piccolo esame di coscienza, fatto con lo scotch.
+FERRANTE: Le piacciono i traslochi, don Davide? Io li trovo sempre un piccolo esame di coscienza, fatto con lo scotch.
 DAVIDE: Li ho fatti spesso, Eminenza, per lavoro. Non mi sono mai piaciuti, e ogni volta ho lasciato indietro qualcosa.
 FERRANTE: Neanche a me. In quarantasei anni di sacerdozio ho cambiato casa quattro volte. Questa è l'ultima. Si va in un convento sul lago di Bolsena. Le suore cucinano bene, dicono. Lei crede alle suore che cucinano bene?
 DAVIDE: E lei crede alle dimissioni per motivi di salute, Eminenza? Me lo chiedo da ieri sera, da quando ho letto il comunicato.
@@ -116,9 +116,9 @@ FERRANTE: Allora me lo dica adesso, prima che chiudano l'ultimo scatolone. Sono 
 DAVIDE: Una chiave, Eminenza. Non una chiave di ferro, come quelle di Pietro sugli stemmi. Una chiave di numeri.
 FERRANTE: E adesso dov'è, questa chiave di numeri? In mani sicure, spero.
 DAVIDE: È in una cassaforte, chiusa a doppia mandata. Almeno così mi hanno detto.
-FERRANTE: E di chi è, quella cassaforte? Questa è l'unica cosa che conta, Don Davide.
+FERRANTE: E di chi è, quella cassaforte? Questa è l'unica cosa che conta, don Davide.
 (Davide non risponde. Ferrante annuisce piano, come se la risposta fosse arrivata lo stesso.)
-FERRANTE: Ecco. Si faccia sempre questa domanda, Don Davide. Non dove sono le chiavi. Di chi è la cassaforte. Vada con Dio. O con chi le pare. Ma vada.
+FERRANTE: Ecco. Si faccia sempre questa domanda, don Davide. Non dove sono le chiavi. Di chi è la cassaforte. Vada con Dio. O con chi le pare. Ma vada.
 
 ---
 
@@ -150,16 +150,16 @@ NADIA (in cuffia): No. Ti prego. Non dire niente a nessuno, per ora. Neanche a l
 DAVIDE: Nadia, non chiedermi questo. Non posso stare zitto mentre ti fanno a pezzi con le tue stesse chiavi.
 NADIA (in cuffia): Ricordi la cosa che ti ho detto domenica? A Napoli la routine di notte non esiste. Qualcuno ha pensato a me per sette anni, Davide. Per sette anni ha preparato questo.
 DAVIDE: Io non ti lascio sola in questa storia, Nadia. Non dopo Venezia, non dopo tutte quelle notti in cuffia.
-NADIA (in cuffia): Tu prendi il treno per Milano e vai da tua figlia. E poi, quando torni, ti porto da Ciro. Me l'hai chiesto tu, a Venezia. Io te l'ho promesso la domenica delle Palme. E allora la mantengo, questa. Almeno questa. Le altre promesse, in questo mestiere, sono tutte di cartapesta.
+NADIA (in cuffia): Tu prendi il treno per Milano e vai da tua figlia. E poi, quando torni, ti porto da Ciro. Me l'hai chiesto tu, a Venezia. Io te l'ho promesso la Domenica delle Palme. E allora la mantengo, questa. Almeno questa. Le altre promesse, in questo mestiere, sono tutte di cartapesta.
 
 ---
 
 [SCENA 6 — Casa del Clero di Borgo Pio, la stanza di Davide. Martedì, ore 17.10. La valigia aperta sul letto. Lo specchio sopra il lavandino.]
 
 (Bussano. Monsignor Brennan sulla porta, senza la fascia, con gli occhi stanchi.)
-BRENNAN: I won't stay long, Don Davide, glielo prometto. Volevo solo… salutarla, prima che parta per Milano.
+BRENNAN: I won't stay long, don Davide, glielo prometto. Volevo solo… salutarla, prima che parta per Milano.
 DAVIDE: Entri pure, monsignore, si sieda sulla sedia. Il letto è occupato dalla valigia, come vede.
-BRENNAN: Ho lavorato con Matteo sei anni. Sei anni, Don Davide. Gli lasciavo le chiavi di casa quando andavo a Dublino. Look, come ho fatto a non vedere?
+BRENNAN: Ho lavorato con Matteo sei anni. Sei anni, don Davide. Gli lasciavo le chiavi di casa quando andavo a Dublino. Look, come ho fatto a non vedere?
 DAVIDE: Lei ha visto quello che lui le ha fatto vedere. Era molto bravo. La colpa è di Matteo, non sua.
 BRENNAN: Lei è gentile. Pregherò per lui. È strano, vero? Pregare per l'uomo che ti ha usato.
 DAVIDE: Non è strano, monsignore, è il suo mestiere. Lei lo fa bene, meglio di molti che ho visto qui dentro.
@@ -199,7 +199,7 @@ DAVIDE: Hai ragione, l'ho detto io e non posso rimangiarmelo. Allora domani andi
 (Davide chiude la chiamata. Guarda fuori: la periferia di Roma, i pini, il tramonto. Pensa a suo padre. Alle tre parole di Venezia che non ha mai detto a nessuno. Non le dice nemmeno adesso.)
 (Ore 21.15. Dopo Firenze. Il telefono vecchio vibra una volta. Un messaggio. Numero sconosciuto. Nessuna firma. Ma la punteggiatura è quella di Nadia.)
 NADIA (messaggio): Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui.
-(Davide fissa lo schermo. Chiama. Squilla una volta, due. Poi una voce registrata: "Il numero selezionato non è al momento raggiungibile.")
+(Davide fissa lo schermo. Chiama. Squilla una volta, due. Poi una voce registrata: «Il numero selezionato non è al momento raggiungibile.»)
 DAVIDE (tra sé): Nemmeno di lui. Lui chi, Nadia? Lui chi? Il generale, mio padre, o qualcuno che non ho ancora incontrato?
 (Richiama. Silenzio. Richiama ancora. Silenzio. Fuori, la galleria dell'Appennino inghiotte il treno. Nel finestrino nero c'è solo il riflesso di un uomo senza collarino.)
 

@@ -184,7 +184,7 @@ LENZI (al telefono): È la procedura. Ogni fonte nuova va comunicata alla centra
 DAVIDE: Una fonte nuova che ha paura, dottore. Più gente lo sa, più ha ragione ad averne.
 LENZI (al telefono): Roma non è "più gente", Colombo. Roma è Roma. Buonanotte.
 (Davide piega il foglio. Lo brucia nel portacenere del balcone. Poi apre i vecchi messaggi sul telefono. Scorre all'indietro, fino a febbraio.)
-DAVIDE (tra sé, leggendo): "Conta i ponti. A Venezia sono più di quattrocento." … "Uàglio', mangia qualcosa. Ti sento lo stomaco dalle cuffie." … "Madonna mia, Davide. Sei un disastro. Ma sei il mio disastro preferito."
+DAVIDE (tra sé, leggendo): "Conta i ponti. A Venezia sono più di quattrocento." … "Uagliò, mangia qualcosa. Ti sento lo stomaco dalle cuffie." … "Madonna mia, Davide. Sei un disastro. Ma sei il mio disastro preferito."
 (Scrive un messaggio al vecchio numero di Nadia: «Sono a Trieste.» Il dito resta sospeso sopra il tasto. Lo cancella, lettera per lettera.)
 DAVIDE (tra sé): Il tuo disastro preferito ha appena venduto un uomo a Roma. Per procedura, Nadia, come un impiegato qualunque.
 
@@ -215,6 +215,6 @@ DAVIDE: Arrivo.
 - **C.F. Elena Furlan**: Tirrene 확인이 4분 만에 끝났다는 점으로 Davide 위장을 간파. Davide = 알피니 **Morbegno 대대** 출신(본인 발언). Furlan은 자녀 둘, 고양이 한 마리. 작별 인사 "Mandi". 해군 잠수 영상(10/1 07:10, 수심 22m): AD-2 절단(닻 자국 200m), **북쪽 300m의 AD-3(무손상) 옆에 표식 없는 금속 '상자'(세탁기 크기, 띠 두 개로 고정, 해조류 없음 = 설치 2일 이내)**. 해군 레이더가 Marianne K.가 '걸어갔다'는 것을 확인. 10/1 11시 영상을 상부에 보고 → "기다려라, 손대지 마라" 이후 지시 없음.
 - Davide의 선택: Lenzi에게 궤적·윈치·일지·VDR·AIS·**Luka의 09시 약속**은 보고, Furlan 영상·상자·'명부 밖 승선자'는 숨김. Lenzi: "Lo riferisco a Roma stasera"(규정: 신규 정보원은 12시간 내 본부 보고), "Roma non è 'più gente'. Roma è Roma."
 - Giulia(영상통화): 그리스어 숙제, 역사 선생 "트리에스테는 가장 슬픈 도시". Davide가 Saba의 "scontrosa grazia" 인용. Ernesto가 일요일(9/27) 컵을 떨어뜨리고 "고양이 탓"(고양이 없음). Giulia가 처음으로 스스로 "**Ciao, papà**"라고 함.
-- Nadia의 옛 문자(2~4월): "Conta i ponti…", "Uàglio', mangia qualcosa. Ti sento lo stomaco dalle cuffie.", "Madonna mia, Davide. Sei un disastro. Ma sei il mio disastro preferito." Davide는 Nadia 옛 번호로 "Sono a Trieste." 쓰다 지움.
+- Nadia의 옛 문자(2~4월): "Conta i ponti…", "Uagliò, mangia qualcosa. Ti sento lo stomaco dalle cuffie.", "Madonna mia, Davide. Sei un disastro. Ma sei il mio disastro preferito." Davide는 Nadia 옛 번호로 "Sono a Trieste." 쓰다 지움.
 - 클리프행어: 10/3(토) 06:10경 Luka가 **Barcola 해안 바위 아래** 익사체로 발견. 부두에 신발 아래 쪽지 "Scusate."(이탈리아어 한 단어). Furlan이 06:40 전화.
 -->

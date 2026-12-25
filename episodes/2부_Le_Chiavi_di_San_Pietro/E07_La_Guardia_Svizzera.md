@@ -78,7 +78,7 @@ CLAIRE: Bonsoir, mon père. Lei cammina sotto la pioggia come un milanese. Senza
 DAVIDE: Madame Duval. Avevo il sospetto che prima o poi l'avrei rivista, ma speravo non proprio a Roma.
 CLAIRE: Gliel'avevo detto, a Venezia. Lei ha una faccia che torna. Ma non pensavo di ritrovarla con il colletto bianco. Le sta bene. La rende quasi onesto.
 DAVIDE: Quasi, appunto: il colletto fa i miracoli solo a metà. Che cosa ci fa a Roma, madame?
-CLAIRE: Pellegrinaggio. Quaresima. Penitenza. Scelga lei la parola. Ma la verità è che stiamo seguendo gli stessi soldi, signor Colombo. Pardon: Padre Colombo.
+CLAIRE: Pellegrinaggio. Quaresima. Penitenza. Scelga lei la parola. Ma la verità è che stiamo seguendo gli stessi soldi, signor Colombo. Pardon: padre Colombo.
 (Si fermano dietro una colonna. Claire abbassa la voce.)
 CLAIRE: Una società di Cipro. Caritas Orientis. Da un anno manda denaro a gruppi armati nel Sahel. Gruppi che sparano ai nostri soldati. Abbiamo seguito i soldi a ritroso. Cipro, poi Malta, poi un'opera pia con un nome latino.
 DAVIDE: Opera Fides, a Malta. È un nome che conosco già, purtroppo, e non da ieri.
@@ -128,7 +128,7 @@ MEIER: Padre, grazie di essere venuto. Prima del turno vengo sempre qui, dieci m
 DAVIDE: Ieri mattina mi hai detto che volevi parlare con un sacerdote. Non era solo per le candele, vero?
 MEIER: No, padre, non era solo per le candele, e lei l'aveva capito subito. Posso confessarmi?
 (Un silenzio lungo. Davide guarda l'altare. Le mani gli si stringono sulle ginocchia.)
-DAVIDE: Non adesso, Jonas. Non con me. Quello che porti dentro merita un sacerdote migliore di me. In basilica c'è Padre Anselmo, un gesuita di Como. Confessa in italiano e in tedesco. Ha ottantun anni e non si scandalizza di niente. Va' da lui.
+DAVIDE: Non adesso, Jonas. Non con me. Quello che porti dentro merita un sacerdote migliore di me. In basilica c'è padre Anselmo, un gesuita di Como. Confessa in italiano e in tedesco. Ha ottantun anni e non si scandalizza di niente. Va' da lui.
 MEIER: Ci andrò. Ma adesso posso parlare con lei? Non come confessione. Come… come si parla a un fratello più grande.
 DAVIDE: Questo sì, Jonas, questo posso farlo. Parla pure, senza fretta: siamo soli, a parte la signora del rosario.
 (Meier guarda le sue mani, grandi, da contadino.)
@@ -157,7 +157,7 @@ MEIER: Ja. Per qualsiasi cosa. Genau. Glielo prometto con tre dita, come davanti
 
 NADIA (in cuffia): Allora, è tornata la francese. Me l'hai scritto in tre parole, e già quelle mi hanno rovinato la cena.
 DAVIDE: È tornata, sì, con un ombrello rosso e la solita aria di chi sa tutto prima degli altri.
-NADIA (in cuffia): Rosso. Ma certo. Le francesi non hanno mai un ombrello nero, sarebbe troppo semplice. E ti dà ancora del Lei?
+NADIA (in cuffia): Rosso. Ma certo. Le francesi non hanno mai un ombrello nero, sarebbe troppo semplice. E ti dà ancora del lei?
 DAVIDE: Mi dà del "padre", Nadia, ed è molto peggio. Ogni volta che lo dice, sembra che rida di me.
 NADIA (in cuffia): Meglio. Così almeno ti ricordi che sei in servizio. Davide, devo dirti una cosa. Non so se è niente.
 NADIA (in cuffia): Quando ho segnalato il contatto con la DGSE, il generale mi ha richiamato dopo cinque minuti. Mi ha detto: "Non lo registri, Rinaldi. Me ne occupo io."

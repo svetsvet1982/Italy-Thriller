@@ -20,8 +20,8 @@ DAVIDE: Io, Eminenza, dopo appena due giorni a Roma? Pensavo che ci fossero deci
 FERRANTE: Non è un sacerdote? E non si diventa sacerdoti proprio per dire messa, anche nelle cappelle piccole, anche con la sciatica degli altri?
 DAVIDE: Certo, Eminenza, ha ragione. Sarà un onore celebrare a Santa Cecilia, e cercherò di non far rimpiangere troppo il cappellano.
 FERRANTE: Un onore? O un dovere? Nella vita di un prete non sono la stessa cosa, alla fine, quando si è abbastanza vecchi da capirlo?
-SALA: Ci saranno le suore dell'Archivio e due gendarmi in pensione, Don Davide. Un pubblico di intenditori, che conosce la messa meglio di molti vescovi.
-FERRANTE: Gli intenditori sono i più indulgenti. Sanno quanto è difficile. Buonanotte, Don Davide. Dorma, se ci riesce. Roma, di notte, è piena di campane.
+SALA: Ci saranno le suore dell'Archivio e due gendarmi in pensione, don Davide. Un pubblico di intenditori, che conosce la messa meglio di molti vescovi.
+FERRANTE: Gli intenditori sono i più indulgenti. Sanno quanto è difficile. Buonanotte, don Davide. Dorma, se ci riesce. Roma, di notte, è piena di campane.
 
 ---
 
@@ -72,8 +72,8 @@ NADIA (in cuffia): Dai, Meneghino. È mezz'ora. Poi andiamo a fare i conti di Di
 DAVIDE: Nadia, ascolta. Se ti chiedo di spegnere l'audio, durante la parte centrale della messa… lo fai, senza farmi domande?
 NADIA (in cuffia): Lo faccio, ma una domanda te la faccio lo stesso: perché? Se succede qualcosa, là dentro, io resto cieca e sorda.
 DAVIDE: Perché in quel momento non voglio testimoni. Non per la copertura, Nadia, ma per me. È l'unica cosa che ti chiedo.
-NADIA (in cuffia): Va bene. Dal Santo fino al Padre Nostro. Poi riaccendo, e se non sento la tua voce mando qualcuno.
-DAVIDE: Come fai a sapere la messa a memoria, tu che dici che è teatro? Dal Santo al Padre Nostro, senza neanche guardare un foglio.
+NADIA (in cuffia): Va bene. Dal Santo fino al Padre nostro. Poi riaccendo, e se non sento la tua voce mando qualcuno.
+DAVIDE: Come fai a sapere la messa a memoria, tu che dici che è teatro? Dal Santo al Padre nostro, senza neanche guardare un foglio.
 NADIA (in cuffia): Mia madre, Davide. Mia madre, tutte le domeniche fino ai diciotto anni. Adesso vai, che ti aspettano.
 
 ---
@@ -114,7 +114,7 @@ DAVIDE: Prendete, e mangiatene tutti: questo è il mio Corpo offerto in sacrific
 (Alza l'ostia. Ottorino suona il campanello. Le suore chinano la testa. Davide guarda il pane sopra di sé, e per un istante non sa cosa sta guardando.)
 DAVIDE: Mistero della fede.
 FEDELI: Annunciamo la tua morte, Signore, proclamiamo la tua risurrezione, nell'attesa della tua venuta.
-(Il Padre Nostro. Un altro clic nell'orecchio. Lo scambio della pace. Alla comunione, Davide lascia sull'altare la patena. Va al tabernacolo, lo apre, prende la pisside.)
+(Il Padre nostro. Un altro clic nell'orecchio. Lo scambio della pace. Alla comunione, Davide lascia sull'altare la patena. Va al tabernacolo, lo apre, prende la pisside.)
 DAVIDE: Il Corpo di Cristo.
 BENEDETTA: Amen.
 (Suor Benedetta riceve l'ostia. Poi alza gli occhi su Davide un secondo più del necessario.)
@@ -125,7 +125,7 @@ FEDELI: Rendiamo grazie a Dio.
 
 [SCENA 5 — La sagrestia. Dieci minuti dopo. Davide si sfila la casula. Le mani sono ancora umide.]
 
-BENEDETTA: Don Davide, sono Suor Benedetta, dell'Archivio Apostolico. Le ho letto il Deuteronomio. Spero che non abbia notato i miei errori, perché alle sette leggo come una gallina.
+BENEDETTA: Don Davide, sono suor Benedetta, dell'Archivio Apostolico. Le ho letto il Deuteronomio. Spero che non abbia notato i miei errori, perché alle sette leggo come una gallina.
 DAVIDE: Non ne ha fatto nemmeno uno, sorella, glielo assicuro. Ha letto meglio di me, e con una voce che si sentiva fino in fondo alla navata.
 BENEDETTA: Lei invece sì, uno l'ha fatto. Lei ha saltato una riga. E una riga, in quel punto, non è una virgola.
 (Davide piega la stola. Le mani si fermano a metà.)
@@ -134,7 +134,7 @@ BENEDETTA: Preghiera eucaristica seconda. "Ti preghiamo: santifica questi doni c
 DAVIDE: Lei ha un orecchio notevole, sorella. In seconda fila, alle sette del mattino, sentire una riga che manca non è da tutti.
 BENEDETTA: Ho trentadue anni di Archivio. Trovare le righe saltate è il mio mestiere. Di solito le saltano i copisti del Seicento. Non i preti di oggi.
 DAVIDE: Ero emozionato, glielo confesso. Era la mia prima messa a Roma, e a un certo punto mi si è annebbiata la vista sulla pagina.
-BENEDETTA: Può darsi. Ma la vista non si annebbia mai su una riga sola, Don Davide. Si annebbia su una pagina intera.
+BENEDETTA: Può darsi. Ma la vista non si annebbia mai su una riga sola, don Davide. Si annebbia su una pagina intera.
 (Lei piega la casula con gesti rapidi, esatti, come si piega una mappa.)
 BENEDETTA: E poi ha fatto una cosa curiosa. Aveva le ostie sull'altare, eppure per la comunione è andato al tabernacolo, come se quelle nuove non le bastassero.
 DAVIDE: Quelle del tabernacolo erano di domenica, e andavano consumate prima. Non mi sembrava giusto lasciarle lì ancora una settimana.
@@ -146,7 +146,7 @@ BENEDETTA: Sa qual è la riga che ha saltato? Quella in cui si chiama lo Spirito
 DAVIDE: Colombo, sì. Me l'hanno già fatto notare in molti, sorella, ma lei è la prima a farlo in una sagrestia.
 BENEDETTA: Allora non è un caso. In Archivio diciamo che i casi non esistono. Esistono solo documenti che non abbiamo ancora trovato. Venga a trovarmi, se un giorno le servono i morti.
 DAVIDE: I morti, sorella? Spero di non averne bisogno troppo presto, ma lo dice come se fosse un'offerta del tutto normale.
-BENEDETTA: Intendevo i documenti, Don Davide. È lo stesso, in fondo: anche loro parlano, se li si interroga. Hanno solo meno fretta.
+BENEDETTA: Intendevo i documenti, don Davide. È lo stesso, in fondo: anche loro parlano, se li si interroga. Hanno solo meno fretta.
 
 ---
 

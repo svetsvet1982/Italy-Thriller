@@ -75,7 +75,7 @@ FERRARIO: Lei? Lei chiederà scusa. A chi, lo sceglierà lei. Io, in ventidue an
 
 NADIA (in cuffia): Sei sveglio? Te lo chiedo per educazione, perché ti sento respirare da mezz'ora come uno che fissa il soffitto.
 DAVIDE: Sono le cinque. Qui non suona nessuna campana, eppure io mi sveglio lo stesso. In due settimane questi preti mi hanno rovinato il sonno per sempre.
-NADIA (in cuffia): Il treno è alle sette e dieci, il biglietto è sul telefono. È a nome di Don Davide Colombo, quindi non fare quella faccia quando lo controllano.
+NADIA (in cuffia): Il treno è alle sette e dieci, il biglietto è sul telefono. È a nome di don Davide Colombo, quindi non fare quella faccia quando lo controllano.
 DAVIDE: Il mio nome vero, con un "don" davanti. Il generale è un poeta, ma di quelli che scrivono le poesie sulle lapidi.
 NADIA (in cuffia): Dice che la bugia migliore si nasconde nella verità. Ti cercano e ti trovano: Davide Colombo, milanese, Porta Romana. Tutto vero. Solo il prete è finto.
 (Davide infila il colletto nella fessura della camicia. Non entra. Riprova.)
@@ -111,13 +111,13 @@ BRENNAN: Un prete milanese che sa leggere un bilancio. In Vaticano è come trova
 (Ride da solo. Alle sue spalle, un prete più giovane, magro, in clergyman impeccabile, prende la valigia di Davide senza chiedere.)
 SALA: Don Matteo Sala. Segretario del monsignore. E autista, e traduttore, e qualche volta badante, quando la mensa propone il tiramisù.
 BRENNAN: Matteo is my guardian angel. Senza di lui mi perdo tra il Torrione e la mensa, e qualche volta anche dentro il mio ufficio.
-SALA: Il monsignore si perde soprattutto alla mensa. Prego, Don Davide. La macchina è fuori, in divieto di sosta. Con la targa SCV si può peccare un po'.
+SALA: Il monsignore si perde soprattutto alla mensa. Prego, don Davide. La macchina è fuori, in divieto di sosta. Con la targa SCV si può peccare un po'.
 SALA: SCV, Stato della Città del Vaticano. Ma i romani la leggono "Se Cristo Vedesse". Cristo vede, naturalmente. È il suo mestiere.
 NADIA (in cuffia): Questo mi piace già. Nel senso che non mi piace per niente, e voglio il suo fascicolo prima che tu arrivi in camera.
 (Passano davanti a un bar della stazione. Brennan si ferma, guarda i cornetti alla crema con desiderio.)
 BRENNAN: In Quaresima ho rinunciato ai dolci, e lo sa tutto l'ufficio. Mi chieda come va, la prego, così almeno mi sfogo con qualcuno di nuovo.
 DAVIDE: Allora glielo chiedo volentieri, monsignore: come va la sua Quaresima, davanti a tutti questi cornetti alla crema?
-BRENNAN: Malissimo. Twenty days, e ogni giorno è peggio del precedente. Lei a cosa ha rinunciato, Don Davide, quest'anno?
+BRENNAN: Malissimo. Twenty days, e ogni giorno è peggio del precedente. Lei a cosa ha rinunciato, don Davide, quest'anno?
 (Un attimo. Davide sorride.)
 DAVIDE: Al mio vecchio lavoro. Mi sembrava un sacrificio abbastanza grande per una Quaresima sola.
 BRENNAN: Ah, right. Il commercialista. Matteo mi ha passato il suo curriculum. Ordinato a trentaquattro anni, prima dieci anni di bilanci. Una vocazione adulta.
@@ -160,18 +160,18 @@ MALASPINA (al telefono): Io so molte cose prima, Colombo. Le capisco dopo, come 
 [SCENA 6 — Casa Santa Marta, una saletta riservata al primo piano. Sera. Tavolo per quattro, tovaglia bianca, una lampada bassa.]
 
 (Il cardinale Ottavio Ferrante, settantadue anni, magro, la fascia rossa discreta sulla talare. Mangia poco, lentamente. Brennan parla molto. Sala versa l'acqua senza farsi notare.)
-FERRANTE: Le piacciono i carciofi, Don Davide? Le suore di questa casa li preparano alla romana da quarant'anni, e guai a chi lascia il gambo nel piatto.
+FERRANTE: Le piacciono i carciofi, don Davide? Le suore di questa casa li preparano alla romana da quarant'anni, e guai a chi lascia il gambo nel piatto.
 DAVIDE: Chi potrebbe dire di no a un carciofo romano, Eminenza, soprattutto quando le suore stanno guardando dalla porta della cucina?
 FERRANTE: Un milanese, forse? A Milano non si dice che noi romani mettiamo troppo tempo in tutto? Anche in cucina?
 DAVIDE: A Milano si dicono molte cose sui romani, e quasi tutte per invidia. Ma poi si viene a Roma a mangiare, ogni volta che si può. Non trova?
 FERRANTE: Trovo? E lei, venendo qui, ha trovato quello che cercava? O è ancora troppo presto per chiederlo a un uomo appena sceso dal treno?
 DAVIDE: Sono arrivato stamattina, Eminenza, e ho visto solo un binario e una stanza con un cartello sulla biancheria. Non è un po' presto per trovare?
 BRENNAN: You see, Matteo? Parlano già la stessa lingua. Io, dopo vent'anni, rispondo ancora alle domande con delle risposte, e tutti mi guardano come un bambino.
-FERRANTE: Gli irlandesi rispondono, e poi cantano, ed è per questo che li amiamo. E noi romani, invece, cosa facciamo, Don Matteo?
+FERRANTE: Gli irlandesi rispondono, e poi cantano, ed è per questo che li amiamo. E noi romani, invece, cosa facciamo, don Matteo?
 SALA: Noi ricordiamo, Eminenza. Tutto, e per sempre, anche le cose che gli altri farebbero bene a dimenticare.
 (Ferrante sorride appena. Si tocca le labbra con il tovagliolo.)
 FERRANTE: Mi dicono che lei era commercialista. Perché un uomo lascia i numeri per Dio? Non gli bastavano i numeri, che almeno tornano sempre?
-DAVIDE: Lei sarebbe contento, Eminenza, a contare i soldi degli altri per dieci anni, senza mai sapere a che cosa servivano davvero?
+DAVIDE: Lei sarebbe contento, Eminenza, di contare i soldi degli altri per dieci anni, senza mai sapere a che cosa servivano davvero?
 FERRANTE: Non è quello che facciamo anche qui? Contiamo i soldi degli altri. Le offerte delle vecchiette, i lasciti delle vedove. Non le sembra lo stesso lavoro?
 DAVIDE: Lo stesso lavoro, forse, con le stesse colonne e gli stessi totali. Ma per un padrone diverso, che controlla i conti in un altro modo. O sbaglio?
 FERRANTE: Chi può dirlo? Sant'Agostino pensava che anche il denaro, ben usato, salisse verso il cielo. Ma non diceva quanto tempo ci mette, vero?
@@ -179,7 +179,7 @@ BRENNAN: To be honest, Eminence, certi soldi non salgono. Scendono. Nei sotterra
 FERRANTE: Ah, sì? E da quando lei scende nei sotterranei, monsignore? Non mi risulta che la sua Quaresima preveda anche la speleologia.
 (Brennan arrossisce. Ride male.)
 BRENNAN: È un modo di dire, Eminenza, solo un modo di dire. Intendevo i conti vecchi, quelli archiviati. Don Davide comincia giovedì.
-FERRANTE: Sa quante congregazioni sono morte, in quarant'anni, Don Davide? E chi pensa che erediti, quando muore una congregazione?
+FERRANTE: Sa quante congregazioni sono morte, in quarant'anni, don Davide? E chi pensa che erediti, quando muore una congregazione?
 DAVIDE: La Santa Sede, di solito, secondo il diritto canonico. A meno che qualcuno non si dimentichi di chiudere i conti. Succede spesso, Eminenza?
 FERRANTE: Lei crede davvero che in Vaticano ci si dimentichi di qualcosa? Dopo duemila anni di archivi, di registri e di cardinali con buona memoria?
 DAVIDE: Credo che in Vaticano ci si ricordi di tutto. Ma che a volte si scelga di non saperlo. Non è così?
@@ -195,8 +195,8 @@ DAVIDE: Aveva più fede di me, Eminenza, molto più di me. Lei ci credeva senza 
 FERRANTE: Più fede di un sacerdote? Non è una cosa strana da dire, per un sacerdote, e per di più a un cardinale, alla prima cena?
 DAVIDE: Non è forse la cosa più vera che un sacerdote possa dire, davanti a qualunque cardinale e a qualunque tavola?
 (Ferrante lo guarda a lungo. Brennan tossisce. Sala sorride dentro il bicchiere.)
-FERRANTE: "Ubi Petrus, ibi Ecclesia." Lo conosce, Don Davide, o a Milano ve lo fanno dimenticare con il risotto?
-DAVIDE: È di Sant'Ambrogio, Eminenza: dove c'è Pietro, lì c'è la Chiesa. A Milano ce lo insegnano prima ancora del catechismo.
+FERRANTE: "Ubi Petrus, ibi Ecclesia." Lo conosce, don Davide, o a Milano ve lo fanno dimenticare con il risotto?
+DAVIDE: È di sant'Ambrogio, Eminenza: dove c'è Pietro, lì c'è la Chiesa. A Milano ce lo insegnano prima ancora del catechismo.
 FERRANTE: Il suo santo. E un po' anche il mio. Lo sapeva che ho fatto il viceparroco a Milano, alla fine degli anni Ottanta? Tre anni di nebbia e di risotto.
 DAVIDE: E cosa le è rimasto di quegli anni, Eminenza? Il risotto, che a Roma non sanno fare, o la nebbia, che a Roma non c'è?
 FERRANTE: Il risotto si dimentica. La nebbia, no. Non trova che la nebbia nasconda le facce, e poi le restituisca quando meno te lo aspetti?

@@ -22,9 +22,9 @@ RUFFO: Sandro non prestava mai niente. Nemmeno una penna. Diceva che le penne to
 DAVIDE: Allora gliela restituisco lunedì mattina, prima che torni, così non se ne accorge e non si arrabbia con nessuno.
 RUFFO: Lunedì, va bene. Lunedì. Se torna, lunedì, gliela rimette al suo posto, e nessuno dirà niente.
 (Ruffo resta fermo un momento di troppo. Poi indica il cartellino appeso sulla bacheca del corridoio: un foglio della Penitenzieria.)
-RUFFO: Ho visto che domani confessa, Don. Alla fine c'è il suo nome. Dalle tre alle sei.
+RUFFO: Ho visto che domani confessa, don. Alla fine c'è il suo nome. Dalle tre alle sei.
 DAVIDE: Me l'hanno chiesto ieri, e non ho potuto dire di no. Un prete nuovo, in Quaresima, non rifiuta un confessionale.
-RUFFO: Nessuno può dire di no, qui dentro, Don, nemmeno quando vorrebbe. Buonanotte, Don Davide, e non faccia troppo tardi.
+RUFFO: Nessuno può dire di no, qui dentro, don, nemmeno quando vorrebbe. Buonanotte, don Davide, e non faccia troppo tardi.
 
 ---
 
@@ -43,26 +43,26 @@ MALASPINA (al telefono): Ogni persona che si inginocchia lì davanti vedrà un p
 DAVIDE: E se qualcuno mi confessa un reato, generale? Cosa devo fare, alzarmi e chiamare la Gendarmeria dal confessionale?
 MALASPINA (al telefono): Lei non è un prete. Il sigillo non la riguarda. Mi riferisca tutto.
 DAVIDE: Tutto, generale? Anche quello che una vecchia signora mi dirà di sua nuora, o un ragazzino del suo compito in classe?
-MALASPINA (al telefono): Tutto quello che serve. "Dum Romae consulitur, Saguntum expugnatur." Mentre a Roma si discute, Sagunto cade. Buona confessione, Don Davide.
+MALASPINA (al telefono): Tutto quello che serve. "Dum Romae consulitur, Saguntum expugnatur." Mentre a Roma si discute, Sagunto cade. Buona confessione, don Davide.
 
 ---
 
 [SCENA 3 — Basilica di San Pietro, navata sinistra. Sabato, quindici e dieci. Una fila lunga davanti ai confessionali. Sul cartellino di uno: «Don Davide Colombo — Italiano».]
 
 (Dentro il confessionale, Davide indossa la stola viola. La grata di legno davanti a lui. Una vecchia signora romana, cappotto di astrakan, si inginocchia sbuffando.)
-SORA INES: Sia lodato Gesù Cristo. Lei è nuovo, se sente subito. Che fine ha fatto Padre Gregorio, che stava sempre qua il sabato?
+SORA INES: Sia lodato Gesù Cristo. Lei è nuovo, se sente subito. Che fine ha fatto padre Gregorio, che stava sempre qua il sabato?
 DAVIDE: Sempre sia lodato. Non lo so, signora, mi dispiace. Io sono qui solo per oggi, a dare una mano per la Quaresima.
 SORA INES: Peccato. Padre Gregorio è sordo, ce se confessava bene. Allora. Ho detto a mi' nuora che cucina come 'na capra.
 DAVIDE: Ah, capisco. E mi dica la verità, signora, visto che siamo qui per questo: sua nuora cucina davvero come una capra?
-SORA INES: Peggio, Don, molto peggio. Ma nun se dice, lo so. Davanti a mio fijo, poi. Lui ha fatto la faccia triste. E io me so' sentita 'na strega.
+SORA INES: Peggio, don, molto peggio. Ma nun se dice, lo so. Davanti a mio fijo, poi. Lui ha fatto la faccia triste. E io me so' sentita 'na strega.
 DAVIDE: Allora per penitenza, domani, dica una cosa gentile a sua nuora. Una sola, anche piccola, ma che la senta anche suo figlio.
-SORA INES: Una sola? E se nun me viene, Don? Io so' de Testaccio, a me le cose gentili me escono storte.
+SORA INES: Una sola? E se nun me viene, don? Io so' de Testaccio, a me le cose gentili me escono storte.
 DAVIDE: Allora le dica che il sugo era buono. È la cosa più semplice del mondo, e a Roma vale più di un complimento sul vestito.
 SORA INES: Pure se era 'na schifezza? Nun è 'n'altra bugia, quella, da venì a confessà sabato prossimo?
 DAVIDE: Soprattutto se era una schifezza, signora. Così vale doppio, e il Signore la segna nella colonna giusta.
 (Sora Ines ride piano, coprendosi la bocca. Davide alza la mano destra. La voce si abbassa, quasi si spezza.)
 DAVIDE: Dio, Padre di misericordia, ti conceda il perdono e la pace. E io… ti assolvo dai tuoi peccati nel nome del Padre e del Figlio e dello Spirito Santo.
-SORA INES: Amen. Lei ha una bella voce, Don, ma un po' triste, come quella de mi' marito buonanima. Mangi di più, che è tutto ossa.
+SORA INES: Amen. Lei ha una bella voce, don, ma un po' triste, come quella de mi' marito buonanima. Mangi di più, che è tutto ossa.
 (La vecchia se ne va. Davide resta un attimo con la mano ancora alzata. La abbassa lentamente.)
 NADIA (in cuffia): Davide? Tutto bene? Ti sento respirare come uno che ha appena fatto tre piani di scale.
 DAVIDE (in un sussurro): Spegni, Nadia, e non riaccendere finché non esco. Qui dentro non entri, né tu né il generale.
@@ -75,7 +75,7 @@ TOMMASO: Mi guarda male, da tre giorni. Quando passo in corridoio si gira dall'a
 DAVIDE: E ha ragione lui, sai, perché ha preso la colpa al posto tuo. Allora devi chiedere scusa a due persone, non a una.
 TOMMASO: A due persone? Ma il vaso era solo della nonna, non era di nessun altro.
 DAVIDE: Sì, a due: alla nonna, per il vaso, e al gatto, per la notte in balcone. Tutti e due si meritano le tue scuse.
-TOMMASO: Al gatto? Ma il gatto non capisce le parole, Don, è un gatto, mica una persona.
+TOMMASO: Al gatto? Ma il gatto non capisce le parole, don, è un gatto, mica una persona.
 DAVIDE: I gatti capiscono tutto, Tommaso. Fanno solo finta di no. Come i grandi, che fanno finta di non capire per non doversi scusare.
 (Il bambino ride. La madre, fuori, lo chiama. La fila avanza. Una donna sui cinquant'anni si inginocchia in silenzio. Per un lungo momento non dice niente.)
 VEDOVA: Non so cosa devo confessare. Mio marito è morto a gennaio. In ospedale, al Gemelli. Da allora non riesco più a pregare. Sono arrabbiata con Dio.
@@ -94,14 +94,14 @@ DAVIDE: Torni a parlargli, signora, anche urlando, anche di notte in cucina. Lui
 
 [SCENA 4 — Lo stesso confessionale. Diciassette e cinquanta. La fila è quasi finita. Un uomo si inginocchia. Non dice il saluto. Respira forte.]
 
-PENITENTE: Non mi assolva subito, Don, la prego. Prima mi ascolti fino in fondo, perché se mi interrompe non ho il coraggio di ricominciare.
+PENITENTE: Non mi assolva subito, don, la prego. Prima mi ascolti fino in fondo, perché se mi interrompe non ho il coraggio di ricominciare.
 DAVIDE: La ascolto, con tutto il tempo che le serve. Nessuno ci mette fretta, e la fila fuori è quasi finita.
 PENITENTE: Ho spostato dei soldi. Per anni. Da conti di frati morti. Martedì scorso ne ho spostati altri. Quasi quattrocentomila, a pezzetti. E morirà della gente.
 (Davide si irrigidisce. L'auricolare spento è sul legno, accanto alla sua mano. Non lo tocca.)
 DAVIDE: Come fa a saperlo, che morirà della gente? Glielo chiedo perché devo capire se è una paura sua o una cosa che le hanno detto.
 PENITENTE: Perché me l'ha detto chi mi fa firmare. Ha riso. Ha detto: "Tranquillo, i soldi non ammazzano nessuno. Sono le persone che ammazzano." E poi ha detto che presto si vedrà dove vanno. Che si vedrà in tutte le televisioni.
 DAVIDE: E chi è, questa persona che le dà gli ordini e ride? Non le chiedo di accusarlo, le chiedo solo di aiutarmi a capire.
-PENITENTE: Non le dico il nome, Don, non me lo chieda più. Lei lo conosce. Lo vede tutti i giorni.
+PENITENTE: Non le dico il nome, don, non me lo chieda più. Lei lo conosce. Lo vede tutti i giorni.
 (Una tosse secca, da fumatore. Davide chiude gli occhi.)
 PENITENTE: Io eseguo e basta. Trent'anni che eseguo. Ma Sandro voleva parlare. E adesso Sandro non c'è più.
 DAVIDE: Vuol dire che Sandro è morto? Me lo dica, se lo sa, perché c'è una donna a Roma che lo aspetta ogni giorno.
@@ -111,9 +111,9 @@ PENITENTE: Io sto parlando con lei. Lei è l'unico a cui posso dirlo senza morir
 (Silenzio. Davide stringe la stola tra le dita.)
 PENITENTE: Lei non lo può dire a nessuno, vero? È il sigillo. Neanche al Papa.
 DAVIDE (dopo un lungo momento): Il sigillo… è inviolabile.
-PENITENTE: Allora mi assolva, Don, adesso. Ho detto tutto quello che potevo dire, e non ce la faccio a tenerlo dentro un altro giorno.
+PENITENTE: Allora mi assolva, don, adesso. Ho detto tutto quello che potevo dire, e non ce la faccio a tenerlo dentro un altro giorno.
 DAVIDE: Non posso assolverla, se lunedì torna a firmare. Lo sa anche lei. Ci vuole il proposito, e lei non me l'ha promesso.
-PENITENTE: Lo so. Mia madre me l'ha insegnato a sette anni. Allora non mi assolva. Ma preghi per me, Don. Lei che ha la faccia nuova.
+PENITENTE: Lo so. Mia madre me l'ha insegnato a sette anni. Allora non mi assolva. Ma preghi per me, don. Lei che ha la faccia nuova.
 (L'uomo si alza. Attraverso la grata, Davide vede passare una giacca sformata, una cravatta allentata. Un uomo che si allontana verso l'uscita, curvo, e si accende una sigaretta prima ancora di arrivare alla porta di bronzo.)
 DAVIDE (tra sé): Ruffo.
 
@@ -192,7 +192,7 @@ DAVIDE: Nadia, aspetta. Non come una fonte da spremere. Come una persona da prot
 NADIA (in cuffia): Lo scrivo così, te lo leggo mentre lo scrivo: "Soggetto a rischio. Richiesta protezione immediata." Va bene, così?
 DAVIDE: Va bene così, Nadia. Grazie. E mettici anche che ha tre figli, perché a volte le parole da sole non bastano.
 (Passano quaranta minuti. Davide non si muove. Il telefono di servizio vibra. Un messaggio cifrato. Nadia lo legge ad alta voce.)
-NADIA (in cuffia): Dal generale. "Ricevuto. La fonte è già stata neutralizzata. Non se ne occupi più. Buonanotte, Don Davide. M."
+NADIA (in cuffia): Dal generale. "Ricevuto. La fonte è già stata neutralizzata. Non se ne occupi più. Buonanotte, don Davide. M."
 DAVIDE: Neutralizzata, ha scritto? Che parola è, Nadia, per un uomo con tre figli e una cresima a maggio?
 NADIA (in cuffia): Nel nostro gergo vuol dire messa al sicuro. Fuori gioco. Lo prelevano stanotte, lo portano in un appartamento protetto, lontano dal Torrione.
 DAVIDE: Già fatto, in quaranta minuti, di sabato notte? A Venezia, per una macchina di scorta, abbiamo aspettato mezza giornata.

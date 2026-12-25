@@ -26,10 +26,10 @@ DAVIDE (tra sé, guardando il fiume): Requiem aeternam dona ei, Domine. (Una pau
 
 ---
 
-[SCENA 2 — Archivio Apostolico Vaticano, ingresso dal Cortile del Belvedere. L'ufficio di Suor Benedetta, una stanza stretta piena di faldoni. Ore nove. Una lampada verde, una tazza di caffè d'orzo.]
+[SCENA 2 — Archivio Apostolico Vaticano, ingresso dal Cortile del Belvedere. L'ufficio di suor Benedetta, una stanza stretta piena di faldoni. Ore nove. Una lampada verde, una tazza di caffè d'orzo.]
 
 BENEDETTA: Don Colombo, ci siamo già visti, anche se lei forse non se ne ricorda. Mercoledì scorso, alla messa delle sette, io ero in seconda fila, a sinistra.
-DAVIDE: Me lo ricordo benissimo, Suor Benedetta. All'uscita lei mi ha detto che avevo saltato una riga, e purtroppo aveva ragione.
+DAVIDE: Me lo ricordo benissimo, suor Benedetta. All'uscita lei mi ha detto che avevo saltato una riga, e purtroppo aveva ragione.
 BENEDETTA: Non gliel'ho detto per cattiveria, ma perché era vero. Qui dentro è un vizio professionale: contiamo le righe, anche quelle degli altri.
 (Davide le porge una lettera intestata. Lei la legge senza fretta, con gli occhiali sulla punta del naso.)
 BENEDETTA: "Ricerca storica sui patrimoni degli istituti religiosi soppressi." Per un ufficio di contabili, una frase quasi romantica. Chi l'ha scritta, lei o il suo capoufficio?
@@ -41,7 +41,7 @@ BENEDETTA: Questo lo dice lei. Io sono un'archivista: non giudico, cataloghi. (S
 BENEDETTA: Prima di aprirle le porte, una piccola prova. Qui dentro tutto è un esame, anche il caffè d'orzo. Mi dica cos'è, e non si limiti a leggere.
 (Davide si china sul foglio. Non legge. Lo inclina verso la lampada.)
 DAVIDE: Carta di stracci, vergata. Filigrana con un'àncora dentro un cerchio: cartiera dell'Italia centrale, inizio Seicento. Inchiostro ferrogallico, ha già cominciato a mangiare la carta qui, sulle aste delle lettere. La mano è di un notaio stanco. Scrive bene all'inizio, male alla fine.
-BENEDETTA: E il testo, Don Colombo? Un prete dovrebbe almeno sapere che cosa c'è scritto, oltre a come è stato scritto.
+BENEDETTA: E il testo, don Colombo? Un prete dovrebbe almeno sapere che cosa c'è scritto, oltre a come è stato scritto.
 DAVIDE: Il testo dice che un certo Marcantonio deve dei soldi a qualcuno. Come tutti i testi di quel secolo, del resto, e anche parecchi del nostro.
 (Benedetta lo guarda a lungo. Si toglie gli occhiali.)
 BENEDETTA: Un prete che guarda la carta prima delle parole. Non ne vedo molti, e quei pochi di solito non lavorano per un ufficio di contabili.
@@ -58,7 +58,7 @@ BENEDETTA: Tre sono rimasti qui, per un errore di inventario del 1871. Per un ar
 DAVIDE: E sul primo registro c'è scritto "Tu es Petrus", vero? Glielo leggo in faccia prima ancora che me lo dica.
 BENEDETTA: Sull'occhietto, in capitale romana, sotto le chiavi incrociate. Il papa voleva che i romani si fidassero: chi deposita al Banco, deposita presso Pietro.
 DAVIDE: Lei lo sa a memoria, come se l'avesse avuto sotto gli occhi ieri. Mi chiedo quante volte l'ha guardato, quell'occhietto.
-BENEDETTA: Ho una buona memoria, Don Colombo. È l'unica ricchezza che il voto di povertà mi ha lasciato tenere, e la custodisco con molta gelosia.
+BENEDETTA: Ho una buona memoria, don Colombo. È l'unica ricchezza che il voto di povertà mi ha lasciato tenere, e la custodisco con molta gelosia.
 
 ---
 
@@ -69,7 +69,7 @@ DAVIDE: Giovedì è tardi, sorella, troppo tardi per quello che devo fare. Non p
 BENEDETTA: Tardi per chi? Quei registri aspettano da quattrocento anni. Possono aspettare due giorni, e anche lei, che è molto più giovane di loro.
 DAVIDE (piano): Le persone no. Le persone non aspettano quattrocento anni: certe volte non arrivano nemmeno al lunedì mattina.
 (Benedetta lo guarda di traverso. Poi indica un leggio con un volume enorme, rilegato in tela grigia.)
-BENEDETTA: Intanto posso mostrarle questo. Il registro di sala. Ogni studioso che entra, firma. Ogni pezzo che apre, viene annotato. Anno per anno.
+BENEDETTA: Intanto posso mostrarle questo. Il registro di sala. Ogni studioso che entra firma. Ogni pezzo che apre viene annotato. Anno per anno.
 DAVIDE: Allora vorrei vedere il 1994, se non le dispiace, e soltanto quello. Il resto lo lascio volentieri ai due signori tedeschi in fondo alla sala.
 BENEDETTA: Perché proprio il 1994? Per un archivio è un anno qualsiasi: niente concili, niente conclavi, nessuno scandalo che io ricordi.
 DAVIDE: Perché è l'anno in cui qualcuno ha restaurato un quadro con una chiave nascosta sotto il colore.
@@ -93,7 +93,7 @@ BENEDETTA: Torni stasera. Alle dieci. Porta laterale, quella sul Cortile della P
 
 ---
 
-[SCENA 4 — Basilica di San Pietro, navata sinistra, vicino ai confessionali. Mezzogiorno. Turisti, guide con gli ombrellini alzati. Padre Anselmo esce da un confessionale con il cartellino "Italiano · English · Deutsch · Latine".]
+[SCENA 4 — Basilica di San Pietro, navata sinistra, vicino ai confessionali. Mezzogiorno. Turisti, guide con gli ombrellini alzati. Padre Anselmo esce da un confessionale con il cartellino «Italiano · English · Deutsch · Latine».]
 
 ANSELMO: Il milanese. Ha la faccia di chi non ha dormito. Venga, camminiamo. Se stiamo fermi, qualcuno si mette in fila per confessarsi con lei.
 (Camminano piano verso la cappella del Coro. Anselmo zoppica appena, con il bastone.)
@@ -137,7 +137,7 @@ MEIER: Halt. Fermi, per favore. Il passaggio è chiuso dopo le venti, e a quest'
 (Un giovane caporale della Guardia Svizzera, in uniforme blu da servizio notturno, esce dalla luce. Alto, biondo, la mano sulla radio.)
 BENEDETTA: Caporale, sono trent'anni che passo di qui, e le assicuro che conosco queste porte meglio di lei.
 MEIER: Trent'anni di giorno, sorella. Di notte è la prima volta che la vedo. E il padre non lo vedo mai.
-DAVIDE: Sono Don Davide Colombo, dell'Ufficio di Revisione Economica. Devo fare una verifica, e la sorella ha la gentilezza di accompagnarmi.
+DAVIDE: Sono don Davide Colombo, dell'Ufficio di Revisione Economica. Devo fare una verifica, e la sorella ha la gentilezza di accompagnarmi.
 MEIER: Caporale Jonas Meier. Lei è il prete di Milano, ho sentito parlare di lei in caserma. Ha l'autorizzazione scritta del Prefetto?
 DAVIDE: Il Prefetto è a Lisbona fino a giovedì, per un congresso. La sorella ha pensato che per una volta si potesse fare un'eccezione.
 MEIER: Allora anche l'autorizzazione è a Lisbona. Mi dispiace, padre, davvero, ma le eccezioni non le decido io.
@@ -150,7 +150,7 @@ MEIER: Lei guarda le porte come un soldato, padre. Non come un prete. Prima la s
 DAVIDE: Ho fatto gli alpini, caporale, prima del seminario. Certe abitudini ti restano addosso anche sotto la tonaca.
 MEIER: Alpini? Mein Grossvater… mio nonno ha fatto il soccorso in montagna con gli alpini, sul Gottardo. Diceva che erano matti ma onesti. Allora lei mi capisce. Ho giurato. Non a lei, non alla sorella. Ho giurato davanti alla bandiera, con tre dita alzate. Stanotte qui non passa nessuno senza carta.
 (Un silenzio. Benedetta abbassa le chiavi.)
-BENEDETTA: Ha ragione lui, Don Colombo, anche se mi costa ammetterlo. Torniamo indietro, prima che il caporale ci arresti tutti e due.
+BENEDETTA: Ha ragione lui, don Colombo, anche se mi costa ammetterlo. Torniamo indietro, prima che il caporale ci arresti tutti e due.
 MEIER: Devo scrivere un rapporto, padre: nomi, ora, motivo. È la procedura, non c'è niente di personale.
 DAVIDE: Lo scriva pure. Scriva anche che abbiamo obbedito, perché mi sembra giusto che resti traccia anche di questo.
 MEIER: Lo scrivo, ja. Con la penna, non al computer. Le cose scritte a mano si perdono meno.
@@ -171,7 +171,7 @@ BENEDETTA: Ettore mi disse, nel giugno del '94: "Se un giorno viene qualcuno a c
 DAVIDE: Quale domanda? Vianello amava le domande più delle risposte, questo me lo ricordo bene.
 BENEDETTA: Quella che Gesù fa ai discepoli, prima di dare le chiavi. Vos autem, quem me esse dicitis? E voi, chi dite che io sia?
 (Benedetta si volta verso di lui.)
-BENEDETTA: Lei, Don Colombo. Chi è? E non mi risponda con il nome del suo ufficio.
+BENEDETTA: Lei, don Colombo. Chi è? E non mi risponda con il nome del suo ufficio.
 (Un lungo silenzio. Davide gira il bicchiere tra le mani.)
 DAVIDE: Mi chiamo Davide Colombo. Questo è vero. Sono nato a Milano, a Porta Romana. Mia madre mi portava a Sant'Ambrogio alla messa delle sei. E un mese fa ho conosciuto Ettore Vianello. A Burano. Ero con lui quando è morto.
 (Benedetta non si muove. Il bicchiere le trema appena nella mano.)
@@ -191,7 +191,7 @@ BENEDETTA: È l'unica regola che ho infranto in vita mia. Fino a stasera, quando
 DAVIDE: Era innamorata di lui? Me lo perdoni, sorella, ma credo che sia la domanda che lei stessa si aspetta.
 BENEDETTA: No. Ero innamorata della sensazione di stare dentro una storia più grande di me. A ventotto anni le due cose si confondono facilmente.
 (Davide aspetta. Lei guarda le colonne del chiostro.)
-BENEDETTA: Poi ho lasciato il fidanzato, l'archivio, Roma. E sono tornata con un altro nome. Lei dovrebbe capirlo, Don Colombo. Sospetto che anche lei abbia più di un nome.
+BENEDETTA: Poi ho lasciato il fidanzato, l'archivio, Roma. E sono tornata con un altro nome. Lei dovrebbe capirlo, don Colombo. Sospetto che anche lei abbia più di un nome.
 (Davide non risponde. Benedetta annuisce, come se avesse risposto.)
 BENEDETTA: Domattina alle sette chiamo il Prefetto a Lisbona. Lo sveglio. Per una volta, la regola la piego dalla parte giusta.
 

@@ -13,7 +13,7 @@ DAVIDE: E se fossi soltanto un prete con una crisi di fede? Succede, padre, anch
 ANSELMO: Succede, sì. Ma i preti in crisi saltano la messa, non una riga. Lei ha fatto tutto il resto con una cura che i preti veri hanno perso da anni.
 DAVIDE: Allora cosa sarei, secondo lei? Un ladro che si è travestito per entrare nelle sagrestie e portarsi via i candelabri?
 ANSELMO: I ladri non saltano l'epiclesi. Rubano il calice e basta. Un giornalista, forse. O un poliziotto, con quella schiena dritta.
-DAVIDE: E se fossi davvero un poliziotto, padre, cosa cambierebbe per lei? Me lo chiedo sinceramente, non per metterla alla prova.
+DAVIDE: E se fossi davvero un poliziotto, padre, cosa cambierebbe per lei? Glielo chiedo sinceramente, non per metterla alla prova.
 ANSELMO: Allora sarebbe un poliziotto con una madre che pregava. Si vede anche quello. Non mi dica niente, figliolo. Davvero. Non voglio saperlo.
 DAVIDE: E adesso cosa farà, padre? Se fossi al suo posto, io non riuscirei a far finta di niente davanti a un uomo come me.
 ANSELMO: Io? Starò qui, tutti i pomeriggi, dalle quattro alle sette. Come da trent'anni. Se vuole tornare, torni. Se vuole mentirmi, mi menta: ci sono abituato. Ma non mi chieda di benedire quello che fa.
@@ -28,7 +28,7 @@ ANSELMO: Non ancora. Vada. E stia attento: in questa Basilica ci sono più occhi
 LANZA: Don Davide. Teresa Lanza, responsabile dei conti storici. Le dico subito come lavoro io: lei chiede, io rispondo, nessuno porta fuori niente. Nemmeno una penna.
 DAVIDE: Mi sembra giusto, dottoressa, e anzi la ringrazio della franchezza. Le penne, in certi uffici, sono più pericolose delle pistole.
 LANZA: Qui dentro lo sono di sicuro, perché scrivono quello che poi qualcuno legge. Monsignore, grazie dell'accompagnamento. Può andare.
-BRENNAN: Lei mi caccia sempre, Teresa. Ogni volta mi sento un chierichetto. Good luck, Don Davide, e non si faccia mangiare.
+BRENNAN: Lei mi caccia sempre, Teresa. Ogni volta mi sento un chierichetto. Good luck, don Davide, e non si faccia mangiare.
 (Brennan esce. Lanza accende uno schermo. Diciassette righe, diciassette codici.)
 LANZA: Piccoli Fratelli di San Zaccaria. Diciassette conti. La congregazione è stata sciolta nel 1998. Il patrimonio è passato alla Santa Sede. In teoria.
 DAVIDE: Lei dice "in teoria" con un tono che non mi piace, dottoressa. Mi spieghi cosa succede in pratica, se può.
@@ -43,19 +43,19 @@ DAVIDE: Quindi l'Opera Fides dà ordini ai conti dei frati. E i conti dei frati 
 LANZA: Una parte all'Opera Fides stessa, a Malta. Un'altra parte a una società di Cipro, che si chiama Caritas Orientis Limited.
 DAVIDE: Allora c'è un ente che ordina un bonifico e poi lo riceve. In pratica si paga da solo, con i soldi di diciassette conti di morti.
 (Lanza si toglie gli occhiali dalla fronte. Lo guarda per la prima volta con interesse.)
-LANZA: Lei è il primo che lo dice ad alta voce, Don Davide, in questa stanza. E le assicuro che ci sono passati in tanti.
+LANZA: Lei è il primo che lo dice ad alta voce, don Davide, in questa stanza. E le assicuro che ci sono passati in tanti.
 DAVIDE: E qualcuno, prima di me, l'aveva almeno pensato in silenzio? Perché a me sembra una cosa che si vede in mezza giornata.
 LANZA: L'aveva pensato il nostro contabile, Sandro Pace. Ma è in congedo da due settimane, e non so quando tornerà.
 (Si apre una porta laterale. Un uomo sui cinquantacinque, giacca sformata, cravatta allentata, una cartella sotto il braccio. Tossisce.)
 LANZA: Gianni, vieni pure. Don Davide, le presento Gianni Ruffo, dell'ufficio bonifici. È lui che esegue materialmente le disposizioni.
-RUFFO: Piacere, Don. Ecco gli ordini dell'ultimo trimestre. Tutti firmati, tutti protocollati. Io eseguo e basta.
+RUFFO: Piacere, don. Ecco gli ordini dell'ultimo trimestre. Tutti firmati, tutti protocollati. Io eseguo e basta.
 DAVIDE: Da quanto tempo lavora qui, signor Ruffo? Glielo chiedo perché lei mi sembra uno che ha visto passare molti monsignori.
 RUFFO: Trent'anni a giugno. Mia moglie dice che sono una stampante con la cravatta. Ordine in entrata, bonifico in uscita.
 DAVIDE: E le capita mai di leggere quello che stampa, signor Ruffo? Anche solo per curiosità, in una giornata noiosa?
 (Ruffo tossisce di nuovo. Una tosse secca, da fumatore.)
-RUFFO: Leggo i numeri. Le parole no. Le parole sono per i preti. Scusi, Don. Non intendevo…
+RUFFO: Leggo i numeri. Le parole no. Le parole sono per i preti. Scusi, don. Non intendevo…
 DAVIDE: Non si scusi, perché ha ragione lei. Le parole sono il nostro problema, e spesso non le sappiamo usare meglio di voi.
-RUFFO: Lei confessa a San Pietro, Don? Il sabato pomeriggio c'è sempre la fila. Io ci vado ogni tanto. È l'unico giorno in cui ho tempo.
+RUFFO: Lei confessa a San Pietro, don? Il sabato pomeriggio c'è sempre la fila. Io ci vado ogni tanto. È l'unico giorno in cui ho tempo.
 DAVIDE: Il sabato? Non credo proprio, signor Ruffo. Sono qui per i conti, non per le anime, e i conti mi bastano.
 RUFFO: Peccato. Le facce nuove fanno bene. Con le facce vecchie uno si vergogna, e poi finisce che non dice niente.
 (Ruffo posa la cartella ed esce, senza guardare nessuno. Lanza lo segue con gli occhi.)
@@ -99,7 +99,7 @@ BRENNAN: Allora? Teresa le ha fatto paura? Lei fa paura a tutti. Anche al cardin
 DAVIDE: Mi ha fatto vedere i conti di San Zaccaria, con molta precisione. Lei li conosce bene, monsignore, quei conti e quella congregazione?
 BRENNAN: Oh, i Piccoli Fratelli! Santi uomini. Scavavano pozzi in Mali, insegnavano a leggere. Padre Zaccaria Mori, l'ultimo superiore, era un mio amico. È morto nel 2003, in Burkina. Di malaria.
 DAVIDE: Mi dispiace per il suo amico, monsignore. E dopo la sua morte, cosa è successo ai loro conti, secondo lei?
-BRENNAN: Dopo, la loro opera è andata avanti. L'Opera Fides, a Malta. Gli stessi pozzi, le stesse scuole. È una cosa bella, Don Davide. I soldi dei morti che danno acqua ai vivi.
+BRENNAN: Dopo, la loro opera è andata avanti. L'Opera Fides, a Malta. Gli stessi pozzi, le stesse scuole. È una cosa bella, don Davide. I soldi dei morti che danno acqua ai vivi.
 (Davide beve il tè. Non risponde subito.)
 DAVIDE: Chi firma le autorizzazioni, ogni trimestre? Glielo chiedo per il verbale, monsignore, perché devo scrivere un nome nella colonna giusta.
 BRENNAN: Io. Le firmo io. Matteo mi porta le carte, io leggo l'intestazione, firmo. Look, mi fido delle persone. È il mio peccato. Mia madre diceva che ero nato senza la serratura.
@@ -129,7 +129,7 @@ LIVIA: No. Ma io conosco lei. Arrivato lunedì da Milano. Ex commercialista. Mes
 DAVIDE: Lei sa parecchie cose su di me, per essere una sconosciuta. Mi dica almeno chi è, signora, così siamo pari.
 LIVIA: Livia Carrà. Giornalista. Scrivo per chi mi paga, e ultimamente non mi paga nessuno.
 NADIA (in cuffia): È lei, Davide. Attento a quello che dici: non sa chi sei, e non deve saperlo, nemmeno per pietà.
-LIVIA: Due settimane fa ho mandato un file a gente che non esiste. Una settimana dopo, al Torrione arriva un prete nuovo che sa leggere i bilanci. Coincidenza, Don?
+LIVIA: Due settimane fa ho mandato un file a gente che non esiste. Una settimana dopo, al Torrione arriva un prete nuovo che sa leggere i bilanci. Coincidenza, don?
 DAVIDE: Signora, io sono un revisore. Mi manda la diocesi di Milano. Non so di quale file parli, e non so nemmeno a chi l'abbia mandato.
 LIVIA: Aò. Nun me pijà in giro. Ho quasi quarant'anni, e ho visto più preti finti io che un sagrestano di Trastevere.
 DAVIDE: Allora, con tutta quell'esperienza, saprà riconoscere anche uno vero, quando ce l'ha davanti sotto la pioggia.
@@ -146,7 +146,7 @@ LIVIA: La scrivania di Sandro. Non l'hanno svuotata, lo so. Sandro nascondeva tu
 DAVIDE: Perché lo dice proprio a me, che sono arrivato da tre giorni? Ci sono persone là dentro che lo conoscevano da anni.
 LIVIA: Perché tu sei l'unico là dentro che non c'era, quando è sparito. E perché Sandro diceva che al Torrione nessuno è quello che sembra. Manco i preti. Soprattutto i preti.
 (Gli mette in mano un biglietto da visita bagnato. Si tira su il cappuccio.)
-LIVIA: Buonanotte, Don. Daje. Fammi vedere che servi a qualcosa, perché finora di preti utili ne ho conosciuti due, e uno era mio zio.
+LIVIA: Buonanotte, don. Daje. Fammi vedere che servi a qualcosa, perché finora di preti utili ne ho conosciuti due, e uno era mio zio.
 
 ---
 
@@ -167,7 +167,7 @@ NADIA (in cuffia): Davide. Stamattina, quando la Lanza ha detto "Sandro Pace", h
 DAVIDE: Adesso mi controlli anche il respiro, Nadia? Non ti bastano le telecamere, i telefoni e i conti in Lussemburgo?
 NADIA (in cuffia): Sempre. È il mio lavoro. Ed è l'unico modo per sapere cosa pensi, visto che non me lo dici mai.
 DAVIDE: Quando torno davvero, mi porti da Ciro. Prometto che te lo dico là. Con una sfogliatella in mano.
-NADIA (in cuffia): Ciro chiude alle due. E tu non torni mai prima delle due. Buonanotte, Don Davide, e copriti, che a Roma il vento di marzo è traditore.
+NADIA (in cuffia): Ciro chiude alle due. E tu non torni mai prima delle due. Buonanotte, don Davide, e copriti, che a Roma il vento di marzo è traditore.
 
 ---
 

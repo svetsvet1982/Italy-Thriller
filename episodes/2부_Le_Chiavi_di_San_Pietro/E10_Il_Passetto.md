@@ -6,7 +6,7 @@
 
 [SCENA 1 — Appartamento sicuro, Trastevere. Domenica delle Palme, ore 21.55. Pochi minuti dopo.]
 
-DAVIDE: Diecimila candele, ha detto. Cosa vuol dire, Don Matteo? Non mi risponda con un'altra immagine da predica, perché stasera non ho pazienza.
+DAVIDE: Diecimila candele, ha detto. Cosa vuol dire, don Matteo? Non mi risponda con un'altra immagine da predica, perché stasera non ho pazienza.
 SALA: Vuol dire esattamente quello che dice, né più né meno. È Pasqua, e a Pasqua la gente accende le candele.
 DAVIDE: E chi le porta, le candele, in piazza? Un camion, un fornitore, una ditta con un nome? Mi dia un nome, Matteo.
 SALA: Adesso mi chiama per nome, come un vecchio compagno di seminario. Vede? Quando ha paura, diventa umano.
@@ -49,19 +49,19 @@ DAVIDE: Allora diglielo tu, a lui, e a quelli che lo aspettano. Io intanto corro
 
 (Davide sale l'ultima rampa di scale. È senza fiato. Sala è venti metri davanti a lui, fermo, appoggiato a un merlo.)
 DAVIDE: Matteo, fermati, ti prego. Non c'è nessun posto dove andare, lassù, e lo sai meglio di me.
-SALA: Non si avvicini, Don Davide. Resti dov'è, almeno finché non ho ripreso fiato.
+SALA: Non si avvicini, don Davide. Resti dov'è, almeno finché non ho ripreso fiato.
 DAVIDE: Non mi avvicino, te lo prometto. Guarda, ho le mani aperte, non ho niente, nemmeno il breviario.
 SALA: Lei ha corso con la talare. Bravo. Io, la prima volta, in seminario, sono caduto per le scale. Mi ci è voluto un anno per imparare a correre senza inciampare nell'orlo.
 DAVIDE: Dove vuoi andare, Matteo? Il Passetto finisce al Castello, e al Castello ci sono le guardie a ogni ingresso.
-SALA: Lo so dove finisce. Clemente VII ci è scappato nel 1527, con i Bernardichenecchi alle calcagna. Ce l'ha fatta, lui.
+SALA: Lo so dove finisce. Clemente VII ci è scappato nel 1527, con i lanzichenecchi alle calcagna. Ce l'ha fatta, lui.
 DAVIDE: Lui aveva qualcuno che lo aspettava dall'altra parte, con le porte aperte e i soldati pronti.
 (Silenzio. Sala si guarda intorno: i tetti, le finestre, le terrazze.)
 SALA: Anch'io avevo qualcuno. Mi avevano detto: "Il portone sarà aperto. Sali, cammina, al Castello c'è una macchina." Ma ho capito una cosa, salendo le scale.
 DAVIDE: Che cosa hai capito? Dimmelo, e poi scendiamo insieme prima che arrivi qualcun altro.
-SALA: Che non mi hanno aperto la portiera per farmi scappare. Me l'hanno aperta per farmi salire qui. In alto. Dove si vede bene. Un prete nero contro un cielo bianco, Don Davide.
+SALA: Che non mi hanno aperto la portiera per farmi scappare. Me l'hanno aperta per farmi salire qui. In alto. Dove si vede bene. Un prete nero contro un cielo bianco, don Davide.
 NADIA (in cuffia): Davide, ha ragione lui. Su quel muro siete due bersagli perfetti, scendete subito dalle scale.
 DAVIDE: Allora scendiamo insieme, Matteo. Adesso, senza discutere. Ti porto io giù, e nessuno ti tocca.
-SALA: Lei? Lei mi protegge, Don Davide? Come ha protetto Ruffo, il povero Gianni?
+SALA: Lei? Lei mi protegge, don Davide? Come ha protetto Ruffo, il povero Gianni?
 DAVIDE: Sì, proprio come non ho protetto Ruffo. È per questo che sono qui. Non voglio un altro morto sulla coscienza.
 SALA: Lei la coscienza la tiene ancora, con quel collarino addosso? Pensavo l'avesse lasciata a Milano.
 DAVIDE: La tengo male, lo ammetto, e ogni giorno peggio. Ma la tengo, ed è l'unica cosa mia che mi resta.
@@ -90,7 +90,7 @@ DAVIDE: Non lo so, Nadia. Da destra, credo, dai tetti verso il fiume. Da qui sot
 
 SALA (con un filo di voce): Ha visto? Una macchina c'era davvero, al Castello. Solo che non era per me. Era per portare via chi ha sparato.
 DAVIDE: Sta' zitto e risparmia il fiato, Matteo. L'ambulanza sta arrivando, sento già le sirene.
-SALA: No, non arriva niente, e lo sa anche lei. Mi assolva, Don Davide, finché sono ancora qui.
+SALA: No, non arriva niente, e lo sa anche lei. Mi assolva, don Davide, finché sono ancora qui.
 (Davide lo guarda. Non risponde.)
 SALA: Mi assolva, Davide. Lo so che non può. Lo dica lo stesso. Mi basta sentire le parole, anche se escono dalla bocca sbagliata.
 DAVIDE: No, non ti do una cosa falsa, Matteo, non adesso. Tu sai meglio di me che non vale, l'hai detto tu stesso domenica.
@@ -115,7 +115,7 @@ DAVIDE: Lo so. Sono le sei e quarantasei e ho le mani piene di sangue di prete. 
 FERRANTE: Lei stamattina non era alla Messa del Crisma. Saggio. I sacerdoti di Roma rinnovano le promesse sacerdotali. Lei cosa avrebbe rinnovato?
 DAVIDE: Niente, Eminenza, perché non ho mai promesso niente su quell'altare. Per questo non c'ero, e mi è sembrato l'unico gesto onesto della settimana.
 (Ferrante annuisce piano. Indica una sedia.)
-FERRANTE: Ho saputo di Don Sala. Ieri mattina. Sul Passetto, dove scappavano i papi. Lei crede alle coincidenze, Don Davide?
+FERRANTE: Ho saputo di don Sala. Ieri mattina. Sul Passetto, dove scappavano i papi. Lei crede alle coincidenze, don Davide?
 DAVIDE: E lei ci crede, Eminenza? Me lo dica prima lei, visto che conosce questa città da molto più tempo di me.
 FERRANTE: Io credo alla Provvidenza. È una coincidenza con un ufficio stampa migliore. E qui dentro, mi creda, gli uffici stampa non mancano mai.
 DAVIDE: Lei mi ha scritto: "Sono ricattato. Mi aiuti." Ho letto il biglietto tre volte, e adesso sono qui.
@@ -123,8 +123,8 @@ FERRANTE: Sì, è qui, e ne sono contento. E lei cosa pensa che io voglia da lei
 DAVIDE: So di non poterla dare, Eminenza, e credo che lei lo sappia da molto prima di me.
 FERRANTE: Allora siamo onesti, finalmente. Che sollievo. Quanto pesa un collarino che non è suo?
 DAVIDE: Pesa ogni giorno un po' di più, Eminenza. Stamattina, allo specchio, mi è sembrato di piombo.
-(Ferrante si alza. Va verso la libreria. Sposta una fila di volumi: le opere di Sant'Agostino, edizione maurina. Dietro, una cassetta di legno scuro.)
-FERRANTE: Dove si nasconde un libro? Tra i libri. Me l'ha insegnato un vecchio archivista, cinquant'anni fa. Diceva che nessun ladro ha la pazienza di leggere Sant'Agostino.
+(Ferrante si alza. Va verso la libreria. Sposta una fila di volumi: le opere di sant'Agostino, edizione maurina. Dietro, una cassetta di legno scuro.)
+FERRANTE: Dove si nasconde un libro? Tra i libri. Me l'ha insegnato un vecchio archivista, cinquant'anni fa. Diceva che nessun ladro ha la pazienza di leggere sant'Agostino.
 (Apre la cassetta. Dentro, un registro rilegato in pelle consumata, con fermagli di ottone.)
 FERRANTE: Banco di Santo Spirito. Libro mastro, dal 1605 al 1610. Lo cercava, vero?
 DAVIDE: Lo cercavo, sì. E so che l'ha firmato lei, all'uscita dall'Archivio, perché ho visto la scheda di estrazione con la sua firma.
@@ -134,7 +134,7 @@ FERRANTE: Mio fratello Arturo. Costruiva case, negli anni Novanta. Molte case. T
 DAVIDE: E chi lo sapeva, oltre a lei e a suo fratello? Un segreto così, di solito, ha almeno un altro custode.
 FERRANTE: Dio. Il mio confessore, che è morto. E poi, a quanto pare, qualcun altro. Qualcuno che sa leggere i vecchi registri meglio di me. Qualcuno con molta pazienza e nessuna fretta.
 DAVIDE: E loro le hanno chiesto il libro in cambio del silenzio. Uno scambio semplice, da contabili.
-FERRANTE: Mi hanno chiesto il libro. Io l'ho preso. Poi, sulla porta, mi sono chiesto: perché un mafioso o una spia vuole un registro di quattrocento anni fa? Che cosa c'è, in un libro di conti del Seicento, che vale più di un cardinale? Non mi sono risposto. Ma ho capito che, se lo volevano tanto, non dovevano averlo. A volte la fede è solo questo, Don Davide. Un'ostinazione nel posto giusto.
+FERRANTE: Mi hanno chiesto il libro. Io l'ho preso. Poi, sulla porta, mi sono chiesto: perché un mafioso o una spia vuole un registro di quattrocento anni fa? Che cosa c'è, in un libro di conti del Seicento, che vale più di un cardinale? Non mi sono risposto. Ma ho capito che, se lo volevano tanto, non dovevano averlo. A volte la fede è solo questo, don Davide. Un'ostinazione nel posto giusto.
 DAVIDE: Ma perché lo dà proprio a me, Eminenza? Potrei essere uno di loro, travestito meglio degli altri.
 FERRANTE: Potrebbe. Ma uno di loro non avrebbe tenuto la mano a Sala mentre moriva. Me l'ha detto la Gendarmeria. Lei pregava. Pregava bene.
 DAVIDE: Non so se pregavo davvero, Eminenza. So soltanto che non volevo lasciarlo morire da solo su quel muro.
@@ -166,7 +166,7 @@ DAVIDE: Gliela faccio, anche se non ho nessun diritto di farla. Lei gli voleva b
 (Benedetta chiude gli occhi un istante. Poi abbassa la lente sulla pergamena.)
 BENEDETTA: Ecco. Questa era la domanda giusta. Sì. Prima di Dio, gli volevo bene. Guardi qui. Sembrano tre forellini di tarlo, vero?
 DAVIDE: Sembrano proprio forellini di tarlo, sì. Se non me l'avesse indicato lei, avrei girato pagina senza vederli.
-BENEDETTA: I tarli non scavano in fila, Don Davide. I tarli non hanno senso dell'ordine. Ettore sì. Lui metteva in fila perfino le briciole sul tavolo della mensa.
+BENEDETTA: I tarli non scavano in fila, don Davide. I tarli non hanno senso dell'ordine. Ettore sì. Lui metteva in fila perfino le briciole sul tavolo della mensa.
 DAVIDE: Posso portarlo via, sorella? Solo per stanotte, glielo riporto domani mattina con le mie mani.
 BENEDETTA: Lo porti via. E poi lo riporti. Questo libro ha già passato troppe Pasque fuori di casa. E io sono troppo vecchia per aspettarlo altri trent'anni.
 

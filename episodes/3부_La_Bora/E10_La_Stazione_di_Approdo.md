@@ -111,7 +111,7 @@ DAVIDE: Sono di Milano, che è quasi lo stesso. E da noi la pistola ce l'ha semp
 ANA: Lei… lei l'ha lasciato andare. Mi puntava una pistola addosso, e lei l'ha lasciato uscire dalla porta.
 DAVIDE: Lui era il messaggio. La cassetta è la lettera. Chi l'ha mandato voleva che la trovassimo, oppure voleva vedere se la cercavamo.
 (Davide apre la cassetta. Sotto gli attrezzi, una chiavetta nera. Sopra, un'etichetta adesiva: Fenix Logistics — Magazzino 26.)
-NADIA (in cuffia): Uàglio'. Hai parlato con una pistola e hai vinto tu. Non ci credo. A Napoli ti farebbero sindaco.
+NADIA (in cuffia): Uagliò. Hai parlato con una pistola e hai vinto tu. Non ci credo. A Napoli ti farebbero sindaco.
 DAVIDE (piano): Neanche io ci credo, Nadia. Mi tremano le ginocchia, e per fortuna lui non le ha viste.
 
 ---

@@ -7,7 +7,7 @@
 [SCENA 1 — Deposito sotterraneo sotto il Cortile della Pigna. Mercoledì, le otto e venti. La torcia di Davide illumina il rettangolo vuoto nella polvere.]
 
 (Benedetta tiene ancora in mano la scheda di estrazione. Davide la fotografa, fronte e retro, con il telefono.)
-BENEDETTA: Devo informare il Prefetto, Don Colombo. È la regola, e stamattina ne ho già piegata una per lei.
+BENEDETTA: Devo informare il Prefetto, don Colombo. È la regola, e stamattina ne ho già piegata una per lei.
 DAVIDE: Mi dia due giorni, sorella, soltanto due. Dopo potrà raccontare al Prefetto tutto quello che vuole, compreso il mio nome.
 BENEDETTA: Due giorni per fare cosa? Qui sotto non c'è più niente da trovare, a parte un rettangolo di polvere.
 DAVIDE: Per chiedere al cardinale perché un uomo che non scende qui da vent'anni ci è sceso il giorno in cui sono arrivato io.
@@ -27,16 +27,16 @@ DAVIDE (piano): Lo so benissimo, Nadia, e non ho nessuna intenzione di sbagliare
 BRENNAN: Davide! Good morning. Anche lei in udienza dal Principe? Look, to be honest, oggi Sua Eminenza non è di ottimo umore.
 DAVIDE: Buongiorno, monsignore. Ho chiesto un colloquio spirituale con Sua Eminenza, dieci minuti appena, prima che cominci la sua giornata.
 BRENNAN: Spirituale. Con Ferrante. You're a brave man. Io con lui parlo solo di bilanci, ed esco sempre con il mal di testa. Matteo, hai sentito?
-(Il secondo prete, più giovane, elegante, con occhiali sottili, sorride appena. È Don Matteo Sala, il segretario di Brennan.)
+(Il secondo prete, più giovane, elegante, con occhiali sottili, sorride appena. È don Matteo Sala, il segretario di Brennan.)
 SALA: Ho sentito, monsignore. Don Davide cerca conforto nel posto più freddo del Vaticano. È molto ambrosiano.
-DAVIDE: A Milano siamo abituati al freddo, Don Matteo. È la nebbia che ci manca.
-SALA: Qui la nebbia la facciamo con le parole. Mi dicono che martedì sera lei era in archivio, tardi. Con Suor Benedetta.
+DAVIDE: A Milano siamo abituati al freddo, don Matteo. È la nebbia che ci manca.
+SALA: Qui la nebbia la facciamo con le parole. Mi dicono che martedì sera lei era in archivio, tardi. Con suor Benedetta.
 DAVIDE: Le notizie corrono in fretta, in Vaticano. Più in fretta dei cardinali, a quanto pare, e anche dei loro segretari.
-SALA: Le notizie no. Le guardie svizzere scrivono rapporti. E i rapporti, qui, si leggono come i Vangeli: a voce alta, a messa. Se le serve qualcosa dall'archivio, chieda a me. Conosco Suor Benedetta da anni.
+SALA: Le notizie no. Le guardie svizzere scrivono rapporti. E i rapporti, qui, si leggono come i Vangeli: a voce alta, a messa. Se le serve qualcosa dall'archivio, chieda a me. Conosco suor Benedetta da anni.
 BRENNAN: Matteo conosce tutti. He's our memory. Io dimentico i nomi, lui li ricorda tutti, anche i santi minori.
 SALA: Soprattutto i santi minori, monsignore. Sono quelli che fanno il lavoro sporco, mentre i grandi si prendono le statue e le processioni.
 (Brennan ride, sincero. Sala no. I due escono. Si apre la porta interna: un prete magro, sulla quarantina, con un'agenda di pelle sotto il braccio.)
-DON FABRIZIO: Don Colombo. Sono Don Fabrizio Orsi, segretario di Sua Eminenza. Il cardinale la aspetta in giardino. Preferisce parlare camminando.
+DON FABRIZIO: Don Colombo. Sono don Fabrizio Orsi, segretario di Sua Eminenza. Il cardinale la aspetta in giardino. Preferisce parlare camminando.
 DAVIDE: Camminando? Pensavo che a quest'ora Sua Eminenza preferisse una poltrona e un caffè ben caldo.
 DON FABRIZIO: Dice che le parole dette in piedi pesano meno. E che i muri, qui, hanno orecchie molto devote.
 
@@ -44,16 +44,16 @@ DON FABRIZIO: Dice che le parole dette in piedi pesano meno. E che i muri, qui, 
 
 [SCENA 3 — Giardini Vaticani, un viale di lecci sopra la Fontana dell'Aquilone. Le sette e un quarto. Luce bassa, merli, odore di terra bagnata. Ferrante cammina con un bastone d'ebano. Don Fabrizio resta dieci passi indietro.]
 
-FERRANTE: Lei ha chiesto un colloquio spirituale. Mi dica, Don Davide: di che cosa ha bisogno la sua anima, alle sette del mattino?
+FERRANTE: Lei ha chiesto un colloquio spirituale. Mi dica, don Davide: di che cosa ha bisogno la sua anima, alle sette del mattino?
 DAVIDE: Di verità, Eminenza. È una cosa di cui ultimamente sento molto la mancanza, e qui dentro non è facile trovarla.
 FERRANTE: E crede di trovarla in un giardino, dietro un vecchio cardinale? Non sarebbe più semplice cercarla in ginocchio?
 DAVIDE: In ginocchio ci ho provato, Eminenza, e più di una volta. Mi fanno male le ginocchia, e la risposta non è ancora arrivata.
-FERRANTE: Le ginocchia di un milanese. Ambrogio diceva: "Ubi Petrus, ibi Ecclesia." Dove c'è Pietro, lì c'è la Chiesa. Lei sa dove sta Pietro, Don Davide?
+FERRANTE: Le ginocchia di un milanese. Ambrogio diceva: "Ubi Petrus, ibi Ecclesia." Dove c'è Pietro, lì c'è la Chiesa. Lei sa dove sta Pietro, don Davide?
 DAVIDE: Sotto la cupola, dicono. E nel deposito della Pigna, armadio sessantaquattro, palchetto tre. Ma lì, da qualche giorno, Pietro non c'è più.
 (Ferrante non si ferma. Il bastone tocca la ghiaia, regolare.)
 FERRANTE: Lei frequenta luoghi umidi. Fa male, alla sua età. Chi l'ha mandata laggiù? Il suo ufficio? O il suo zelo?
 DAVIDE: Una scheda di estrazione, Eminenza, datata nove marzo. Era firmata da lei, e la sorella archivista ha riconosciuto la sua mano al primo sguardo.
-FERRANTE: Una firma. Sa quante firme mette un cardinale in un giorno? Lei ricorda ogni firma che ha messo, Don Davide?
+FERRANTE: Una firma. Sa quante firme mette un cardinale in un giorno? Lei ricorda ogni firma che ha messo, don Davide?
 DAVIDE: Ricordo quelle che mettono le persone in pericolo. Nel mio mestiere, Eminenza, sono le uniche firme che contano davvero.
 FERRANTE: E chi sarebbe in pericolo, per un vecchio registro del Seicento? I banchieri di Paolo V? Sono morti da un pezzo, non crede?
 DAVIDE: Un uomo è morto lunedì, nel Tevere. Lavorava alla banca, a duecento metri da lei, e prima di morire aveva molta paura.
@@ -62,7 +62,7 @@ FERRANTE: Gianni Ruffo. Ho detto messa per lui, ieri mattina. Da solo, nella mia
 DAVIDE: Sì, c'ero. In fondo, vicino alla porta, dove mi aveva consigliato di stare un vecchio confessore che conosce gli uomini.
 FERRANTE: Senza colletto, immagino. Perché un prete si toglie il colletto per andare a un funerale? Per non farsi riconoscere? O perché non si sente degno di portarlo?
 (Davide non risponde. Ferrante riprende a camminare.)
-FERRANTE: Sa che cosa mi ricorda lei, Don Davide? Gliel'ho detto alla nostra prima cena. Un ragazzo di Sant'Ambrogio. La messa delle sei, d'inverno. Sua madre in terza fila, a sinistra, con un velo blu.
+FERRANTE: Sa che cosa mi ricorda lei, don Davide? Gliel'ho detto alla nostra prima cena. Un ragazzo di Sant'Ambrogio. La messa delle sei, d'inverno. Sua madre in terza fila, a sinistra, con un velo blu.
 DAVIDE: Molti ragazzi servivano messa a Sant'Ambrogio, Eminenza. In quegli anni eravamo una piccola folla in cotta bianca, tutti con la stessa faccia assonnata.
 FERRANTE: Non tutti con quella faccia. Io ero un viceparroco di trentacinque anni, mandato da Roma a imparare la pazienza dei lombardi. Lei teneva il turibolo come se fosse una bomba. Si ricorda?
 DAVIDE: Mi ricordo il turibolo, quello sì, e il fumo che mi bruciava gli occhi. Delle facce dei preti, invece, non mi ricordo quasi niente.
@@ -77,16 +77,16 @@ FERRANTE: Ostaggi. Che parola moderna. Lei la usa con molta sicurezza. È un ter
 DAVIDE: È un termine che si impara in fretta, a Roma. Qui lo insegnano prima ancora del latino, e con molta più pratica.
 FERRANTE: Allora facciamo un patto di silenzio, come due vecchi confessori. Io non dico niente di lei. Lei non dice niente di me. E il registro?
 DAVIDE: Il registro, Eminenza. Dov'è? È l'unica domanda per cui sono venuto fin qui, e il silenzio non mi basta.
-FERRANTE: Dov'è Pietro? Dove sono le chiavi? Nostro Signore le ha date a un pescatore che lo aveva tradito tre volte. Lei crede che le chiavi stiano meglio nelle mani dei santi?
+FERRANTE: Dov'è Pietro? Dove sono le chiavi? Nostro Signore le ha date a un pescatore che lo avrebbe tradito tre volte. Lei crede che le chiavi stiano meglio nelle mani dei santi?
 DAVIDE: Credo che stiano meglio lontano da chi le vuole vendere. Ed è proprio per questo che sono preoccupato, Eminenza.
 (Ferrante lo guarda. Per un attimo, negli occhi stanchi, passa qualcosa di simile alla gratitudine. O alla paura.)
-FERRANTE: Su questo, Don Davide, siamo d'accordo più di quanto lei pensi. Il registro è dove nessuno lo può vendere. Non mi chieda di più.
+FERRANTE: Su questo, don Davide, siamo d'accordo più di quanto lei pensi. Il registro è dove nessuno lo può vendere. Non mi chieda di più.
 DAVIDE: E se glielo chiedessi lo stesso, Eminenza? Sono milanese: abbiamo la testa dura e pochissima fantasia.
 FERRANTE: Le risponderei con un'altra domanda. È il privilegio dell'età. Lei sa perché io dico messa alle sei, ogni mattina, da quarantasei anni?
 DAVIDE: No, Eminenza, non lo so. Me lo dica lei, perché proprio alle sei e da tanto tempo.
-FERRANTE: Perché ho peccato molto, e non sempre in latino. Ma alle sei, quando dico quelle parole, so che cosa tengo in mano. È l'unica cosa al mondo di cui sono ancora sicuro. Lei, Don Davide, di cosa è sicuro?
+FERRANTE: Perché ho peccato molto, e non sempre in latino. Ma alle sei, quando dico quelle parole, so che cosa tengo in mano. È l'unica cosa al mondo di cui sono ancora sicuro. Lei, don Davide, di cosa è sicuro?
 (Davide apre la bocca. La richiude. Ferrante annuisce, piano, come chi ha ricevuto la risposta che si aspettava.)
-FERRANTE: Torni a lavorare. E stia lontano dai luoghi umidi. Fabrizio, accompagni Don Colombo. Io resto con la Madonna. Lei, almeno, non mi fa domande.
+FERRANTE: Torni a lavorare. E stia lontano dai luoghi umidi. Fabrizio, accompagni don Colombo. Io resto con la Madonna. Lei, almeno, non mi fa domande.
 
 ---
 
@@ -98,7 +98,7 @@ LIVIA: Prima una domanda, e guardame in faccia quando rispondi. Gianni Ruffo. L'
 DAVIDE: No, signora, non l'abbiamo ammazzato noi. E le assicuro che avrei voluto con tutto me stesso che restasse vivo.
 LIVIA: "Voi" chi? Non me l'hai manco chiesto. Lo vedi? Lo sai benissimo chi sono, "voi".
 DAVIDE: So che lei ha mandato un file a qualcuno. E che dopo una settimana è arrivato un prete da Milano.
-LIVIA: Un prete che guarda le uscite prima de sedersi. Ma che stai a dì, che sei un prete. Io non so' scema, Don Davide.
+LIVIA: Un prete che guarda le uscite prima de sedersi. Ma che stai a dì, che sei un prete. Io non so' scema, don Davide.
 LIVIA: Gianni Ruffo ce l'aveva un nome, eh. E una madre a Centocelle che adesso accende candele. Se Sandro fa la stessa fine, io ve brucio tutti. Te, il tuo vescovo, e quelli che ti pagano.
 DAVIDE: Signora Carrà, ha ragione ad avere paura, e anche a essere arrabbiata. Ma mi ha detto che aveva qualcosa, e il tempo ci serve tutto.
 (Livia spegne la sigaretta. Tira fuori dalla borsa una busta. Dentro, un santino: un affresco antico, una donna con un bambino in braccio e, accanto, un uomo che indica una stella.)
@@ -160,7 +160,7 @@ NADIA: Gli hai nascosto una pista. Tu. Il chierichetto modello, quello che conse
 DAVIDE: Ho fatto rapporto su Ruffo, e Ruffo è finito nel fiume. Non voglio fare rapporto su Pace.
 NADIA: Davide, ascoltami, non puoi pensare davvero che il generale…
 DAVIDE: Non penso niente, Nadia. Sto solo zitto. È diverso, e per una volta voglio essere io a decidere quando parlare.
-NADIA: E allora pensa anche a questo. Stamattina Don Sala sapeva che martedì eri in archivio. Il rapporto della guardia svizzera è scritto a mano, me l'hai detto tu. Chi gliel'ha fatto leggere così presto? Le notizie non corrono, Davide. Qualcuno le porta. Come le zeppole.
+NADIA: E allora pensa anche a questo. Stamattina don Sala sapeva che martedì eri in archivio. Il rapporto della guardia svizzera è scritto a mano, me l'hai detto tu. Chi gliel'ha fatto leggere così presto? Le notizie non corrono, Davide. Qualcuno le porta. Come le zeppole.
 (Un silenzio. La radio esulta per un gol di dieci anni fa. Ciro, dal retro, batte le mani sulla pasta.)
 DAVIDE: Ieri sono andato al funerale di Ruffo. In fondo, vicino alla porta, come mi ha detto Anselmo.
 NADIA: E com'era? Raccontamelo davvero, non nella versione che metteresti in un rapporto.
@@ -187,7 +187,7 @@ CIRO (dal retro): Aggio sentito, eh! 'E cornetti mie so' 'e peggio, ma 'e recchi
 
 [SCENA 7 — Borgo Pio, davanti alla Casa del Clero. L'una e mezza di notte. Pioviggina. Un solo lampione acceso. Sotto il lampione, un uomo con l'ombrello nero.]
 
-(Davide scende da un taxi, a cento metri. Cammina rasente ai muri. L'uomo sotto il lampione si volta: è Don Fabrizio Orsi.)
+(Davide scende da un taxi, a cento metri. Cammina rasente ai muri. L'uomo sotto il lampione si volta: è don Fabrizio Orsi.)
 DON FABRIZIO: Don Colombo, finalmente. Cominciavo a pensare che stanotte non sarebbe più rientrato.
 DAVIDE: Don Fabrizio, è l'una e mezza di notte e sta piovendo. Che cosa ci fa qui sotto, da solo?
 DON FABRIZIO: Sua Eminenza mi ha detto di aspettarla. Anche tutta la notte, se serviva.
@@ -195,7 +195,7 @@ DAVIDE: Il cardinale sa che stanotte non ero in casa? E come fa a saperlo, se no
 DON FABRIZIO: Il cardinale non sa niente. Io non so niente. Io porto le lettere, padre. Non le leggo.
 (Tira fuori dalla tonaca una busta color avorio, senza stemma, chiusa con un sigillo di ceralacca rossa senza impronta.)
 DON FABRIZIO: Me l'ha data con le sue mani, dopo la Via Crucis. Mi ha detto: "Solo a lui. E poi dimentica la sua faccia."
-DAVIDE: E lei la dimenticherà davvero, Don Fabrizio? Non mi sembra un uomo che dimentica facilmente le facce.
+DAVIDE: E lei la dimenticherà davvero, don Fabrizio? Non mi sembra un uomo che dimentica facilmente le facce.
 DON FABRIZIO: Ho già cominciato. Buonanotte, padre. Preghi per lui. Stasera ha pianto, in cappella. Non l'avevo mai visto piangere.
 (Don Fabrizio si allontana sotto la pioggia, verso Porta Sant'Anna. Davide rompe il sigillo sotto il lampione. Un biglietto, una riga sola, scritta a penna stilografica, con mano tremante.)
 NADIA (in cuffia): Davide? Sei arrivato? Non mi hai mandato il segnale.

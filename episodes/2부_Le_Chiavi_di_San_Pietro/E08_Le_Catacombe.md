@@ -18,7 +18,7 @@ DAVIDE (con la voce rotta): Grazie, padre. Non sa quanto avevo bisogno di sentir
 ANSELMO: Non ringrazi me. È lei che l'ha mandato nel posto giusto. Per una volta, il postino falso ha consegnato la lettera all'indirizzo vero.
 DAVIDE: E poi, la sera stessa, l'ho mandato in un magazzino, di notte, a guardare in faccia degli assassini.
 ANSELMO: No. Lì ci è andato da solo. Gli uomini come lui ci vanno sempre da soli. Lei lo sa, perché è uno di loro.
-(Il telefono di Davide vibra. Sullo schermo: "L. C." Davide esce nel corridoio.)
+(Il telefono di Davide vibra. Sullo schermo: «L. C.» Davide esce nel corridoio.)
 LIVIA (al telefono): Pretino, sei seduto? M'ha chiamato Sandro. M'ha chiamato stanotte, è vivo, te lo giuro sulla testa mia.
 
 ---
@@ -90,7 +90,7 @@ DAVIDE (tra sé): Le carte restano. E le persone? Chi le pesa, le persone, quand
 
 LIVIA: Lo sai che canta nel coro? Sandro. Basso. Nel coro della sua parrocchia, a Monteverde. Ha una voce che non c'entra niente con la sua faccia.
 DAVIDE: E che faccia ha, il suo Sandro? Me lo descriva, così almeno al buio so chi sto cercando.
-LIVIA: Una faccia da impiegato. Gli occhiali, la riga da una parte, la camicia stirata dalla madre. E poi apre la bocca e canta il Requiem di Fauré, e ti viene da piangere.
+LIVIA: Una faccia da impiegato. Gli occhiali, la riga da una parte, la camicia stirata come gliela stirava sua madre, buonanima. E poi apre la bocca e canta il Requiem di Fauré, e ti viene da piangere.
 DAVIDE: E il primo appuntamento l'ha fatto in una catacomba. Un uomo pieno di sorprese, non c'è che dire.
 LIVIA: Mi ha detto: "Qui sotto c'è gente che ha amato qualcuno per sempre. Guarda le iscrizioni. Coniugi carissimi. Dulcissima. In pace." Io ho riso. Gli ho detto: "Ma che sei, un becchino romantico?"
 DAVIDE: E lui che cosa ha risposto? Non mi sembra un uomo che si offende facilmente.
@@ -202,12 +202,12 @@ DAVIDE: Mio Dio, mi pento e mi dolgo con tutto il cuore dei miei peccati…
 (Pace ripete in un soffio: «…mi pento e mi dolgo…»)
 DAVIDE: …perché peccando ho meritato i tuoi castighi, e molto più perché ho offeso te, infinitamente buono e degno di essere amato sopra ogni cosa.
 (Pace ripete, ancora più piano: «…sopra ogni cosa…»)
-DAVIDE: Propongo con il tuo santo aiuto di non offenderti mai più. Signore, misericordia. Perdonami.
+DAVIDE: Propongo con il tuo santo aiuto di non offenderti mai più e di fuggire le occasioni prossime di peccato. Signore, misericordia. Perdonami.
 PACE: Perdonami. (Sorride appena.) Lei la sa a memoria, come un chierichetto della prima comunione. Senza sbagliare nemmeno una parola, anche adesso.
 DAVIDE: La so da quando avevo sette anni, me l'ha insegnata mia madre in cucina. Non la dicevo da più di trent'anni.
 PACE: Allora l'ha detta anche per sé. Non faccia finta di no, padre: me ne sono accorto dalla voce.
 (Davide non risponde. Gli occhi gli si riempiono. Da lontano, voci, passi diversi, una radio dei carabinieri.)
-PACE: Dica a Livia… dica alla mia stella che il coro, domenica… che il basso lo trovino un altro.
+PACE: Dica a Livia… dica alla mia stella che il coro, domenica… che si trovino un altro basso.
 DAVIDE: Glielo dici tu. Domenica, in chiesa, davanti a tutto il coro. Glielo dici tu, Sandro.
 (Pace scuote la testa, piano. Gli stringe il polso con una forza improvvisa. Lo tira verso di sé.)
 PACE: Ascolti. L'ultima cosa. Il Chierico… al telefono… diceva "il nostro ufficio". "La nostra centrale". Come dite voi.

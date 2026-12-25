@@ -11,14 +11,14 @@ DAVIDE: Buona Pasqua anche a te, Nadia. Sono qui da mezz'ora a guardare i fiori.
 NADIA (in cuffia): Ho dormito con le coordinate. Tre notti. È un rapporto stabile, ormai. E non mi dicono niente di bello. Lì sotto, sulle carte nautiche, c'è solo mare. Mare e cavi. Passano dei cavi sul fondale, Davide. Telefonia. Dati.
 DAVIDE: Un vecchio crittografo non nasconde coordinate per indicarci un bel posto per fare il bagno. Se Ettore ha scelto quel punto, c'è un motivo preciso.
 NADIA (in cuffia): Lo so, ma Trieste può aspettare qualche giorno. Oggi abbiamo sessantamila persone e diecimila candele, e la mia testa non ce la fa a tenere tutto.
-(Davide guarda i fiori. Un giardiniere gli sorride, si toglie il cappello: "Buongiorno, padre." Davide risponde con un cenno.)
+(Davide guarda i fiori. Un giardiniere gli sorride, si toglie il cappello: «Buongiorno, padre.» Davide risponde con un cenno.)
 NADIA (in cuffia): Ti dico una cosa e poi non ne parliamo più. Stanotte, alle due, l'Ispettorato interno ha chiesto il registro dei miei accessi. Controllo di routine, dicono.
 DAVIDE: Un controllo di routine il giorno di Pasqua, alle due di notte? Nadia, questa è la cosa meno di routine che abbia sentito da mesi.
 NADIA (in cuffia): Appunto. A Napoli diciamo che la routine, di notte, non esiste. Ne parliamo dopo pranzo, se c'è un pranzo. Adesso va' al varco: la Cereria ha spostato la consegna da ieri mattina a stamattina alle sette, e ha aggiunto un terzo camion.
 
 ---
 
-[SCENA 2 — Varco di Porta Sant'Anna, area di controllo dei mezzi. Ore 7.05. Tre camion bianchi con la scritta "Cereria Santa Lucia s.r.l. — dal 1958". Guardie svizzere, gendarmi vaticani, un cane antiesplosivo.]
+[SCENA 2 — Varco di Porta Sant'Anna, area di controllo dei mezzi. Ore 7.05. Tre camion bianchi con la scritta «Cereria Santa Lucia s.r.l. — dal 1958». Guardie svizzere, gendarmi vaticani, un cane antiesplosivo.]
 
 HUBER: Don Colombo. Sergente Huber. Il caporale Meier ci ha lasciato la sua lista, prima di… ja. Prima. Dorme ancora. I medici dicono che forse sente quando gli parliamo. Io gli ho detto che oggi controlliamo i suoi camion. Spero che abbia sentito.
 CORSI: Ispettore Corsi, Gendarmeria vaticana. Padre, con tutto il rispetto per l'abito, mi spiega che cosa fa lei qui, a un varco di sicurezza?
@@ -93,7 +93,7 @@ CLAIRE: Respira, Davide. Ogni falso allarme è un'ora di vita in più, per lui e
 
 ---
 
-[SCENA 5 — Settore D, lato destro, verso il Braccio di Carlo Magno. Ore 10.35. La messa è cominciata. Dagli altoparlanti la voce del diacono canta la sequenza pasquale: "Victimae paschali laudes immolent christiani…"]
+[SCENA 5 — Settore D, lato destro, verso il Braccio di Carlo Magno. Ore 10.35. La messa è cominciata. Dagli altoparlanti la voce del diacono canta la sequenza pasquale: «Victimae paschali laudes immolent christiani…»]
 
 PELLEGRINA: Padre! Padre, scusi. Me la benedice 'sta coroncina? L'ho comprata ieri, a via della Conciliazione.
 (Una donna anziana, romana, gli tende un rosario di legno ancora nella bustina.)
@@ -118,7 +118,7 @@ DAVIDE (piano): Lo vedo.
 
 ---
 
-[SCENA 6 — Braccio di Carlo Magno, sotto il colonnato. Ore 10.50. L'ombra delle colonne. La folla a pochi metri, girata dall'altra parte. Dagli altoparlanti, il Vangelo: "Il primo giorno della settimana, Maria di Màgdala si recò al sepolcro di mattino…"]
+[SCENA 6 — Braccio di Carlo Magno, sotto il colonnato. Ore 10.50. L'ombra delle colonne. La folla a pochi metri, girata dall'altra parte. Dagli altoparlanti, il Vangelo: «Il primo giorno della settimana, Maria di Màgdala si recò al sepolcro di mattino…»]
 
 NADIA (in cuffia): Corsi e De Angelis lo hanno inquadrato. Ci sono tiratori sul colonnato, e stanno aspettando un tuo segnale.
 DAVIDE (piano): Nessuno spara e nessuno si avvicina, dillo a tutti. Se si avvicinano, lui preme, e allora è finita.
@@ -151,7 +151,7 @@ DAVIDE: Elia, ti dico una cosa che non dico mai. Io da bambino servivo messa. A 
 ELIA: E che vuol dire, questa storia? Non capisco cosa c'entra un vecchio che tossisce con me.
 DAVIDE: Vuol dire che anche nei giorni in cui non sai se c'è qualcuno lassù, sotto c'è sempre qualcuno. Guarda lì. La vecchia col rosario per il nipote in ospedale. La famiglia che mangia per terra. Il ragazzino scout. Sono sotto, Elia. Tutti.
 ELIA: Io non li conosco, padre. Non so niente di loro, e loro non sanno niente di me.
-DAVIDE: Neanche loro conoscono te. È questo che ti fa male. Non che sono felici. Che nessuno di loro sa come ti chiami.
+DAVIDE: Neanche loro conoscono te. È questo che ti fa male. Non che siano felici. Che nessuno di loro sa come ti chiami.
 (Il ragazzo abbassa la testa. Le spalle gli tremano.)
 ELIA: Lei non può capire, con quell'abito addosso. Lei è sempre stato qualcuno, per qualcuno.
 DAVIDE: Forse no. Ma so cosa vuol dire essere nessuno. Io sono nessuno da vent'anni. Ogni mattina mi sveglio e mi metto la faccia di un altro.
@@ -164,7 +164,7 @@ ELIA: Mi confessa, padre? Prima di tutto il resto. Prima di decidere qualsiasi c
 (Davide chiude gli occhi. Silenzio lungo. In cuffia, solo il respiro di Nadia.)
 DAVIDE: Ti ascolto, Elia. Tutto quello che vuoi dire, lo ascolto. Ma il perdono vero non è mio. Non è di nessun prete, in realtà. Noi lo portiamo soltanto. E io te lo voglio portare da uno che lo porta meglio di me. Oggi stesso.
 ELIA: Me lo giura?
-DAVIDE: Ho giurato una volta sola, a Roma, e non sono riuscito a mantenerlo. Te lo prometto, Elia, che per me adesso vale di più.
+DAVIDE: Ho giurato una volta sola, a Roma, e non sono riuscito a mantenerlo. Te lo prometto, Elia: per me adesso vale di più.
 ELIA: Ho paura che se mollo il telefono loro… loro lo sanno. Mi hanno detto che vedono tutto.
 DAVIDE: Loro non sanno niente di te, Elia. Lo hai detto tu: ti rispondevano alle quattro di notte. Ma oggi, quando avevi freddo alle sei, dov'erano?
 ELIA: E mia madre, padre? Cosa le diranno, a mia madre, quando la chiameranno?
@@ -195,7 +195,7 @@ DAVIDE: Digli che è vero, Nadia. Per una volta, in tutta questa storia, non hai
 
 ---
 
-[SCENA 8 — Via di Porta Angelica, accanto a un furgone della Polizia. Ore 12.05. Dalla piazza, attraverso le mura, arriva la voce del Santo Padre: "Urbi et Orbi". Poi il boato della folla. Poi le campane, tutte insieme.]
+[SCENA 8 — Via di Porta Angelica, accanto a un furgone della Polizia. Ore 12.05. Dalla piazza, attraverso le mura, arriva la voce del Santo Padre: «Urbi et Orbi». Poi il boato della folla. Poi le campane, tutte insieme.]
 
 NADIA (in cuffia): Senti le campane? Suonano per tutti quelli che sono in piazza. Oggi suonano anche per te, che tu ci creda o no.
 DAVIDE: No, Nadia, sono per lui. Sono per il ragazzo, che oggi ha deciso di restare vivo.
@@ -205,7 +205,7 @@ AGENTE: Non si può, padre, mi dispiace. Il ragazzo è in stato di fermo e non p
 DAVIDE: Mi dia due minuti soltanto. Resto qui fuori, sulla strada, e non lo tocco nemmeno con un dito.
 (L'agente esita. Poi si scosta. Davide si avvicina al portellone.)
 ELIA: Lei me l'ha promesso, padre, non se lo dimentichi. Il prete che porta il perdono meglio di lei.
-DAVIDE: Te lo porto stasera, te lo prometto ancora. Si chiama Padre Anselmo. Ha ottantun anni e non ha paura di niente.
+DAVIDE: Te lo porto stasera, te lo prometto ancora. Si chiama padre Anselmo. Ha ottantun anni e non ha paura di niente.
 (Elia annuisce. Guarda le campane, lassù, oltre il muro. Poi abbassa la voce, come in un confessionale.)
 ELIA: Padre, devo dirle un'ultima cosa, e poi basta. Loro mi avevano parlato di lei, prima di oggi.
 DAVIDE: Di me?

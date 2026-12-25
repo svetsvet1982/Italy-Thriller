@@ -62,7 +62,7 @@ NADIA (in cuffia): Guarda a ore due, vicino allo scalone. Il viceministro è app
 (Federico Arnaldi, cinquantotto anni, capelli argentati, sorriso da campagna elettorale, stringe mani. Accanto a lui, due uomini con l'auricolare. Più indietro, un uomo magro con una valigetta di cuoio nero.)
 NADIA (in cuffia): Quello con la valigetta. Maggiore Guido Santoro. L'aiutante del generale da quindici anni. Lo vedevo passare in corridoio a Forte Braschi. Non salutava mai. Il generale non lo vedo. Ma Santoro non va da nessuna parte senza di lui.
 (In quel momento, dall'alto dello scalone, un uomo in smoking grigio scende lentamente. Si ferma a metà. Alza appena il bicchiere verso Davide. Malaspina.)
-DAVIDE (piano): Eccolo, Nadia, è sullo scalone. Mi ha visto subito, e mi sta brindando addosso come a un vecchio amico.
+DAVIDE (piano): Eccolo, Nadia, è sullo scalone. Mi ha visto subito, e alza il bicchiere verso di me come verso un vecchio amico.
 
 ---
 
@@ -78,7 +78,7 @@ DAVIDE: Chiamami come ti viene, Corrado, non importa. Stasera non ho tempo per l
 DAVIDE (legge, piano): "Bel papillon. Te l'ha fatto tuo padre? R. M."
 NADIA (in cuffia): Che cosa ti ha scritto? Leggimelo, Davide, che da qui vedo solo che hai smesso di respirare per un secondo.
 DAVIDE: Mi fa i complimenti per il papillon. È il suo modo di dirmi che sa dove ho dormito, e con chi ho passato il pomeriggio.
-(Sul palcoscenico, la voce del vecchio monaco: "Il duolo della terra nel chiostro ancor ci segue…")
+(Sul palcoscenico, la voce del vecchio monaco: "Il duol della terra nel chiostro ancor ci segue…")
 NADIA (in cuffia): E il frate, invece, cosa sta dicendo? Io l'opera la capisco come tu capisci il napoletano stretto, cioè per niente.
 DAVIDE: Dice che il dolore del mondo ti segue anche in convento. Non c'è posto dove scappare.
 WANG (in cuffia): Io ho scaricato il libretto. Il frate in realtà è il nonno. L'imperatore morto. Fa finta di essere un monaco.
@@ -113,9 +113,9 @@ CLAIRE (al telefono): Et si je dis non? Si, pour une fois, je refuse tout simple
 VOCE DA PARIGI (al telefono): Vous ne direz pas non. Vous avez une carrière, Duval.
 CLAIRE (al telefono): Vous vous trompez, monsieur, et depuis longtemps. J'avais une carrière. (Chiude la chiamata.)
 (Torna da Davide. Gli prende il bicchiere dalla mano, beve anche il suo.)
-CLAIRE: Ho appena finito la mia carriera, in trenta secondi e senza nemmeno alzare la voce. Mi serviva un po' di coraggio liquido.
+CLAIRE: Ho appena finito la mia carriera, in trenta secondi e senza nemmeno alzare la voce. Mi serviva un altro sorso, per il coraggio.
 DAVIDE: Claire, guardami. Cosa hai fatto? Dimmelo chiaro, perché da qui ti ho vista diventare bianca come quella tovaglia.
-CLAIRE: Niente. Ho detto una parola. Non. È corta, in francese. In italiano è uguale. (Lo guarda.) A Venezia mi hai detto che avevo una faccia che torna. Ecco. È tornata. Ma non per Parigi. E non montarti la testa: non per te. Per quella vecchia signora che dorme nel tuo palco. Per il tuo amico con il bar. Per tua figlia che ti chiama Davide. Per una volta voglio fare la cosa che non è scritta in nessun ordine.
+CLAIRE: Niente. Ho detto una parola. Non. È corta, in francese. In italiano è quasi uguale. (Lo guarda.) A Venezia mi hai detto che avevo una faccia che torna. Ecco. È tornata. Ma non per Parigi. E non montarti la testa: non per te. Per quella vecchia signora che dorme nel tuo palco. Per il tuo amico con il bar. Per tua figlia che ti chiama Davide. Per una volta voglio fare la cosa che non è scritta in nessun ordine.
 DAVIDE: Lo sai cosa ti faranno, adesso, quelli di Parigi? Non ti perdoneranno mai un "no" detto al telefono durante un intervallo.
 CLAIRE: Un ufficio senza finestre. Forse peggio. (Sorride.) Ma ho visto il tuo ufficio, a Roma. Anche quello non aveva finestre. E guarda come sei venuto bene.
 DAVIDE: Resta il problema della valigetta di Santoro, Claire. Non la posa mai, me l'ha confermato Vitali due volte.
@@ -137,7 +137,7 @@ CLAIRE: Oh, pardon… pardon, monsieur. Je cherche… le petit… il piccolo… 
 SANTORO: Il bagno è in fondo al corridoio, signora, sulla destra. Esca, per favore, prima che chiami la sicurezza.
 (Claire inciampa. Lo champagne finisce sulla giacca di Santoro, sulle mani, sulla valigetta. Santoro impreca. Posa la valigetta sulla sedia per pulirsi.)
 CLAIRE: Mon Dieu! Je suis désolée… aspetti, aspetti, ho un fazzoletto…
-(Sul palcoscenico, i cannoni del coro. Il rogo si accende. Tutta la sala guarda in basso. Le mani di Claire, veloci, aprono e chiudono la valigetta mentre lei si china con il fazzoletto.)
+(Sul palcoscenico, gli ottoni e il coro a piena voce. Il rogo si accende. Tutta la sala guarda in basso. Le mani di Claire, veloci, aprono e chiudono la valigetta mentre lei si china con il fazzoletto.)
 NADIA (in cuffia): Che succede là dentro? Non vedo niente, la telecamera del corridoio inquadra solo la porta chiusa.
 DAVIDE: Succede Verdi.
 SANTORO: Lasci stare, le ho detto, non mi tocchi! Lasci stare! Se ne vada subito, signora, o la faccio accompagnare fuori.
@@ -163,7 +163,7 @@ DAVIDE: Il generale non vi aspetta più, maggiore. Non vi aspetta da un pezzo, e
 (Davide è sulla porta, con Vitali accanto. Gli agenti mettono la mano sotto la giacca. Vitali alza il tesserino.)
 VITALI: Fermi. Sicurezza AISE in teatro. Il responsabile sono io. Toglietevi le mani dalla giacca.
 SANTORO: Vitali, ma lei è impazzito? Quell'uomo è un latitante ricercato per due omicidi, e lei lo porta davanti al viceministro?
-DAVIDE: Signor viceministro, buonasera. Mi chiamo Davide Colombo. Mi hanno visto in televisione, ma la televisione dice sempre metà delle cose. Le chiedo solo una cosa: non tocchi quel tablet.
+DAVIDE: Signor viceministro, buonasera. Mi chiamo Davide Colombo. Mi avrà visto in televisione, ma la televisione dice sempre metà delle cose. Le chiedo solo una cosa: non tocchi quel tablet.
 ARNALDI: Ma lei… lei è quello accusato di due omicidi! L'ho visto al telegiornale, c'era la sua foto in tutte le edizioni!
 DAVIDE: Sì. E lei tra dieci secondi sarà quello che ha fatto crollare il sistema dei pagamenti europei. Con il suo pollice. Il suo nome sarà nei libri di storia, ma nella pagina sbagliata.
 ARNALDI: Maggiore, mi spieghi lei, per favore. Che cosa sta dicendo quest'uomo, e perché nessuno lo porta via?
@@ -192,7 +192,7 @@ CONTE: Signori, Polizia di Stato. Vi prego di seguirmi in silenzio. C'è il Gran
 WANG: Sono le ventidue e otto. La procedura parte tra due minuti, anche senza il pollice di Arnaldi e senza i moduli.
 NADIA: Parte lo stesso. Il generale non annulla mai niente. La spinge da fuori, dal dispositivo di Trieste. Vuole forzare la porta anche senza chiave.
 DAVIDE (in cuffia): Nadia, ce la fai a fermarlo da lì? Se ti serve qualcosa da dentro il teatro, dimmelo adesso e io corro.
-NADIA: Davide, stai zitto, ti prego. Per una volta in dodici anni, stai zitto tu e lasciami lavorare.
+NADIA: Davide, stai zitto, ti prego. Per una volta in otto anni, stai zitto tu e lasciami lavorare.
 (Le dita di Nadia corrono sulla tastiera. Wang le passa una chiavetta, poi un'altra.)
 WANG: Ventidue e nove, manca un minuto. Io ti tengo aperte le linee, tu pensa solo alla porta.
 NADIA: Ho il registro di ieri sera. So dove bussa. Gli chiudo la porta in faccia. Non serve una chiave per chiudere, basta sapere dov'è la serratura.
@@ -237,7 +237,7 @@ MALASPINA (in cuffia): Bravo. Vieni a salutarmi, Davide. Sopra la città. Dove l
 - **Filippo Sacchi**: Davide의 리체오 **Berchet** 동창(3B, 그리스어 번역 베끼던 친구), 연금 펀드 매니저. Davide: "내 일은 아무 일도 일어나지 않게 하는 것."
 - **Maggiore Guido Santoro**: Malaspina 부관 15년, 검은 가죽 서류가방. Malaspina 박스 = 2층(secondo ordine), 맞은편. Nadia·Wang = via Verdi의 승합차.
 - Malaspina 쪽지(1막, 안내원 통해): "Bel papillon. Te l'ha fatto tuo padre? R. M." 1막간 리도토에서 Claire에게 인사, "2막은 화형 장면".
-- **Claire의 선택**: DGSE("VOCE DA PARIGI") — 장군과 합의해 두 조각 회수 + Colombo 오늘 밤 제거, 증인 없이. Claire: "Et si je dis non?" → "J'avais une carrière." "Non"은 프랑스어·이탈리아어 같다. "Venezia에서 돌아오는 얼굴이라 했지. 돌아왔어. 파리 때문이 아니야." 대가 = 창문 없는 사무실, 혹은 그 이상.
+- **Claire의 선택**: DGSE("VOCE DA PARIGI") — 장군과 합의해 두 조각 회수 + Colombo 오늘 밤 제거, 증인 없이. Claire: "Et si je dis non?" → "J'avais une carrière." "Non"은 프랑스어나 이탈리아어나 거의 같다. "Venezia에서 돌아오는 얼굴이라 했지. 돌아왔어. 파리 때문이 아니야." 대가 = 창문 없는 사무실, 혹은 그 이상.
 - **2막 아우토다페 중 탈취**: 취한 프랑스 여자 연기, 샴페인을 Santoro에게 쏟음 → 가방 내려놓은 틈에 **강철 모듈 2개(라이터 크기)**를 빼고 **via Manzoni 담배가게에서 산 라이터 2개(빨강·파랑)**로 바꿔 넣음. 서비스 계단 2층 참에서 Davide에게 전달. "Gli italiani dicono sempre grazie quando vogliono dire un'altra cosa."
 - **2막간 작은 방**: Santoro가 Arnaldi를 태블릿 앞으로("얼굴, 그다음 엄지"). Davide+Vitali(AISE 극장 보안 책임자 신분) 저지. Santoro 가방을 열게 해 라이터 공개. Malaspina 박스는 그 막간 시작부터 비어 있음, 부하 무전 무응답. Arnaldi 철수. Santoro: "장군은 이 나라를 위해 큰 일을…" / Davide: "큰일의 값은 늘 작은 사람들이 치른다." Conte가 사복 2명과 Santoro·요원 2명 연행("Grande Inquisitore를 듣고 싶다").
 - **22:10 Nadia 차단**(3막 로드리고 옥중 장면 "Io morrò"): Malaspina는 트리에스테 장치로 밖에서 강행 → Nadia가 전날 기록으로 '문 두드리는 곳'을 알고 거부, 재시도도 거부. "Porta chiusa." Wang: "Chiusa. Non murata. 조각이 존재하는 한 다시 두드릴 수 있다." (기술 묘사 없음.)

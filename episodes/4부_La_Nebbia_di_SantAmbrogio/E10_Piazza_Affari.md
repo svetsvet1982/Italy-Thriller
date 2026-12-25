@@ -14,7 +14,7 @@ CHIARA: Un decreto di perquisizione d'urgenza per la sede milanese di Fenix Capi
 SORMANI: Fenix Capital. Un fondo regolare, con sede in Lussemburgo e avvocati in tre paesi. E la Borsa. Di domenica. Su che base?
 CHIARA: Su questa. (Posa sul tavolo una cartellina.) La registrazione di una telefonata tra un sacerdote, Matteo Sala, morto ad aprile a Roma, e un uomo che lo chiama "generale". Un elenco di sette nomi in codice ottenuto a Trieste. E un memo vocale di un ispettore dell'AISE, Tommaso Lenzi, ucciso a ottobre.
 SORMANI: Materiale interessante, non lo nego. Ma prima di leggerlo voglio sapere una cosa sola: chi le ha dato tutto questo, Bassi?
-CHIARA: Me l'ha dato una fonte, procuratore, e per il momento intendo proteggerla come previsto dal codice. Il materiale parla da sé.
+CHIARA: Me l'ha dato una fonte, procuratore, e per il momento intendo proteggerla. Il materiale parla da sé.
 SORMANI: Una fonte. La fonte ha un nome, Bassi? Per caso è un uomo ricercato per due omicidi, che lei ha sposato nel 2009?
 (Chiara non risponde. Sormani si toglie gli occhiali.)
 SORMANI: Lei sa cosa mi chiede. Mi chiede di firmare un atto contro un generale dei servizi, sulla parola dell'ex marito latitante. C'è un'incompatibilità grande come il Duomo. Lei dovrebbe astenersi.
@@ -28,13 +28,13 @@ CHIARA: Allora parlo della sua, di pensione, procuratore. Quella che le manca tr
 (Lungo silenzio. Sormani guarda fuori dalla finestra. La nebbia copre il cortile.)
 SORMANI: Il decreto per Fenix no. Senza un atto formale della Finanza non regge una mattina. Ma l'acquisizione dei registri… quella la posso giustificare. Rischio informatico. Una segnalazione anonima.
 CHIARA: Mi basta, procuratore. Con i registri posso dimostrare chi entra in quel server e quando, ed è tutto quello che mi serve per stanotte.
-SORMANI: Non le basta. Lo dice e basta, come diceva sempre suo marito. (Firma.) E Bassi: io questa conversazione non l'ho mai fatta. Se le chiedono, ero allo stadio. Vada, prima che cambi idea.
+SORMANI: Non le basta. Lo dice e basta, come diceva sempre il suo ex marito. (Firma.) E Bassi: io questa conversazione non l'ho mai fatta. Se le chiedono, ero allo stadio. Vada, prima che cambi idea.
 CHIARA: Ieri c'era il derby, procuratore, e oggi lo stadio è chiuso. Se vuole un alibi, gliene trovo uno migliore entro stasera.
 (Sormani rimette gli occhiali e riapre la Gazzetta.)
 
 ---
 
-[SCENA 2 — Via Paolo Sarpi, la stanza dei server sotto il raviolificio. Pomeriggio. Ronzio di ventole, cavi ovunque, una luce blu. Su un appendiabiti, una tuta grigia con un logo: "TECNOSERVICE MANUTENZIONI".]
+[SCENA 2 — Via Paolo Sarpi, la stanza dei server sotto la ravioleria. Pomeriggio. Ronzio di ventole, cavi ovunque, una luce blu. Su un appendiabiti, una tuta grigia con un logo: "TECNOSERVICE MANUTENZIONI".]
 
 (Nadia è seduta davanti a tre schermi, ma non li guarda. Guarda la tuta. Davide è appoggiato al muro, braccia incrociate.)
 WANG: La ditta esiste. Fa davvero la manutenzione dei condizionatori a Palazzo Mezzanotte. Il badge è vero, la faccia è tua. Il nome no: Annunziata Esposito. Mi sembrava napoletano abbastanza.
@@ -42,8 +42,8 @@ NADIA: A me sembra uno sfottò abbastanza, Wang. Potevi chiamarmi direttamente P
 (Wang alza le spalle, soddisfatto, ed esce a vedere come sta Beppe.)
 (Silenzio. Le ventole ronzano.)
 DAVIDE: Tu non ci vuoi andare, Nadia, te lo leggo in faccia. Da quando è entrata quella tuta non hai più guardato uno schermo.
-NADIA: Io ci voglio andare. È diverso da "ne sono capace". In dodici anni non ho mai fatto il campo, Davide. Mai. Io sono la voce nella cuffia. Il corpo eri tu.
-DAVIDE: Il nodo è sotto la vecchia sala delle grida. Per entrare serve qualcuno che sa cosa toccare. Io non so cosa toccare. Wang da qui non ci arriva. Resti tu.
+NADIA: Io ci voglio andare. È diverso da "ne sono capace". In otto anni non ho mai fatto il campo, Davide. Mai. Io sono la voce nella cuffia. Il corpo eri tu.
+DAVIDE: Il nodo è sotto la vecchia sala delle grida. Per entrare serve qualcuno che sappia cosa toccare. Io non so cosa toccare. Wang da qui non ci arriva. Resti tu.
 NADIA: Lo so benissimo, non serve che me lo ripeti. Il piano l'ho fatto io, e lo so meglio di te che alla fine resto io.
 (Prende la tuta. La guarda come un vestito da sposa sbagliato.)
 NADIA: Sai qual è la cosa che mi fa più paura? Non le guardie. Non le telecamere. È la mia faccia. Nella cuffia nessuno ti vede tremare. Lì dentro, sì.
@@ -51,9 +51,9 @@ DAVIDE: Allora ti dico il primo segreto del mestiere. Tutti tremano. Il trucco �
 NADIA (accenna un sorriso): Sbuffare lo so fare benissimo, è l'unica arte che mi hanno insegnato a casa. Sono di Napoli, mia madre sbuffava anche in chiesa.
 DAVIDE: E adesso il terzo segreto, che è il più importante. Io sarò nella tua cuffia per tutto il tempo. Per la prima volta, la voce sono io.
 NADIA: Dio ci aiuti, allora. Tu in cuffia parli come un telegramma, tre parole e uno stop, e io dovrò indovinare il resto.
-DAVIDE: Imparo in fretta, te lo prometto. Ho avuto una brava maestra per dodici anni, anche se non l'ho mai ringraziata come si deve.
+DAVIDE: Imparo in fretta, te lo prometto. Ho avuto una brava maestra per otto anni, anche se non l'ho mai ringraziata come si deve.
 (Nadia lo guarda. Per un momento non c'è ironia sul suo viso.)
-NADIA: Davide. A Trieste, quando mi hai trovata, io ho pensato che venivi ad arrestarmi. E per un secondo ho pensato: meglio lui che un altro.
+NADIA: Davide. A Trieste, quando mi hai trovata, io ho pensato che venissi ad arrestarmi. E per un secondo ho pensato: meglio lui che un altro.
 DAVIDE: E io per un secondo ho pensato di farlo. Poi mi hai insultato e ho capito che eri tu.
 NADIA: Quello è il mio modo di dire grazie, lo sai. Chi mi vuole bene si prende gli insulti, gli altri si prendono la cortesia.
 DAVIDE: Lo so, e me lo sono segnato da tempo, insieme a tutto il resto. Allora stasera, se tutto va bene, mi aspetto un insulto bellissimo.
@@ -81,7 +81,7 @@ SALVATORE (ride): Eh. Il mutuo, signo'. Sempre il mutuo, che a Milano si paga il
 DAVIDE (in cuffia): Adesso chiedigli della moglie, ma con delicatezza. Non sembrare informata, sembra solo una collega che ha sentito dire.
 NADIA: Mi scusi se mi permetto… sua moglie come sta? Me l'hanno detto i colleghi della ditta, che non stava bene.
 (Salvatore si irrigidisce. Poi gli occhi si fanno lucidi.)
-SALVATORE: Meglio. Grazie. L'operano martedì, al Niguarda. Entri, entri. Il secondo interrato è giù a sinistra. Il codice è uno-nove-ottantasette.
+SALVATORE: Meglio. Grazie. L'operano martedì, al Niguarda. Entri, entri. Il secondo interrato è giù a sinistra. Il codice è uno-nove-otto-sette.
 NADIA: Millenovecentottantasette, l'anno dello scudetto. Non poteva scegliere un codice più facile da ricordare, per una come me.
 SALVATORE: Il primo. Con Diego. Vada, signo'. E se si cuoce qualcosa, io non l'ho vista.
 
@@ -158,13 +158,13 @@ CONTE: Mio padre faceva il pescatore a Mazara del Vallo. Diceva: il pesce puzza 
 DAVIDE: Suo padre era un uomo saggio. Io non voglio scappare. Ho avuto sei settimane per scappare, ispettore. In Istria nessuno mi cercava. Sono tornato.
 CONTE: E perché è tornato, allora? Uno che sa sparire per sei settimane non rientra in una città piena di telecamere per sbaglio.
 DAVIDE: Perché qui c'è mio padre. Mia figlia. E domani sera qualcuno vuole spegnere la luce a tutta l'Europa per qualche ora, e fare i soldi al buio.
-CONTE: Lei parla come un film americano, Colombo, di quelli che danno su Rete 4 la domenica sera. Manca solo l'esplosione e la musica.
+CONTE: Lei parla come un film americano, Colombo, di quelli che danno su Rete 4 la domenica sera. Mancano solo l'esplosione e la musica.
 DAVIDE: Lo so. È il problema della verità: suona sempre peggio delle bugie.
 (Conte lo guarda a lungo. Poi tira fuori dalla tasca un piccolo registratore e lo posa sul tavolo.)
 CONTE: Alle sei mi ha chiamata la sua ex moglie. La dottoressa Bassi. Mi ha mandato un file. Un ispettore dell'AISE morto a Trieste. Dice che è la sua voce.
-DAVIDE: È Lenzi, Tommaso Lenzi. Se è il file che penso, l'ha registrato poche ore prima di morire, durante la Barcolana.
-(Conte preme il tasto. Una voce d'uomo, tesa, registrata col vento intorno.)
-LENZI (registrazione): Colombo, se sente questo, avevo ragione io. Il generale… il generale sa tutto. L'ha sempre saputo.
+DAVIDE: È Lenzi, Tommaso Lenzi. Se è il file che penso, l'ha registrato la sera prima di morire, alla vigilia della Barcolana.
+(Conte preme il tasto. Una voce d'uomo, tesa, registrata di notte in una stanza chiusa.)
+LENZI (registrazione): Colombo. Se sente questo, vuol dire che avevo ragione io. E che non sono tornato a raccontarglielo. Il generale. È il generale.
 (Conte spegne. Silenzio.)
 CONTE: Lei lo conosceva bene, quest'uomo? Non mi risponda da agente, Colombo. Mi risponda come uno che l'ha visto in faccia.
 DAVIDE: Lo detestavo. Era l'unico onesto della stanza. Me ne sono accorto quando era già morto.
@@ -223,7 +223,7 @@ CONTE: Manzoni lo lasci ai milanesi. Io sono di Mazara. (Tira fuori la chiave. A
 <!-- 연속성 메모:
 - **Procuratore capo Sormani**(가상, 60세, 일요일 스웨터·Gazzetta). Chiara의 요청 두 가지: ① Fenix Capital 밀라노 사무소(corso Venezia) 긴급 압수수색 — **거부**(재무경찰 공식 문서 없이는 불가) ② 메차노테 궁전 전산 노드 접속 기록 확보(12/6 18시 ~ 12/7 자정) — **서명**(익명 제보·전산 위험 명분). "이 대화는 없었던 것." Chiara: 내일 회피(astensione)하겠다, 틀리면 로디에서 변호사 하겠다. Chiara와 Davide 결혼 연도 = **2009년**. Sormani 어머니 6년 전 사망.
 - Chiara의 증거 꾸러미: Giulia USB의 Sala–'generale' 통화, 트리에스테 7인 코드명 명단, Lenzi 음성 메모.
-- **Nadia 첫 단독 현장**: 가짜 신분 'Annunziata Esposito'(Wang 작명), 실존하는 공조 유지보수 업체 'TECNOSERVICE MANUTENZIONI'(가상) 작업복·배지. 경비원 **Salvatore**(58, 포추올리 출신 나폴리 팬, 아내 화요일 니구아르다에서 수술), 출입 코드 1987(나폴리 첫 우승). Davide의 현장 비결 3가지: "다들 떤다 — 옳은 이유로 떨어라", "Chi mente spiega. Chi lavora sbuffa.", "이번엔 내가 이어피스 목소리". Nadia: 12년간 현장 경험 전무.
+- **Nadia 첫 단독 현장**: 가짜 신분 'Annunziata Esposito'(Wang 작명), 실존하는 공조 유지보수 업체 'TECNOSERVICE MANUTENZIONI'(가상) 작업복·배지. 경비원 **Salvatore**(58, 포추올리 출신 나폴리 팬, 아내 화요일 니구아르다에서 수술), 출입 코드 1987(나폴리 첫 우승). Davide의 현장 비결 3가지: "다들 떤다 — 옳은 이유로 떨어라", "Chi mente spiega. Chi lavora sbuffa.", "이번엔 내가 이어피스 목소리". Nadia: 8년간 현장 경험 전무.
 - SIRIO 밀라노 노드 = 메차노테 궁전 지하 2층(옛 sala delle grida 아래, 가상 설정). 파일: **12/7 22:10 예약된 SIRIO 비상 절차, '금융 비상 당번 정무 당국' 생체 인증(얼굴+지문) 필요 → Arnaldi Federico, 경제부 차관.** (기술적 방법은 묘사하지 않음.)
 - **Conte 체포**: 피아차 아파리 대리석 '손가락' 조각 근처 벤치, 군밤 봉지. 부하 3명. "Le mani, per piacere. Davanti, che fa freddo." Davide는 이어피스를 낙엽 속에 버림. Conte 아버지 = 마차라 델 발로 어부("Il pesce puzza dalla testa"). 무릎이 나쁨. 시칠리아어 babbìa, camurrìa.
 - Kovačič 현장 증거 = 잔에 묻은 Davide 지문 — Davide: "로마 기록보관소에 20년 전부터 내 지문이 있다."

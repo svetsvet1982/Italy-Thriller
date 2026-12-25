@@ -22,7 +22,7 @@ DAVIDE: Un magistrato, Nadia. Ci serve un magistrato che apra le porte legalment
 (Nadia chiude il portatile. Molto lentamente.)
 NADIA: No. Ho capito a chi stai pensando, e la risposta è no, senza discussione.
 DAVIDE: Sì, invece. Ci ho pensato tutto il pomeriggio, e non c'è nessun altro.
-NADIA: Uàglio', tu sei ricercato per due omicidi. E vuoi andare da un pubblico ministero dell'Antimafia a dire "ciao, ti spiego"?
+NADIA: Uagliò, tu sei ricercato per due omicidi. E vuoi andare da un pubblico ministero dell'Antimafia a dire "ciao, ti spiego"?
 DAVIDE: Non da un pubblico ministero qualsiasi. Da uno che conosco bene, e che mi conosce anche meglio.
 NADIA: Peggio ancora! Dalla tua ex moglie! Quella che ti ha lasciato perché mentivi!
 DAVIDE: Appunto. Lei è l'unica persona in questa città che il generale non può comprare e non può spaventare. Ci ha provato a febbraio. Lei ha fotografato i suoi uomini e ha chiamato i carabinieri.
@@ -72,13 +72,13 @@ CHIARA: Ci sto pensando. Ho tre ore per decidere. Non farmi pentire di essere en
 NADIA: Tieni. (Gli tende un auricolare minuscolo, color carne.) Lo metti, io ascolto, se c'è qualcosa che non va ti dico di uscire.
 DAVIDE: No, Nadia. Stasera non lo metto, e non insistere, per favore.
 NADIA: Come, no? Stai per entrare in casa di un magistrato antimafia, ricercato, senza nessuno che ti copra.
-DAVIDE: Oggi niente cuffia. Ci ho pensato in chiesa, mentre lei accendeva la candela.
+DAVIDE: Stasera niente cuffia. Ci ho pensato in chiesa, mentre lei accendeva la candela.
 NADIA: Davide, lei è un magistrato. Può avere la Conte dietro la porta. Può registrare tutto.
 DAVIDE: Lo farà sicuramente. Registrerà tutto. Ma io no. (Le restituisce l'auricolare.) Per vent'anni sono entrato nelle stanze con una voce nell'orecchio. La tua, quasi sempre. Mi dicevi chi ero, cosa sapevo, cosa non dovevo dire.
 NADIA: Ti salvavo la vita, Meneghino. Più di una volta, e lo sai anche tu.
 DAVIDE: Lo so. Ma lei se ne accorgerebbe. Lei se ne accorgeva sempre. Era questo il problema, in quella casa: c'era sempre una terza persona. Anche quando non c'era nessuno.
 (Nadia lo guarda. Poi rimette l'auricolare nella sua scatoletta, senza dire niente.)
-NADIA: Va bene, hai vinto. Oggi sei solo tu, e io resto qui a mangiarmi le unghie.
+NADIA: Va bene, hai vinto. Stasera sei solo tu, e io resto qui a mangiarmi le unghie.
 DAVIDE: Oggi sono solo io. Ed è la prima volta da vent'anni, quindi non so nemmeno come andrà.
 NADIA: Allora vai, Meneghino. E se ti arresta, io ti vengo a prendere a San Vittore con un'altra sfogliatella.
 DAVIDE: Beppe ti può dire com'è il servizio, lì dentro. Lui ha fatto diciotto mesi di recensioni.
@@ -114,7 +114,7 @@ CHIARA: Io sì. Giulia anche. A quattro anni mi ha chiesto: "Mamma, perché pap�
 CHIARA: Non ti ho lasciato perché mentivi. Tutti mentono. Io mento ogni giorno, in aula, per proteggere un testimone. Ti ho lasciato perché non sapevo più a chi stavo dicendo "ti amo". Una sera l'ho detto, e tu hai risposto in un modo che non era tuo. Educato. Perfetto. Come uno che ha studiato la parte.
 DAVIDE: Me lo ricordo anch'io, quella sera. Ci ho pensato tante volte, dopo, in posti molto lontani da qui.
 CHIARA: E allora? Cos'era, quella risposta? Chi era che mi parlava, quella sera, nel mio letto?
-DAVIDE: Allora quella sera ero ancora a Istanbul. Con la testa. Ero un commerciante di tappeti. Lui avrebbe risposto così.
+DAVIDE: Quella sera ero ancora a Istanbul. Con la testa. Ero un commerciante di tappeti. Lui avrebbe risposto così.
 (Lungo silenzio. Chiara posa la tazzina davanti a lui.)
 CHIARA: Un commerciante di tappeti. (Pausa.) Almeno era un buon commerciante?
 DAVIDE: Ottimo, il migliore del Gran Bazar. Ha venduto tre tappeti falsi a un colonnello siriano, e il colonnello l'ha pure ringraziato.
@@ -132,14 +132,14 @@ DAVIDE: Questa è una lista. Me l'ha data un russo, a Trieste, in ottobre. Il co
 CHIARA: E chi è questo russo? Ha un nome, un indirizzo, un avvocato? È disposto a testimoniare?
 DAVIDE: È un collezionista. Uno che li ha finanziati per anni, finché non l'hanno cacciato. Testimoniare, non credo proprio.
 CHIARA: Un oligarca rancoroso con una lista. Un avvocato difensore lo mangia in dieci minuti. Poi?
-(Davide accende il vecchio telefono. Preme un file audio. Una voce d'uomo, tesa, registrata in un posto con il vento.)
-LENZI (registrazione): Colombo, se sente questo, avevo ragione io. Il generale…
-(La registrazione si interrompe. Solo vento.)
-CHIARA: Il generale… e poi? Non c'è altro? Non c'è un secondo file, un messaggio, niente?
-DAVIDE: E poi niente. Tommaso Lenzi. Un ispettore interno. Lo prendevo per un burocrate. Stava indagando su Malaspina da solo. L'hanno ammazzato a Trieste prima che finisse la frase. E l'hanno fatto passare per la talpa.
-CHIARA: Un morto che non finisce la frase. In aula vale zero, Davide, e lo sai meglio di me.
+(Davide accende il vecchio telefono. Apre l'unico file, intitolato «Per Colombo». Una voce d'uomo, tesa, registrata di notte in una stanza chiusa.)
+LENZI (registrazione): Colombo. Se sente questo, vuol dire che avevo ragione io. E che non sono tornato a raccontarglielo. Il generale. È il generale.
+(Davide mette in pausa. Sullo schermo, il file scorre ancora per qualche minuto, muto.)
+CHIARA: Il generale… e poi? C'è una prova, un documento, un nome scritto da qualche parte, o è tutto qui?
+DAVIDE: Poi racconta quello che ha scoperto, ma di carte non ce ne sono. Tommaso Lenzi, un ispettore interno. Lo prendevo per un burocrate. Indagava su Malaspina da solo. Il giorno dopo è andato a cercare la prova, alla Barcolana, e l'hanno ammazzato prima che la trovasse. Poi l'hanno fatto passare per la talpa.
+CHIARA: Un morto che accusa senza prove. In aula vale poco o niente, Davide, e lo sai meglio di me.
 DAVIDE: Lo so. Ma volevo che lo sentissi, perché è l'unica voce onesta che ho trovato in tutta questa storia.
-CHIARA: Ma io non sono in aula. (Riascolta la registrazione, con gli occhi chiusi.) Ha detto "avevo ragione io". Non "ho le prove". Era uno onesto. Gli onesti dicono sempre quello che hanno, non di più. Poi?
+CHIARA: Ma io non sono in aula. (Riascolta l'inizio della registrazione, con gli occhi chiusi.) Ha detto "avevo ragione io". Non "ho le prove". Era uno onesto. Gli onesti dicono sempre quello che hanno, non di più. Poi?
 DAVIDE: Poi c'è questa. (Le passa il foglio stampato.) La visura di una società romana. Aurelia Sicurezza. Ha rifatto in aprile tutto il sistema di sicurezza dei depositi di Brera. Telecamere controllate da Roma.
 CHIARA: E allora? Ci sono mille società così in Italia, e la metà ha vinto un appalto che non meritava.
 DAVIDE: Leggi il socio. Fenice Holding, Malta. Legale rappresentante: avvocato Lucio Ferraris.
@@ -207,7 +207,7 @@ MALASPINA (al telefono): Dottoressa Bassi, credo che suo marito sia lì con lei.
 - 결혼 생활: **2009년 결혼(10화와 일치), 결혼 6년, 2015년 이혼 → 11년 전**(5화 "Undici anni fa ti ho detto che eri sempre un altro"와 일치). Chiara는 그때 이 부엌에서 처음 "Tu eri sempre un altro"라 했고 12/1 밤 다시 말함. Chiara는 2년간 '다른 여자'를 의심하고 조사. 단서: 2월에 "브뤼셀"에서 탄 피부로 귀가, **다른 시계**(Davide가 베이루트에서 자기 시계를 잃고 남의 것을 참). 어느 밤 "ti amo"에 낯선 정중한 대답 — 그때 Davide는 머릿속으로 이스탄불 **양탄자 상인** 위장 중(시리아 대령에게 가짜 양탄자 3장 판매). "Tu eri sempre un altro." 귀가 후 1일째 엔지니어, 2일째 변호사, 3일째에야 본인, 4일째 다시 출발. Giulia 4세 때: "Mamma, perché papà ha la voce di un altro?"
 - 2월 사건: Chiara가 요원 2명 촬영 → 다음 날 저녁 '모르는 대령'의 전화("Per la sicurezza della sua famiglia, dottoressa") → 그때 Davide의 직업을 '무엇을 하는지'만 알게 됨. 그 대령은 Malaspina의 부하였음(12/2 Malaspina 본인 언급).
 - Conte가 Chiara에게 로마 신부·트리에스테 손해사정인 위장 사실까지 알려 줌.
-- Davide가 Chiara에게 제시한 것: Ostrovskij 명단(microSD), **Lenzi 음성 메모**(오래된 휴대폰, 바람 소리, "Colombo, se sente questo, avevo ragione io. Il generale…"에서 끊김), Aurelia 등기부, 1994년 사진. Chiara: "Gli onesti dicono sempre quello che hanno, non di più."
+- Davide가 Chiara에게 제시한 것: Ostrovskij 명단(microSD), **Lenzi 음성 메모**(Lenzi의 휴대폰, 파일명 "Per Colombo", 10/10 밤 녹음 — Davide가 첫머리 "Colombo. Se sente questo, vuol dire che avevo ragione io… Il generale. È il generale."까지만 들려주고 멈춤. 증거 문서 없음 → "Un morto che accusa senza prove"), Aurelia 등기부, 1994년 사진. Chiara: "Gli onesti dicono sempre quello che hanno, non di più."
 - Davide는 Chiara 면담에 **이어피스를 끼지 않기로** 함("Oggi sono solo io"). Beppe 밴은 corso Buenos Aires 골목에서 대기, Nadia 동승. Beppe: 산 비토레는 "커피 최악, 시트는 사포".
 - Chiara의 "terzo giorno"의 목소리 = Davide 본래 목소리, 성당에서 11년 만에 들음. Chiara도 수염을 만지며 "fa schifo".
 - 12/2 07:00 Chiara 개인 휴대폰으로 Malaspina 전화(비공개 번호, 스피커폰, 탁자 위 빈 커피잔 2개, Davide는 창가 어둠 속, **Lei**): 2월의 대령이 "un mio colonnello"였다고 인정. "Dottoressa Bassi, credo che suo marito sia lì con lei." → 5화 "Ex marito, generale."로 직결. 조건 ③(Giulia 배제)은 5화에서 위협 때문에 깨짐.

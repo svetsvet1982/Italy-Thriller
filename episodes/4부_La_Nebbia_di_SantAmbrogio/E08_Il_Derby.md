@@ -40,8 +40,8 @@ DAVIDE: Vi chiedo solo di fare quello che fate tutte le domeniche. Rumore. Tanto
 TARZAN: E che segnale sarebbe? Perché in Curva, con i tamburi e i cori, un fischio non lo sente nessuno.
 DAVIDE: Una sciarpa alzata. Primo anello arancio, il corridoio sotto il settore centrale. Voi siete sopra, al secondo verde. Vedete bene.
 TARZAN: E quando vediamo la sciarpa, cosa facciamo di preciso? Dimmelo chiaro, che i miei ragazzi capiscono solo le cose semplici.
-BEPPE: Scendete. Tutti. Come quella volta nel 2005, quando c'era la fila per le salamelle e il Ghezzi era ancora in passeggino.
-GHEZZI: Mio papà mi portava in Curva a due anni. È per questo che sono così. Mia madre dice che ho imparato prima i cori del Padre Nostro.
+BEPPE: Scendete. Tutti. Come quella volta nel 2005, quando c'era la fila per le salamelle e il Ghezzi andava ancora alle elementari.
+GHEZZI: Mio papà mi portava in Curva a due anni. È per questo che sono così. Mia madre dice che ho imparato prima i cori che il Padre Nostro.
 NADIA: E i fumogeni? Ve lo chiedo per scrupolo, ma allo stadio sono vietati, e stasera ci sarà mezza Questura.
 TARZAN: Signorina, a San Siro sono vietate tante cose. Ma il derby è il derby, e certe regole si fermano ai tornelli.
 (Nadia guarda il foglietto di Davide, sopra la sua spalla. Legge.)
@@ -51,7 +51,7 @@ NADIA: Qualche ora. Per provarlo gli serve un terminale, un collegamento, la not
 DAVIDE: Allo stadio no, non hanno il tempo né gli strumenti. E prima di domani mattina mio padre è a casa, con le sue pastiglie.
 NADIA: E se invece lo scoprono subito? Se tra loro c'è qualcuno che il latino lo conosce meglio di quanto pensi?
 DAVIDE: Allora corriamo più forte di loro, Nadia. Non abbiamo mai avuto un piano migliore di questo, in tutta la nostra carriera.
-BEPPE (sventola due biglietti): Ah, e questi sono per il tuo cinese. Curva Sud, secondo anello blu. Me li ha dati un bagarino che mi deve trecento euro dal 2019. Se il Wang esulta in faccia a me, gli rompo la sciarpa.
+BEPPE (sventola due biglietti): Ah, e questi sono per il tuo amico di Paolo Sarpi. Curva Sud, secondo anello blu. Me li ha dati un bagarino che mi deve trecento euro dal 2019. Se il Wang esulta in faccia a me, gli rompo la sciarpa.
 
 ---
 
@@ -61,12 +61,12 @@ BEPPE: Ti ricordi la prima volta? Avevamo dieci anni. Tuo padre ci ha portati qu
 DAVIDE: Me lo ricordo benissimo. E tu hai pianto in macchina per tutto il viaggio di ritorno, fino a Porta Romana.
 BEPPE: Io? Minga! Era la pioggia, Davide, entrava dal finestrino e mi bagnava la faccia.
 DAVIDE: Il finestrino era chiuso, Beppe. Me lo ricordo perché mio padre fumava e tossivamo tutti e due.
-BEPPE: Allora era la pioggia dentro. (Ride, poi smette.) Davide. Ti devo dire una cosa. Da trent'anni.
+BEPPE: Allora era la pioggia dentro. (Ride, poi smette.) Davide. Ti devo dire una cosa. Da quasi trent'anni.
 DAVIDE: Dimmela adesso, allora, finché c'è rumore e nessuno ci sente. Dopo stasera non so se avremo un'altra occasione.
 BEPPE: Quando ero dentro, a San Vittore. Nel '98. Diciotto mesi. Tutti sono venuti a trovarmi. Mia madre, la Luisa, perfino il prete. Tu no.
 DAVIDE: Lo so, Beppe. Lo so da ventotto anni, e non c'è stato un derby in cui non ci abbia pensato.
 BEPPE: Io ti ho odiato, sai. Per un anno. Dicevo: quello lì studia a Brera e si vergogna dell'amico ladro.
-DAVIDE: Avevo paura, Beppe. Diciotto anni e la paura che venissero a prendere anche me. Poi sono partito militare e ho fatto finta che tu non esistessi.
+DAVIDE: Avevo paura, Beppe. Diciotto anni e la paura che venissero a prendere anche me. Poi mi sono chiuso all'Accademia, sono partito militare, e ho fatto finta che tu non esistessi.
 BEPPE: Adesso lo so. Prima no. (Si ferma davanti a un baracchino.) Ecco. Te l'ho detto. Adesso mi sento più leggero. Due salamelle, capo. Con le cipolle.
 DAVIDE: Io non ho fame, Beppe, ho lo stomaco chiuso da stamattina. Prendila tu anche per me.
 BEPPE: Al derby la fame non c'entra. È liturgia. Come la messa per tua madre. La salamella prima della partita è l'ostia dei milanesi, e chi la rifiuta porta sfiga.
@@ -208,7 +208,7 @@ VITALI: Il generale non ha bisogno del vostro seme. Ha già un piano B. (Pausa.)
 - 12/5(토) 10시 Malaspina가 **Ernesto의 휴대폰**으로 Davide의 대포폰에 전화("PAPÀ" 표시). "Do ut des." 교환 조건: 시드 12단어 ↔ Ernesto, 장소 = 산 시로 더비, **1층 주황 링(primo anello arancio) 중앙 구역 뒤 통로, 전반 30분**. Ernesto는 오전 8시·오후 8시 약 복용 필요(더비 중 저녁 약을 놓침). Ernesto: 감금 중 TV를 보게 했고 맛없는 커피를 줬다고 함.
 - Beppe의 울트라스 친구: **il Tarzan**(60세, 흰 수염, 쿠르바 35년, 확성기) / **il Ghezzi**(30세, 후드, 두 살 때부터 쿠르바). 쿠르바 노르드 = 2층 초록 링(secondo anello verde). 신호 = 목도리 들기.
 - **가짜 시드**: "MISERERE MEI DEUS SECUNDUM MAGNAM MISERICORDIAM TUAM ET SECUNDUM MULTITUDINEM MISERATIONUM TUARUM"(시편 50/51, 12단어, Davide 어머니가 성금요일마다 외움). 종이에 대문자로 써서 Vitali에게 줌. Vitali는 3번째 줄에서 알아챘지만(살레시오회 학교 합창단에서 알레그리 Miserere를 불렀음) 그대로 로마에 보냄.
-- Wang: 쿠르바 수드 2층 파란 링(Beppe가 2019년부터 300유로 빚진 암표상에게서 구함). 구단 CCTV(경찰 것 아님)에 접속해 안내. Nadia는 경기장 밖 승합차에서 무전.
+- Wang: 쿠르바 수드 2층 파란 링(2019년부터 Beppe에게 300유로를 빚진 암표상에게서 구함). 구단 CCTV(경찰 것 아님)에 접속해 안내. Nadia는 경기장 밖 승합차에서 무전.
 - Ernesto 위치: 1층 빨간 링 측면 구역 9열, 금발 남자(E05)와 **Ferri**(E05) 사이 → Malaspina 측 청부 인력. Conte 경위는 귀빈석에 있었음(Davide와 마주치지 않음).
 - Vitali 대면: Vitali는 *Lei*를 고집("se le do del tu… è più facile così"), 비테르보 교육과정에서 Davide가 tu를 허락했었음. Davide의 가르침 "Agli appuntamenti si arriva prima, ma ci si fa vedere puntuali." Vitali는 Davide가 두 사람을 죽였다고 믿느냐는 질문에 눈을 피함("Non sono pagato per credere"). Ferri·금발은 Vitali가 아니라 '로마'의 명령을 받음. 한 번 "Davide"라고 이름을 부름.
 - 하프타임(21:32, 인테르 1–0, 9번 헤딩골 — 선수명 없음): Ferri 일행은 약속한 16번 출구가 아니라 **11번 타워 램프**로 Ernesto를 끌고 가려 함(주차장 차량 대기) → 울트라스 램프 난입, 연막탄 → Beppe가 Ernesto 구출 → **Ferri가 짧은 칼로 Beppe의 왼쪽 옆구리를 찌름**(깊지 않음, 출혈) → 울트라스가 Ferri 제압 → Ferri는 경찰(Mobile)에 체포. 금발은 도주. Ernesto의 모자 분실.

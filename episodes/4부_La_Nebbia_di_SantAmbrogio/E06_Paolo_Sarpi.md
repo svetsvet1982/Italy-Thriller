@@ -9,9 +9,9 @@
 NADIA: Niente. Sala tossisce, posa il telefono sul tavolo. Poi c'è una porta. Poi una voce, in fondo. Ma è troppo bassa. Sotto c'è un condizionatore, o una fontana.
 DAVIDE: Fammela sentire, per favore. Non mi servono le parole, mi basta il modo in cui le dice.
 (Nadia gli passa le cuffie. Davide chiude gli occhi. Ascolta. Le sue labbra si muovono appena.)
-BEPPE: Allora? Chi è? Dai, Davide, non tenerci sulle spine, che io alle due di notte ho il cuore debole.
+BEPPE: Allora? Chi è? Dai, Davide, non tenerci sulle spine, che io all'una di notte ho il cuore debole.
 DAVIDE: Non capisco le parole. Capisco il ritmo. Lento. Ogni frase finisce in salita, come una domanda che non è una domanda.
-NADIA: Lo pensi tu o lo senti davvero? Perché sono otto mesi che vuoi sentire la sua voce dappertutto, anche nel rumore del frigorifero.
+NADIA: Lo pensi tu o lo senti davvero? Perché sono due mesi che vuoi sentire la sua voce dappertutto, anche nel rumore del frigorifero.
 DAVIDE: Ho ascoltato quella voce per ventun anni, Nadia. In riunione, al telefono, ai funerali. So come respira prima di dire una cosa in latino.
 NADIA: In tribunale "so come respira" non vale niente, Davide. Ci serve la sua voce pulita. Parola per parola.
 BEPPE: E chi la pulisce, una voce? La lavatrice? Perché la mia lava male anche le camicie, figurati un generale.
@@ -20,7 +20,7 @@ DAVIDE: E dove sarebbe questo posto magico? Non dirmi in un convento, perché ne
 NADIA: Niente conventi, tranquillo. È in via Paolo Sarpi, sotto una ravioleria, a dieci passi dal tram.
 BEPPE: Ué. Allora vengo anch'io. Lì fanno i ravioli al vapore più buoni di Milano.
 NADIA: Tu resti qui, Beppe. Tu domani ci servi con il furgone. E con la faccia pulita.
-BEPPE: La mia faccia non è pulita dal 1997, tusa. Ma va bene. Porto io i ravioli a casa.
+BEPPE: La mia faccia non è pulita dal 1998, tusa. Ma va bene. Porto io i ravioli a casa.
 
 ---
 
@@ -67,7 +67,7 @@ DAVIDE: Beppe conosce mezza Curva Nord, è vero, e l'altra mezza gli deve dei so
 NADIA: Beppe conosce anche i bagarini. Tutti i bagarini di Milano sono amici di Beppe. Tutti gli ex ladri, pure.
 DAVIDE (sospira): Va bene. Due biglietti in Curva Sud. Se mi vede mio padre, mi disereda.
 WANG: Allora siamo d'accordo. Scendiamo. Attenti alla testa: l'ho costruita io, la scala. Ero più basso, allora.
-(Sotto il frigorifero, una scala ripida porta nel buio. Si accende una fila di luci azzurre.)
+(Dietro la porta d'acciaio, una scala ripida porta nel buio. Si accende una fila di luci azzurre.)
 
 ---
 
@@ -93,10 +93,10 @@ DAVIDE: Nadia, guardami un attimo. Non sei obbligata a essere forte proprio ades
 NADIA: Otto mesi. Otto mesi a dormire in macchina, nei treni regionali, sopra una libreria a Trieste. Mia madre crede che io sia in Australia. E lui lo aveva deciso a marzo. Prima di Pasqua. Con un "festina lente".
 DAVIDE: Adesso c'è la sua voce che lo dice. È la prima prova, Nadia. Non è una sensazione, non è un mio respiro. È lui.
 NADIA: Lo so. Dammi un minuto. Un minuto e torno napoletana. Prima però lasciami odiarlo in silenzio, come si deve.
-WANG (voltandosi verso lo schermo): Prendetevi pure il minuto. Io intanto faccio una copia su tre server. Uno a Shenzhen, uno a Rotterdam, uno dietro il frigorifero di mia zia a Prato.
-DAVIDE: Sua zia sa di avere un server dietro il frigorifero? Perché se lo scopre, temo che le mani le tagli lei, invece di sua madre.
-WANG: Mia zia sa che il frigorifero adesso fa più freddo. Le basta. Ma nella registrazione c'è altro. All'inizio. Sala parla di un bonifico.
-(Wang torna indietro. La voce di Sala, chiara: "Il bonifico da Lussemburgo è arrivato. La Fenix ringrazia.")
+WANG (voltandosi verso lo schermo): Prendetevi pure il minuto. Io intanto faccio una copia su tre server. Uno a Shenzhen, uno a Rotterdam, uno dietro il frigorifero di mia cugina a Prato.
+DAVIDE: Sua cugina sa di avere un server dietro il frigorifero? Perché se lo scopre, temo che le mani le tagli lei, invece di sua madre.
+WANG: Mia cugina sa che il frigorifero adesso fa più freddo. Le basta. Ma nella registrazione c'è altro. All'inizio. Sala parla di un bonifico.
+(Wang torna indietro. La voce di Sala, chiara: "Il bonifico dal Lussemburgo è arrivato. La Fenix ringrazia.")
 NADIA (si volta, gli occhi asciutti): La Fenix. Fenix Capital. Il fondo che abbiamo visto a Roma, nei conti delle fondazioni.
 WANG: Allora seguiamo i soldi, che sono sempre più onesti delle persone. Datemi due ore e un'altra porzione di ravioli.
 
@@ -104,10 +104,10 @@ WANG: Allora seguiamo i soldi, che sono sempre più onesti delle persone. Datemi
 
 [SCENA 5 — Il server, due ore dopo. Cartoni di ravioli vuoti sul tavolo. Sugli schermi, tabelle, grafici, nomi di società.]
 
-WANG: Fenix Capital Partners. Lussemburgo. Un fondo piccolo, sulla carta. Ma ha sei fratelli: Irlanda, Cipro, Delaware, Isole Cayman. E i fratelli hanno cugini.
+WANG: Fenix Capital Partners. Lussemburgo. Un fondo piccolo, sulla carta. Ma ha quattro fratelli: Irlanda, Cipro, Delaware, Isole Cayman. E i fratelli hanno cugini.
 DAVIDE: Me lo dica come lo direbbe a sua madre, per favore. Io di finanza so quanto basta per perdere al Fantacalcio.
 WANG: A mia madre direi: questi signori hanno scommesso tantissimi soldi che la casa del vicino brucerà. Non una casa. Tutto il quartiere.
-NADIA: Quindi sono posizioni corte, scommesse al ribasso. Di quanti soldi stiamo parlando, più o meno?
+NADIA: Quindi sono vendite allo scoperto, scommesse al ribasso. Di quanti soldi stiamo parlando, più o meno?
 WANG: Sommando tutti i cugini, circa quattro miliardi di euro di esposizione. Contro le banche italiane, contro i titoli di Stato, contro l'euro. Se i mercati scendono del venti per cento, guadagnano più di quanto valga un'intera regione.
 DAVIDE: E se invece i mercati non scendono? Se quel giorno va tutto bene e la gente compra il panettone come sempre?
 WANG: Perdono tutto. Nessuno fa una scommessa così senza avere già in mano il fiammifero.
@@ -134,7 +134,7 @@ DAVIDE: Gliela consegni dentro un cestino di ravioli. Sua madre non si accorger�
 ERNESTO (al telefono): Allora è deciso, si fa stanotte. Te lo sento nella voce che non hai dormito, ma questo non me lo dici, vero?
 DAVIDE: Sì, papà, stanotte. Alle undici passa Beppe a prenderti sotto casa, con il furgone del bar.
 ERNESTO (al telefono): Il Fumagalli? Quello che rubava le gomme da masticare dal giornalaio?
-DAVIDE: Adesso ruba solo l'Inter alle partite. Papà, sei sicuro? Possiamo fare senza di te.
+DAVIDE: Adesso ruba solo il resto ai clienti distratti. Papà, sei sicuro? Possiamo fare senza di te.
 ERNESTO (al telefono): No che non potete. Tu sai dove guardare, ma non sai cosa guardare. Porto la mia cassetta. E le mie mani, che tremano. Le mani buone le porti tu.
 DAVIDE: Va bene, va bene, ho capito, non insisto. Tanto con te non ho mai vinto una discussione.
 ERNESTO (al telefono): Non dire "va bene, va bene" a tuo padre. Lo dicevi anche a sette anni, quando non volevi fare i compiti. Alle undici. Mettiti una maglia pesante. In quel magazzino fa freddo come in chiesa.
@@ -196,7 +196,7 @@ CLAIRE: J'ai l'ordre de te tuer, Davide. Ma non ho ancora deciso quando.
 — FINE DELL'EPISODIO 6 —
 
 <!-- 연속성 메모:
-- 3/30 녹음(Wang이 정제): 배경은 로마 궁전 안뜰의 분수 소리. 내용 — 시작부 Sala "Il bonifico da Lussemburgo è arrivato. La Fenix ringrazia." / 전화를 내려놓은 뒤 Sala "…ha abboccato. Domani entra in archivio." Malaspina "Bravo, don Matteo. Il ragazzo è bravo, ma è curioso. I curiosi trovano sempre quello che cerchi tu…" / "Dopo Pasqua lei sparisce, don Matteo. E la signorina Rinaldi diventa la nostra talpa. È già tutto nel sistema. Festina lente." → Malaspina–Sala 연결 + Nadia 누명 조작의 첫 물증. Wang이 사본 3곳에 보관(선전, 로테르담, 프라토 이모 집 냉장고 뒤).
+- 3/30 녹음(Wang이 정제): 배경은 로마 궁전 안뜰의 분수 소리. 내용 — 시작부 Sala "Il bonifico dal Lussemburgo è arrivato. La Fenix ringrazia." / 전화를 내려놓은 뒤 Sala "…ha abboccato. Domani entra in archivio." Malaspina "Bravo, don Matteo. Il ragazzo è bravo, ma è curioso. I curiosi trovano sempre quello che cerchi tu…" / "Dopo Pasqua lei sparisce, don Matteo. E la signorina Rinaldi diventa la nostra talpa. È già tutto nel sistema. Festina lente." → Malaspina–Sala 연결 + Nadia 누명 조작의 첫 물증. Wang이 사본 3곳에 보관(선전, 로테르담, 프라토 사촌 집 냉장고 뒤).
 - **Wang Lei**: Mangiagalli 병원 출생, via Canonica에서 성장, 밀라노 방언 구사("Mi sun de Milan"). 할아버지는 1962년 파올로 사르피에서 (가짜) 넥타이 판매. 어머니가 만두집 **'Fiore di Loto'** 운영(중국어만 씀, "경찰 데려오면 손을 자른다"). 냉장고 뒤 철문 → 지하 볼트 서버실(로소네리 머플러, 원저우 제과점 달력). **밀라니스타**(1989년부터). 대가 = **토요일 더비 쿠르바 수드 표 2장**(Beppe가 암표상 인맥으로 구하기로). Nadia가 2022년 AISE에서 Wang 관련 파일을 삭제해 준 과거.
 - **Fenix Capital Partners**(룩셈부르크) + 아일랜드·키프로스·델라웨어·케이맨 자매 펀드: 이탈리아 은행·국채·유로에 대한 공매도 노출 약 **40억 유로**, 대부분 **12/8(화, 성모무염시태 대축일 — 학교 휴무, 증시는 개장) 개장 시점 만기**. 공격 = 12/7(월, 성 암브로조) 스칼라 Prima 밤 결제망 마비 → 12/8 아침 패닉. 기술적 방법은 언급하지 않음.
 - Ernesto: E07 밤 11시 Beppe가 바 승합차로 픽업. 자기 공구함(cassetta) 지참. "Tu sai dove guardare, ma non sai cosa guardare." Beppe는 어릴 때 신문가판대에서 껌을 훔쳤음(Ernesto 기억). Davide의 "Va bene, va bene"는 7살 때부터.

@@ -6,7 +6,7 @@
 
 [SCENA 1 — L'appartamento di Chiara. Le sette del mattino. Fuori è ancora buio. Il telefono di Chiara è in vivavoce sul tavolo della cucina, tra due tazzine vuote.]
 
-CHIARA: Ex marito, generale. Lo dice anche la sentenza di divorzio. L'ho firmata undici anni fa e da allora non so dove dorme, cosa mangia o per chi lavora.
+CHIARA: Ex marito, generale. Lo dice anche la sentenza di divorzio, che ha undici anni, e da allora non so dove dorme, cosa mangia o per chi lavora.
 MALASPINA (al telefono): Le sentenze, dottoressa, in Italia sono la cosa più fragile che abbiamo. Ma non la chiamo per lavoro. La chiamo per affetto. Davide per me è stato come un figlio.
 CHIARA: Se ha informazioni su un latitante, le mandi alla Procura, per iscritto e con il suo nome in fondo. L'indirizzo lo trova su internet, come tutti i cittadini onesti.
 (Davide è in piedi accanto alla finestra, nella penombra. Non si muove. Chiara lo guarda.)
@@ -33,14 +33,14 @@ CHIARA: In ordine di procedura, come sempre. Prima le manette, poi il resto, e i
 [SCENA 2 — Davanti al liceo di Giulia. Una via stretta del centro, a dieci minuti dal Castello Sforzesco. Le due meno dieci. Nebbia fitta, i lampioni già accesi. Davide, con un vecchio loden di Beppe e un berretto di lana, legge un giornale appoggiato a un'edicola chiusa.]
 
 NADIA (in cuffia): Sono al bar di fronte. Ho ordinato un cappuccino alle due del pomeriggio. Il barista mi guarda come se avessi ucciso qualcuno.
-DAVIDE: A Milano il cappuccino dopo le undici è peggio. Sei fortunata che non ha chiamato i carabinieri.
+DAVIDE: A Milano il cappuccino dopo le undici è peggio. Sei fortunata che non abbia chiamato i carabinieri.
 NADIA (in cuffia): Voi milanesi avete regole per tutto, tranne che per le cose importanti. Allora. Furgone bianco a trenta metri da te, scritta "Traslochi Lombardi". Motore acceso da venti minuti. Targa di un noleggio a lungo termine, una società di Roma.
 DAVIDE: Chi trasloca davanti a un liceo, all'ora dell'uscita, con il motore acceso? Nessuno che io conosca ha mai portato un divano in mezzo a trecento ragazzi.
 NADIA (in cuffia): Nessuno, infatti. E poi c'è uno che fuma vicino alla fermata del tram, giaccone blu, sui quaranta. Si è acceso la terza sigaretta senza finire la seconda.
 (Davide abbassa il giornale di un centimetro. Guarda l'uomo alla fermata.)
 DAVIDE: Lo conosco. Sergio Ferri. Ex paracadutista. L'ho avuto in un corso, sette anni fa. In Settimana Santa, a Roma, guidava l'auto che portava via Sala. E ha preso la strada sbagliata. Apposta.
 NADIA (in cuffia): È ancora dell'Agenzia, o lavora per conto suo? Perché cambia parecchio quello che possiamo aspettarci da lui.
-DAVIDE: Non più. L'hanno mandato via per una storia di soldi, nel '21. Adesso lavora per chi paga. Sono i più pericolosi: non hanno una bandiera, hanno un IBAN.
+DAVIDE: Non più. L'hanno mandato via ad aprile, subito dopo Roma, per una storia di soldi. Adesso lavora per chi paga. Sono i più pericolosi: non hanno una bandiera, hanno un IBAN.
 (Suona la campanella. Un fiume di ragazzi con zaini e cuffie si riversa sul marciapiede. Risate, motorini, un clacson. Davide cerca con gli occhi.)
 NADIA (in cuffia): Eccola. Giubbotto verde, capelli raccolti, cuffie bianche. Con un'amica. L'amica la abbraccia e va dall'altra parte.
 DAVIDE: È Beatrice, si conoscono dall'asilo e litigano da dieci anni per lo stesso motivo. Bea va a piedi, abita in Brera, quindi lei almeno è fuori dai giochi.
@@ -63,11 +63,11 @@ FERRI: Spostati e torna nel tuo fosso, Colombo. Questa non è una cosa tua, e no
 DAVIDE: È mia figlia, Sergio. È la cosa più mia che ho.
 NADIA (in cuffia): Il furgone è fermo alla fermata Cairoli. Portellone laterale aperto. Hai due minuti.
 FERRI: Non la tocca nessuno. La portiamo in un posto tranquillo per un paio di giorni. Poi la riportiamo. Me l'hanno garantito.
-DAVIDE: Chi te l'ha garantito? Lo stesso che ha garantito a me trent'anni di carriera?
+DAVIDE: Chi te l'ha garantito? Lo stesso che a me aveva garantito una carriera fino alla pensione?
 (Ferri non risponde. Il tram frena, i passeggeri ondeggiano.)
 DAVIDE: Ti racconto delle cose, Sergio, e tu ascolti. La madre della ragazza è un pubblico ministero dell'Antimafia. Questo tram ha quattro telecamere. Ci sono quaranta testimoni, metà con il telefono in mano.
 FERRI: Le telecamere si spengono con una telefonata, lo sai meglio di me. Ce l'hai insegnato tu, al secondo modulo.
-DAVIDE: Quelle del tram sì. Quelle dei quindicenni no. Tra dieci minuti la tua faccia è su TikTok. Tra un'ora è in Procura. E quello che ti paga non ti difende. Ti cancella. Come ha cancellato me. Io almeno ho trent'anni di servizio. Tu cos'hai? Un furgone a noleggio.
+DAVIDE: Quelle del tram sì. Quelle dei quindicenni no. Tra dieci minuti la tua faccia è su TikTok. Tra un'ora è in Procura. E quello che ti paga non ti difende. Ti cancella. Come ha cancellato me. Io almeno avevo vent'anni di servizio. Tu cos'hai? Un furgone a noleggio.
 (Ferri stringe la maniglia. Gli trema un muscolo della mascella. In fondo al tram, Giulia si è voltata. Vede Davide. Vede Ferri. Capisce.)
 NADIA (in cuffia): Un minuto. Il secondo uomo è sceso dal furgone. Biondo, alto. Aspetta alla porta centrale.
 FERRI: Ho preso un impegno, Colombo, e io gli impegni li mantengo. È l'unica cosa che mi è rimasta da quando mi avete buttato fuori.
@@ -110,7 +110,7 @@ NADIA (in cuffia): Andato. Ha perso la pista, è risalito sul furgone. Se ne van
 
 GIULIA: Ok. Adesso mi spieghi. Tutto. Senza la faccia da "è complicato". Ho appena corso un chilometro con le Converse, quindi me lo merito.
 DAVIDE: È complicato, Giulia. Non è una scusa, è proprio la parola giusta, anche se capisco che ti faccia venire voglia di buttarmi nel lago.
-GIULIA: Ecco, vedi? Quella faccia lì, esattamente quella. La fai da quando ho sei anni e io la odio.
+GIULIA: Ecco, vedi? Quella faccia lì, esattamente quella. La fai da quando avevo sei anni e io la odio.
 (Pausa. Davide guarda l'acqua.)
 DAVIDE: Quei due volevano portarti via. Per qualche giorno, per costringermi a fare una cosa. Li paga un uomo per cui lavoravo. E io non mi fido di chi dice "solo qualche giorno".
 GIULIA: Un uomo per cui lavoravi alla società di consulenza, immagino. Quella delle riunioni a Roma che duravano tre settimane.
@@ -138,19 +138,19 @@ DAVIDE: Una volta. Tanti anni fa. Prima che tu nascessi. E non te lo racconto og
 GIULIA: Almeno non mi dici una bugia. È già qualcosa, considerato il curriculum, e lo so che non è facile per te.
 DAVIDE: È la prima volta in quindici anni, Giulia. Lasciami imparare piano.
 (Giulia si stringe ancora di più nelle ginocchia. Parla guardando l'acqua, non lui.)
-GIULIA: Sai cos'è la cosa peggiore? Non è che sei una spia. Boh, è anche figo, in un modo malato. La cosa peggiore è che io pensavo che non ti interessavo.
+GIULIA: Sai cos'è la cosa peggiore? Non è che sei una spia. Boh, è anche figo, in un modo malato. La cosa peggiore è che io pensavo che non ti importasse niente di me.
 (Davide fa per parlare. Lei alza una mano.)
-GIULIA: No, fammi finire. Saltavi i compleanni. Le recite. Quella volta in terza media al saggio di piano, che io avevo studiato tre mesi Chopin, e tu hai scritto "scusa, riunione". Io pensavo: ok, il suo lavoro è più interessante di me. Che è tipo la cosa più triste che puoi pensare a dodici anni.
-DAVIDE: Quella sera ero in un porto, a Durazzo. In una macchina. Aspettavo un uomo che non è mai arrivato. Ho ascoltato il tuo Chopin sul telefono. Tua madre l'aveva registrato. L'ho ascoltato undici volte.
+GIULIA: No, fammi finire. Saltavi i compleanni. Le recite. Quella volta in terza media al saggio di piano, che io avevo studiato tre mesi Chopin, e tu hai scritto "scusa, riunione". Io pensavo: ok, il suo lavoro è più interessante di me. Che è tipo la cosa più triste che puoi pensare a tredici anni.
+DAVIDE: Quella sera ero in un porto, a Durazzo. In una macchina. Aspettavo un uomo che non è mai arrivato. Ho guardato il tuo Chopin sul telefono. Tua madre ti aveva filmata. L'ho guardato undici volte.
 GIULIA: Non è vero, te lo stai inventando adesso per farmi stare zitta. Sei bravo, eh, ma non ci casco.
 DAVIDE: Notturno in mi bemolle. Hai sbagliato una nota alla fine, nella seconda pagina. Hai fatto una smorfia e sei andata avanti.
 (Giulia si volta finalmente a guardarlo.)
-GIULIA: Era un si bemolle, e io ho preso un la. Non l'ha notato nessuno, neanche la prof, che me l'ha detto solo dopo.
-DAVIDE: Ecco, io la nota non l'ho sentita. Io sentivo solo la smorfia, e mi è bastata per piangere in una macchina a Durazzo.
+GIULIA: Era un si bemolle, e io ho preso un la. Non l'ha notato nessuno, tranne la prof, che me l'ha detto solo dopo.
+DAVIDE: Ecco, io la nota non l'ho sentita. Io ho visto solo la smorfia, e mi è bastata per piangere in una macchina a Durazzo.
 GIULIA: E allora perché non sei tornato? Cioè, se ti interessava davvero, perché te ne sei andato da casa?
-DAVIDE: Non me ne sono andato. Me ne andavo ogni volta, e ogni volta tornavo un po' meno. Tua madre diceva che ero sempre un altro. Aveva ragione. A casa arrivava Brambilla, o un consulente di Roma, o un signore stanco che non poteva raccontare la sua giornata. A un certo punto non c'era più posto per me.
+DAVIDE: Non me ne sono andato. Me ne andavo ogni volta, e ogni volta tornavo un po' meno. Tua madre diceva che ero sempre un altro. Aveva ragione. A casa arrivava un commerciante di tappeti, o un consulente di Roma, o un signore stanco che non poteva raccontare la sua giornata. A un certo punto non c'era più posto per me.
 (Pausa. La nebbia si fa più bianca. Il lampione sopra la panchina si accende con un ronzio.)
-GIULIA: Posso farti una domanda strana? Se in tutti questi posti avevi un altro nome… Brambilla, il consulente, quell'altro… Come ti chiami davvero?
+GIULIA: Posso farti una domanda strana? Se in tutti questi posti avevi un altro nome… il commerciante, il consulente, quell'altro… Come ti chiami davvero?
 (Davide la guarda a lungo. Poi sorride, un sorriso stanco, quasi da ragazzo.)
 DAVIDE: Davide. Solo Davide.
 GIULIA: Ok. È un nome normale, almeno. Pensavo che dopo tutto questo saltasse fuori un Ludovico o qualcosa del genere.
@@ -189,7 +189,7 @@ CHIARA: Undici anni fa ti ho detto che eri sempre un altro.
 DAVIDE: Me lo ricordo ogni giorno, Chiara. Ogni volta che mi guardavo allo specchio di un albergo e non sapevo chi c'era dall'altra parte.
 CHIARA: Oggi no. Oggi eri tu. E sai cosa? Mi ha fatto più paura.
 (Chiara apre la portiera. Si ferma.)
-CHIARA: Domani mattina apro un fascicolo. Ignoti. Tentato sequestro di minore. Il furgone, la targa, Ferri. Ufficialmente tu non c'eri.
+CHIARA: Domani mattina apro un fascicolo. Per ora contro ignoti. Tentato sequestro di persona ai danni di una minore. Il furgone, la targa, Ferri. Ufficialmente tu non c'eri.
 (L'auto riparte. I fanali rossi spariscono nella nebbia. Davide resta solo sotto il lampione. Si rimette l'auricolare.)
 
 ---
@@ -200,7 +200,7 @@ BEPPE: Allora? Com'è andata con la tusa? Dimmi che sta bene, perché ho passato
 DAVIDE: Sta bene, Beppe, sta bene davvero. Adesso è a Lecco, con la nonna e una scatola di biscotti al burro.
 BEPPE: Ué, meno male. E tu? Hai una faccia che pare un lunedì di Quaresima.
 DAVIDE: Le ho detto quasi tutto, Beppe. E lei mi ha messo dei livelli. Come in un videogioco.
-BEPPE: Allora te set fregà, amico mio. Io con i videogiochi non sono mai passato al secondo livello, e mio figlio ride ancora.
+BEPPE: Allora te set fregà, amico mio. Io con i videogiochi non sono mai passato al secondo livello, e mio nipote ride ancora.
 (Davide si toglie il loden e lo appoggia sullo sgabello. Qualcosa cade dalla tasca e tintinna sul pavimento. Una chiavetta USB rosa, con un portachiavi a forma di gatto. Legato intorno, un foglietto piegato.)
 DAVIDE (legge il foglietto): "A maggio, quando sei venuto a pranzo, sei andato in bagno e hai lasciato il telefono sul tavolo. Il codice era la data del mio compleanno, quindi colpa tua. Ho fatto un backup. Volevo vedere se avevi un'altra donna. Invece c'è un prete. Ascoltalo. G."
 BEPPE: Un prete? Madonna, Davide, la tua famiglia è più strana della mia, e mio zio teneva una capra in cortile in via Padova.
@@ -225,7 +225,7 @@ DAVIDE: E adesso, otto mesi dopo, mi sta parlando ancora. Non lui, Nadia: quello
 - 트램(옛 Ventotto, 주황색)에서 Davide는 말로 Ferri를 흔들고, **Giulia가 "소매치기!"라고 외쳐 승객들이 Ferri를 붙잡게 함**(밀라노 방언 sciura: "Ma va' a ciapà i ratt"). 둘은 Cairoli 전 정류장에서 하차 → 스포르체스코성 → 셈피오네 공원.
 - 셈피오네 공원 Ponte delle Sirenette: 어릴 때 Davide가 Giulia를 데려가 "밤에 인어들이 말한다"고 함.
 - 벤치 고백: AISE 21년 근무 사실, 'Meneghino' 코드네임을 Giulia가 앎. Kovačič·Lenzi 살해 부인. "한 번, 네가 태어나기 전" 사람을 죽인 적 있다고 인정 — 세부는 "언젠가 다시 물으면" 말하기로 약속(미회수 약속).
-- Giulia 중3 피아노 발표회(쇼팽 녹턴 Eb장조), Davide는 두러스 항구 차 안에서 Chiara가 녹음한 것을 11번 들음. Giulia는 두 번째 페이지 끝에서 Bb 대신 A를 침.
+- Giulia 중3 피아노 발표회(쇼팽 녹턴 Eb장조), Davide는 두러스 항구 차 안에서 Chiara가 찍은 영상을 11번 봄. Giulia는 두 번째 페이지 끝에서 Bb 대신 A를 침.
 - "Come ti chiami davvero?" — "Davide. Solo Davide." Giulia: "Ok. Davide." / 'papà'는 "아직 자격 없음, 레벨을 더 깨야 함" — Giulia가 "도달하면 내가 말해 줄게". (첫 'papà'는 최종화까지 아낄 것.) Giulia는 Colombina 가면을 방에 걸어 둠.
 - Chiara: 이혼 "11년 전". "Oggi eri tu… Mi ha fatto più paura." Giulia는 Chiara의 어머니 집(**레코**)으로, Chiara 여동생의 차로 이동, Giulia 휴대폰 꺼둠(3일). Chiara는 12/3 아침 '미성년자 약취 미수, 성명불상' 사건 개시 예정.
 - **USB**: 분홍색, 고양이 키링 + 쪽지. 5월 점심 때 Davide가 화장실 간 사이 Giulia가 백업(잠금코드 = Giulia 생일, "다른 여자가 있나 보려고"). 대상 = 로마 시절 업무폰(트리에스테 이후 압수, AISE 서버는 Malaspina가 삭제 → 유일한 사본). 업무폰은 통화 자동 녹음(프로토콜).

@@ -4,7 +4,7 @@
 
 ---
 
-[SCENA 1 — Via Paolo Sarpi, il retro del raviolificio di Wang. Sabato, quasi mezzanotte. Odore di zenzero e di disinfettante. Dalla stanza accanto arrivano i lamenti soffocati di Beppe.]
+[SCENA 1 — Via Paolo Sarpi, il retro della ravioleria di Wang. Sabato, quasi mezzanotte. Odore di zenzero e di disinfettante. Dalla stanza accanto arrivano i lamenti soffocati di Beppe.]
 
 (Ernesto è seduto su una cassa di bottiglie di salsa di soia, una coperta sulle spalle. Le mani gli tremano più del solito. Davide gli tiene una tazza di tè tra le dita, senza lasciarla.)
 DAVIDE: Bevi, papà, ma piano, che scotta. Non devi dimostrare niente a nessuno, stanotte. Sei qui, sei vivo, e per adesso basta così.
@@ -15,17 +15,17 @@ BEPPE (fuori campo): Ahia! Ma tua zia è un'infermiera o un macellaio? Va' a cia
 WANG (verso la porta): Trent'anni al Fatebenefratelli, Beppe. Ha cucito gente più brutta di te, e nessuno si è mai lamentato così tanto.
 DAVIDE: Dimmi la verità, Wang, come sta davvero? Non voglio la versione da bar, voglio sapere se devo chiamare un ospedale vero.
 WANG: La zia dice che è fortunato. Un centimetro più in là e lunedì gli facevamo il funerale con la sciarpa dell'Inter sulla bara.
-NADIA: Quel centimetro lo deve a te, Davide. L'hai tirato giù tu, sugli spalti, quando tutti gli altri scappavano dall'altra parte.
-DAVIDE: L'ho tirato giù, sì, ma non abbastanza in fretta. Se avessi guardato a destra un secondo prima, adesso non avrebbe un buco nella spalla.
+NADIA: Quel centimetro lo deve a te, Davide. Gli hai gridato "attento" mezzo secondo prima, sulla rampa, e lui si è girato quel tanto che bastava.
+DAVIDE: L'ho avvisato, sì, ma non abbastanza in fretta. Se avessi visto il coltello un secondo prima, adesso non avrebbe un buco nel fianco.
 (Nadia posa un tablet sul tavolo, tra i ravioli freddi. Tocca lo schermo. Un boato di stadio, poi una voce vicina, stanca.)
 VITALI (registrazione): Il generale non ha bisogno del vostro seme. Ha già un piano B. Lunedì, alla Scala.
-WANG: Lunedì è il sette, Sant'Ambrogio, la Prima della Scala. Quest'anno danno il Don Carlo, l'ho letto sul giornale che ci incartano i ravioli.
+WANG: Lunedì è il sette, Sant'Ambrogio, la Prima della Scala. Quest'anno danno il Don Carlo, l'ho letto sul giornale in cui incartiamo i ravioli.
 NADIA: Vuol dire mezza Italia che conta, seduta nello stesso teatro: ministri, banchieri, ambasciatori. È una vetrina di velluto, e qualcuno ha deciso di romperla.
 ERNESTO (piano): Don Carlo. Un padre, un figlio, e un vecchio inquisitore cieco che decide per tutti e due. Il tuo generale ha il senso dell'umorismo.
 DAVIDE: Non è il mio generale, papà. Non lo è più da Trieste, da quella sera sul molo, e non voglio sentirlo chiamare così in questa stanza.
 ERNESTO: Lo è stato per vent'anni. Le cose non smettono di essere nostre solo perché ci fanno schifo.
 (Silenzio. Il telefono di Nadia vibra. Lei guarda lo schermo e aggrotta la fronte.)
-NADIA: Questa è strana. Ti ricordi la casella che ti avevano dato a Roma? "Don Davide Colombo", con il timbro della diocesi. Non l'ho mai chiusa. Gente che scrive ai preti scrive cose che non scrive a nessun altro.
+NADIA: Questa è strana. Ti ricordi la casella che ti avevano dato a Roma? "Don Davide Colombo", con il timbro della diocesi. Non l'ho mai chiusa. La gente che scrive ai preti scrive cose che non scrive a nessun altro.
 DAVIDE: E adesso, a quanto pare, qualcuno ha scritto al prete. Leggimela tutta, Nadia, parola per parola, senza riassumere niente.
 NADIA (legge): "Domani, messa delle sei. Sant'Ambrogio. Il confessionale a sinistra, quello col legno scuro. Si ricorda ancora come si fa? A. R."
 DAVIDE: È Anselmo Riva, il gesuita di Roma. La prima volta mi ha smascherato in cinque minuti, con la tonaca addosso e tutto il resto.
@@ -57,7 +57,7 @@ DAVIDE: Ho servito messa qui per sei anni. Tutte le domeniche alle sei, con mia 
 NADIA (in cuffia): Ti manca ancora, dopo tutti questi anni? Scusa se te lo chiedo così, in mezzo a un'operazione, ma non so quando potrei chiedertelo altrimenti.
 DAVIDE: Mi manca la sua certezza. Lei sapeva sempre chi era. Io lo so solo quando qualcuno me lo scrive su un documento falso.
 NADIA (in cuffia): Allora oggi è una giornata diversa, Davide. Oggi niente documenti falsi, niente nomi presi in prestito, niente leggende da imparare a memoria.
-DAVIDE: No, oggi entro con il mio nome, quello vero. Ed è molto peggio, credimi, perché sotto non c'è nient'altro dietro cui nascondersi.
+DAVIDE: No, oggi entro con il mio nome, quello vero. Ed è molto peggio, credimi, perché non c'è nient'altro dietro cui nascondermi.
 
 ---
 
@@ -69,7 +69,7 @@ DAVIDE: Padre Anselmo, buongiorno. Non ho ancora deciso cosa credo, a essere sin
 ANSELMO: È già qualcosa. A Roma non sapeva neanche quello. (Lo guarda dall'alto in basso.) È dimagrito. E ha la barba di un evaso.
 DAVIDE: Sono un evaso, padre, non è un modo di dire. Lo dicono i telegiornali tutte le sere, con la mia foto in un angolo dello schermo.
 ANSELMO: I telegiornali dicono anche che domani non piove. Io sono di Como, la pioggia la sento nelle ginocchia. E lei, la pioggia, ce l'ha in faccia.
-DAVIDE: Mi spieghi come mi ha trovato, padre. Ci sono servizi segreti interi che mi cercano da sei settimane e non ci sono ancora riusciti.
+DAVIDE: Mi spieghi come mi ha trovato, padre. Ci sono servizi segreti interi che mi cercano da quasi due mesi e non ci sono ancora riusciti.
 ANSELMO: Non l'ho trovata. L'ho aspettata. A ottantun anni è lo sport che mi riesce meglio. A settembre mi hanno mandato in pensione, e sono tornato in Lombardia. Il parroco qui è un mio vecchio allievo: la domenica mi lascia confessare. Ho pensato: un milanese in fuga, prima o poi, torna dove gli hanno insegnato a inginocchiarsi.
 DAVIDE: E la mail, padre? Non mi dica che si è messo a scrivere messaggi di posta elettronica da solo, perché a Roma non sapeva neanche accendere il telefono.
 ANSELMO: Infatti l'ha scritta un ragazzo della sagrestia. Io con i computer sono come un gatto sul pianoforte. Ho scritto all'unico indirizzo che avevo. Pensavo che nessuno l'avrebbe letta.
@@ -103,7 +103,7 @@ DAVIDE: Ho mentito a mia figlia per quindici anni. Ogni Natale, ogni compleanno.
 ANSELMO: E adesso sua figlia cosa sa, di lei? Glielo chiedo perché una bugia confessata a un prete pesa meno di una verità detta a chi l'ha subita.
 DAVIDE: Adesso sa tutto. Gliel'ho detto su una panchina del parco Sempione, con due uomini armati a cento metri. Non è il modo che sognavo.
 ANSELMO: Nessuno dice la verità nel modo che sognava, altrimenti sarebbe un romanzo e non una vita. C'è altro che le pesa? Lo dica adesso, finché ha il coraggio.
-DAVIDE: Mio padre. L'ho trascinato io dentro questa storia. Ha settantotto anni, le mani che tremano, e l'hanno preso per colpa mia. Ieri sera era seduto su una cassa, con una coperta addosso, e non riusciva a tenere una tazza.
+DAVIDE: Mio padre. L'ho trascinato io dentro questa storia. Ha settantotto anni, le mani che tremano, e l'hanno preso per colpa mia. Stanotte era seduto su una cassa, con una coperta addosso, e non riusciva a tenere una tazza.
 ANSELMO: Questo non è un peccato, Davide. È un dolore. Non li confonda: è il vizio dei bravi ragazzi.
 DAVIDE: E poi c'è una cosa che non ho mai detto a nessuno, padre. Neanche a lei, a Roma, quando avevo la tonaca e mi sentivo protetto dal costume.
 ANSELMO: Allora la dica adesso, senza tonaca e senza costume. La grata è vecchia, ma tiene, e quello che passa da qui non esce più.
@@ -155,19 +155,19 @@ ANSELMO: O che lei ha poca fantasia. Se vuole confessarsi, si inginocchi. Se vuo
 (Malaspina resta in piedi.)
 MALASPINA: Allora comincio dal peccato più grande. Ho mentito a quest'uomo per vent'anni. Ma questo lo sa già.
 DAVIDE: Lo sanno anche i telegiornali, generale. Solo che raccontano il contrario, e il bugiardo con la barba da evaso sono io.
-MALASPINA: C'è una cosa che non sai, Davide. Una che ti devo. Il tuo giuramento, in caserma. Te lo ricordi? Pioveva. Tuo padre era in seconda fila, con il cappotto buono, quello del matrimonio.
+MALASPINA: C'è una cosa che non sai, Davide. Una che ti devo. Il tuo giuramento, in caserma. Te lo ricordi? Pioveva. Tuo padre era in seconda fila, con l'abito buono, quello del matrimonio.
 DAVIDE: Me lo ricordo. Lei è venuto a stringergli la mano. Ero fiero. Pensavo: è venuto un generale, per me.
 MALASPINA: Non ero lì per te. Ero lì per lui. Volevo vedere la faccia di Ernesto Colombo quando avrebbe capito chi aveva davanti. E l'ha capito. In un secondo. Mi ha stretto la mano e non l'ha più lasciata, come si tiene un serpente per la testa.
 DAVIDE: Quindi è per questo che mi ha scelto, non per il talento. Mi ha preso perché ero suo figlio, e nient'altro.
 MALASPINA: Il tuo nome era sulla mia scrivania prima che tu partissi per gli Alpini. Il figlio del restauratore. L'amico di Vianello. Ho pensato: un giorno il padre parlerà. E il figlio sarà lì ad ascoltare. Per me.
-DAVIDE: Venticinque anni. Ha aspettato venticinque anni, generale, con la pazienza di un ragno, e io intanto la chiamavo maestro.
+DAVIDE: Più di vent'anni. Ha aspettato più di vent'anni, generale, con la pazienza di un ragno, e io intanto la chiamavo maestro.
 MALASPINA: Festina lente. Te l'ho insegnato io. (Pausa.) Il talento è venuto dopo. Quello non l'avevo previsto. E nemmeno l'affetto. Sì, anche l'affetto, Davide. Non ridere.
 DAVIDE: Non rido, glielo assicuro. Anzi, questa parte mi fa più paura dell'altra, perché un nemico che ti vuole bene non si ferma mai.
 ANSELMO: Generale, questo non è un peccato confessato. È un trofeo mostrato. Conosco la differenza. Sono cinquant'anni che ascolto uomini come lei.
 MALASPINA: Uomini come me non ce ne sono, padre. Ci sono uomini che servono lo Stato e uomini che lo usano. Io l'ho servito per quarant'anni. E ho visto Roma vendere tutto: le banche, le autostrade, il debito, la dignità. Sempre a qualcuno con l'accento di un'altra capitale. L'Italia non ha mai avuto un'arma sua. Io gliene sto dando una.
 DAVIDE: Lei non sta dando niente all'Italia. Lunedì notte, se il sistema si ferma, chi paga? I suoi amici di Ginevra? No. Paga la sciura del terzo piano, con la pensione nel fondo comune. Paga Beppe, con il mutuo del bar.
 MALASPINA: Pagheranno una settimana. Poi l'Italia siederà al tavolo con chi conta, e per la prima volta saranno gli altri a chiedere. Una nazione non nasce dai buoni sentimenti, Davide. Nasce da una ferita che qualcuno ha il coraggio di aprire.
-ANSELMO: Questo l'hanno detto tutti, generale. Tutti quelli che poi sono finiti nei libri di storia dalla parte sbagliata. Lo pensava anche l'imperatore Teodosio, quando ha fatto massacrare la gente di Tessalonica nello stadio. Per l'ordine. Per lo Stato.
+ANSELMO: Questo l'hanno detto tutti, generale. Tutti quelli che poi sono finiti nei libri di storia dalla parte sbagliata. Lo pensava anche l'imperatore Teodosio, quando ha fatto massacrare la gente di Tessalonica nell'ippodromo. Per l'ordine. Per lo Stato.
 MALASPINA: E Ambrogio gli ha chiuso la porta della chiesa. Lo so, padre. Ho fatto il liceo dai salesiani.
 ANSELMO: Allora avrà studiato anche il seguito, che è la parte più interessante. Mi dica lei, che è così preparato: Teodosio, poi, cosa ha fatto?
 MALASPINA: Si è inginocchiato. Penitenza pubblica, davanti a tutta Milano, con il mantello imperiale tolto e la testa bassa. Un bel teatro, devo dire.
@@ -181,12 +181,12 @@ MALASPINA: E adesso ti chiedi tutto. Vedi? Ti ho fatto un regalo.
 NADIA (in cuffia, disturbata): Davide… il segnale… ti sento a pezzi… chiedigli di lunedì…
 DAVIDE: Parliamo di lunedì. Il seme che le ho dato allo stadio era falso. L'ha capito subito, vero?
 MALASPINA: In undici minuti. Il latino era corretto, te lo concedo. Bella grammatica: tuo padre ti ha insegnato bene. Ma il seme non mi serve più.
-DAVIDE: E perché non le serve più? Fino a ieri era disposto a sparare in uno stadio pieno pur di averlo, e adesso me lo dice come se fosse uno scontrino.
+DAVIDE: E perché non le serve più? Fino a ieri era disposto a mandare dei coltelli in uno stadio pieno pur di averlo, e adesso me lo dice come se fosse uno scontrino.
 MALASPINA: Perché le chiavi più antiche non sono di ferro, e nemmeno di numeri. Sono uomini. Ogni Stato, in fondo a tutte le sue procedure, ha un uomo che deve dire sì. Con la sua faccia, con le sue mani. Lunedì sera quell'uomo sarà seduto in un palco di velluto rosso, ad ascoltare Verdi. E dirà sì senza saperlo.
 DAVIDE: E chi sarebbe, quest'uomo? Mi dica almeno il nome, generale, visto che ha tanta voglia di confessarsi stamattina.
 MALASPINA: Indovina, Meneghino. Sei bravo a indovinare. È l'unica cosa che non ti ho insegnato io.
 ANSELMO: Basta. (Si alza a fatica, sul bastone.) Generale, lei è sceso qui sotto per confessarsi. Allora lo faccia. Si inginocchi. Davanti ad Ambrogio, che gli imperatori li conosceva.
-(Lunga pausa. Malaspina guarda l'urna. Poi, lentamente, si inginocchia sul gradino di pietra. Le sue ginocchia scricchiolano come quelle di Davide, un'ora prima.)
+(Lunga pausa. Malaspina guarda l'urna. Poi, lentamente, si inginocchia sul gradino di pietra. Le sue ginocchia scricchiolano come quelle di Davide, poco prima.)
 MALASPINA: Mi benedica, padre, perché ho peccato. Ho tradito uomini che si fidavano di me. Alcuni li ho fatti morire. Lenzi. Kovačič. Un impiegato di banca, a Roma. Ho usato un ragazzo di diciannove anni come una miccia. (Pausa.) Lo rifarei. Tutto. Ma sono stanco, padre. Molto stanco. Mi dia l'assoluzione, e lunedì sarò un uomo in pace.
 (Silenzio. Anselmo lo guarda a lungo, appoggiato al bastone. Davide trattiene il respiro.)
 ANSELMO: No.
@@ -204,7 +204,7 @@ ANSELMO: Non posso assolverla, generale. Lei non è pentito. È solo stanco di v
 - 산탐브로조 디테일: Colonna del diavolo(어머니 Rosa: 구멍에 귀를 대면 유황 냄새), 청동 뱀(세상 끝에 내려온다), 황금 제단, 크립트의 세 유해(Ambrogio·Gervasio·Protasio). Davide는 6년간 일요일 6시 미사 복사, 어머니는 셋째 줄·검은 베일. Oh bej! Oh bej! 장터는 지금 카스텔로로 옮겨짐.
 - **Davide의 진짜 고해(평신도로서, 유효)**: Ruffo, Lenzi("한 주 동안 '하나 줄었다'고 생각"), Giulia에게 15년 거짓말(10세부터 papà라 부르지 않음), 아버지를 끌어들임, "나도 장군과 같다 — 사람을 썼다". Anselmo: "Il dubbio … è la porta da cui entra la grazia." **보속: 성탄에 딸이 원하는 대로 부르게 두고 한 번도 고치지 말 것** → 12화 에필로그 회수. 사죄경 "Ego te absolvo…" / "Questa volta vale. Lei non è vestito da niente."
 - Malaspina: 차 2대·부하 4명(회랑 대기), 혼자 입장. "Ambrogio era un funzionario dello Stato" ↔ Anselmo: "Ambrogio ha chiuso la porta in faccia a un imperatore" (테오도시우스·테살로니키 학살·공개 참회). Malaspina는 살레시오회 리체오 출신.
-- **Malaspina 확인(크립트)**: Davide 입대 선서식(비 오던 날, Ernesto는 둘째 줄, 결혼식 때의 좋은 외투)에 간 것은 Ernesto의 얼굴을 보러. Ernesto는 1초 만에 알아보고 "뱀의 머리를 쥐듯" 손을 놓지 않았음. **Davide의 이름은 알피니 입대 전부터 Malaspina 책상 위에 있었다 — Ernesto의 아들이라서 선택.** 재능과 "애정"은 나중에 생긴 것.
+- **Malaspina 확인(크립트)**: Davide 입대 선서식(비 오던 날, Ernesto는 둘째 줄, 결혼식 때의 좋은 양복)에 간 것은 Ernesto의 얼굴을 보러. Ernesto는 1초 만에 알아보고 "뱀의 머리를 쥐듯" 손을 놓지 않았음. **Davide의 이름은 알피니 입대 전부터 Malaspina 책상 위에 있었다 — Ernesto의 아들이라서 선택.** 재능과 "애정"은 나중에 생긴 것.
 - 가짜 시드: Malaspina는 11분 만에 가짜임을 앎("라틴어 문법은 정확했다"). Piano B 윤곽: "가장 오래된 열쇠는 사람이다 … 월요일 밤 붉은 벨벳 박스석에서 베르디를 들으며 모르는 채 '예'라고 할 사람."
 - Malaspina의 고해: Lenzi·Kovačič·로마의 은행원(Ruffo) 죽음, 19세 청년(Elia)을 도화선으로 씀, "다시 하겠다. 하지만 지쳤다." → Anselmo 거부: "Non posso assolverla, generale. Lei non è pentito. È solo stanco di vincere." Malaspina 무릎 꿇은 채 대답 못 함. 8시 미사 종.
 - 크립트에서 Nadia 이어피스 신호 끊김(부분 수신).

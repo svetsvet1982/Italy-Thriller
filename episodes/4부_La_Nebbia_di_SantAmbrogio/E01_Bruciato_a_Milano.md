@@ -32,7 +32,7 @@ MANOVRATORE: Perché mio padre è arrivato qui dalla Puglia su un treno come que
 POLIZIOTTO: Documenti. Tutti, uno alla volta. E non guardarmi così, Sabino: sono ordini da Roma, e se fosse per me a quest'ora sarei a letto.
 MANOVRATORE: Da Roma, addirittura. Ci vedi tutte le mattine da dieci anni, Gariboldi, e adesso ci chiedi i documenti come se fossimo turisti giapponesi.
 POLIZIOTTO (punta la torcia): Voi vi conosco tutti a memoria, purtroppo. Ma lui no, lui non l'ho mai visto, e ha una faccia che non mi piace per niente.
-DAVIDE: Io invece ti vedo bene. Hai l'adesivo del Diavolo sulla radio. Sabato prossimo c'è il derby: goditi questa settimana, poi per un mese guarderai per terra.
+DAVIDE: Io invece ti vedo bene. Hai l'adesivo del Diavolo sulla radio. Sabato della settimana prossima c'è il derby: goditi questi giorni, poi per un mese guarderai per terra.
 POLIZIOTTO: Ma va' a ciapà i ratt, va'. L'anno scorso vi abbiamo fatto piangere due volte, e te lo ricordi benissimo anche tu.
 DAVIDE: Due volte su quattro, caro mio. A Milano, quando si fa la somma onesta, quello si chiama pareggio, e il pareggio non si festeggia.
 (Gli altri operai ridono. Il poliziotto abbassa la torcia, scuote la testa.)
@@ -65,14 +65,14 @@ VOCE (al telefono): Resti in linea, per cortesia. Le passo direttamente il dotto
 MALASPINA (al telefono): Ciao, Davide. Bentornato a casa. Sei settimane sono tante, sai? Cominciavo quasi a preoccuparmi per te.
 (Davide chiude gli occhi.)
 MALASPINA (al telefono): C'è la nebbia, vero? Tuo padre l'ha detto ieri sera. "Nessuno ti vedrà." Tuo padre, con tutto il rispetto, si sbaglia spesso sulle cose importanti.
-DAVIDE: Lei ascolta le telefonate di un vecchio di settantotto anni, fatte da una cabina di Porta Romana. È a questo che si è ridotto, generale?
+DAVIDE: Lei mette sotto controllo il telefono di casa di un vecchio di settantotto anni, a Porta Romana. È a questo che si è ridotto, generale?
 MALASPINA (al telefono): Mi dai ancora del Lei. Commovente. Puoi darmi del tu, ormai. Siamo rimasti in pochi a conoscerci davvero.
 DAVIDE: Il tu lo do agli amici, generale. Ai nemici, il Lei. Come ai funerali.
 MALASPINA (al telefono): Come vuoi. Va' pure da tuo padre. Anzi, salutamelo. Digli che Ruggero si ricorda di lui. Si ricorda di tutto.
 DAVIDE: Cosa vuol dire, che si ricorda di lui? Mio padre restaurava quadri in una bottega, e lei con quella bottega non ha mai avuto niente a che fare.
 MALASPINA (al telefono): Chiediglielo. Tu sei bravo a fare domande. Io sono bravo ad aspettare le risposte. Festina lente, Davide.
 (Davanti al portone, i due uomini scendono dal furgone. Uno parla in un microfono sul polso. Guardano verso il bar.)
-(Davide lascia cinque euro sul piattino, infila il telefono acceso dentro un cestino della raccolta differenziata e esce dalla porta sul retro, verso il cortile.)
+(Davide lascia cinque euro sul piattino, infila il telefono acceso dentro un cestino della raccolta differenziata ed esce dalla porta sul retro, verso il cortile.)
 BARISTA: Ué! Il resto! Guardi che ha lasciato troppo, qui non siamo mica in centro!
 DAVIDE: Lo tenga pure, la prego. Lo consideri un piccolo contributo per la fuga di gas che nessuno sente.
 
@@ -110,7 +110,7 @@ BEPPE: Te set un pirla. Te set un pirla de prima categoria. Sei in tutti i teleg
 DAVIDE: No, Beppe. Non ho ammazzato nessuno, né a Trieste né altrove. Te lo dico una volta sola, guardandoti in faccia.
 (Beppe lo fissa a lungo. Poi tira giù due sedie da un tavolo.)
 BEPPE: Va bene. Siediti. Se dici no così, è no. Da piccolo, quando mentivi, ti grattavi l'orecchio. Adesso non te lo gratti più. Brutto segno o bel segno, non lo so. (Pausa.) Dov'eri? In galera?
-DAVIDE: Peggio. In Croazia. In una casa senza riscaldamento, con una radio che prendeva solo canzoni slovene.
+DAVIDE: Peggio. In Croazia. In una casa senza riscaldamento, con una radio che prendeva solo canzoni croate.
 BEPPE: Madòna, che fine. (Va dietro al bancone. Accende la macchina.) E perché sei venuto proprio qui? Hai un padre. Hai una ex moglie che fa il magistrato. Hai una figlia.
 DAVIDE: Mio padre è sorvegliato giorno e notte. La mia ex moglie mi arresterebbe prima del caffè, e con ragione. Mia figlia ha quindici anni, e non la voglio dentro questa storia.
 BEPPE: E io, allora? Io cosa sono, il parcheggio dove lasci la macchina quando non sai più dove metterla?
@@ -126,7 +126,7 @@ DAVIDE: Non potevo venire, Beppe. Non potevo nemmeno dire dov'ero.
 BEPPE: E adesso, invece, puoi? Adesso che sei sul giornale, all'improvviso puoi venire a bussare alla mia saracinesca?
 DAVIDE: Adesso non ho più niente da nascondere. Mi hanno tolto tutto. Il nome, il lavoro, il tesserino. Mi è rimasta solo la faccia. E la faccia, qui, la conoscono tutti.
 BEPPE: Allora parla. Ma parla come al tempo del magazzino di via Lombroso. Diciotto mesi a San Vittore, a diciott'anni. Io me lo ricordo per tutti e due. E il tuo nome non l'ho mai detto a nessuno. Né ai carabinieri, né al giudice, né alla mia mamma.
-DAVIDE: Io sono andato all'Accademia di Brera. Tu sei andato in galera. Non te l'ho mai restituito, e lo so ogni giorno da ventotto anni.
+DAVIDE: Io sono andato all'Accademia di Brera. Tu sei andato in galera. Non ti ho mai ripagato, e ci penso ogni giorno da ventotto anni.
 BEPPE: E chi te l'ha chiesto? (Si siede di fronte a lui.) Va bene, va bene. Cosa ti serve?
 DAVIDE: Mi serve un letto, per una settimana, forse dieci giorni. E nessuna domanda, se riesci a trattenerti, cosa che non ti è mai riuscita.
 BEPPE: Il letto ce l'ho. Le domande, minga. Le domande te le faccio tutte. Una al giorno, come le medicine.
@@ -158,10 +158,10 @@ CONTE: Ispettrice Conte. Squadra Mobile. (Mostra il tesserino, senza fretta.) Cl
 BEPPE: Ha letto il mio curriculum. Brava. Vuole lavorare qui? Cerco una cameriera.
 CONTE: Io cerco un amico suo. Davide Colombo. Stessa classe, stessa scuola media, stesso oratorio. Stessa curva a San Siro, mi dicono.
 BEPPE: A San Siro siamo in ottantamila, ispettrice. Siamo tutti amici, la domenica.
-(Conte guarda il bancone. Accanto alla cassa ci sono due tazzine sporche, una con il rossetto di nessuno.)
+(Conte guarda il bancone. Accanto alla cassa ci sono due tazzine sporche, una accanto all'altra.)
 CONTE: Vedo due tazzine di caffè, alle sei di sera, in un bar che ha aperto alle cinque. Lei beve due caffè in un'ora, Fumagalli, o aveva compagnia?
 BEPPE: Uno è il mio, l'ho bevuto prima di aprire. Il caffè della macchina, a stomaco vuoto, mi tiene sveglio fino all'una.
-CONTE: E l'altro, di chi è? Non mi dica che è del suo cugino delle tasse, perché a quel punto mi offendo.
+CONTE: E l'altro, di chi è? Non mi dica che è di suo cugino, quello delle tasse, perché a quel punto mi offendo.
 (Pausa. Beppe asciuga un bicchiere, lentamente.)
 BEPPE: L'altro è della mia mamma. È morta a marzo. Ogni mattina le faccio il caffè, come prima. Poi lo bevo io, freddo. Lo so che è da pirla. Ma non riesco a smettere.
 (Conte lo guarda. Per un secondo la sua faccia cambia.)
@@ -198,7 +198,7 @@ DAVIDE: Sono andato via per fare il mestiere di tutti. Per non fare il mio. (Bev
 BEPPE: Con la polizia sotto casa, e quelli del gas che non sentono il gas? Sei matto, ti prendono sul portone prima che suoni il campanello.
 DAVIDE: Mio padre ha una cantina che passa sotto il cortile. Ci giocavamo da bambini, te la ricordi?
 BEPPE: Quella con i topi grandi come gatti. Me la ricordo. Ci ho lasciato un dente.
-DAVIDE: Domani. O dopodomani. Prima devo dormire. Non so più come si fa.
+DAVIDE: Domani, o al massimo dopodomani. Prima però devo dormire, e non so più nemmeno come si fa.
 BEPPE: Ghe pensi mi. Sopra il garage c'è la stanza dove dormiva il mio papà quando litigava con la mamma. Cioè sempre. Il letto è duro, ma è un letto.
 DAVIDE: Beppe. Se vengono a cercarmi qui, tu non sai niente. Hai capito? Non fare un altro San Vittore per me.
 BEPPE: Davide. Io a diciott'anni ero un pirla. Adesso ne ho quarantasei. Sono un pirla con esperienza. Va' a dormire.

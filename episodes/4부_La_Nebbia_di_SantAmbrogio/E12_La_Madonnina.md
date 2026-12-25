@@ -11,7 +11,7 @@ CLAIRE: Non hai dormito neanche un'ora, Davide, si vede dagli occhi. Hai passato
 DAVIDE: Nemmeno tu hai dormito, Claire, e non provare a negarlo. Ti ho sentita camminare avanti e indietro in corridoio fino alle quattro.
 CLAIRE: Io sono francese. Noi non dormiamo, noi soffriamo con eleganza. (Si ferma.) La porta del cantiere è aperta. Ti aspetta. È un invito, Davide, non una porta.
 DAVIDE: Lo so. Con lui le porte sono sempre inviti, e gli inviti sono sempre ordini travestiti da cortesia. Ci sono abituato da vent'anni.
-NADIA (in cuffia): Ho cambiato canale e frequenza tre volte. Stavolta il generale non entra. Davide, chiamo Conte. Adesso.
+NADIA (in cuffia): Ho cambiato canale e frequenza tre volte. Stavolta il generale non entra. Davide, chiamo la Conte. Adesso.
 DAVIDE: Chiamala tra venti minuti, Nadia, non prima. Te lo chiedo come un favore personale, non come un ordine.
 NADIA (in cuffia): E perché proprio venti minuti? Spiegamelo, perché da qui mi sembra solo un modo elegante per farti ammazzare.
 DAVIDE: Perché devo parlargli, da solo, un'ultima volta. E con i poliziotti intorno, lui non parla. Recita.
@@ -58,7 +58,7 @@ MALASPINA: Parliamo bene. Ti ho fatto salire qui perché è l'unico posto di Mil
 DAVIDE: I santi sulle guglie hanno un nome, generale. Ognuno ha il suo. Tremila statue, e ognuna ha il suo nome scritto da qualche parte nei registri della Fabbrica.
 MALASPINA: Lo so. Ma chi li legge, i registri? (Beve.) Stanotte la tua napoletana mi ha chiuso la porta in faccia. Elegante. Pulita. Presto, ma pulito. Le farei i complimenti, se mi rispondesse al telefono. (Pausa.) E la francese. Due accendini nella valigetta di Santoro. Santoro non fuma, sai? Non ha mai fumato. Ci ha messo un'ora a capire cos'erano.
 DAVIDE: E lei, invece, quanto ci ha messo a capirlo? Mi dica la verità, generale, tanto ormai non ha più niente da proteggere.
-MALASPINA: Un secondo. Ho visto la sua faccia quando ha aperto la valigetta, dal corridoio. E sono uscito. Quarant'anni di mestiere: si esce sempre prima del finale.
+MALASPINA: Un secondo. Dal corridoio ho visto la francese uscire dal mio palco camminando dritta. Le ubriache non camminano dritte. E sono uscito. Quarant'anni di mestiere: si esce sempre prima del finale.
 DAVIDE: E anche stavolta è uscito prima del finale? Perché da qui, mi creda, non sembra proprio un uomo in fuga.
 MALASPINA: No. Stavolta sono salito. Non si può uscire da tutti i teatri, Davide. A un certo punto bisogna salire sul tetto.
 (Pausa. La nebbia si muove tra le guglie come un fiume lento.)
@@ -84,7 +84,7 @@ DAVIDE: Chiunque. Lo dice come se fosse un regalo, generale, ma a me suona come 
 MALASPINA: Chiunque. È quello che hai sempre voluto. È quello che ti ho insegnato. Meneghino, il servo più furbo del padrone. Adesso il servo diventa padrone.
 DAVIDE: Lei non ha mai capito Meneghino, generale. Meneghino non vuole diventare padrone. Vuole solo tornare a casa la sera, mangiare, e prendere in giro il padrone il giorno dopo.
 MALASPINA: Poesia, dialetto, folclore da osteria. Sono cose che si raccontano ai turisti, Davide, non ai servizi segreti di tre paesi.
-DAVIDE: No, non è folclore, è Milano, e tu non l'hai mai capita. (Pausa.) Adesso ti do del tu anch'io, Ruggero. Vent'anni di Lei. Basta.
+DAVIDE: No, non è folclore, è Milano, e lei non l'ha mai capita. (Pausa.) Anzi, no. Adesso ti do del tu anch'io, Ruggero. Vent'anni di Lei. Basta.
 (Malaspina lo guarda. Per un attimo, qualcosa nel suo viso si incrina.)
 DAVIDE: Tu mi hai scelto perché ero il figlio di Ernesto. Mi hai fatto diventare tutti: Brambilla, Don Davide, Sironi. Un restauratore, un prete, un assicuratore. Ogni volta un altro. Chiara me l'ha detto anni fa: "Tu eri sempre un altro." E aveva ragione. Ma sai qual è la cosa che non hai previsto?
 MALASPINA: Dimmela, allora. Sono quarant'anni che prevedo tutto, e sono curioso di sapere dove ho sbagliato i conti.
@@ -125,7 +125,7 @@ CONTE: Polizia! Le mani bene in vista! Minchia, duecentocinquanta scalini col mi
 CHIARA: Davide, stai bene? Dimmi che stai bene e che quella pistola sulla panca non ha sparato, perché dalla scala non si vedeva niente.
 DAVIDE: Sto bene, Chiara, non è successo niente. La pistola è sulla panca, e lui non la toccherà più.
 (Un agente prende la pistola. Conte si avvicina a Malaspina con le manette.)
-CONTE: Generale Ruggero Malaspina, la arresto per concorso nell'omicidio di Tommaso Lenzi e di Milo Kovačič, per sequestro di persona e per attentato alla sicurezza dei sistemi finanziari. E per quello che la dottoressa Bassi aggiungerà oggi pomeriggio.
+CONTE: Generale Ruggero Malaspina, la arresto per concorso nell'omicidio di Tommaso Lenzi e di Milo Kovačič, per sequestro di persona, per attentato a impianti di pubblica utilità e per accesso abusivo a sistemi informatici. E per quello che la dottoressa Bassi aggiungerà oggi pomeriggio.
 (Malaspina porge i polsi. Con calma. Poi si volta verso Davide. Il tono è cambiato: è di nuovo morbido, distante, romano.)
 MALASPINA: Dottoressa Bassi. Ispettore. Vi prego di trattare bene il signor Colombo. Lui non ha nessuna colpa, in tutto questo. Solo il talento.
 (Si ferma davanti a Davide, ammanettato.)
@@ -174,7 +174,7 @@ BEPPE: La bottiglia è per voi. Io la guardo. Guardare non è bere. È come tifa
 GIULIA: Beppe, ma ti fa ancora male? La ferita, tipo? Scusa se te lo chiedo, ma sei bianco come la tovaglia.
 BEPPE: Solo quando rido, tesoro. E con tuo papà in cucina, rido sempre. L'ultima volta che ha cucinato ha bruciato il latte.
 DAVIDE: Avevo nove anni, Beppe, e il latte me l'aveva lasciato sul fuoco mia madre mentre andava a messa. Non conta.
-BEPPE: E io me lo ricordo ancora, trent'anni dopo, con tutti i dettagli. Gli amici servono a questo, Davide.
+BEPPE: E io me lo ricordo ancora, quasi quarant'anni dopo, con tutti i dettagli. Gli amici servono a questo, Davide.
 (Davide versa il riso nella pentola. Lo tosta, mescolando. Ernesto ascolta il suono.)
 ERNESTO: Ecco. Senti? Canta. Quando il riso canta, è tostato. Adesso il vino. Bianco, secco. Poco. Il vino nel risotto è come la bugia in una famiglia: un goccio aiuta, troppo rovina tutto.
 GIULIA (prende la cartolina dal tavolo): E questa? Da Parigi. C'è un quadro tutto blu. Tipo… solo blu.
@@ -224,10 +224,10 @@ DAVIDE: …Allora lo dico io, da oggi.
 - 12/8(화, 무염시태 대축일) 05:40 두오모 북측 공사장 서비스 문이 열려 있음(Malaspina의 '초대'). Davide는 턱시도+파란 나비넥타이를 푼 채, Claire는 하이힐을 손에 들고 동행. Davide는 Conte 호출을 20분 늦추게 함("경찰이 있으면 그는 말하지 않고 연기한다"). Nadia는 채널·주파수를 세 번 바꿈.
 - Claire와의 작별(광장): 그의 손바닥을 그림처럼 봄. "Tutti ti perdonano, se hai la chiave." / "Hai una faccia che torna, ricordi?"
 - 계단 약 250개(Malaspina는 251개로 셈). Davide는 10세 때 아버지와 올라가며 셌음. 마돈니나: 금박 구리, 4m 이상. "밀라노에서 어떤 건물도 그녀보다 높아선 안 된다" → 피렐리 빌딩 옥상의 작은 복제상. Davide는 소년 시절 여름 아르바이트로 두오모 광장 바닥(루세르나 석)을 닦은 적 있음.
-- 옥상: Malaspina는 브레라 바의 커피 보온병, 종이컵 2개, 작은 권총(자기용이라며 벤치에 둠). 인용 "Si fueris Romae, Romano vivito more"(Ambrogio). **La Fenice 창립: 1996년 재건 공사 중인 베네치아 라 페니체 극장, 7인이 플라스틱 의자 7개에 — "dalle ceneri".** Malaspina가 가장 젊고 가장 분노한 멤버. Santoro는 담배를 피우지 않음. Malaspina는 복도에서 Santoro의 얼굴을 보고 1초 만에 알아채 극장을 떠났음("si esce sempre prima del finale"). Malaspina: "Ernesto Colombo — 내가 두려워한 유일한 사람."
+- 옥상: Malaspina는 브레라 바의 커피 보온병, 종이컵 2개, 작은 권총(자기용이라며 벤치에 둠). 인용 "Si fueris Romae, Romano vivito more"(Ambrogio). **La Fenice 창립: 1996년 재건 공사 중인 베네치아 라 페니체 극장, 7인이 플라스틱 의자 7개에 — "dalle ceneri".** Malaspina가 가장 젊고 가장 분노한 멤버. Santoro는 담배를 피우지 않음. Malaspina는 복도에서 '취한' Claire가 자기 박스에서 나와 똑바로 걷는 것을 보고 1초 만에 알아채 극장을 떠났음("si esce sempre prima del finale"). Malaspina: "Ernesto Colombo — 내가 두려워한 유일한 사람."
 - **마지막 카드**: "세 조각을 모두 가진 유일한 사람… Puoi essere chiunque." Davide: "Meneghino non vuole diventare padrone. Vuole solo tornare a casa la sera…" **Davide가 처음으로 Malaspina에게 tu: "Adesso ti do del tu anch'io, Ruggero. Vent'anni di Lei. Basta."**
 - **파기**: 공사장 상자 속 칸돌리아 대리석 조각(주먹 크기)으로 난간 위 강철 모듈 2개를 내려쳐 부숨, 회로 파편은 안개 속으로. Nadia: "시드만으로는 아무것도 열지 못한다. 이제 그냥 기도다." → Davide가 시드 12단어를 소리 내어 기도로 암송. Malaspina: "구절 끝 'tua et veritate tua'를 Vianello가 잘라냈다." Davide: "진실은 열쇠에 넣지 않는다." / "Io non sono chiunque, Ruggero. Io sono solo Davide Colombo. Il nome più comune di Milano." / Malaspina: "Nomen omen. Colombo. Colomba… un nome da pace."
-- 체포: Malaspina가 난간(아래 약 70m)으로 오르려 하자 Davide가 손을 잡음 — "Come faceva mio padre. Il serpente per la testa." Conte(권총, 무릎, "Minchia" 1회), 잠옷 위 코트의 Chiara, 경찰 2명. 혐의: Lenzi·Kovačič 살인 공모, 납치, 금융 시스템 안전 침해 등. **Malaspina가 *Lei*로 회귀**: "Colombo. Lei è stato il mio miglior allievo. Lo è ancora. Ha le mani di suo padre. Gliel'ho sempre invidiato." / "festina lente… Soprattutto adesso." Davide: "Arrivederci, generale." Malaspina는 산 비토레(San Vittore) 수감.
+- 체포: Malaspina가 난간(아래 약 70m)으로 오르려 하자 Davide가 손을 잡음 — "Come faceva mio padre. Il serpente per la testa." Conte(권총, 무릎, "Minchia" 1회), 잠옷 위 코트의 Chiara, 경찰 2명. 혐의: Lenzi·Kovačič 살인 공모, 납치, 공공시설 공격(attentato a impianti di pubblica utilità)·정보시스템 무단 접근 등. **Malaspina가 *Lei*로 회귀**: "Colombo. Lei è stato il mio miglior allievo. Lo è ancora. Ha le mani di suo padre. Gliel'ho sempre invidiato." / "festina lente… Soprattutto adesso." Davide: "Arrivederci, generale." Malaspina는 산 비토레(San Vittore) 수감.
 - 07:15 안개가 걷히고 알프스가 보임. Davide: 만초니 "Quel cielo di Lombardia, così bello quand'è bello…". Chiara: 크리스마스 전 gip가 조치 철회 예정, Sormani 새벽 5시 문자 "Avevi ragione. Non dirlo a nessuno." Davide는 이제 '불편한 증인'. Chiara: "Stamattina sei tu. Ti riconosco."
 - **에필로그 12/24(목) 포르타 로마나 Ernesto 부엌**: 버터→다진 양파→골수(midollo), 쌀 토스팅("il riso canta"), 백포도주 조금("거짓말처럼 한 방울은 돕고 많으면 망친다"), 브로도, 아침부터 따뜻한 물에 불린 사프란 암술("밀라노의 색, 해 뜰 때의 마돈니나"), 버터·그라나로 만테카투라 all'onda. 조리 18분. Ernesto는 높은 의자에서 지휘, 마지막에 떨리는 오른손을 Davide 손 위에 얹고 함께 저음. 만초니 "il sugo di tutta la storia" ↔ "Nel risotto non c'è sugo, c'è il brodo."
 - Beppe: 네라주리 스카프, 아직 창백, 의사 지시 "무리·와인·더비 3개월 금지", 꽃(corso Lodi 꽃집)과 와인 지참, 12세 때 Ernesto 발코니의 복숭아 도둑, Davide 9세 때 우유를 태운 일.

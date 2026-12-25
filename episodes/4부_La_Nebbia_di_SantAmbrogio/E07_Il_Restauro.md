@@ -4,7 +4,7 @@
 
 ---
 
-[SCENA 1 — Via Fiori Oscuri, a due passi dal Palazzo di Brera. Ore 23:10. Il furgone bianco del bar, con la scritta sbiadita "Da Beppe — Navigli", è parcheggiato contro il muro dell'Orto Botanico. Dentro, al buio: Beppe al volante, Davide e Ernesto seduti dietro, tra le casse d'acqua minerale. Ernesto tiene sulle ginocchia una vecchia cassetta di legno.]
+[SCENA 1 — Via Fiori Oscuri, a due passi dal Palazzo di Brera. Ore 23:10. Il furgone bianco del bar, con la scritta sbiadita "Da Beppe — Navigli", è parcheggiato contro il muro dell'Orto Botanico. Dentro, al buio: Beppe al volante, Davide ed Ernesto seduti dietro, tra le casse d'acqua minerale. Ernesto tiene sulle ginocchia una vecchia cassetta di legno.]
 
 BEPPE: Signor Ernesto, comodo? Vuole un cuscino? Ho quello dello sgabello del bar. È un po' unto, ma è morbido.
 ERNESTO: Fumagalli. Guidi come rubavi le gomme da masticare. Di corsa, e senza guardare.
@@ -12,9 +12,9 @@ BEPPE: Ué, ma se lo ricorda ancora? Avevo nove anni, signor Ernesto, e il giorn
 ERNESTO: Io mi ricordo tutto, Fumagalli. È il corpo che dimentica. La testa no. E la mia testa si ricorda soprattutto i bambini che correvano via dal giornalaio con le tasche piene.
 NADIA (in cuffia): Radio check, signori. Mi sentite tutti bene, o devo urlare come al mercato di Porta Nolana?
 DAVIDE: Ti sento forte e chiaro, Nadia, anche troppo. Wang, ci sei anche tu o sei ancora a impastare ravioli?
-WANG (in cuffia): Sono qui. Ho una tazza di tè, tre schermi e la madre che dorme sopra la mia testa. Tra venti minuti le telecamere di Brera vedranno la stessa sera di ieri, per novanta minuti. Un bel film noioso. Nessuno ruba niente.
-DAVIDE: Novanta minuti esatti, come una partita di calcio. Speriamo solo di non finire ai rigori.
-WANG (in cuffia): Senza recupero, sciur Colombo. Al novantesimo il film finisce e torna la diretta.
+WANG (in cuffia): Sono qui. Ho una tazza di tè, tre schermi e la madre che dorme sopra la mia testa. Tra venti minuti le telecamere di Brera vedranno la stessa sera di ieri, per due ore e un quarto. Un bel film noioso. Nessuno ruba niente.
+DAVIDE: Due ore e un quarto, come una partita con i supplementari. Speriamo solo di non finire ai rigori.
+WANG (in cuffia): Senza recupero, sciur Colombo. Allo scadere il film finisce e torna la diretta.
 NADIA (in cuffia): E il sistema della ditta romana fa una cosa strana. Ogni cinque minuti manda un segnale da qualche parte. Non so dove. Non mi piace.
 DAVIDE: Non piace neanche a me, e Claire mi aveva avvisato. Ma stanotte è l'unica notte che abbiamo, quindi entriamo lo stesso.
 (Ernesto apre la cassetta. Dentro: pennelli avvolti in un panno, bisturi, cotone, boccette di vetro con etichette scritte a mano, un piccolo mortaio. E una chiave di ferro, lunga, arrugginita.)
@@ -40,7 +40,7 @@ ERNESTO (tra sé): Dai, entra, che ti conosco da trent'anni. Dai, maledetta, non
 DAVIDE: Lascia, papà, dalla a me. Faccio io, ci metto un secondo e nessuno lo saprà.
 ERNESTO: No, Davide, lasciami provare ancora. Questa è mia. È l'ultima porta che apro io.
 (Al quarto tentativo, la chiave entra. Ernesto la gira con due mani. Un rumore di ferro vecchio. La porta si apre.)
-ERNESTO: Visto? Sei secoli di serrature milanesi. Mai una delusione. I fabbri di allora lavoravano per i nipoti, non per il prossimo appalto.
+ERNESTO: Visto? Tre secoli di serrature milanesi. Mai una delusione. I fabbri di allora lavoravano per i nipoti, non per il prossimo appalto.
 NADIA (in cuffia): Dentro? Bene. A destra c'è un montacarichi. Sul progetto del '98 risulta fuori servizio.
 ERNESTO: Fuori servizio da sempre. Lo usavamo per portare giù le tavole. Bisogna dargli un calcio sulla sinistra, in basso.
 (Davide dà un calcio alla porta del montacarichi. Una luce gialla si accende. Il motore tossisce, poi parte.)
@@ -56,12 +56,12 @@ NADIA (in cuffia): Rastrelliera diciannove, secondo l'inventario. Sezione Lombar
 DAVIDE: Eccolo, è lui. Non l'avevo mai visto, ma l'avrei riconosciuto anche al buio.
 (Una tavola alta un metro e mezzo. Un giovane legato a un albero, il corpo bianco, tre frecce. Il viso tranquillo, quasi addormentato. Dietro, un paesaggio lombardo: un castello, un fiume, una collina. E sopra tutto, un cielo enorme, di un azzurro profondo.)
 (Ernesto non parla. Si avvicina. Alza una mano verso il quadro, senza toccarlo. La mano trema meno.)
-ERNESTO: Ciao, Bastiano. Ti trovo bene, sai, meglio di me. Scusa se non sono passato a trovarti per trent'anni.
+ERNESTO: Ciao, Bastiano. Ti trovo bene, sai, meglio di me. Scusa se a gennaio non sono riuscito a scendere fin qui.
 DAVIDE: Lo chiami per nome, come una persona? Non ti ho mai sentito parlare così di un quadro.
 ERNESTO: Sei mesi, ci abbiamo lavorato. Io ed Ettore. Tutte le sere, dopo le sette. A un certo punto gli dai un nome. Come a un cane, o a un paziente.
 DAVIDE: È bellissimo, papà. Non me l'aspettavo così, pensavo a una cosa piccola e scura, da sagrestia.
 ERNESTO: È un pittore senza nome. Uno che lavorava a Pavia o a Lodi, verso il 1480. Nessuno lo studia. Per questo l'abbiamo scelto. I quadri famosi li guardano tutti. Questo, in trent'anni, l'hanno tirato fuori due volte. Per spolverarlo.
-WANG (in cuffia): Scusate se interrompo la mostra. Cinquantotto minuti di film. Vi ricordo che il biglietto non comprende la visita guidata, quindi muovetevi.
+WANG (in cuffia): Scusate se interrompo la mostra. Vi resta un'ora e cinquanta di film. Vi ricordo che il biglietto non comprende la visita guidata, quindi muovetevi.
 DAVIDE: Allora lo tiriamo fuori subito, papà. Lo mettiamo sul cavalletto, sotto la lampada fredda, e cominciamo.
 (Insieme, piano, sollevano la tavola dalla rastrelliera e la posano su un grande cavalletto da laboratorio. Davide accende una lampada fredda.)
 ERNESTO: Guarda il cielo. In alto a sinistra, sopra la collina. Vedi quella nuvola che pare una pecora?
@@ -97,7 +97,7 @@ NADIA (in cuffia): Scusate. Wang dice che il segnale verso fuori, ogni cinque mi
 DAVIDE: E questo cosa vuol dire, Wang? Dimmelo in parole semplici, perché ho le mani occupate e la testa in un cielo.
 WANG (in cuffia): Vuol dire che qualcuno, da qualche parte, si è svegliato. O che il sistema ha il singhiozzo. Il cinquanta per cento delle volte è il singhiozzo.
 DAVIDE: E l'altro cinquanta per cento? Perché io, di solito, finisco sempre nell'altra metà.
-WANG (in cuffia): L'altro cinquanta lo scopriamo insieme. Continuate. Cinquanta minuti. Io intanto guardo il segnale come mia madre guarda la pentola del brodo.
+WANG (in cuffia): L'altro cinquanta lo scopriamo insieme. Continuate. Avete ancora novanta minuti. Io intanto guardo il segnale come mia madre guarda la pentola del brodo.
 
 ---
 
@@ -140,7 +140,7 @@ WANG (in cuffia): Immagine in arrivo. Ma ricordatevi: io non la vedo. Non voglio
 NADIA (in cuffia): Davide, nessuna foto salvata. Nessun file. Niente che si possa rubare. E quando leggi, togli l'auricolare. Le radio si ascoltano. Anche la mia.
 DAVIDE: Va bene, ho capito, niente file e niente radio. Vi richiamo tra cinque minuti, e se non vi richiamo sapete cosa fare.
 (Davide si toglie l'auricolare e lo posa sul carrello. Sullo schermo, nel nero, appaiono piccoli segni bianchi. Lettere. Strette, ordinate, come una riga di un messale.)
-DAVIDE: Sono capitali romane, belle, regolari. Ma non hanno senso, papà, sembrano parole di un'altra lingua. "S-I-B-O-N…"
+DAVIDE: Sono capitali romane, belle, regolari. Ma non hanno senso, papà, sembrano parole di un'altra lingua. "A-I-D-R-O-C…"
 ERNESTO: Al contrario. Ettore me le dettava al contrario, una per una, dall'ultima alla prima. Io scrivevo senza leggere. Così non potevo ricordarle.
 DAVIDE: Aspetta, quindi tu non sai cosa c'è scritto? Hai tenuto un segreto per trent'anni senza nemmeno conoscerlo?
 ERNESTO: Mai saputo. Ettore contava, io dipingevo. Io sapevo dov'era, lui sapeva cos'era. Era il nostro patto.
@@ -178,12 +178,12 @@ ERNESTO: Se fotografano adesso, leggono tutto. Rifacciamo il velo. Il nero è ne
 (Davide apre la boccetta, intinge il pennello. La mano esita.)
 ERNESTO: Non pensare. Il polso morbido. Dall'alto verso il basso, come la pioggia. Il pennello sa già dove andare, tu devi solo non disturbarlo.
 (Davide passa il pennello sul cielo. Una volta. Due. A occhio nudo, il cielo resta azzurro, appena più velato.)
-ERNESTO: Basta così, è perfetto. Brutto, ma perfetto, e Ettore sarebbe d'accordo con me. Un restauratore vero lo noterebbe, un poliziotto con la macchina fotografica no.
+ERNESTO: Basta così, è perfetto. Brutto, ma perfetto, ed Ettore sarebbe d'accordo con me. Un restauratore vero lo noterebbe, un poliziotto con la macchina fotografica no.
 NADIA (in cuffia): Sono dentro. Scala principale. Tre minuti. Davide, smettila di dipingere e prendi tuo padre, perché non te lo ripeto.
 
 ---
 
-[SCENA 8 — Il deposito. Ore 01:47. Le luci al neon si accendono di colpo, tutte insieme. Passi pesanti in fondo al corridoio. Davide e Ernesto sono nascosti dietro una rastrelliera, tra le tele.]
+[SCENA 8 — Il deposito. Ore 01:47. Le luci al neon si accendono di colpo, tutte insieme. Passi pesanti in fondo al corridoio. Davide ed Ernesto sono nascosti dietro una rastrelliera, tra le tele.]
 
 VITALI: Colombo! So che è qui. Il film di ieri sera era bello, ma il segnale l'abbiamo visto anche noi.
 (Davide fa segno al padre di stare zitto. Ernesto respira forte. Le gambe gli tremano.)
@@ -213,13 +213,13 @@ VITALI: Mi dispiace, maestro.
 
 <!-- 연속성 메모:
 - **침입 경로**: via Fiori Oscuri 쪽 브레라 식물원(Orto Botanico, 큰 은행나무 2그루 — 1994년에도 있었음) 담장의 초록색 쪽문 → Ernesto가 1993년에 받은 옛 실험실 쪽문 철제 열쇠(반납 안 함, 18세기 자물쇠, 손 떨림으로 4번째에 성공 — "È l'ultima porta che apro io.") → '고장' 화물 엘리베이터(왼쪽 아래를 차면 작동, 1991년 Ernesto가 발견) → 지하 수장고, 19번 슬라이딩 랙(롬바르디아 15세기).
-- Wang: 카메라 90분 루프(전날 밤 영상). Brera 시스템이 5분→2분→연속으로 외부 신호를 보냄(로마 회사 측 감시) → 발각 원인. Claire의 문자(프랑스 번호): "Ils arrivent. Dix minutes. C."
+- Wang: 카메라 2시간 15분 루프(전날 밤 영상, 23:31~01:46). Brera 시스템이 5분→2분→연속으로 외부 신호를 보냄(로마 회사 측 감시) → 발각 원인. Claire의 문자(프랑스 번호): "Ils arrivent. Dix minutes. C."
 - ***San Sebastiano***: 높이 약 1.5m 패널, 파비아/로디 일대 무명 화가, 1480년경. 나무에 묶인 청년, 화살 3대, 성·강·언덕이 있는 롬바르디아 풍경, 큰 하늘. Ernesto는 "Bastiano"라 부름(1994년 Vianello와 6개월간 저녁 7시 이후 작업). 30년간 랙에서 꺼낸 건 두 번(먼지 털기).
 - 은닉 방식: 하늘 왼쪽 위 '외다리 양 모양 구름' 아래. **흑(nero di vite, 탄소) 바탕 위 연백 글자** → 적외선에서 검은 밤 속 흰 글자로 보임. 그 위 1994년 Ernesto가 **흑을 섞은 수채 베일(가역적 리터치)**로 적외선 차단. 제거는 **침(saliva)** 묻힌 면봉을 '굴려서'(문지르지 말 것). 끝나고 다시 같은 베일을 칠해(초록 병의 흑 수채+물+고무 한 방울, 넓은 붓 2번) 은폐 → Vitali 팀 적외선 촬영 결과 "solo nero".
 - **글자는 거꾸로(오른쪽→왼쪽) 쓰여 있음**: Vianello가 끝 글자부터 한 자씩 불러 주고 Ernesto는 읽지 않고 씀 → **Ernesto는 시드 내용을 모른다**("Ettore contava, io dipingevo"). **이제 시드를 아는 사람은 Davide뿐**(사진·파일 없음, Wang은 화면을 보지 않음, Davide는 읽기 전 이어피스를 뺌, Ernesto는 Davide가 'Non…'까지 말하자 "Zitto!" 하며 귀를 막음 — 소리 내지 않고 머릿속으로 3+1회 반복). Ernesto가 아는 것은 '시편 한 구절이며 12단어'라는 것 정도.
 - 시드: NON NOBIS DOMINE NON NOBIS SED NOMINI TUO DA GLORIAM SUPER MISERICORDIA — 원래 시편은 "super misericordia tua"인데 **"tua"가 의도적으로 빠짐**(성가를 아는 사람은 tua를 붙여 틀리게 됨 — "trappola per chierichetti"). Davide는 산탐브로조 복사 시절 대미사 끝에 부르던 성가로 앎. Ernesto의 암기법: "Come il Confiteor"(어머니 Rosa가 차 안에서 반복시킴).
 - Ernesto의 고백(추가): Vianello는 매일 점심에 삶은 달걀 하나. Davide 입대 선서식에서 Malaspina가 "Lei deve essere molto orgoglioso, signor Colombo"라며 악수 → Vianello가 말한 "mani morbide의 로마 남자"임을 알아봄. "21년 동안 바보 노릇 = 내 인생 가장 긴 복원." Rosa에겐 "로마 군 사무직"이라고만 말함, Rosa는 매일 6시 미사에서 "사무실을 위한 기도". Manzoni 체칠리아 장면 첫 구절 인용 후 울먹임 — "어머니가 혼자, 자기 손으로 딸을 위해 무언가 하는 유일한 장면". Ernesto는 Vianello의 사망 경위를 아직 모르고 "오늘 밤은 알고 싶지 않다".
-- "Tuo padre aveva le stesse mani." 회수 — Ernesto 해석: "네 손을 말한 것" (Vianello는 45세 Ernesto의 위작=리터치를 지켜봤던 것처럼 Davide의 위작을 봄).
+- "Tuo padre aveva le stesse mani." 회수 — Ernesto 해석: "네 손을 말한 것" (Vianello는 46세 Ernesto의 위작=리터치를 지켜봤던 것처럼 Davide의 위작을 봄).
 - 습격: 01:41 승용차 3대(via Brera 정문 1, 식물원 쪽 2), 사이렌 없음. Vitali는 Davide에게 *Lei*("Come mi ha insegnato lei"). Ernesto가 스스로 나가 잡힘("Non sparate a un vecchio, che fa brutto sul giornale" / "Mio figlio è a Roma. Lavora in un ufficio di consulenza."). Vitali는 Davide 추격을 일부러 막음: "Abbiamo quello che ci serve. Lui verrà da noi. I figli vengono sempre." Ernesto의 마지막 외침: "Davide! Il coraggio, uno se lo dà! Tutte le mattine!"(1부 7화 회수) Davide는 화물 엘리베이터로 탈출(→ Beppe의 승합차).
 - Ernesto는 공구함과 함께 연행. San Sebastiano는 수장고 이젤 위에 남음(하늘은 베일로 은폐된 상태).
 -->

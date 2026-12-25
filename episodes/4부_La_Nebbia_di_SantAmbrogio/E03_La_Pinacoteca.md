@@ -57,7 +57,7 @@ DAVIDE: Lo ero, tanto tempo fa, quando avevo le mani più ferme di adesso. Adess
 CUSTODE: Il rigatino lo spiegava uguale anche suo padre. Con le stesse mani in tasca, e con la stessa pazienza con i bambini.
 (Davide non si volta subito.)
 DAVIDE: Credo che lei mi confonda con qualcuno. Capita spesso, ho una faccia molto comune per questa città.
-CUSTODE: Al telegiornale dicono che lei è uno che ammazza la gente. Io dico che lei è il figlio di Ernesto Colombo. Ho sessantaquattro anni e la vista buona. Arturo Galli. Venticinque anni a Brera. (Pausa.) Stia tranquillo. Se volevo chiamare qualcuno, l'avrei già fatto. Venga. Sala ventiquattro. Lì non c'è mai nessuno, tutti corrono dal Mantegna.
+CUSTODE: Al telegiornale dicono che lei è uno che ammazza la gente. Io dico che lei è il figlio di Ernesto Colombo. Ho sessantaquattro anni e la vista buona. Arturo Galli. Trent'anni a Brera. (Pausa.) Stia tranquillo. Se avessi voluto chiamare qualcuno, l'avrei già fatto. Venga. Sala ventiquattro. Lì la gente si accalca davanti al Raffaello e nessuno guarda le panche.
 (Sala ventiquattro. Un grande quadro con una Madonna in trono e, appeso sopra la sua testa, un uovo di struzzo. Il custode e Davide si siedono sulla panca, come due visitatori stanchi.)
 CUSTODE: Suo padre veniva qui ogni venti gennaio. Da trent'anni. Mi chiedeva di farlo scendere al deposito tre. Si sedeva davanti a un San Sebastiano e non diceva niente per mezz'ora. Il regolamento diceva di no. Io dicevo di sì. Un uomo che guarda un quadro per mezz'ora non ruba niente. Ruba chi guarda per due secondi.
 DAVIDE: E quest'anno è venuto lo stesso? Con le mani che ha adesso, non riesce nemmeno a versarsi il caffè.
@@ -66,9 +66,9 @@ CUSTODE: A gennaio sì. Ma non è riuscito a scendere le scale. Siamo rimasti in
 DAVIDE: Il deposito tre. Si scende ancora dalla scala di servizio, quella dietro la sala Napoleonica, o l'hanno chiusa?
 CUSTODE: Non più. Da aprile hanno cambiato tutto. Badge personali, codice, telecamere nuove. Hanno chiuso anche la porta del cortile. Una ditta di Roma. Ragazzi in giacca e cravatta, gentilissimi. Non sapevano nemmeno chi era Raffaello.
 DAVIDE: E di notte com'è organizzata la sorveglianza? Ci sono ancora le guardie, o fa tutto la macchina?
-CUSTODE: Di notte due guardie. Una ronda ogni quaranta minuti. E le telecamere non le guarda nessuno qui. Le guardano da fuori. Da un centro di controllo. Dicono a Roma.
+CUSTODE: Di notte due guardie. Una ronda ogni quaranta minuti. E le telecamere non le guarda nessuno qui. Le guardano da fuori. Da un centro di controllo. Dicono che sia a Roma.
 DAVIDE: Perché mi dice tutto questo, signor Galli? Lei rischia il posto, e forse anche qualcosa di più del posto.
-CUSTODE: Perché vado in pensione il trentuno dicembre. E perché suo padre, nel '94, ha salvato mio figlio da una brutta strada. Gli ha dato lavoro in bottega per due anni. Senza contratto, senza domande. (Si alza.) La mostra chiude alle sette e un quarto. Buona visita, signor Colombo.
+CUSTODE: Perché vado in pensione il trentuno dicembre. E perché suo padre, nel '94, ha salvato mio figlio da una brutta strada. Gli ha dato lavoro in bottega per due anni. Senza contratto, senza domande. (Si alza.) La Pinacoteca chiude alle sette e un quarto. Buona visita, signor Colombo.
 DAVIDE: Signor Galli, un'ultima cosa. Se qualcuno le chiede di me, se viene qualcuno da Roma a fare domande…
 CUSTODE: Le dirò che lei somigliava a quel tizio della televisione. Ma più vecchio. E più brutto.
 
@@ -80,12 +80,12 @@ BEPPE: Allora. Fammi capire. Vuoi entrare a Brera. Di notte. In un sotterraneo. 
 DAVIDE: Sì, è esattamente quello che voglio fare. Detto così sembra una follia, lo so, ma non ho altre strade.
 BEPPE: E per fare una follia del genere, immagino, ti serve un ladro. Ecco perché sei venuto proprio da me.
 DAVIDE: No, mi serve un autista, uno che non si perda con la nebbia. Il ladro, stavolta, sono io.
-BEPPE: Ué. Finalmente lo ammetti. Ventisette anni dopo via Lombroso.
+BEPPE: Ué. Finalmente lo ammetti. Ventotto anni dopo via Lombroso.
 DAVIDE: Guarda qui. (Indica un foglio.) Questo è il palazzo. Il cortile, le scale, l'Accademia sopra, la Pinacoteca sopra ancora. Io qui ho studiato cinque anni. Conosco ogni corridoio, ogni scala che non c'è sulle piante ufficiali.
 BEPPE: Bello, sembra la mappa del tesoro dei pirati. E il deposito dove sta, in tutto questo labirinto?
 DAVIDE: Sotto il lato verso via Fiori Oscuri. Ci si arrivava da una scala di servizio. Da aprile c'è una porta nuova, con badge e codice.
 BEPPE: E il badge chi te lo dà? Il Napoleone?
-DAVIDE: Nessuno me lo dà. Il badge lo devo far dire "sì" a un computer. E le telecamere devono vedere un corridoio vuoto mentre io ci cammino dentro.
+DAVIDE: Nessuno me lo dà. Devo convincere un computer a dire "sì" a un badge che non esiste. E le telecamere devono vedere un corridoio vuoto mentre io ci cammino dentro.
 BEPPE: Quindi, se ho capito bene, non ti serve un autista. Ti serve un mago, uno che fa sparire la gente dagli schermi.
 DAVIDE: Una maga, per la precisione, e napoletana. La migliore che io abbia mai conosciuto, e anche la più insopportabile.
 BEPPE: Quella della cuffia? Quella che ti parlava nelle orecchie?
@@ -119,13 +119,13 @@ DAVIDE (tra sé): E io le ho detto la prima bugia: "Scusi, è libero questo post
 (Davide si avvicina. Si ferma davanti alla sedia libera.)
 DAVIDE (sottovoce): Scusi. È libero questo posto? Non vorrei disturbarla, vedo che sta studiando qualcosa di molto serio.
 NADIA (senza alzare gli occhi): Dipende. Lei sa declinare "rosa"? Qui si siede solo chi ha fatto almeno il primo anno di liceo.
-DAVIDE: Rosa, rosae, rosae, rosam… e poi mi pare che venga l'ablativo, ma su quello non ci giurerei.
+DAVIDE: Rosa, rosae, rosae, rosam… poi viene il vocativo, credo, ma da lì in poi non ci giurerei.
 NADIA: Basta così, Meneghino. Otto anni fa ti eri fermato allo stesso punto. Siediti.
 (Davide si siede. Si guardano per la prima volta. Nadia ha le occhiaie, una cicatrice nuova sul sopracciglio. Lui ha la barba e gli occhi stanchi.)
 NADIA: Fai schifo, Davide. Sul serio, sembri uno che dorme sotto i ponti del Naviglio da un mese.
 DAVIDE: Anche mia figlia me l'ha detto, sabato, con parole quasi identiche. Dovreste conoscervi, andreste d'accordo.
 NADIA: Tua figlia ha buon gusto. (Pausa.) Sei vivo, allora. Non ero sicura che ce l'avresti fatta, dopo il molo.
-DAVIDE: Sei viva anche tu. Per sei settimane mi sono svegliato ogni notte chiedendomi se ti avevano trovata.
+DAVIDE: Sei viva anche tu. Per sei settimane mi sono svegliato ogni notte chiedendomi se ti avessero trovata.
 NADIA: Più o meno. Sei settimane in una casa a Procida senza internet. Ho parlato solo con una vecchia che vendeva limoni e con il suo gatto. Il gatto era più intelligente.
 BIBLIOTECARIA (da lontano): Silenzio, per favore! Questa è una sala di lettura, non il bar del cortile!
 (Si abbassano tutti e due sui libri, come studenti colpevoli.)
@@ -145,7 +145,7 @@ DAVIDE: Adesso so tutto. Sabato me l'ha raccontato. Il '94, Vianello, il quadro.
 (Nadia lo guarda. La rabbia le cambia faccia, diventa un'altra cosa.)
 NADIA: Ad Aosta, vent'anni fa. Quindi ti aveva già scelto prima ancora che tu sapessi cosa fosse il Servizio.
 DAVIDE: Mi ha scelto lui, sì. Non ero bravo, Nadia. Ero il figlio giusto, e questo è tutto quello che contava.
-NADIA: Eri bravo. E il figlio giusto. Tutte e due. A lui piacciono le cose che servono due volte. (Pausa.) Sai chi ti ha mandato qui, otto anni fa?
+NADIA: Eri bravo. E il figlio giusto. Tutte e due le cose. A lui piacciono le cose che servono due volte. (Pausa.) Sai chi ti ha mandato qui, otto anni fa?
 DAVIDE: Lui, naturalmente. Me l'ha chiesto come un favore, in un corridoio, tra un caffè e l'altro.
 NADIA: Lui. A vedere se la ragazzina napoletana era affidabile. E tu hai scritto nel rapporto: "Intelligenza eccezionale, carattere impossibile, lealtà assoluta."
 DAVIDE: Come fai a saperlo? Quel rapporto era riservato, e l'avevo scritto a mano, su un modulo che nessuno legge.
@@ -153,7 +153,7 @@ NADIA: L'ho letto nel 2021, quando sono entrata nel tuo fascicolo. Per curiosit�
 (Silenzio. Una pagina gira, al tavolo accanto. Davide tira fuori dal giaccone la foto e la posa sulla grammatica latina, tra loro due.)
 DAVIDE: Ernesto Colombo. Mio padre. Ettore Vianello. Milano, '94. Adesso è tua quanto mia.
 (Nadia guarda la foto a lungo. Poi la gira. Legge il retro.)
-NADIA: "E. e E." Che fantasia, questi ingegneri. Due uomini che hanno nascosto una chiave d'Europa, e si firmano come due scolari.
+NADIA: "E. e E." Che fantasia, questi due geni. Due uomini che hanno nascosto una chiave d'Europa, e si firmano come due scolari.
 DAVIDE: Mi perdoni, allora? Non adesso, magari, ma almeno un po', da qui a Natale?
 NADIA: No. Non ancora. Ma ti ho portato una sfogliatella da Napoli. È di tre giorni fa. È dura come la tua testa.
 (Tira fuori dalla borsa un pacchetto di carta. Lo mette accanto alla foto. Davide lo guarda, e per un momento non riesce a parlare.)
@@ -182,11 +182,11 @@ NADIA: Sì, sono a Milano, da stamattina. E non sono da sola, sono con un amico.
 WANG (al telefono): L'amico è quello del telegiornale? Il Colombo? Quello con la foto brutta in prima pagina?
 NADIA: Come fai a… Non ti ho detto niente, e non l'ho nominato nemmeno per sbaglio.
 WANG (al telefono): Sono nato alla Mangiagalli, Rinaldi. Conosco la mia città. E un milanese ricercato, a Milano, chiede aiuto a una napoletana. È statistica. Giovedì. A pranzo. Via Paolo Sarpi, il ristorante con il drago rotto sull'insegna. Ravioli al vapore. Paga lui.
-DAVIDE (verso il telefono): Paga lei, signor Wang? Mi sembra un ottimo inizio per un rapporto di lavoro.
-WANG (al telefono): Ué, Colombo. Pago io se l'Inter vince il derby. Altrimenti paghi tu. In contanti.
+DAVIDE (verso il telefono): Pago io, signor Wang? Mi sembra un pessimo inizio per un rapporto di lavoro.
+WANG (al telefono): Ué, Colombo. Pago io se l'Inter vince il derby. Altrimenti paga lei. In contanti.
 (Clic. Nadia guarda Davide.)
 NADIA: Ti ha riconosciuto dalla voce, in tre secondi, senza averti mai sentito prima. Sei proprio bruciato, Meneghino.
-DAVIDE: Mi riconoscono tutti, in questa città. Il barista, l'edicolante, il custode, adesso anche un hacker cinese. È un incubo.
+DAVIDE: Mi riconoscono tutti, in questa città. Il barista, l'edicolante, il custode, adesso anche un hacker di via Paolo Sarpi. È un incubo.
 
 ---
 
@@ -194,10 +194,10 @@ DAVIDE: Mi riconoscono tutti, in questa città. Il barista, l'edicolante, il cus
 
 NADIA: Ho trovato il contratto. Era pubblico, sul sito del Ministero. Gara d'appalto, aprile. "Adeguamento sistemi di sicurezza dei depositi della Pinacoteca di Brera."
 DAVIDE: E chi l'ha vinta, questa gara? Immagino non una ditta di Sesto San Giovanni con tre dipendenti.
-NADIA: Una ditta romana. Aurelia Sicurezza, srl. Piccola. Nata nel 2023. Un fatturato ridicolo, poi all'improvviso vince tre gare in un anno. Brera, un archivio di Stato e una banca a Torino.
+NADIA: Una ditta romana. Aurelia Sicurezza S.r.l. Piccola. Nata nel 2023. Un fatturato ridicolo, poi all'improvviso vince tre gare in un anno. Brera, un archivio di Stato e una banca a Torino.
 DAVIDE: Quindi le telecamere di Brera si guardano da Roma, come diceva il custode. Non era una leggenda.
 NADIA: Telecamere a Roma. Badge registrati a Roma. Ogni porta che si apre a Brera, qualcuno lo sa a Roma in tre secondi.
-DAVIDE: Allora il deposito tre non è un deposito. È una trappola. Con dentro il quadro di mio padre come formaggio.
+DAVIDE: Allora il deposito tre non è un deposito. È una trappola. E il quadro di mio padre è il formaggio.
 NADIA: Aspetta, non correre. Non hai ancora sentito la parte migliore, e ti assicuro che ti piacerà ancora meno.
 (Nadia gira il portatile verso di lui. Sullo schermo, una visura camerale. Due nomi. Uno evidenziato in giallo.)
 NADIA: Il sistema di sicurezza di Brera l'ha aggiornato una ditta romana. Indovina chi è il socio.
@@ -208,7 +208,7 @@ NADIA: Il sistema di sicurezza di Brera l'ha aggiornato una ditta romana. Indovi
 - 11/28 16:05 Malaspina–Vitali 통화(Malaspina는 Vitali에게 **Lei**): "Colombo è un cane da tartufo… il tartufo è ancora sotto terra." 진입 금지, 미행만. Vitali: "Niente, signore. È un obiettivo." → Malaspina: "Bugia. Ma una bugia ben detta."
 - Ernesto는 집에 남음(감시받는 상태, 그림 위치를 아는 유일한 사람이라 안전하다는 논리). Davide에게 공방·지하실 열쇠 꾸러미를 줌. 공구함(cassetta)은 "때가 되면 내가 가져간다" → 6·7화. Davide는 11/28 밤 지하실로 빠져나와 Beppe의 다락방으로 복귀.
 - 11/29(일) 브레라 정찰: 안뜰 나폴레옹 동상, 아카데미 6호 강의실(교수 **Arrigoni**: "Colombo, il restauro non è un'opinione!"), 유리벽 공개 복원실에서 아이에게 **rigatino** 설명("il restauro deve dire la verità, ma senza disturbare").
-- **custode Arturo Galli**(64, 브레라 25년, 12/31 은퇴): Davide를 Ernesto의 아들로 알아봄, 신고하지 않음. Ernesto가 매년 1/20 **deposito tre**에 내려가 *San Sebastiano* 앞에서 30분 침묵. 2026년 1월엔 계단을 못 내려가 위에서 문만 봄: "Va bene così, Arturo. Lui sa che sono qui." Ernesto는 1994년경 Arturo의 아들을 2년간 공방에 받아 줌. 24번 전시실(타조알 걸린 그림 앞 벤치)에서 대화.
+- **custode Arturo Galli**(64, 브레라 30년, 12/31 은퇴): Davide를 Ernesto의 아들로 알아봄, 신고하지 않음. Ernesto가 매년 1/20 **deposito tre**에 내려가 *San Sebastiano* 앞에서 30분 침묵. 2026년 1월엔 계단을 못 내려가 위에서 문만 봄: "Va bene così, Arturo. Lui sa che sono qui." Ernesto는 1994년경 Arturo의 아들을 2년간 공방에 받아 줌. 24번 전시실(타조알 걸린 그림 앞 벤치)에서 대화.
 - **수장고 보안(2026년 4월 교체)**: 개인 배지+코드, 신형 카메라, 안뜰 쪽 문 폐쇄, 옛 서비스 계단(나폴레옹 홀 뒤) 사용 불가. 야간 경비 2명, **40분마다 순찰**, 카메라는 현지가 아닌 **로마의 관제센터**에서 감시. deposito tre는 via Fiori Oscuri 쪽 지하.
 - Davide는 브레라 아카데미에서 5년 수학, 공식 도면에 없는 계단·복도를 앎. 역할: Beppe = 운전, Davide = '도둑', Nadia = 배지/카메라.
 - **Nadia 첫 만남(2018년 11월)**: 국립대(via Festa del Perdono, Ca' Granda) 열람실 셋째 테이블 창가. Nadia(당시 26세)는 15세 때 받은 라틴어 4점을 '고치려고' 성인 야간 라틴어 강좌를 수강 중. Malaspina가 Davide를 보내 "affidabile인지" 평가하게 함. Davide의 첫 거짓말 "Scusi, è libero questo posto?" → 12/1 같은 대사로 재회, 암호처럼 "rosa, rosae" 격변화. Davide의 보고서 문구: "Intelligenza eccezionale, carattere impossibile, lealtà assoluta."(Nadia가 2021년 그의 파일을 열람해 읽음).

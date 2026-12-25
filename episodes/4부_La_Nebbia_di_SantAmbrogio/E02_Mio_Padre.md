@@ -27,7 +27,7 @@ DAVIDE: Come hai fatto a trovarmi? Non l'ha saputo nemmeno la polizia, e la poli
 GIULIA: Raga, è stato facilissimo. Zio Beppe ieri sera ha messo una storia su Instagram. Una foto vecchia, voi due da piccoli sul Naviglio. Scritto sotto: "Certi ritorni…" Con tre puntini.
 (Davide si volta lentamente verso il bancone.)
 BEPPE: Era un post sulla nebbia! Sulla nebbia che ritorna, come ogni anno a novembre! E l'ho tolto dopo un'ora, giuro!
-GIULIA: L'hanno visto in ottantasette, zio, ho controllato. Io sono arrivata alla terza visualizzazione e ho capito subito.
+GIULIA: L'hanno visto in ottantasette, zio, ho controllato. Io l'ho vista per terza, e ho capito subito.
 DAVIDE: Te set un pirla, Beppe. (Si volta verso Giulia.) Giulia, ascoltami. Devi tornare a casa. Adesso. Prima che la mamma si svegli.
 GIULIA: Sono venuta fin qui in bici, nella nebbia, e tu mi rimandi a casa dopo cinque minuti?
 DAVIDE: Sì. Perché se ti hanno vista uscire, ti hanno seguita. E se ti hanno seguita, tu non sei più una ragazza che va in bici. Sei un'esca.
@@ -43,7 +43,7 @@ DAVIDE: Ciao, Giulia. Fai la brava con la mamma, e non dirle che mi hai visto, a
 
 ---
 
-[SCENA 2 — Il furgone di Beppe ("Da Beppe – bevande e ghiaccio"). Le sette. Davide è sdraiato dietro, tra le casse di acqua tonica. Beppe guida nella nebbia. Giulia è appena scesa dal furgone, a una fermata del tram vicino a casa sua.]
+[SCENA 2 — Il furgone di Beppe ("Da Beppe – bevande e ghiaccio"). Le sette. Davide è sdraiato dietro, tra le casse di acqua tonica. Beppe guida nella nebbia. Giulia è appena scesa dal furgone, a una fermata del tram a pochi minuti da casa sua.]
 
 BEPPE: È salita sul tram. Si è girata due volte a guardare il furgone. Ti assomiglia, quando guarda indietro: fa la stessa faccia, come se contasse le persone.
 DAVIDE: Qualcuno l'ha seguita? Guarda bene negli specchietti, Beppe, non solo davanti a te.
@@ -62,7 +62,7 @@ DAVIDE: Via Bergamini, il cortile con il portone marrone. Quello accanto a casa 
 
 (Davide sale l'ultima scala. La porta della cantina non è chiusa a chiave. Davide la spinge. In cucina, la luce è già accesa. Una moka è sul fuoco. Seduto al tavolo, con il cardigan grigio e la «Gazzetta» piegata, c'è Ernesto. La mano destra trema sul tavolo, piano, come se battesse un tempo.)
 ERNESTO: Sei in ritardo. Ti aspettavo ieri, e anche l'altro ieri, se devo essere sincero.
-DAVIDE: Papà. Non sapevo se avresti aperto, e non sapevo nemmeno se volevi vedermi.
+DAVIDE: Papà. Non sapevo se avresti aperto, e non sapevo nemmeno se volessi vedermi.
 ERNESTO: Ho lasciato aperta la porta della cantina da giovedì sera. Ogni mattina scendevo a vedere. Ogni mattina niente. Solo i topi.
 DAVIDE: Sapevi che sarei passato di lì? Non te l'ho detto, al telefono, non ho detto niente.
 ERNESTO: Da bambino passavi sempre di lì quando avevi fatto qualcosa. Non volevi che tua madre ti vedesse dal portone.
@@ -165,7 +165,7 @@ ERNESTO: Ho sempre saputo cosa facevi, Davide. Non dove. Non come. Ma cosa, sì.
 DAVIDE: E non mi hai detto niente. Mi hai lasciato lavorare vent'anni per quell'uomo. Vent'anni! Mi chiamava "il mio miglior allievo"!
 ERNESTO: Ti ho lasciato vivo, Davide. Questo ho fatto, e lo rifarei domani mattina.
 DAVIDE: Minga, papà! Non è la stessa cosa, e lo sai benissimo anche tu!
-ERNESTO: No. Non è la stessa cosa. Lo so. (La voce gli si incrina, poi torna ferma.) Ascoltami bene. Se ti parlavo, tu facevi domande. Tu fai sempre domande, da quando hai tre anni. Se facevi domande, lui capiva che io sapevo. E un uomo che sa, per quella gente, è un uomo morto. Io e te. Tutti e due.
+ERNESTO: No. Non è la stessa cosa. Lo so. (La voce gli si incrina, poi torna ferma.) Ascoltami bene. Se ti parlavo, tu facevi domande. Tu fai sempre domande, da quando avevi tre anni. Se facevi domande, lui capiva che io sapevo. E un uomo che sa, per quella gente, è un uomo morto. Io e te. Tutti e due.
 DAVIDE: Potevi dirmelo e basta, senza drammi. Io potevo fermarlo, o almeno potevo scegliere di non lavorare per lui.
 ERNESTO: A venticinque anni? Con un fucile da alpino e la testa piena di Manzoni? Ti avrebbe mangiato a colazione.
 DAVIDE: E allora hai scelto di fare il vecchio stupido, quello che non capisce niente e chiede solo se mangio abbastanza.

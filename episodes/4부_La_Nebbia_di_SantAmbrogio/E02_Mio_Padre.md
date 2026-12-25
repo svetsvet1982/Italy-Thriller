@@ -150,13 +150,13 @@ ERNESTO: Quel vecchio testone. Fino all'ultimo, a darmi lavoro.
 
 [SCENA 6 — La bottega. Mezzogiorno. Il lucernario è più chiaro. Ernesto ha versato due dita di grappa in due bicchierini. Nessuno dei due beve.]
 
-DAVIDE: A Burano Ettore mi ha detto: "Tuo padre sa sempre più di quello che dice." Adesso ti chiedo il resto. Ieri un uomo mi ha detto: "Salutami tuo padre. Digli che Ruggero si ricorda di lui."
+DAVIDE: A Poveglia, prima di morire, Ettore mi ha detto: "Tuo padre sa sempre più di quello che dice." Adesso ti chiedo il resto. Ieri un uomo mi ha detto: "Salutami tuo padre. Digli che Ruggero si ricorda di lui."
 (Ernesto posa il bicchierino. Molto piano.)
 ERNESTO: Anch'io mi ricordo di lui. Purtroppo me lo ricordo benissimo, molto meglio di quanto vorrei.
 DAVIDE: Da quando? Dimmi la data, papà, non girarci intorno come fai con i clienti che non pagano.
 ERNESTO: Da Aosta. Giugno del 2005. Il tuo giuramento. Pioveva, ti ricordi? Tua madre aveva l'ombrello rosso.
 DAVIDE: Me lo ricordo. Lei piangeva e diceva che era la pioggia, e tu non dicevi niente.
-ERNESTO: Dopo la cerimonia, nel cortile della caserma, un colonnello è venuto da me. Elegante, gentile. Non era degli alpini. Mi ha stretto la mano e ha detto: "Signor Colombo, Lei deve essere molto orgoglioso. Suo figlio andrà lontano." Aveva le mani morbide. Poi mi ha guardato. Come si guarda un quadro prima di comprarlo.
+ERNESTO: Dopo la cerimonia, nel cortile della caserma, un colonnello è venuto da me. Elegante, gentile. Non era degli alpini. Mi ha stretto la mano e ha detto: "Signor Colombo, lei deve essere molto orgoglioso. Suo figlio andrà lontano." Aveva le mani morbide. Poi mi ha guardato. Come si guarda un quadro prima di comprarlo.
 DAVIDE: Malaspina. Era già lì, il giorno del giuramento, prima ancora che io sapessi il suo nome.
 ERNESTO: Nel '94 Ettore mi aveva detto: "C'è un capitano a Roma, giovane, con le mani morbide, che parla latino come un prete. Si chiama Ruggero. Se un giorno un romano ti parla in latino e conosce il tuo nome, sta' zitto." E quel giorno, sotto la pioggia, io sono stato zitto.
 (Silenzio. Davide si alza. Cammina fino al lucernario. Si volta.)
@@ -225,7 +225,7 @@ VITALI (radio): Qui Vitali. Obiettivo localizzato. Porta Romana.
 - **1994년 2월**: 젖은 채 밤에 온 Ettore(이후 6개월간 매일 저녁 7시 이후 공동 작업) — 키를 "la mia vergogna"라 부름, "il seme". Brera가 Ernesto에게 맡긴 **15세기 롬바르디아 무명 화가 *San Sebastiano***(100년간 수장고 보관) **하늘 부분, 화살들 위**에 연백으로 12단어 → 하늘 덧칠 → **Ernesto 자신의 '베일'(velo)**로 봉함(먼저 탐폰과 침으로 1cm²씩 제거해야 적외선 판독 가능 — 7화와 일치). Ernesto는 단어를 **모른다**: Ettore가 끝 글자부터 거꾸로 한 글자씩 불러 줌, 종이는 공방 개수대에서 태움. Ettore: "È un salmo. La preghiera di chi lavora senza firmare." 만초니 "Quel cielo di Lombardia, così bello quand'è bello, così splendido, così in pace."
 - Ernesto는 매년 **1월 20일(성 세바스티아노 축일)** 브레라 수장고에 가서 그림을 '인사'함(관리인이 내려보내 줌).
 - Davide가 처음으로 Vianello 유언("Il terzo pezzo… chiedi a Ernesto")을 아버지에게 전함. Ernesto는 2월 신문 두 줄로 죽음을 앎. Davide가 임종 현장에 있었다고 말하자 Ernesto: "Non dirmi come. Non oggi." → **사망 경위는 여전히 모름**(7화와 일치).
-- **2005년 6월 아오스타 입대 선서식**(비, 어머니의 빨간 우산): 알피니가 아닌 '대령' Malaspina가 Ernesto에게 악수 — "Signor Colombo, Lei deve essere molto orgoglioso. Suo figlio andrà lontano." 부드러운 손. 1994년 Vianello의 경고: "C'è un capitano a Roma, giovane, con le mani morbide, che parla latino come un prete. Si chiama Ruggero… sta' zitto." Ernesto 침묵 이유: 알면 둘 다 죽음. "Ti ho lasciato vivo." Davide: "E non ti perdono." Ernesto: 만초니 Lucia "Dio perdona tante cose, per un'opera di misericordia." / "Ti chiedo di finire il lavoro."
+- **2005년 6월 아오스타 입대 선서식**(비, 어머니의 빨간 우산): 알피니가 아닌 '대령' Malaspina가 Ernesto에게 악수 — "Signor Colombo, lei deve essere molto orgoglioso. Suo figlio andrà lontano." 부드러운 손. 1994년 Vianello의 경고: "C'è un capitano a Roma, giovane, con le mani morbide, che parla latino come un prete. Si chiama Ruggero… sta' zitto." Ernesto 침묵 이유: 알면 둘 다 죽음. "Ti ho lasciato vivo." Davide: "E non ti perdono." Ernesto: 만초니 Lucia "Dio perdona tante cose, per un'opera di misericordia." / "Ti chiedo di finire il lavoro."
 - 1부 7화의 '동료'(연백+검정) = Vianello 확인. Ernesto는 Rosa에게 "로마의 군 사무실"이라고만 말함, Rosa는 묻지 않았고 "Non chiedergli perché ha smesso… Non farlo mentire a casa sua"라고 함.
 - 11/26 공중전화의 "Nessuno ti vedrà"는 도청을 의식한 연기이자 진심.
 - Davide가 25세에 복원을 그만둔 이유: "모든 그림이 이미 아버지의 것이었다." Ernesto: "Allora adesso usa il tuo [nome]… Non è un granché, come nome. Ma è nostro."

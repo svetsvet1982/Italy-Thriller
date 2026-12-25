@@ -64,8 +64,8 @@ MALASPINA: Un sardo diventato milanese, che dipingeva periferie tristi. Mi è se
 DAVIDE: Mi manda a caccia con il guardiacaccia. Così, se trovo la lepre, c'è già qualcuno pronto a metterla nel carniere.
 LENZI: Lei è ancora sotto procedimento disciplinare, Colombo. Articolo dodici del regolamento interno. Un agente sotto procedimento non opera senza controllo.
 MALASPINA: Lo prenda come un onore. Non mando Lenzi con chiunque. Il suo treno parte alle sette e cinque. Il dottor Lenzi prende l'aereo. Arrivate separati, lavorate insieme. Festina lente, Colombo.
-DAVIDE: Affrettati lentamente. Me lo dice da dieci anni, generale, e io non ho ancora capito come si fa, in pratica.
-MALASPINA: E lei da dieci anni fa il contrario, ed è per questo che è ancora vivo. Vada, adesso, e mi telefoni solo quando avrà qualcosa da dirmi.
+DAVIDE: Affrettati lentamente. Me lo dice da vent'anni, generale, e io non ho ancora capito come si fa, in pratica.
+MALASPINA: E lei da vent'anni fa il contrario, ed è per questo che è ancora vivo. Vada, adesso, e mi telefoni solo quando avrà qualcosa da dirmi.
 
 (Corridoio del terzo piano. Neon, linoleum, una macchinetta del caffè spenta. Lenzi raggiunge Davide davanti all'ascensore.)
 LENZI: Colombo. Una cosa sola. La sua copertura risulta registrata il ventitré settembre. La nave ha arato il fondale stanotte. Non trova strano avere un perito pronto per un sinistro che non era ancora successo?
@@ -84,6 +84,7 @@ LENZI: Buongiorno, ingegnere. Non si preoccupi per me, sono qui soltanto per asc
 BENUSSI: Un avvocato. Allora la faccenda è già brutta. Accomodatevi. Un caffè? Un nero? Con questo vento ci vuole qualcosa di caldo, anche dentro gli uffici.
 DAVIDE: Un macchiato, grazie, se non è troppo disturbo. Ho dormito poco sul treno e mi serve qualcosa che mi tenga in piedi.
 BENUSSI: Un capo, vuol dire. A Trieste il macchiato si chiama capo. Se chiede un macchiato qui, le portano una tazza di latte con dentro l'idea di un caffè.
+(Benussi fa un cenno alla segretaria oltre il vetro, poi torna a guardare Davide dalla testa ai piedi.)
 BENUSSI: Si vede che è appena arrivato. Ha ancora i capelli a posto. Allora: Marianne K., bandiera maltese, portacontainer da milleottocento TEU. Armatore Kestrel Maritime, La Valletta. Era alla fonda in rada da domenica, in attesa di banchina.
 DAVIDE: In attesa di banchina da domenica? Con il porto mezzo vuoto? Mi sembra una pazienza strana, per un armatore che paga ogni giorno di fermo.
 BENUSSI: Ritardi del noleggiatore, dicono, e qualche problema con i documenti doganali. Io non chiedo, io registro: è il mio mestiere da trent'anni.
@@ -91,7 +92,7 @@ DAVIDE: E stanotte, che cosa è successo esattamente? Mi racconti tutto dall'ini
 BENUSSI: Alle ventitré la bora supera i cento all'ora. All'una e mezza arriva a centocinquanta. Sette navi in rada. Sei tengono. La Marianne K. no.
 (Benussi gira lo schermo del computer. Una linea rossa attraversa il golfo.)
 BENUSSI: Ha arato per quasi tre miglia. Davanti a Santa Croce ha agganciato il cavo AD-2 di Adriacavi. Tranciato di netto.
-DAVIDE: Tre miglia. E il comandante non ha dato fondo alla seconda ancora? È la prima cosa che si fa, me lo insegnano anche in ufficio.
+DAVIDE: Tre miglia. E il comandante non ha dato fondo alla seconda ancora? È la prima cosa che si fa, ce lo insegnano anche in ufficio.
 BENUSSI: Dice che il verricello si è bloccato, e che l'equipaggio ha lavorato tutta la notte per sbloccarlo. Così è scritto nel giornale di bordo.
 (Davide si alza e si avvicina allo schermo. Segue la linea rossa con un dito, senza toccare il vetro.)
 DAVIDE: Ingegnere, mi corregga se sbaglio, perché il mare non è il mio mestiere. La bora soffia da est-nord-est, giusto?
@@ -137,7 +138,7 @@ DAVIDE: Un uomo che non pagava l'affitto e scriveva libri che nessuno capiva. Le
 LENZI: No. Lo avrei sorvegliato. È diverso, e molto più utile, anche se nessuno lo apprezza mai.
 DAVIDE: Mi dica la verità, adesso che non c'è nessuno ad ascoltarci. Lei crede davvero che Nadia sia la talpa?
 LENZI: Io non credo. Io verifico. Le carte dicono che Don Sala era una sua fonte, registrata con le sue credenziali. Le carte dicono che lei è sparita appena è stato aperto il fascicolo. Gli innocenti di solito restano.
-DAVIDE: Gli innocenti di solito non sanno chi ha scritto le carte. E una donna che fa questo mestiere da quando aveva quindici anni non lascia le sue credenziali in giro come le chiavi della macchina.
+DAVIDE: Gli innocenti di solito non sanno chi ha scritto le carte. E una donna che entra nei sistemi informatici da quando aveva quindici anni non lascia le sue credenziali in giro come le chiavi della macchina.
 (Lenzi lo guarda a lungo. Una raffica fa sbattere le drizze delle barche, tutte insieme, come un applauso.)
 LENZI: Questo lo scrivo, se non le dispiace. Parola per parola, come l'ha detto.
 DAVIDE: Che cosa scrive, esattamente? Che difendo ancora una latitante davanti all'Ufficio Ispettivo, in mezzo alla strada?
@@ -159,10 +160,10 @@ DAVIDE: Cotto caldo, con senape e cren. In un buffet vicino alla Borsa. Il camer
 LENZI (al telefono): È affettuoso. Lo dicono ai ragazzi: a Trieste "mulo" vuol dire ragazzo, l'animale non c'entra.
 DAVIDE: Allora lo prendo come un complimento, come il "giovanotto" della signora in piazza. Questa città, a quanto pare, mi ringiovanisce.
 LENZI (al telefono): Domattina alle sette e mezza, colazione al piano terra, poi andiamo insieme al molo. Buonanotte, Sironi.
-(Lenzi chiude. Davide resta con il telefono in mano. Poi apre una vecchia cartella audio. Una data: 7 aprile. Preme play.)
-(Un respiro corto. Rumore di traffico. Una porta che si chiude.)
-NADIA (messaggio vocale): Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui.
-(Davide riavvolge. Lo ascolta di nuovo. E una terza volta. Si ferma sull'ultima frase.)
+(Lenzi chiude. Davide resta con il telefono in mano. Poi tira fuori dalla tasca il suo vecchio telefono personale e apre l'ultimo messaggio ricevuto. Una data: 7 aprile, ore 21.02. Numero sconosciuto, nessuna firma.)
+(Lo schermo illumina la stanza buia. La punteggiatura è quella di sempre: niente maiuscole sbagliate, nessuna faccina.)
+NADIA (messaggio): Mi stanno accusando di essere la talpa. Non fidarti di nessuno. Nemmeno di lui.
+(Davide lo rilegge. Una seconda volta. E una terza. Si ferma sull'ultima frase.)
 DAVIDE (tra sé): Nemmeno di lui. Lui chi, Nadia? Il generale? Lenzi? O stavi parlando di me, e non hai avuto il coraggio di dirlo?
 (Dalla tasca interna del trolley, dentro una guida turistica, tira fuori una fotocopia piegata in quattro. Una pagina a quadretti, scritta a mano con una grafia minuta, antica.)
 DAVIDE (tra sé, leggendo): "Trieste. Il Molo. M.K. Chiedere l'Ulisse numero milleuno."
@@ -173,39 +174,39 @@ DAVIDE (tra sé): Va bene, va bene, ho capito. Sono qui, Nadia, come volevi tu. 
 
 ---
 
-[SCENA 6 — Bar dell'Albergo Miramonti. Mezzanotte meno un quarto. Velluto verde, legno scuro, fotografie di velieri alle pareti. Il barista, Bepi, settant'anni, asciuga i bicchieri.]
+[SCENA 6 — Bar dell'Albergo Miramonti. Mezzanotte meno un quarto. Velluto verde, legno scuro, fotografie di velieri alle pareti. Il barista, Silvano, settant'anni, asciuga i bicchieri.]
 
-BEPI: Ancora sveglio, sior? Con questa bora non dorme nessuno. Nemmeno i morti, che almeno avrebbero il diritto di riposare.
+SILVANO: Ancora sveglio, sior? Con questa bora non dorme nessuno. Nemmeno i morti, che almeno avrebbero il diritto di riposare.
 DAVIDE: Una grappa, per favore. Di quelle che non fanno domande e che al mattino non raccontano niente a nessuno.
-BEPI: Le grappe del Carso non fanno domande. Danno risposte. Ma bisogna saperle ascoltare.
+SILVANO: Le grappe del Carso non fanno domande. Danno risposte. Ma bisogna saperle ascoltare.
 (Versa. Il bicchiere è piccolo, spesso, senza stelo.)
 DAVIDE: E il vento, quanto dura di solito? Mi hanno detto tre giorni, ma a Trieste nessuno sembra d'accordo su niente.
-BEPI: La bora? Tre giorni. Uno per arrivare, uno per restare, uno per andarsene. Qualche volta sette. E il settimo giorno qualcuno impazzisce.
+SILVANO: La bora? Tre giorni. Uno per arrivare, uno per restare, uno per andarsene. Qualche volta sette. E il settimo giorno qualcuno impazzisce.
 DAVIDE: Ne ha visti tanti, impazzire, dietro questo bancone? Immagino che un barista di notte veda più cose di un prete.
-BEPI: Una volta, a Trieste, se c'era bora il giudice ascoltava con più pazienza. Era un'attenuante, la bora. Mio nonno diceva: con questo vento, anche un santo prende il coltello.
+SILVANO: Una volta, a Trieste, se c'era bora il giudice ascoltava con più pazienza. Era un'attenuante, la bora. Mio nonno diceva: con questo vento, anche un santo prende il coltello.
 DAVIDE: Suo nonno era un uomo pratico, a quanto pare. Uno che conosceva bene il vento e anche i tribunali.
-BEPI: Mio nonno era in galera. Per questo lo sapeva. Ci è rimasto due anni per una lite in osteria, guarda caso in un febbraio di bora.
+SILVANO: Mio nonno era in galera. Per questo lo sapeva. Ci è rimasto due anni per una lite in osteria, guarda caso in un febbraio di bora.
 (Entra Lenzi. Si siede all'altra estremità del bancone, senza togliersi i guanti. Il bar è quasi vuoto: tra loro, sei sgabelli e uno specchio lungo.)
 LENZI: Un'acqua tonica, per favore. Senza gin, e senza ghiaccio, se possibile: domani ho una giornata lunga.
-BEPI: Senza gin. Come un funerale senza morto. Va bene, sior, il cliente ha sempre ragione, anche quando ha torto.
+SILVANO: Senza gin. Come un funerale senza morto. Va bene, sior, il cliente ha sempre ragione, anche quando ha torto.
 DAVIDE: Lei non beve, dottore? Nemmeno un bicchiere, a mezzanotte, in una città dove tutti bevono per non sentire il vento?
 LENZI: In servizio, no. È una regola che mi sono dato io, molto prima che la scrivesse qualcun altro.
 DAVIDE: E quando è fuori servizio, che cosa beve? Me lo dica, così stasera imparo almeno una cosa di lei.
 LENZI: Non lo sono mai, Sironi. Non da quando ho accettato questo incarico, e forse nemmeno da prima.
-(Bepi porta la tonica a Lenzi. Poi torna da Davide e gli cambia il sottobicchiere. Sotto il bicchiere di grappa, adesso, c'è un tovagliolo di carta piegato in due.)
-BEPI (a bassa voce): Questo è per lei. Me l'ha lasciato una signora, martedì sera, e ha detto di darlo soltanto a lei.
+(Silvano porta la tonica a Lenzi. Poi torna da Davide e gli cambia il sottobicchiere. Sotto il bicchiere di grappa, adesso, c'è un tovagliolo di carta piegato in due.)
+SILVANO (a bassa voce): Questo è per lei. Me l'ha lasciato una signora, martedì sera, e ha detto di darlo soltanto a lei.
 DAVIDE (a bassa voce): Martedì? Ma è impossibile: io sono arrivato oggi, e martedì non sapevo nemmeno di venire a Trieste.
-BEPI: Lo so. La signora mi ha detto: giovedì arriva un signore di Genova, si chiama Sironi, ma ha la faccia di uno di Milano. Gli dia questo con la prima grappa.
+SILVANO: Lo so. La signora mi ha detto: giovedì arriva un signore di Genova, si chiama Sironi, ma ha la faccia di uno di Milano. Gli dia questo con la prima grappa.
 DAVIDE: Com'era, questa signora? Si ricorda qualcosa, un dettaglio, una parola, il colore del cappotto?
-BEPI: Giovane. Capelli corti, neri. Parlava veloce, come chi ha paura di finire il tempo. Ha bevuto un caffè in piedi e ha lasciato la mancia giusta. Né di più né di meno.
+SILVANO: Giovane. Capelli corti, neri. Parlava veloce, come chi ha paura di finire il tempo. Ha bevuto un caffè in piedi e ha lasciato la mancia giusta. Né di più né di meno.
 LENZI: Problemi, Sironi? Lei e il barista parlate a bassa voce da cinque minuti.
 DAVIDE: Il barista dice che ho la faccia di Milano. Pare che a Trieste sia una specie di diagnosi.
 LENZI: Il barista ha ragione, e non è nemmeno la cosa più evidente che si legge sulla sua faccia.
 (Davide fa scivolare il tovagliolo sotto il bancone. Lo apre sulle ginocchia. Inchiostro blu. Tre parole, una grafia veloce, inclinata a destra. La riconosce subito.)
-DAVIDE (tra sé): Martedì. A Roma hanno scritto il mio nome falso mercoledì scorso. Io l'ho saputo stamattina. E tu lo sapevi martedì. Prima della bora. Prima della nave.
+DAVIDE (tra sé): Martedì. A Roma hanno registrato il mio nome falso il ventitré. Io l'ho saputo stamattina. E tu lo sapevi martedì. Prima della bora. Prima della nave.
 (Alza gli occhi. Nello specchio lungo, Lenzi lo sta guardando. Non beve. Non si muove.)
-BEPI: Tutto bene, sior? È diventato bianco come la schiuma del mare là fuori.
-DAVIDE: È la grappa. Dà risposte. Me l'aveva detto lei, Bepi, ma non pensavo che fossero così veloci.
+SILVANO: Tutto bene, sior? È diventato bianco come la schiuma del mare là fuori.
+DAVIDE: È la grappa. Dà risposte. Me l'aveva detto lei, Silvano, ma non pensavo che fossero così veloci.
 (Davide abbassa lo sguardo sul tovagliolo. Legge, senza voce, solo con le labbra.)
 DAVIDE (tra sé): «Nun te fidà.»
 
@@ -218,8 +219,8 @@ DAVIDE (tra sé): «Nun te fidà.»
 - Lenzi: 검은 작은 수첩+연필, 늘 가죽 장갑, 근무 중 금주(토닉워터), 위장 = Tirrene 법무팀 '변호사 Lenzi'. 규칙: 매일 22시 음성 보고(문자 금지 — "la voce mente peggio della scrittura"). 징계 근거 "내부 규정 12조". 대사 "Io la sorveglio, Colombo. Non è personale."(폰테 로소, 조이스 동상 옆) / "Lo avrei sorvegliato."
 - 항만청 Benussi 기사(60): Marianne K. = 몰타 선적 1,800TEU, 선주 Kestrel Maritime(발레타), 9/27(일)부터 정박 대기. 닻 끌림 약 3해리, Adriacavi **AD-2 케이블** 절단. 끌림 궤적이 보라(동북동) **반대 방향, 북쪽 해안(Santa Croce) 쪽**. 선장 주장: 두 번째 닻 윈치 고장, "정박지에서는 바람이 돈다". 02:50 Adriacavi 당직 엔지니어 **Petrič**가 신고(3개 언어로 고함). 케이블 수리선 월요일 도착. 10/1 07시 해군 잠수사 투입, 지휘 = **C.F. Furlan**. 선장 Bonnici(몰타인, "너무 친절함"). 승선: 10/2 08시 Sacchetta 부두 파일럿선.
 - 트리에스테 커피: macchiato = "capo", 에스프레소 = "nero".
-- Albergo Miramonti 412호. 바텐더 **Bepi**(70, 할아버지가 감옥에 있었음).
+- Albergo Miramonti 412호. 바텐더 **Silvano**(70, 할아버지가 감옥에 있었음).
 - Davide는 Vianello 수첩(부라노 압수품, AISE 문서고)의 한 쪽 복사본을 몰래 가져옴: "Trieste. Il Molo. M.K. Chiedere l'Ulisse numero milleuno." 열람 기록 "Rinaldi N., fine marzo".
-- 4/7 Nadia 메시지는 음성 메시지로 보관, 반복 재생.
+- 4/7 21:02 Nadia 메시지(2부 E12와 동일한 **문자 메시지**, 발신자 불명)는 Davide의 오래된 개인 휴대폰에 보관, 반복해서 읽음.
 - 클리프행어: Nadia가 **9/29(화) 밤** 바에 냅킨을 맡김 — "giovedì arriva un signore di Genova, si chiama Sironi". 즉 Nadia는 사고 전에 위장명과 도착일을 알고 있었음(AISE 시스템을 몰래 보고 있었다는 뜻, 5화에서 설명 가능). 냅킨: 파란 잉크 "Nun te fidà." Lenzi가 거울로 지켜봄.
 -->

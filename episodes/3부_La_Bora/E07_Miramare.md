@@ -10,7 +10,7 @@ NADIA (in cuffia): Il biglietto nel libro di Svevo non l'ho messo io. Te lo ripe
 DAVIDE: Lo so benissimo che non sei stata tu. L'ha messo Milo. Ha detto che un signore straniero è passato in libreria e ha comprato un Puškin.
 NADIA (in cuffia): E tu vai all'appuntamento con uno sconosciuto in un castello pieno di finestre. Da qualunque punto del parco un tiratore ti vede come un quadro appeso al muro.
 DAVIDE: "Miramare, giovedì, ore dieci. Un vecchio amico di Venezia." Di amici, a Venezia, ne ho lasciati pochi, e quasi tutti stanno sotto terra o in carcere. Voglio sapere chi è.
-(Davide si ferma davanti a un ritratto: un uomo biondo, in uniforme bianca, la barba divisa in due. Accanto a lui, un uomo anziano con un cappotto di cammello.)
+(Davide si ferma davanti a un ritratto: un uomo biondo, in uniforme bianca, la barba divisa in due. Accanto a lui, un uomo sulla sessantina con un cappotto di cammello.)
 OSTROVSKIJ: Questo è Massimiliano d'Asburgo, il padrone di casa. Voleva un impero tutto suo, e in Messico ha avuto soltanto un plotone d'esecuzione.
 DAVIDE: Ostrovskij. Avrei dovuto immaginarlo dal Puškin, e dal fatto che nessun triestino compra libri in russo.
 OSTROVSKIJ: Buongiorno, signor Brambilla. O come si chiama questa settimana, visto che lei cambia nome più spesso di me.
@@ -40,10 +40,10 @@ DAVIDE: E non lo era? Da qui, dall'Italia, sembrava proprio quello, una festa co
 OSTROVSKIJ: Era una vendita all'asta. Tutto quello che il mio paese aveva costruito in settant'anni è stato venduto in tre. Io ho imparato a comprare. È l'unica cosa che ho imparato.
 DAVIDE: E che cosa ha comprato, in quegli anni? Mi interessa, perché credo che la sua storia cominci proprio lì.
 OSTROVSKIJ: Quadri, all'inizio. Icone, Repin veri, Malevič falsi. Poi ho capito che i segreti si vendono meglio dei quadri. Non temono l'umidità.
-DAVIDE: Basta con la storia, Ostrovskij. Mi dica perché è qui, a Trieste, a pochi chilometri da un paese che la arresterebbe volentieri.
+DAVIDE: Basta con la storia, Ostrovskij. Mi dica perché è qui, a Trieste, in un paese che la arresterebbe volentieri.
 OSTROVSKIJ: Perché a Vienna, un mese fa, il mio autista è salito sulla mia macchina al posto mio. Per accendere il riscaldamento. Era una mattina fredda.
-DAVIDE: E la macchina… non me lo dica, lo immagino da solo. Ho visto abbastanza macchine accese in modo diverso.
-OSTROVSKIJ: Si è accesa anche lei. In un modo diverso. Si chiamava Pavel. Aveva due figlie, e io pago ancora la loro scuola.
+DAVIDE: E la macchina… non me lo dica, lo immagino da solo. Ho visto abbastanza macchine che si accendono nel modo sbagliato.
+OSTROVSKIJ: Si è accesa, sì. Nel modo sbagliato. Si chiamava Pavel. Aveva due figlie, e io pago ancora la loro scuola.
 (Silenzio. La guida, nella stanza accanto, spiega la Sala del Trono ai ragazzi.)
 DAVIDE: Chi è stato a mettere quella bomba? Se vuole il mio aiuto, deve cominciare dicendomi da chi scappa.
 OSTROVSKIJ: Non qui, la prego. Qui le pareti sono di un imperatore. Le pareti degli imperatori ascoltano sempre.
@@ -63,7 +63,7 @@ MALASPINA (al telefono): È il suo mestiere, Colombo. Mi dice anche di una vedov
 NADIA (in cuffia): Ti ha fatto il fascicolo pure sulla vedova inventata. A Roma leggono tutto, anche le bugie che diciamo per proteggerci.
 MALASPINA (al telefono): Ma veniamo a noi. E la nostra amica? Mi dica qualcosa che non abbia già letto nelle relazioni del dottor Lenzi.
 DAVIDE: Ho soltanto tracce, signore. Una corriera, un traghetto per Muggia. Si muove spesso. Credo che stia aspettando qualcuno.
-MALASPINA (al telefono): Aspetta qualcuno. Interessante. Allora aspetti anche lei, Colombo. Festina lente. Ma domenica c'è la regata, e dopo la regata Trieste si svuota. Non vorrei che la nostra amica si svuotasse insieme alla città.
+MALASPINA (al telefono): Aspetta qualcuno. Interessante. Allora aspetti anche lei, Colombo. Festina lente. Ma domenica c'è la regata, e dopo la regata Trieste si svuota. Non vorrei che la nostra amica se ne andasse insieme ai turisti.
 DAVIDE: Capisco, signore. Farò in modo che domenica sera la nostra amica sia ancora a portata di mano.
 MALASPINA (al telefono): Lo so che capisce. È per questo che ho mandato lei, e non un altro.
 (La comunicazione si chiude. Davide guarda il telefono per qualche secondo.)
@@ -77,7 +77,7 @@ OSTROVSKIJ: Lei sa già come si chiamano. Lo ha sentito in Vaticano, mi dicono. 
 DAVIDE: La Fenice. Don Sala ha fatto in tempo a dirlo, e trenta secondi dopo era già morto.
 OSTROVSKIJ: Un nome teatrale. Lo hanno scelto in un teatro. Ma la Fenice non è un paese, signor Sironi. Non è la Russia, non è l'America. Su questo, a Roma, sbagliano tutti.
 DAVIDE: Allora cos'è, se non è un paese? A Roma la trattano come una minaccia straniera, con tanto di cartella colorata.
-OSTROVSKIJ: Un club. Uomini che hanno servito stati che non esistono più, o che li hanno serviti male. Tedeschi dell'Ovest e dell'Est, francesi, inglesi, russi, svizzeri. Si sono trovati dopo il Muro. Avevano archivi, segreti, numeri di conto. E nessuno più a cui obbedire.
+OSTROVSKIJ: Un club. Uomini che hanno servito stati che non esistono più, o che li hanno serviti male. Tedeschi dell'Ovest e dell'Est, francesi, inglesi, austriaci, russi, svizzeri. Si sono trovati dopo il Muro. Avevano archivi, segreti, numeri di conto. E nessuno più a cui obbedire.
 NADIA (in cuffia): Un circolo di pensionati con le chiavi di casa nostra. Mi fa più paura di qualsiasi esercito.
 DAVIDE: E lei che ruolo aveva, in mezzo a tutti questi vecchi agenti senza bandiera? Perché un uomo come lei non entra in un club così soltanto per fare conversazione.
 OSTROVSKIJ: Io avevo i soldi. Loro avevano i segreti. Un matrimonio perfetto, per trent'anni, finché uno dei due non ha cominciato a tradire l'altro.
@@ -90,7 +90,7 @@ DAVIDE: Perché l'hanno cacciata, allora? Per trent'anni ha pagato i conti, e un
 OSTROVSKIJ: Per Venezia. Ho perso il quadro. Da loro, chi perde, paga. E poi c'è un'altra ragione, più vecchia.
 DAVIDE: Quale ragione? Mi dica la vecchia, perché quella di Venezia la conosco meglio di lei.
 OSTROVSKIJ: Io volevo vendere la chiave. Al miglior offerente, come si fa con un Tiziano. Ma uno di loro non voleva venderla. Voleva usarla.
-DAVIDE: Usarla come? Una chiave così apre archivi che nessuno ha toccato da trent'anni. E chi la usa può sapere tutto di tutti, senza che nessuno se ne accorga.
+DAVIDE: Usarla come? Una chiave così apre il sistema dei pagamenti di mezza Europa. Chi la usa può fermare le banche di un paese intero, senza che nessuno capisca da dove arriva il colpo.
 OSTROVSKIJ: Come si usa un coltello, signor Sironi. Non per i soldi. Per una vendetta. Gli uomini che vogliono i soldi si possono comprare. Quelli che vogliono vendetta, no.
 DAVIDE: Chi è quest'uomo che vuole vendetta? Me lo dica adesso, Ostrovskij, prima che cambi idea.
 OSTROVSKIJ: Andiamo verso il mare, sugli scogli. Le dirò il resto dove nessuno costruisce castelli.
@@ -108,21 +108,21 @@ DAVIDE: Sono un uomo che cerca una collega. Lo Stato italiano mi presta un alber
 OSTROVSKIJ: Allora ho sbagliato persona, e ho perso una mattina che non potevo permettermi di perdere.
 DAVIDE: Prima di decidere, ascolti. Venezia, febbraio. Paolo Ferrin, restauratore, cinquantotto anni, di Treviso. Il suo uomo lo ha colpito alla nuca e lo ha buttato in un canale. Per un telefono.
 OSTROVSKIJ: Lev ha fatto una cosa che io non avevo ordinato. Doveva prendere il telefono, non la vita di quell'uomo.
-DAVIDE: Ma che lei ha pagato, alla fine del mese, come pagava tutto il resto. Questo non lo può cancellare.
+DAVIDE: Ma lei lo ha pagato, alla fine del mese, come pagava tutto il resto. Questo non lo può cancellare.
 (Ostrovskij guarda l'acqua. A lungo.)
-OSTROVSKIJ: Sì, l'ho pagata, come ha detto lei. Lo so che è lo stesso, e lo so da febbraio.
+OSTROVSKIJ: Sì, l'ho pagato, come ha detto lei. Lo so che è lo stesso, e lo so da febbraio.
 DAVIDE: E Vianello, a Poveglia? Anche quella era una cosa che lei non aveva ordinato? Me lo dica guardandomi in faccia, non guardando l'acqua.
-OSTROVSKIJ: Non l'ho ucciso io. Io ero là per comprarlo. Qualcun altro era là per farlo tacere. Io sono scappato, e lui è morto. Anche questo, credo, è lo stesso.
-DAVIDE: Chi era quel qualcun altro? Lei era sull'isola quella notte, qualcosa deve averlo visto. Una voce, un accento, il rumore di un motore.
-OSTROVSKIJ: Gente che arrivava da Roma. Me l'hanno detto dopo. Io non li ho visti in faccia, ho visto solo le luci di una barca.
-NADIA (in cuffia): Da Roma, Davide, hai sentito bene? Anche a Poveglia, anche quella notte, c'era qualcuno che arrivava da casa nostra.
+OSTROVSKIJ: Non l'ho ucciso io. Ha sparato Lev, e lei l'ha visto. Ma io ero là per comprarlo, non per farlo tacere: a Lev, quella notte, qualcun altro aveva dato un ordine diverso dal mio. Io sono scappato, e lui è morto. Anche questo, credo, è lo stesso.
+DAVIDE: Chi gli aveva dato quell'ordine? Lev prendeva i soldi da lei. Un nome, una voce, un accento: qualcosa lei deve averlo saputo.
+OSTROVSKIJ: Gente che arrivava da Roma. Me l'hanno detto dopo: un passaporto nuovo per Lev, in cambio di un colpo solo, se il professore provava a scappare. Quella gente io non l'ho mai vista in faccia.
+NADIA (in cuffia): Da Roma, Davide, hai sentito bene? Anche a Poveglia, anche quella notte, l'ordine veniva da casa nostra.
 DAVIDE: Ostrovskij, ascolti bene. Se la porto a Roma, lei arriva a Roma in una bara. Con la bandiera sopra, magari, ma in una bara.
 OSTROVSKIJ: Lei sospetta di Roma, quindi. Interessante, per un uomo che da Roma riceve lo stipendio.
 DAVIDE: Io sospetto di tutti, lei compreso. È per questo che mi pagano, ed è l'unica cosa che faccio bene.
 OSTROVSKIJ: Allora cosa mi offre, signor Sironi? Il suo sospetto? Non si mangia, e non ferma le bombe.
 DAVIDE: Il mio silenzio. Oggi non l'ho visto. Lei non esiste. E una barca, stasera, da Grignano all'Istria. Il pescatore è un amico di un amico.
 NADIA (in cuffia): Digli anche il resto, quello che abbiamo deciso stamattina. Posso farlo da qui, mi bastano due ore.
-DAVIDE: E quarantotto ore. Per due giorni la sua faccia non suonerà a nessun confine d'Europa. Una mia collega può farlo. Poi torna a essere un uomo cercato.
+DAVIDE: E quarantotto ore. Per due giorni la sua faccia non farà scattare nessun allarme ai confini d'Europa. Una mia collega può farlo. Poi torna a essere un uomo cercato.
 OSTROVSKIJ: La collega che lei sta cercando, forse? Quella che il suo generale vuole riportare a casa?
 DAVIDE: Una collega, e basta. Non le conviene sapere di più, e a me non conviene dirglielo.
 OSTROVSKIJ: Quarantotto ore e una barca da pesca. Per la cosa più preziosa che ho. Lei è un mercante peggiore di me.
@@ -160,12 +160,13 @@ DAVIDE: Lo so, e ti ringrazio. Speriamo che le usi bene, perché non gliene dare
 
 NADIA (in cuffia): Non l'hai ancora aperta, vero? Sono venti minuti che guidi e la busta è ancora sul sedile.
 DAVIDE: No, non l'ho aperta. E non la aprirò finché non avrò una porta chiusa alle spalle.
+(Pausa. Le mani strette sul volante, gli occhi sulla linea bianca della strada.)
 DAVIDE: Perché ho paura di leggerla, se vuoi la verità. Ho paura di trovarci un nome che conosco.
 NADIA (in cuffia): Tu non hai mai paura dei documenti. Hai paura delle persone. I documenti li ami, li tratti come quadri da restaurare.
 DAVIDE: Questa volta i documenti sono persone. E una di quelle persone, temo, la incontro tutte le mattine.
 NADIA (in cuffia): Ti fidi di lui, di Ostrovskij? Dopo Venezia, dopo Ferrin, dopo tutto quello che ha fatto?
 DAVIDE: Mi fido della sua paura, non di lui. La paura è più onesta di lui, e oggi aveva paura davvero.
-NADIA (in cuffia): "Gente che arrivava da Roma." Due volte in quattro giorni, Davide. Prima io, adesso lui.
+NADIA (in cuffia): "Gente che arrivava da Roma." Due volte in tre giorni, Davide. Prima io, adesso lui.
 DAVIDE: Roma è grande, Nadia. Ci abitano tre milioni di persone, e non possiamo sospettarle tutte.
 NADIA (in cuffia): Lo so, ma non dobbiamo sospettarle tutte. Ne bastano quarantadue, quelle al quarto piano. E tra quelle quarantadue c'è qualcuno che firma gli ordini di tutti noi.
 (Davide accosta in una piazzola. Spegne il motore. Il mare batte sotto la strada.)
@@ -178,19 +179,19 @@ NADIA (in cuffia): Ancora no. Apri quella busta in albergo, con la porta chiusa 
 
 ---
 
-[SCENA 8 — Albergo Miramonti, camera 41. Notte. Le persiane chiuse, la porta a doppia mandata. Davide ha spento la luce del soffitto e acceso solo la lampada da tavolo, inclinata di lato.]
+[SCENA 8 — Albergo Miramonti, camera 412. Notte. Le persiane chiuse, la porta a doppia mandata. Davide ha spento la luce del soffitto e acceso solo la lampada da tavolo, inclinata di lato.]
 
 (Davide apre la busta. Tre fogli battuti a macchina, una vecchia macchina con la "e" che salta. Li stende sul tavolo.)
-DAVIDE (tra sé): "Il Nido." Primo foglio, i numeri. Sette righe, come ha detto lui, e nemmeno una firma.
+DAVIDE (tra sé): "Il Nido." Primo foglio, i numeri. Uno sotto l'altro, come ha detto lui, e nemmeno una firma.
 (Scorre con il dito, senza toccare la carta. Accanto a ogni numero, una nazionalità. Qualche nome, molti spazi vuoti.)
 DAVIDE (tra sé): Uno. Tedesco, ex servizi federali. Nome sconosciuto. Due. Francese, ex ministero della Difesa. "Lefort", forse. Tre. Inglese, banchiere della City.
-DAVIDE (tra sé): Quattro. Austriaco. "Dottor Hauser". Cinque. Svizzero, Ginevra. Ginevra, come a Venezia, come quel numero di Ginevra che a febbraio non portava da nessuna parte. Sei…
+DAVIDE (tra sé): Quattro. Austriaco. "Dottor Hauser". Cinque. Svizzero, Ginevra. Ginevra, come a Venezia, come quel numero di Ginevra che Ferrin aveva chiamato tre volte prima di morire. Sei…
 (Una riga cancellata a penna, con un tratto sicuro. Sotto, leggibile: "Ostrovskij G. — escluso, marzo 2026.")
 DAVIDE (tra sé): Si è messo nella lista da solo, con il suo nome vero. E si è cancellato da solo, con una penna, come chi firma il proprio necrologio.
 (In cima al primo foglio, sotto l'intestazione "Fondatori — Venezia, 1996", c'è uno spazio bianco. Troppo bianco. Davide inclina la lampada fino a far scivolare la luce radente sulla carta.)
 DAVIDE (tra sé): Ecco. Qui c'era una riga. Grattata via con una lama. Come il retro della Madonna, a Venezia, quando qualcuno aveva cercato di nascondere un'altra firma.
 (Sotto la luce obliqua, nei solchi lasciati dai tasti, si leggono solo poche lettere. Una parola intera, in fondo alla riga.)
-DAVIDE (tra sé): Una sola parola si legge ancora, in fondo alla riga cancellata. "Roma." Nient'altro, solo il nome della città da cui arrivavano gli uomini di Poveglia.
+DAVIDE (tra sé): Una sola parola si legge ancora, in fondo alla riga cancellata. "Roma." Nient'altro, solo il nome della città da cui era partito l'ordine di Poveglia.
 (Il telefono di Davide vibra sul tavolo. Non risponde. Gira l'ultimo foglio.)
 DAVIDE (tra sé): Terzo foglio, l'ultima riga. Quella che il russo mi ha detto di non leggere in fretta.
 (La legge una volta in silenzio. Poi ad alta voce, lentamente, come gli ha detto il russo.)

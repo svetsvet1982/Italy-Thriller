@@ -63,8 +63,8 @@ DAVIDE: E anche stavolta è uscito prima del finale? Perché da qui, mi creda, n
 MALASPINA: No. Stavolta sono salito. Non si può uscire da tutti i teatri, Davide. A un certo punto bisogna salire sul tetto.
 (Pausa. La nebbia si muove tra le guglie come un fiume lento.)
 MALASPINA: Lo sai dove è nata La Fenice? A Venezia, nel '96. Nel teatro bruciato, durante la ricostruzione. C'erano le impalcature, i calcinacci, l'odore di legno nuovo. Sette uomini su sette sedie di plastica, al posto della platea. Ridevamo. Dicevamo: dalle ceneri.
-DAVIDE: E lei, in quella platea di plastica, era il più giovane dei sette. Me lo immagino benissimo, con la cravatta stretta e le idee chiare.
-MALASPINA: Il più giovane e il più arrabbiato. Gli altri volevano i soldi. Io volevo che l'Italia, per una volta, non fosse in vendita. (Lo guarda.) Tu mi credi, almeno in questo?
+DAVIDE: E lei, in quella platea di plastica, era uno dei più giovani dei sette. Me lo immagino benissimo, con la cravatta stretta e le idee chiare.
+MALASPINA: Non il più giovane. Il più arrabbiato. Gli altri volevano i soldi. Io volevo che l'Italia, per una volta, non fosse in vendita. (Lo guarda.) Tu mi credi, almeno in questo?
 DAVIDE: Le credo. È questo il problema. Lei ci crede davvero. Gli uomini che ci credono davvero sono i più pericolosi. Lo diceva padre Anselmo, in cripta, senza dirlo.
 MALASPINA: Il tuo gesuita. Mi ha negato l'assoluzione. Sai che è la prima volta, in vita mia, che qualcuno mi dice di no senza paura?
 DAVIDE: Non è la prima. Mio padre le ha stretto la mano, al mio giuramento. Anche lui le diceva di no. Solo che lo diceva con le dita.
@@ -232,7 +232,7 @@ DAVIDE: …Allora lo dico io, da oggi.
 - **에필로그 12/24(목) 포르타 로마나 Ernesto 부엌**: 버터→다진 양파→골수(midollo), 쌀 토스팅("il riso canta"), 백포도주 조금("거짓말처럼 한 방울은 돕고 많으면 망친다"), 브로도, 아침부터 따뜻한 물에 불린 사프란 암술("밀라노의 색, 해 뜰 때의 마돈니나"), 버터·그라나로 만테카투라 all'onda. 조리 18분. Ernesto는 높은 의자에서 지휘, 마지막에 떨리는 오른손을 Davide 손 위에 얹고 함께 저음. 만초니 "il sugo di tutta la storia" ↔ "Nel risotto non c'è sugo, c'è il brodo."
 - Beppe: 네라주리 스카프, 아직 창백, 의사 지시 "무리·와인·더비 3개월 금지", 꽃(corso Lodi 꽃집)과 와인 지참, 12세 때 Ernesto 발코니의 복숭아 도둑, Davide 9세 때 우유를 태운 일.
 - Claire 엽서(파리, 이브 클랭의 청색 모노크롬 그림): "Ufficio senza finestre, come previsto. Ma vicino c'è un museo con un blu grosso… Brilla perché è un po' rozzo. Hai una faccia che torna. Io forse no. Forse sì. C." Davide: "Una collega."
-- Nadia 음성 메시지(나폴리 Ciro 빵집): 배지 복권·서면 사과·창문 있는 사무실 제안, "생각 중"(열린 결말). Vitali 1월 밀라노에서 증언. Conte는 카놀리를 보내며 "다음 체포는 우정으로". Wang이 싱가포르의 Il Nido 계좌 추가 발견.
+- Nadia 음성 메시지(로마 Primavalle의 Ciro 빵집): 배지 복권·서면 사과·창문 있는 사무실 제안, "생각 중"(열린 결말). Vitali 1월 밀라노에서 증언. Conte는 카놀리를 보내며 "다음 체포는 우정으로". Wang이 싱가포르의 Il Nido 계좌 추가 발견.
 - **Il Nido 나머지 6인**: 2명 체포(빈, 브뤼셀), 1명 네덜란드에서 협조, **3명 미체포 — 코드명만 있고 얼굴 없음**(속편 여지).
 - Anselmo 편지: 산 비토레로 Malaspina 면회 → 다시 고해 요청, 이번엔 말없이 무릎 꿇음, "처음으로 이기지 못했다", 답은 비밀("gesuita, non giornalista"). "Si ricordi la penitenza." → Davide는 Giulia가 "Davide"라 불러도 끝까지 고치지 않음(보속 이행) → **Giulia가 스스로 다시 "papà"라고 부름**(4부 내내 거둬들였던 호칭의 회복): "E adesso cosa farai, papà?" (확정 마지막 대사 그대로).
 -->

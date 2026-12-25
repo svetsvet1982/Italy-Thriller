@@ -4,19 +4,19 @@
 
 ---
 
-[SCENA 1 — Albergo Miramonti, il bar. Domenica 4 ottobre, sette del mattino. Il cielo è di un azzurro violento, lavato dalla bora. Bepi fa il turno della colazione, con il grembiule nero.]
+[SCENA 1 — Albergo Miramonti, il bar. Domenica 4 ottobre, sette del mattino. Il cielo è di un azzurro violento, lavato dalla bora. Silvano fa il turno della colazione, con il grembiule nero.]
 
 (Davide entra già vestito, una giacca di lana, scarpe da montagna. In tasca, la cartolina del Carso. L'ha letta dieci volte durante la notte.)
-BEPI: Sior Sironi. In piedi alle sette di domenica. O è malato o è innamorato, e dalla faccia non saprei dire quale delle due.
-DAVIDE: Nessuna delle due, Bepi, o forse tutte e due. Mi dica piuttosto: lei ha un vino lombardo, in cantina?
-BEPI: Lombardo? Ciò. Qua beviamo vitovska, malvasia, terrano. I lombardi li beviamo solo al funerale dei lombardi.
+SILVANO: Sior Sironi. In piedi alle sette di domenica. O è malato o è innamorato, e dalla faccia non saprei dire quale delle due.
+DAVIDE: Nessuna delle due, Silvano, o forse tutte e due. Mi dica piuttosto: lei ha un vino lombardo, in cantina?
+SILVANO: Lombardo? Ciò. Qua beviamo vitovska, malvasia, terrano. I lombardi li beviamo solo al funerale dei lombardi.
 DAVIDE: Me ne serve una bottiglia, una sola. Non le posso spiegare perché, ma è importante, e oggi non posso sbagliare.
-(Bepi lo guarda. Poi sparisce dietro una porta. Torna con una bottiglia impolverata.)
-BEPI: Sassella. Valtellina. Duemilasedici. L'ha lasciata un cliente di Sondrio nel '19, per pagare un conto. Nessuno l'ha mai voluta.
+(Silvano lo guarda. Poi sparisce dietro una porta. Torna con una bottiglia impolverata.)
+SILVANO: Sassella. Valtellina. Duemilasedici. L'ha lasciata un cliente di Sondrio nel '19, per pagare un conto. Nessuno l'ha mai voluta.
 DAVIDE: È perfetta, proprio quella che cercavo. La metta pure sul conto della camera, insieme alla grappa di giovedì.
-BEPI: La metto sul conto della signora del tovagliolo. Mi pare giusto, visto che è tutta colpa sua se lei è in piedi a quest'ora.
-DAVIDE: Bepi, lei sa molte più cose di quante ne dice. Me ne accorgo ogni volta che mi cambia il sottobicchiere.
-BEPI: Sior, io faccio il barista da cinquant'anni. Se dicessi quello che so, a Trieste non resterebbe in piedi neanche il municipio.
+SILVANO: La metto sul conto della signora del tovagliolo. Mi pare giusto, visto che è tutta colpa sua se lei è in piedi a quest'ora.
+DAVIDE: Silvano, lei sa molte più cose di quante ne dice. Me ne accorgo ogni volta che mi cambia il sottobicchiere.
+SILVANO: Sior, io faccio il barista da cinquant'anni. Se dicessi quello che so, a Trieste non resterebbe in piedi neanche il municipio.
 (Davide sorride. Poi va in camera. Brucia la cartolina nel lavandino e lascia scorrere l'acqua. Dal colletto della giacca di lana marrone scuce, con una lametta, un piccolo disco nero, grande come un bottone. L'ha trovato alle tre di notte, cercando il portafoglio. Lo mette in tasca. Poi telefona.)
 LENZI (al telefono): Lenzi. È presto per il rapporto, Colombo, quindi immagino che ci sia una novità. Me la dica senza giri di parole.
 DAVIDE: Buongiorno, dottore. Novità. Il libraio, ieri, dopo gli scacchi. Dice che ad aprile una ragazza con l'accento napoletano comprava il giornale tutte le mattine a Muggia. All'edicola del mandracchio.
@@ -26,7 +26,7 @@ LENZI (al telefono): Vengo con lei. Mi dia dieci minuti per prendere la macchina
 DAVIDE: No, dottore, questa volta no. Se ci vede in due, scappa. Lei ha la faccia da ispettore, anche quando dorme.
 LENZI (al telefono): Allora il telefono acceso, sempre, dal molo fino a quando torna. E risponda al primo squillo.
 DAVIDE: Sempre acceso. E sulla sua mappa mi vedrà benissimo, dottore. Non ho dubbi. E dopo l'edicola vado a messa. Il duomo di Muggia è del Duecento.
-LENZI (al telefono): Lei non va a messa, Colombo. Ho letto il suo fascicolo, e l'ultima volta che ci è andato era per un funerale.
+LENZI (al telefono): Lei non va a messa, Colombo. Ho letto il suo fascicolo: in primavera le messe le diceva per lavoro, e da allora non ci ha più messo piede.
 DAVIDE: Oggi sì, dottore. Ho delle cose da farmi perdonare, e qualcuna, forse, la farò proprio stamattina.
 
 ---
@@ -131,7 +131,7 @@ MARIJA: Questa la apriamo quando torna. Con lei. Prima no, nemmeno se viene a ch
 
 ---
 
-[SCENA 5 — Muggia, il mandracchio. Qualche ora prima: le undici del mattino, mentre Davide sale in corriera verso il Carso. Barche da pesca, case veneziane color pastello, il campanile del duomo. Lenzi è in piedi sul molo, il cappotto aperto per la prima volta.]
+[SCENA 5 — Muggia, il mandracchio. Un paio d'ore prima: le undici del mattino, mentre Davide sale in corriera verso il Carso. Barche da pesca, case veneziane color pastello, il campanile del duomo. Lenzi è in piedi sul molo, il cappotto aperto per la prima volta.]
 
 (Il marinaio della motonave gli tende un piccolo disco nero, tenendolo con due dita, come una cosa bagnata.)
 MARINAIO: Era questo che cercava? Nella cassa dei salvagente, dentro un giubbotto. Lampeggiava, e un bambino tedesco voleva portarselo a casa.
@@ -207,7 +207,7 @@ DAVIDE (tra sé): Menta e liquirizia. Non ne ho più viste da aprile, e non cred
 (La raccoglie. La liscia tra le dita.)
 DAVIDE (tra sé): La Settimana Santa, a Roma. Le notti senza fine. Nelle cuffie, ogni mezz'ora, il rumore di questa carta. Le dicevo: smettila, mi sembra di avere un topo nell'orecchio.
 DAVIDE (tra sé): E lei, con la bocca piena di caramella: "Il topo ti tiene sveglio, Meneghino. Ringrazia il topo."
-(Davide sorride. Mette la carta in tasca, insieme al tovagliolo di giovedì. Guarda il lucchetto nuovo.)
+(Davide sorride. Mette la carta nel portafoglio, dietro la foto di Giulia, insieme al tovagliolo di giovedì. Guarda il lucchetto nuovo.)
 DAVIDE (verso il pozzo, a voce bassa): Nadia? Sono solo. Ho portato il vino. L'ho lasciato a Marija, e lei dice che lo apriamo insieme.
 (Solo l'aria fredda gli risponde. Lontano, sulla strada provinciale, passa una macchina. Poi più niente.)
 DAVIDE (tra sé): Va bene, va bene. Aspetto. Sei mesi li ho aspettati in archivio. Qualche ora la aspetto in un bosco.
@@ -233,7 +233,7 @@ NADIA: Ciao, Meneghino. Mani dove le vedo.
 — FINE DELL'EPISODIO 4 —
 
 <!-- 연속성 메모:
-- 10/4(일) 07시: Bepi가 호텔 저장고의 **Sassella(Valtellina) 2016**을 줌(2019년 손드리오 손님이 숙박비 대신 두고 간 병, "냅킨 아가씨 계산으로"). Davide는 엽서를 세면대에서 태움.
+- 10/4(일) 07시: Silvano가 호텔 저장고의 **Sassella(Valtellina) 2016**을 줌(2019년 손드리오 손님이 숙박비 대신 두고 간 병, "냅킨 아가씨 계산으로"). Davide는 엽서를 세면대에서 태움.
 - Lenzi가 Davide의 갈색 울 재킷 옷깃에 **단추 크기의 검은 GPS 추적기**를 꿰매 둠 → Davide가 10/4 새벽 3시 발견, 면도날로 뜯어냄.
 - Lenzi 따돌리기: 07:15 거짓 보고("4월 나폴리 억양 여자가 무자 mandracchio 신문 가판대에서 매일 신문을 샀다고 서점 주인이 말함") → 09:30 Molo dei Bersaglieri발 무자행 여객선. Lenzi는 회색 **Lancia**로 리바에서 감시. Davide는 추적기를 하갑판 **구명조끼 상자** 속 구명조끼 주머니에 넣고 독일인 자전거 여행객들 사이로 하선. Lenzi는 해안도로로 배를 따라감. **휴대전화는 Davide가 계속 소지(켜 둔 채)** — Lenzi의 전화(낮 동안 7통 부재중)를 받지 않음. 저녁 19:40경 Nadia가 휴대전화를 깡통에 넣게 함(5화).
 - **Lenzi가 Malaspina에게 거짓말**(11:04, 무자 항구): "A Muggia… mangia sardoni." Malaspina: "Colombo ha le gambe lunghe. Gli alpini camminano anche quando dormono." + Luka 건에 대해 "Ottimo lavoro… Peccato, poi." / "Il mare, a Trieste. Non perdona nessuno." Lenzi 수첩: «Ore 11.04. G.: "Peccato". Non riferito: C. assente.» Lenzi는 추적기를 안주머니에 보관. Lenzi가 Davide에게 건 전화는 6번 울리고 무응답("Al primo squillo, Colombo"). → Lenzi가 독자적으로 Malaspina를 의심하기 시작했다는 숨은 신호(9화 '두더지 Lenzi' 조작과 병행 가능).
@@ -242,7 +242,7 @@ NADIA: Ciao, Meneghino. Mani dove le vedo.
 - 길: 돌리나 뒤 돌담 세 개 → 세 번째 돌담의 붉은 옻나무(sommaco) → roverella(참나무) 숲 → **lovska koča**(Marija 남편의 노루 사냥 오두막).
 - 오스미차에서 Lenzi 전화를 엎어 둠 — Marija: "Gli avvocati di domenica sono come le vipere di ottobre. Lenti, ma mordono."
 - 오두막 흔적: 정성껏 갠 회색 담요, 못에 걸린 손전등, 1인용 모카포트(탄 커피 냄새), 아직 무른 양초(어제~오늘 아침), 문 옆 못에 **붉은 끈의 산호 cornetto**, 돌 아래 쪽지 — 3~4월 날짜·시각 목록마다 두 줄 밑줄 "**NON ERO IO**".
-- 동굴: 오두막 아래 숲 끝, Grotta Gigante 초기 탐험가들의 잊힌 **옛 수직 입구**, 녹슨 철창에 **새 자물쇠(잠김)**. 철창 앞 **초록·검정 박하감초 사탕 포장지** — 2부 성주간 밤 이어피스로 30분마다 들리던 포장지 소리("Il topo ti tiene sveglio, Meneghino. Ringrazia il topo."). Davide는 포장지를 'Nun te fidà' 냅킨과 함께 주머니에 보관.
+- 동굴: 오두막 아래 숲 끝, Grotta Gigante 초기 탐험가들의 잊힌 **옛 수직 입구**, 녹슨 철창에 **새 자물쇠(잠김)**. 철창 앞 **초록·검정 박하감초 사탕 포장지** — 2부 성주간 밤 이어피스로 30분마다 들리던 포장지 소리("Il topo ti tiene sveglio, Meneghino. Ringrazia il topo."). Davide는 포장지를 'Nun te fidà' 냅킨과 함께 지갑 속 Giulia 사진 뒤에 보관.
 - 19:30 오두막: Davide가 Giulia에게 보내지 않은 음성 메모 녹음·저장("Io non vendo assicurazioni. Non le ho mai vendute." / "Tu una margherita, io una diavola") — 미전송, 삭제하지 않음.
 - 클리프행어(19:40경, 밤): 나뭇가지 소리 → Davide가 오두막 손전등을 들고 나가 오솔길의 젖은 낙엽을 비춤 → 뒤 3m에서 공이치기 소리. Nadia 첫 실물 대사 "Ciao, Meneghino. Mani dove le vedo." Davide는 돌아보지 않음. (5화 cold open과 연결: 오두막 앞, 손전등.)
 -->

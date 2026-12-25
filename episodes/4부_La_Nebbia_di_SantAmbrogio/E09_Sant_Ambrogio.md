@@ -53,7 +53,7 @@ NADIA (in cuffia): Voi milanesi avete un dialetto anche per lo stupore. A Napoli
 DAVIDE: Lo so bene, ti ho vista farlo un sacco di volte. Quando sei sorpresa muovi le mani come se dovessi dirigere un'orchestra intera.
 (Una campana, una sola, rompe il silenzio.)
 NADIA (in cuffia): Davide, ascoltami un attimo. Quando sei entrato in quel portico hai cambiato respiro, lo sento dal microfono. Cosa ti succede lì dentro?
-DAVIDE: Ho servito messa qui per sei anni. Tutte le domeniche alle sei, con mia madre in terza fila. Rosa Colombo. Il velo nero anche quando non lo portava più nessuno.
+DAVIDE: Ho servito messa qui per sei anni. Tutte le domeniche alle sei, con mia madre in terza fila. Rosa Colombo. Il velo blu anche quando non lo portava più nessuno.
 NADIA (in cuffia): Ti manca ancora, dopo tutti questi anni? Scusa se te lo chiedo così, in mezzo a un'operazione, ma non so quando potrei chiedertelo altrimenti.
 DAVIDE: Mi manca la sua certezza. Lei sapeva sempre chi era. Io lo so solo quando qualcuno me lo scrive su un documento falso.
 NADIA (in cuffia): Allora oggi è una giornata diversa, Davide. Oggi niente documenti falsi, niente nomi presi in prestito, niente leggende da imparare a memoria.
@@ -99,7 +99,7 @@ DAVIDE: No, non lo sapevo. Ma avrei dovuto saperlo, ed è questo che non mi perd
 ANSELMO: Il suo lavoro, forse, è sapere prima. Ma il peccato è un'altra cosa, e la colpa di un'ignoranza non è la colpa di un omicidio. Avanti.
 DAVIDE: A Trieste ho sospettato di un uomo onesto. Lenzi. L'ho trattato come un nemico, e lui era l'unico che aveva capito tutto. Quando l'hanno ammazzato, ho pensato: uno di meno. Per una settimana l'ho pensato.
 (Pausa. Il respiro di Davide appanna appena l'ottone della grata.)
-DAVIDE: Ho mentito a mia figlia per quindici anni. Ogni Natale, ogni compleanno. "Papà fa il consulente." A dieci anni ha smesso di chiamarmi papà. Aveva ragione. Non c'era nessun papà. C'era un consulente.
+DAVIDE: Ho mentito a mia figlia per quindici anni. Ogni Natale, ogni compleanno. "Papà fa il consulente." A dieci anni ha cominciato a chiamarmi Davide. Quest'anno ci stava riprovando, con "papà", e io gliel'ho tolto di nuovo. Aveva ragione. Non c'era nessun papà. C'era un consulente.
 ANSELMO: E adesso sua figlia cosa sa, di lei? Glielo chiedo perché una bugia confessata a un prete pesa meno di una verità detta a chi l'ha subita.
 DAVIDE: Adesso sa tutto. Gliel'ho detto su una panchina del parco Sempione, con due uomini armati a cento metri. Non è il modo che sognavo.
 ANSELMO: Nessuno dice la verità nel modo che sognava, altrimenti sarebbe un romanzo e non una vita. C'è altro che le pesa? Lo dica adesso, finché ha il coraggio.

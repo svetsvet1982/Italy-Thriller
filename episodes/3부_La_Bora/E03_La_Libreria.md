@@ -17,9 +17,9 @@ ISPETTORE: Con la bora i biglietti volano. Era un marinaio, pensava al vento. La
 DAVIDE: Un uomo che dice "domani ti spiego" non si butta stanotte. Uno che ha deciso di morire non promette niente a nessuno.
 ISPETTORE: Faccio questo lavoro da ventisei anni, signor Sironi. Gli uomini che si buttano dicono sempre "domani". È per questo che si buttano.
 (L'ispettore si allontana verso l'ambulanza. Furlan si avvicina a Davide e parla senza guardarlo.)
-FURLAN: Luka scriveva in montenegrino anche la lista della spesa. In cirillico. Ne ho una copia: l'ho trovata ieri sul tavolo di carteggio. Questo "Scusate" è in italiano, in uno stampatello perfetto.
+FURLAN: Luka scriveva in montenegrino anche la lista della spesa. In cirillico. Ne ho vista una stamattina: la Capitaneria ha già aperto la sua cabina e me l'ha fatta fotografare. Questo "Scusate" è in italiano, in uno stampatello perfetto.
 (Lenzi arriva di corsa dal parcheggio. È la prima volta che Davide lo vede correre. Ha il colletto storto.)
-LENZI: Colombo… Sironi. L'ho saputo adesso, dalla radio della Polizia, mentre parcheggiavo. Sono venuto appena ho sentito il nome della nave.
+LENZI: Colombo… Sironi. L'ho saputo adesso, da un collega della Questura, mentre parcheggiavo. Sono venuto appena ho sentito il nome della nave.
 (Furlan alza appena un sopracciglio. Non dice niente.)
 DAVIDE: Chi sapeva delle nove, dottore? Me lo dica lei, che tiene la contabilità di tutto.
 LENZI: Lei. Io. Il comandante, forse, se Perović gliel'ha detto. Non vedo nessun altro, a bordo o a terra.
@@ -109,7 +109,7 @@ DAVIDE: Prendo il nero. Gli ospiti scelgono il nero e perdono con dignità, alme
 MILO: Regola della casa. Ogni pezzo preso, una domanda. Risposta vera. Se non vuole rispondere, abbandona la partita.
 DAVIDE: E se mento? Lei come fa a saperlo, con tutta questa gente intorno e il rumore delle tazzine?
 MILO: Allora me ne accorgo. Ho mentito per quarant'anni, a Belgrado, a Lubiana e anche a mia moglie. Conosco la musica, e riconosco anche le note stonate.
-(Kovačič muove il pedone di re. Davide risponde con il pedone dell'alfiere.)
+(Kovačič muove il pedone di re. Davide risponde con il pedone dell'alfiere di donna.)
 MILO: Siciliana. Un milanese che gioca la siciliana. Lei è pieno di contraddizioni, signore, e me ne accorgo già alla seconda mossa.
 DAVIDE: Sono italiano. È la stessa cosa, signor Kovačič: noi viviamo di contraddizioni da duemila anni, e ormai ci sembrano un pregio.
 (Qualche mossa. Kovačič prende un pedone nero.)
@@ -118,6 +118,7 @@ DAVIDE: Davide, come mi chiamava mia madre quando ero in ritardo per cena. Il re
 MILO: Davide basta. Davide contro Golia. A Trieste amiamo le storie in cui vince il piccolo. Perché qui non succede mai.
 (Davide prende un cavallo bianco.)
 DAVIDE: Un cavallo, signor Kovačič. Vale più di un pedone, quindi mi spettano due domande.
+(Kovačič annuisce, senza alzare gli occhi dalla scacchiera. Davide si sporge in avanti.)
 DAVIDE: Prima: lei conosce Nadia Rinaldi? Seconda: perché Ettore aveva scritto il suo nome in un quaderno?
 MILO: Rispondo alla seconda. A Trieste si risponde sempre prima alla seconda. Ettore scriveva i nomi delle persone di cui si fidava. Il mio era uno dei pochi.
 (Kovačič muove un alfiere. Poi alza gli occhi e guarda Davide nello specchio, non in faccia.)
@@ -152,7 +153,7 @@ DAVIDE: Abbandono, allora, con tutta la dignità che mi resta. Ma la prossima vo
 
 ---
 
-[SCENA 5 — Albergo Miramonti, la hall. Le sei di sera. Poltrone di pelle consumata, un orologio a pendolo, Bepi che passa con un vassoio.]
+[SCENA 5 — Albergo Miramonti, la hall. Le sei di sera. Poltrone di pelle consumata, un orologio a pendolo, Silvano che passa con un vassoio.]
 
 (Davide è seduto davanti all'ingresso, un giornale aperto che non legge. Lenzi entra, si toglie il cappotto, lo vede. Non finge sorpresa.)
 DAVIDE: Com'era l'acqua tonica al San Marco, dottore? Mi è sembrato che non l'abbia nemmeno assaggiata.
@@ -178,10 +179,10 @@ LENZI: Ieri sera il generale mi ha risposto in undici minuti. "Ricevuto." Di sol
 DAVIDE: Il generale è stato ufficiale di stato maggiore, e certe abitudini restano. Quando c'è vento, risponde in fretta.
 LENZI: Sì. Così dicono tutti. E più lo sento ripetere, più mi chiedo chi l'abbia detto per primo.
 (Rimette i guanti, un dito alla volta.)
-LENZI: Domani è domenica. Che cosa fa, visto che la nave è sotto sequestro e il porto è chiuso?
+LENZI: Domani è domenica. Che cosa fa, visto che la nave è sotto sequestro e gli uffici del porto sono chiusi?
 DAVIDE: Vado a messa, dottore. È domenica, e a Trieste ci sono più chiese che parcheggi.
-LENZI: Lei è credente? Non me l'aspettavo, da uno che ha letto il suo fascicolo come l'ho letto io.
-DAVIDE: Sono stato chierichetto da bambino, a Milano. Basta per tutta la vita, e avanza anche qualcosa.
+LENZI: Lei è credente? Dal suo fascicolo risulta che in primavera le messe le diceva, ma per lavoro.
+DAVIDE: Sono stato chierichetto da bambino, a Milano. Poi, in primavera, ho fatto anche il prete. Basta per tutta la vita, e avanza anche qualcosa.
 LENZI: Alle ventidue, Colombo, come sempre. Mi chiami, e mi racconti anche la messa.
 
 ---
@@ -190,12 +191,13 @@ LENZI: Alle ventidue, Colombo, come sempre. Mi chiami, e mi racconti anche la me
 
 (Davide arriva da un portone laterale, con un grembiule bianco da cuoco ancora addosso. Se lo toglie e lo appallottola. La porta verde si apre prima che bussi. Kovačič, una sigaretta spenta tra le dita, il gatto tra le caviglie.)
 MILO: È riuscito a lasciare l'avvocato a casa, stavolta? O devo aspettarmi i guanti di pelle dietro l'angolo?
-DAVIDE: Sono uscito dalla cucina dell'albergo. Il cuoco mi ha prestato il grembiule. Bepi ha tenuto occupato il portiere.
+DAVIDE: Sono uscito dalla cucina dell'albergo. Il cuoco mi ha prestato il grembiule. Silvano ha tenuto occupato il portiere.
 MILO: A Trieste le cucine sono le uniche frontiere che funzionano ancora. Lo erano anche ai miei tempi.
 DAVIDE: Lei mi ha fatto chiamare. Il ragazzo del bar con il biglietto: "Il libro che ha ordinato è arrivato."
 MILO: Lei mi ha detto "non lo so". Sono tornato a casa e ci ho pensato. Uno che sa, spesso mente. Uno che non sa, a volte, è onesto.
 (Gli porge una cartolina in bianco e nero. Un muretto a secco, una dolina, una frasca appesa a un palo di legno. Sul retro, a matita, il nome di un paese del Carso e tre righe.)
 DAVIDE (leggendo): "Domenica. Da solo. Porta il vino." È tutto quello che c'è scritto, a parte il nome del paese.
+(Gira la cartolina, guarda la frasca nella fotografia, poi alza gli occhi su Kovačič.)
 DAVIDE: Il vino? Ma in un'osmiza il vino lo fanno loro, e lo vendono a chi sale dalla città.
 MILO: Appunto. Nessuno porta il vino in un'osmiza. Solo un mona. O uno mandato da me. Marija sa la differenza.
 DAVIDE: E lei ci sarà, domani? Sarebbe più semplice, se ci fosse qualcuno a presentarmi.
@@ -203,9 +205,9 @@ MILO: Io ho settantasei anni e le ginocchia dell'Austria-Ungheria. Lei va da sol
 DAVIDE: E che vino devo portare? Non vorrei sbagliare proprio adesso, per una bottiglia.
 MILO: Il suo. Di casa sua. Qualcosa che dica chi è lei meglio di un biglietto da visita.
 DAVIDE: Grazie, Milo. Per la storia, per la partita e anche per la bugia, che alla fine mi ha detto la verità.
-MILO: Hvala, si dice. E non mi ringrazi, perché ancora non sa dove la mando. Joyce diceva che la storia è un incubo dal quale cerca di svegliarsi. Io mi sono svegliato tardi. Lei si svegli prima.
+MILO: Hvala, si dice. E non mi ringrazi, perché ancora non sa dove la mando. Joyce lo fa dire a un suo personaggio: "La storia è un incubo da cui cerco di svegliarmi." Io mi sono svegliato tardi. Lei si svegli prima.
 (Il gatto si infila dentro. La porta verde si chiude. La lampadina gialla si spegne.)
-MILO (da dietro la porta): Laku noč, signor Davide. Buona notte, e stia attento alle cucine: non tutte hanno un Bepi.
+MILO (da dietro la porta): Lahko noč, signor Davide. Buona notte, e stia attento alle cucine: non tutte hanno un Silvano.
 
 — FINE DELL'EPISODIO 3 —
 
@@ -217,6 +219,6 @@ MILO (da dietro la porta): Laku noč, signor Davide. Buona notte, e stia attento
 - Kovačič 회상: 1983년 서점에서 Vianello와 첫 만남(Svevo 희귀본), 6년간 책 이야기만. **1989년 11월(베를린 장벽 주간) 새벽 3시 Lipizza 국경**에서 만남. Vianello의 질문: NATO의 은행 결제 프로젝트 문서가 베오그라드에 들어오는가 → "Sì, da Roma." 서명 없는 문서, UDBA는 공급자를 **'il Postino'**라 부름, 돈을 더 요구하지 않음("이념으로 배신하는 자가 최악"). Kovačič가 대가로 받은 것은 미공개(8화 이중첩자 고백과 연결 가능). 당시 Kovačič 39세, UDBA Capodistria 지부. 사촌이 Sesana에서 만든 slivovka.
 - 카페 산 마르코 체스 규칙: 말 하나 잡을 때마다 질문 하나, 진실로 답할 것. Davide=흑(시칠리안), 고의로 퀸을 내주고 짐. Kovačič: "Nadia è venuta da me. È viva." Nadia는 **4/23** 서점에 와서 Ulisse 1001을 물었고, **19일간** 서점 위층 방에 머묾(밤에만 외출, Svevo·Saba·옛 유고 전화번호부·Vianello 수첩 복사본을 읽음), 이후 떠남. Kovačič의 질문 "Lei è venuto a prenderla o a salvarla?" → Davide "Non lo so ancora."
 - Lenzi는 카페에서 신문 Il Piccolo 뒤에 앉아 미행(토닉워터 손대지 않음). Lenzi는 Kovačič 신상을 13시에 로마에 조회: 전 UDBA Capodistria, SISMI 파일 1984 개설·1996 종결.
-- Davide는 Bepi와 호텔 요리사의 도움으로 주방 출구(요리사 앞치마)로 Lenzi를 따돌림. Kovačič는 바 소년을 통해 "Il libro che ha ordinato è arrivato." 메시지를 보냄. 서점 뒷골목(androna)의 초록색 쪽문.
+- Davide는 Silvano와 호텔 요리사의 도움으로 주방 출구(요리사 앞치마)로 Lenzi를 따돌림. Kovačič는 바 소년을 통해 "Il libro che ha ordinato è arrivato." 메시지를 보냄. 서점 뒷골목(androna)의 초록색 쪽문.
 - 엽서: 흑백 사진(돌담·돌리나·장대에 걸린 frasca), 뒷면 연필로 카르소 마을 이름 + "Domenica. Da solo. Porta il vino." 오스미차 주인 = **Marija**. "Porta il vino" = 오스미차에 와인을 가져오는 사람은 바보이거나 Milo가 보낸 사람. "Il suo. Di casa sua." Davide는 Lenzi에게 "일요일엔 미사에 간다"고 말함.
 -->

@@ -33,8 +33,8 @@ NADIA: In un posto dove il tuo telefono non servirebbe nemmeno acceso. Lì sotto
 DAVIDE: La Grotta Gigante, di notte. Ci sono venuto in gita in quinta elementare, e ricordo che la maestra contava i bambini a ogni rampa.
 NADIA: Allora conosci la strada. Cinquecento scalini, scendi per primo. Il custode di notte ha un debito con Milo. Sul Carso tutti hanno un debito con Milo.
 (Nadia apre la porta. Dal buio sale un soffio d'aria fredda e umida. Si accendono le luci di servizio, gialle e deboli, una ogni dieci metri.)
-DAVIDE: Mi hanno ordinato di riportarti a Roma. Il generale in persona: "La porti a casa, Colombo. Con delicatezza, ma la porti."
-NADIA: Con delicatezza. Che uomo gentile, il generale, sempre attento ai modi. E tu, naturalmente, gli hai detto di sì senza fiatare.
+DAVIDE: Mi hanno ordinato di riportarti a Roma. Il generale in persona: "Me la porti. Viva, possibilmente. Pulita, se si può."
+NADIA: Viva, possibilmente. Che uomo gentile, il generale, sempre attento ai modi. E tu, naturalmente, gli hai detto di sì senza fiatare.
 DAVIDE: Gli ho detto di sì perché era l'unico modo di trovarti prima di qualcun altro. Se avessi rifiutato, avrebbero mandato un altro, con meno scrupoli.
 NADIA: È la frase che direbbe uno che vuole salvarmi. Ed è anche la frase di uno che vuole solo trovarmi.
 (Si fermano su un pianerottolo. Sotto di loro si apre il vuoto: una sala immensa, che le luci non riescono a riempire.)
@@ -60,14 +60,14 @@ DAVIDE: Cosa sono quei fili che scendono dalla volta? Sembrano messi lì apposta
 NADIA: Pendoli. Lunghi quasi cento metri. Misurano quanto si muove la terra: pochi millimetri al giorno. Nessuno se ne accorge, tranne loro.
 DAVIDE: Allora siamo nel posto giusto per parlare di cose che si muovono senza che nessuno se ne accorga. Raccontami di Sala, dall'inizio.
 NADIA: No, prima raccontami tu. Voglio sapere cosa c'è scritto nel mio fascicolo, parola per parola, come lo leggono loro a Roma.
-DAVIDE: Che don Matteo Sala era una tua fonte da novembre. Nome in codice "il Chierico". Diciotto contatti registrati. Quattro pagamenti. Tutto caricato con le tue credenziali e il tuo certificato digitale.
+DAVIDE: Che don Matteo Sala era una tua fonte da sette anni. Nome in codice ORGANISTA. Centoquattro accessi registrati, diciotto contatti e quattro pagamenti solo da novembre. Tutto caricato con le tue credenziali e il tuo certificato digitale.
 NADIA: Io quell'uomo non l'ho mai visto vivo. L'ho visto morto, in una fotografia, esattamente come l'hai visto tu.
 (Davide non risponde. Guarda i pendoli.)
 NADIA: Il sistema dice quello che gli fanno dire. Me l'hai insegnato tu, la prima settimana: "Un documento è un'opinione con il timbro."
 DAVIDE: Te l'ho detto io, davvero? Allora l'ho rubata senza accorgermene, perché è una frase di mio padre, la ripeteva a ogni perizia.
 NADIA: Allora è di tuo padre, e porta fortuna lo stesso. Adesso stai zitto e ascolta, perché quello che ti leggo non lo sa nessun altro.
 (Nadia tira fuori dalla giacca un foglio piegato in quattro. Lo illumina con una piccola torcia a luce rossa.)
-NADIA: Quattordici marzo, ore tre e dodici. Il mio utente si collega dalla centrale e carica una relazione su Sala. "Contatto avvenuto. Fonte affidabile. Si richiede pagamento."
+NADIA: Quattordici gennaio, ore tre e dodici. Il mio utente si collega dalla centrale e carica una relazione su Sala. "Contatto avvenuto. Fonte affidabile. Si richiede pagamento."
 DAVIDE: E tu, quella notte, dov'eri? Dimmelo con precisione, perché è la prima cosa che mi chiederebbero a un'udienza.
 NADIA: A Napoli. Al Cardarelli, in cardiologia. Su una sedia di plastica accanto al letto di mia madre. Senza computer, con il telefono scarico.
 DAVIDE: Tua madre… non sapevo niente, nessuno a Roma me l'ha detto. Come sta adesso, ce l'ha fatta?
@@ -109,6 +109,7 @@ DAVIDE: Mi avevano tolto tutto: il tesserino, il passaporto, la macchina. Così 
 NADIA: Sai cosa ho fatto io, in sei mesi? Ho dormito in quattordici letti. Ho cambiato sei telefoni. Mi sono tagliata i capelli da sola, nel bagno di un autogrill, a Mestre.
 DAVIDE: Si vede, purtroppo, soprattutto dietro. Ma ti stanno bene lo stesso, e questo è il complimento più sincero della serata.
 NADIA: Statte zitto, che non è il momento. Ogni notte pensavo: adesso arriva. Adesso Davide capisce e arriva.
+(Si ferma. Guarda la torcia rossa, non lui.)
 NADIA: Poi la mattina pensavo: no. Davide fa quello che gli dice il generale. Davide è un bravo soldato, e i bravi soldati non disertano per una collega.
 DAVIDE: Sono un pessimo soldato. Negli alpini me lo ripetevano tutti i giorni, il sergente diceva che marciavo come un notaio.
 NADIA: Ma sei un ottimo agente, ed è peggio. Un soldato obbedisce e basta, un agente obbedisce e si racconta che è una scelta.
@@ -120,25 +121,27 @@ NADIA: È la cosa più milanese che mi abbiano mai detto. Un rinvio, una riunion
 
 [SCENA 5 — Stesso luogo. Notte fonda. Resta accesa solo la torcia rossa. Il buio intorno è totale.]
 
-(Davide tira fuori dal cappotto una bottiglia senza etichetta. La stappa con i denti.)
+(Davide tira fuori dalla tasca della giacca una bottiglia senza etichetta. La stappa con i denti.)
 NADIA: Milo ti ha scritto di portare il vino e tu l'hai portato. Sempre obbediente, anche con i vecchi librai che non conosci.
-DAVIDE: È Terrano, dall'osmiza di oggi. La signora che me l'ha venduto mi ha detto che fa bene al sangue, e stanotte ne abbiamo bisogno.
+DAVIDE: È terrano, dall'osmiza di oggi. La signora che me l'ha venduto mi ha detto che fa bene al sangue, e stanotte ne abbiamo bisogno.
 (Non ci sono bicchieri. Bevono dalla bottiglia, a turno.)
 NADIA: Sa di ferro, come se avessi leccato una ringhiera. Ma scalda, e quaggiù è l'unica cosa che conta.
 DAVIDE: È la terra rossa. Il Carso è pieno di ferro, e le viti succhiano tutto quello che trovano sotto le pietre.
 NADIA: Come te, allora. Duro, rosso e un po' arrugginito, ma ancora capace di tagliare se qualcuno ci mette le mani.
 DAVIDE: Come sta Napoli? Non parlo dei fascicoli, parlo della città, della tua famiglia, delle cose che ti mancano davvero.
 NADIA: Non lo so. Non ci torno da marzo. Mia madre crede che io sia in Belgio, per un corso di aggiornamento.
+(Beve un sorso dalla bottiglia. Si pulisce la bocca con il dorso della mano.)
 NADIA: Mi manda gli audio, su un numero che non uso più. Li ascolto da un telefono pulito, nei bar. Il ragù della domenica, mia cugina che ha lasciato il marito, il Napoli primo in classifica.
 DAVIDE: L'Inter è terza, se ti interessa saperlo. Lo dico solo perché so che ti fa piacere, non per spirito di squadra.
 NADIA: Lo so, ed è l'unica cosa che mi ha fatto ridere a settembre. E Giulia, invece? Come sta tua figlia, con un padre così?
-DAVIDE: Giulia mi chiama "Davide" quando è arrabbiata e "papà" quando vuole qualcosa. Questo mese mi ha chiamato sempre Davide.
+DAVIDE: Giulia mi chiama "Davide" quando è arrabbiata e "papà" quando vuole qualcosa. Questo mese mi ha chiamato quasi sempre Davide. Venerdì, però, mi ha salutato con "ciao, papà" senza chiedermi niente.
 NADIA: E cosa le hai raccontato di Trieste? Perché quella ragazza è sveglia, e non si beve le storie come facevano i tuoi superiori.
 DAVIDE: Le ho detto che vado a valutare dei danni per un'assicurazione. Per una volta, incredibilmente, è la pura verità.
 NADIA: Danni di chi, però? Delle navi, dei cavi, o di qualcuno che conosco e che sta seduto su questa panca?
 DAVIDE: Miei, forse. Ma la perizia non è ancora finita, e non so ancora quanto pagherà la polizza.
 (Nadia gli prende la bottiglia. Beve. Gliela restituisce senza guardarlo.)
 NADIA: Sai qual è la cosa peggiore, in tutto questo? Non la paura. La paura passa. È non avere più la voce di nessuno nell'orecchio.
+(Silenzio. La torcia rossa trema appena sulla panca.)
 NADIA: Per sei anni ho avuto te nella testa. Il tuo respiro, i tuoi passi, le tue citazioni di Manzoni. Poi, di colpo, niente. Silenzio.
 DAVIDE: Anche per me è stato così, dall'altra parte. Mi hanno dato un ragazzo di Bari. Parla poco. Non mi ha mai detto di smettere di fare il poeta.
 NADIA: Allora non è bravo. Un analista che non ti prende in giro non ha capito niente di come funzioni.
@@ -180,9 +183,9 @@ NADIA: Tre chiamate in una notte. Ti vuole bene, quell'uomo, anche se non lo amm
 DAVIDE: Non mi vuole bene, mi controlla. È diverso, anche se a Roma lo confondono spesso, soprattutto ai piani alti.
 NADIA: Chiamalo, adesso, davanti a me. Voglio sentire come menti, adesso che lo fai per me.
 (Davide compone il numero. Mette il vivavoce, a volume basso.)
-LENZI (al telefono): Colombo. Sono le sei e un quarto. Lei è irraggiungibile da ieri alle diciannove e quaranta.
+LENZI (al telefono): Colombo. Sono le sei e un quarto. Da ieri mattina non ha risposto a una sola chiamata, e dalle diciannove e quaranta il suo telefono risulta spento.
 DAVIDE: Ero sul Carso, seguivo una pista che mi sembrava promettente. Lassù il segnale va e viene, e stanotte è andato più che venuto.
-LENZI (al telefono): Il protocollo prevede un contatto ogni sei ore. Articolo dodici del disciplinare operativo. Lei lo conosce.
+LENZI (al telefono): Il protocollo prevede un contatto ogni sei ore. Articolo dodici del regolamento interno. Lei lo conosce.
 DAVIDE: Lo conosco, e mi scuso per l'inconveniente. Ho dormito in macchina, senza campo, con il riscaldamento che non funzionava.
 LENZI (al telefono): Prendo nota della scusa e del riscaldamento. Adesso mi dica che pista, con precisione e senza aggettivi.
 DAVIDE: Un'osmiza vicino a Sgonico. Una donna con l'accento del sud ha comprato pane e formaggio, giovedì scorso. Ha pagato in contanti ed è salita sulla corriera per Opicina.
@@ -202,7 +205,7 @@ NADIA: Bravo, davvero. Neanche una parola falsa, e tutto falso. Lenzi andrà a O
 DAVIDE: Me l'hai insegnato tu, questo mestiere di dire la verità in un ordine sbagliato. Io ho solo fatto pratica.
 NADIA: No, è il contrario. L'hai insegnato tu a me, e io per sei anni ho fatto finta di non accorgermene.
 (Lei si tira su il cappuccio. Guarda la strada che scende verso il mare.)
-DAVIDE: Il tuo messaggio di aprile. "Non fidarti di nessuno. Nemmeno di lui." Lui chi?
+DAVIDE: Il tuo messaggio di aprile. "Non fidarti di nessuno. Nemmeno di lui." Lui chi? Lo rileggo tutte le sere.
 NADIA: Ci ho pensato sei mesi, a quella frase. L'ho scritta in trenta secondi, con le mani che tremavano, e da allora non ho mai smesso di riscriverla in testa.
 DAVIDE: Lui chi, Nadia? Non girarci intorno, perché sono sei mesi che me lo chiedo anch'io, ogni notte.
 NADIA: Lui. Chi ti manda. L'uomo che decide dove vai, con chi parli e quando torni a casa.
@@ -212,7 +215,4 @@ NADIA: Davide. La talpa non sta a Trieste. Sta a Roma. E ti ha mandato qui appos
 
 — FINE DELL'EPISODIO 5 —
 
-<!-- 연속성 메모: 재회 장소 = 그로타 지간테 바닥, 측지 진자(약 100m) 아래. 야간 관리인이 Kovačič(Milo)에게 빚이 있어 출입문 열쇠를 줌. Davide는 권총을 호텔 매트리스 밑에 둠, 휴대폰은 Nadia의 덴마크 쿠키 깡통(패러데이 케이지)에 넣음. 신원 확인 질문 = 1부 1화 '다리 세기' — Davide는 312번째 다리에서 잠들었다고 답함. Nadia의 증거: 3/14 03:12 그녀 계정으로 Sala 접촉 보고서 업로드(그때 그녀는 나폴리 Cardarelli 병원 심장내과, 어머니 스텐트 2개 시술 — 어머니는 회복, Nadia가 '벨기에 연수 중'이라 믿음). 그녀의 디지털 인증서는 1월 '비상 절차'로 재발급, 본부 4층(작전국) 단말에서 — 4층 근무자 42명, Lenzi도 4층 출입증 보유. 4월 도주 전날 밤 10분간 로그 확보. AISE 기록상 Sala: 11월부터 Nadia의 정보원, 접촉 18회, 지급 4회. Davide 고백: 4월 처음 2주간 Nadia를 의심했음. Nadia: 6개월간 14개의 침대, 6대의 휴대폰, 메스트레 휴게소 화장실에서 직접 머리 자름. Davide의 현재 교신원 = 바리 출신 젊은 분석관(이름 미정). 비밀 협정: 매일 Lenzi에게 '3일 전 흔적'만 보고, Nadia는 원격 지원(4월 로마에서 가져온 구형 이어피스 지급), 메시지 수거함 = Milo 서점 왼쪽 세 번째 서가, Svevo『La coscienza di Zeno』1938년판. Davide의 조건: Nadia가 범인이면 직접 로마로 데려간다. Lenzi 규칙: 6시간마다 연락(운영 규정 제12조), 10/5부터 휴대폰 상시 켜기, 정오까지 서면 보고. Davide의 거짓 흔적: 지난 목요일 스고니코 오스미차의 남부 억양 여자 → 오피치나행 버스. "Un documento è un'opinione con il timbro" = Ernesto의 말. 4월 메시지의 '그(lui)' = "chi ti manda"(Davide를 보내는 사람). --></output>
-</invoke>
-<invoke name="Bash">
-<parameter name="command">cd /home/user/Italy-Thriller && python3 tools/turn_stats.py episodes/3부_La_Bora/E05_Nadia.md
+<!-- 연속성 메모: 재회 장소 = 그로타 지간테 바닥, 측지 진자(약 100m) 아래. 야간 관리인이 Kovačič(Milo)에게 빚이 있어 출입문 열쇠를 줌. Davide는 권총을 호텔 매트리스 밑에 둠, 휴대폰은 Nadia의 덴마크 쿠키 깡통(패러데이 케이지)에 넣음. 신원 확인 질문 = 1부 1화 '다리 세기' — Davide는 312번째 다리에서 잠들었다고 답함. Nadia의 증거: 1/14 03:12 그녀 계정으로 Sala 접촉 보고서 업로드(그때 그녀는 나폴리 Cardarelli 병원 심장내과, 어머니 스텐트 2개 시술 — 어머니는 회복, Nadia가 '벨기에 연수 중'이라 믿음). 그녀의 디지털 인증서는 1월 '비상 절차'로 재발급, 본부 4층(작전국) 단말에서 — 4층 근무자 42명, Lenzi도 4층 출입증 보유. 4월 도주 전날 밤 10분간 로그 확보. AISE 기록상 Sala: 11월부터 Nadia의 정보원, 접촉 18회, 지급 4회. Davide 고백: 4월 처음 2주간 Nadia를 의심했음. Nadia: 6개월간 14개의 침대, 6대의 휴대폰, 메스트레 휴게소 화장실에서 직접 머리 자름. Davide의 현재 교신원 = 바리 출신 젊은 분석관(이름 미정). Giulia는 이달 내내 'Davide'라 불렀으나 금요일(10/2, 2화) 처음으로 'ciao, papà'. 비밀 협정: 매일 Lenzi에게 '3일 전 흔적'만 보고, Nadia는 원격 지원(4월 로마에서 가져온 구형 이어피스 지급), 메시지 수거함 = Milo 서점 왼쪽 세 번째 서가, Svevo『La coscienza di Zeno』1938년판. Davide의 조건: Nadia가 범인이면 직접 로마로 데려간다. Lenzi 규칙: 6시간마다 연락(내부 규정 제12조, 1화와 동일 조항), 10/5부터 휴대폰 상시 켜기, 정오까지 서면 보고. Davide의 거짓 흔적: 지난 목요일 스고니코 오스미차의 남부 억양 여자 → 오피치나행 버스. "Un documento è un'opinione con il timbro" = Ernesto의 말. 4월 메시지의 '그(lui)' = "chi ti manda"(Davide를 보내는 사람). -->

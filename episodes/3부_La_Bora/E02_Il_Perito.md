@@ -110,7 +110,7 @@ FURLAN: Un alpino che fa il perito marittimo, a Genova. È una carriera che non 
 DAVIDE: La vita è strana, comandante. Uno parte per la montagna e si ritrova a contare le ancore.
 FURLAN: La vita no. Le assicurazioni sì. Ieri ho chiamato Tirrene per verificare il suo nome. Di solito una compagnia ci mette tre giorni, per confermare un dipendente. Per lei ci hanno messo quattro minuti.
 DAVIDE: Siamo un'azienda efficiente, comandante. A Genova non si perde tempo, soprattutto quando il tempo costa, e il tempo costa sempre.
-FURLAN: Nessuna azienda italiana è così efficiente, glielo dico io che ci compro le polizze della macchina. Solo lo Stato, quando ha paura.
+FURLAN: Nessuna azienda italiana è così efficiente, glielo dice una che con le assicurazioni litiga ogni anno per la polizza della macchina. Solo lo Stato, quando ha paura.
 DAVIDE: E lei, allora? Benussi dice che ieri ha mandato i palombari su un cavo civile. Anche questo, se permette, è parecchio strano.
 FURLAN: Io sono friulana, signor Sironi. Non faccio cose strane. Faccio cose necessarie, e poi le spiego, se qualcuno me lo chiede.
 DAVIDE: Necessarie per chi, esattamente? Per la Marina, per Adriacavi, o per qualcun altro che non vuole comparire?
@@ -129,6 +129,7 @@ FURLAN: Tiene il telefono con la sinistra e si copre la bocca con la destra. Cos
 
 (Furlan chiude la porta a chiave. Fa partire un video. Acqua verde e grigia, la luce di una torcia, il fondale che si alza in nuvole di fango.)
 FURLAN: Ieri mattina, sette e dieci. Ventidue metri di profondità. Visibilità pessima: la bora rimescola il fango fino al fondo.
+(Ferma l'immagine. Indica con la penna una linea scura che attraversa lo schermo.)
 FURLAN: Questo è l'AD-2. Tranciato. Vede il solco dell'ancora nel fango? Una ferita lunga duecento metri, dritta come una riga tracciata con il righello.
 DAVIDE: Lo vedo, sì. È un brutto lavoro, ma è esattamente quello che ci si aspetta da un'ancora che ara.
 FURLAN: Il brutto lavoro è più avanti. Trecento metri a nord c'è un secondo cavo, l'AD-3. Intatto. Guardi.
@@ -136,7 +137,7 @@ FURLAN: Il brutto lavoro è più avanti. Trecento metri a nord c'è un secondo c
 DAVIDE: E quello, che cos'è? Non sembra un pezzo di nave, e nemmeno un rottame portato dalla corrente.
 FURLAN: È quello che chiedo io a lei. Non è di Adriacavi, gliel'ho chiesto. Non è nostro. Non ha scritte, non ha numeri. E non ha alghe.
 DAVIDE: Niente alghe, quindi niente tempo. Qualcuno l'ha messo lì da poco, e con molta cura, sapendo esattamente dove cercare quel cavo.
-FURLAN: In Adriatico, in un mese, sopra il ferro cresce di tutto. Questo è pulito come un piatto. È lì da due giorni, non di più.
+FURLAN: In Adriatico, in un mese, sopra il ferro cresce di tutto. Questo è pulito come un piatto. Quando l'abbiamo filmato era lì da poche ore, un giorno al massimo.
 DAVIDE: Dalla notte della bora, allora. Proprio mentre tutta la città guardava il vento e nessuno guardava il mare.
 FURLAN: Dalla notte delle tre ore e venti senza AIS. Il radar della Marina non dorme, Sironi. Quella nave non ha arato. Ha camminato, piano, con l'ancora giù per sembrare un incidente.
 DAVIDE: È andata dove voleva andare. Ha lasciato quel cassone. E ha tagliato l'altro cavo per farvi guardare dalla parte sbagliata.
@@ -197,11 +198,11 @@ FURLAN (al telefono): Il primo ufficiale della Marianne K. Perović. L'hanno tro
 DAVIDE: Vivo?
 FURLAN (al telefono): No.
 (Davide si siede sul letto. Non accende la luce.)
-DAVIDE: Come è successo? Mi dica tutto quello che sa, anche quello che le sembra poco. Ieri pomeriggio era vivo, e aveva un appuntamento con me.
+DAVIDE: Come è successo? Mi dica tutto quello che sa, anche quello che le sembra poco. Ieri mattina era vivo, e aveva un appuntamento con me.
 FURLAN (al telefono): La Polizia dice che si è buttato. Ha lasciato un biglietto sul molo, sotto una scarpa.
 DAVIDE: E che cosa c'è scritto, su quel biglietto? Lo ha visto con i suoi occhi, o glielo hanno soltanto raccontato?
 FURLAN (al telefono): Una parola sola. "Scusate." In italiano. Un uomo di Perzagno che lascia l'ultima parola in italiano, Sironi.
-(Davide guarda la sveglia: 6:41. Fra due ore e venti minuti, Luka Perović avrebbe dovuto sedersi al tavolo della colazione, davanti a un avvocato, con il suo nome sotto una dichiarazione.)
+(Davide guarda la sveglia: 6:41. Fra poco più di due ore, Luka Perović avrebbe dovuto sedersi al tavolo della colazione, davanti a un avvocato, con il suo nome sotto una dichiarazione.)
 DAVIDE: Arrivo.
 
 — FINE DELL'EPISODIO 2 —

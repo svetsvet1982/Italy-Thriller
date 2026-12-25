@@ -147,8 +147,8 @@ NADIA (tra sé): Chi mente spiega. Chi lavora sbuffa. E io, stasera, ho sbuffato
 (Conte entra con due caffè di macchinetta. Ne mette uno davanti a Davide. Si siede.)
 CONTE: Gliel'ho preso senza zucchero, come lo prende lei. Ho letto anche questo, nel fascicolo, tra le abitudini e le allergie.
 DAVIDE: Lo stesso fascicolo dice anche che sono un assassino, ispettore. Se crede alla parte sul caffè, deve decidere se credere anche al resto.
-CONTE: Il fascicolo dice tante cose. Io ne credo la metà. Il problema è capire quale metà. (Apre una cartella.) Le sue impronte, su un bicchiere, nella libreria di Kovačič. A Trieste. Il dodici ottobre.
-DAVIDE: Io quel bicchiere non l'ho mai toccato. Ma le mie impronte ce le hanno da vent'anni, in un archivio a Roma. Chi ha l'archivio, ha le mie mani.
+CONTE: Il fascicolo dice tante cose. Io ne credo la metà. Il problema è capire quale metà. (Apre una cartella.) Le sue impronte, su un bicchierino da grappa e su un tagliacarte sporco di sangue, nella libreria di Kovačič. A Trieste. Il dodici ottobre.
+DAVIDE: Il bicchierino l'ho toccato, dieci giorni prima, bevendo una slivovka con Milo. Il tagliacarte no. Ma le mie impronte ce le hanno da vent'anni, in un archivio a Roma. Chi ha l'archivio, ha le mie mani.
 CONTE: E chi ce l'ha, questo archivio così comodo? Me lo dica chiaro, Colombo, che qui dentro i giri di parole non piacciono a nessuno.
 DAVIDE: Ce l'ha il generale Ruggero Malaspina, direttore delle operazioni dell'AISE. È l'uomo che mi ha addestrato e che adesso mi vuole morto.
 (Conte non si muove. Beve un sorso di caffè.)
@@ -182,7 +182,7 @@ AGENTE: Sì, ispettore, il tesserino è in regola. Si chiama Vitali, Corrado Vit
 
 VITALI: Non sono qui per l'AISE. Sono qui per me. Lo metta a verbale, ispettore, se vuole.
 CONTE: Per ora non metto a verbale niente, tenente, finché non capisco cosa mi sta portando. Cos'è quella chiavetta sul tavolo?
-VITALI: Ventidue telefonate. Tra me e il generale, da ottobre a ieri sera. Le registro tutte. (Guarda Davide.) Me l'ha insegnato Lei, maestro. Anzi… me l'hai insegnato tu. "Registra sempre il tuo capo. Un giorno ti servirà."
+VITALI: Ventidue telefonate. Tra me e il generale, da ottobre a ieri sera. Le registro tutte. (Guarda Davide.) Me l'ha insegnato lei, maestro. Anzi… me l'hai insegnato tu. "Registra sempre il tuo capo. Un giorno ti servirà."
 DAVIDE: Lo dicevo per scherzo, Corrado, davanti a una birra, per far ridere i ragazzi nuovi. Non pensavo che qualcuno lo scrivesse sul quaderno.
 VITALI: Io l'ho preso sul serio. Lei diceva tutto per scherzo. Io ero quello che prendeva appunti.
 (Vitali inserisce la chiavetta in un portatile. Una voce calma, romana, riempie la stanza.)

@@ -1,16 +1,16 @@
 # La Bora — Episodio 9: «La Barcolana»
 
-> 3부 9화 · 장소: 카르소 국도 → 사케타 요트항 → 트리에스테 만(바르콜라나, 실시간) → 구 방파제 → 항만청 → 치타베키아 다락방 · 시점: 10월 11일(일) 새벽 ~ 밤
+> 3부 9화 · 장소: 카르소 국도 → 사케타 요트항 → 트리에스테 만(바르콜라나, 실시간) → 구 방파제 → 항만청 → 치타베키아 다락방 · 시점: 10월 10일(토) 새벽(cold open) → 11일(일) 아침 ~ 밤
 
 ---
 
-[SCENA 1 — Strada del Carso, l'utilitaria di Nadia. Domenica, quattro e quaranta del mattino. Buio. I fari tagliano i muretti a secco.]
+[SCENA 1 — Strada del Carso, l'utilitaria di Nadia. Sabato 10 ottobre, quattro e quaranta del mattino. Buio. I fari tagliano i muretti a secco.]
 
 NADIA: Sono venti minuti che tieni quella cartella stretta come un messale. Me la fai vedere o devo aspettare che ti addormenti per rubartela?
 DAVIDE: Sono carte vecchie, fotocopie e appunti di Vianello che Milo ha tenuto in un cassetto per trent'anni. Te le faccio vedere con la luce, perché se leggo in macchina mi viene la nausea.
 (Davide chiude la cartella. Sotto il palmo, a faccia in giù, c'è la fotografia.)
 DAVIDE: Nadia, devo dirlo almeno una volta ad alta voce, altrimenti mi resta in gola. Kovačič è rimasto là per noi, e noi siamo scappati senza voltarci.
-NADIA: Lo so. Mi ha nascosta quando non avevo più nessuno. Mi ha dato da mangiare, mi ha prestato i libri, mi ha insegnato tre parolacce in sloveno. E stanotte l'ho lasciato in un bosco con quattro uomini armati.
+NADIA: Lo so. Mi ha nascosta quando non avevo più nessuno. Mi ha dato da mangiare, mi ha prestato i libri, mi ha insegnato tre parolacce in sloveno. E stanotte l'ho lasciato in un bosco con sei uomini armati.
 DAVIDE: L'ho lasciato io, non tu, e sono io che dovrò rispondere di questa scelta. Tu guidavi e basta, e se ti fossi fermata adesso saremmo in quel bosco tutti e tre.
 NADIA: Non fare il cavaliere con me, Davide. Alle cinque del mattino non ti riesce, e comunque non ti ho chiesto di consolarmi.
 (Silenzio. Un cartello stradale scivola nel buio: TRIESTE 9.)
@@ -18,13 +18,13 @@ NADIA: Ieri, prima di partire, Milo mi ha detto una cosa su di te. Che porti un 
 DAVIDE: Kovačič legge troppo Svevo, e a forza di leggerlo vede coscienze sporche dappertutto. A volte c'è soltanto un uomo stanco che ha dormito male in un bunker.
 NADIA: Non buttarla sulla letteratura, che con me non attacca e lo sai benissimo. È vero o no? Il sasso, Davide.
 (Pausa lunga. Davide guarda fuori, verso il mare ancora nero.)
-DAVIDE: Oggi c'è la Barcolana. Duemila barche nel golfo. Se Ilić deve consegnare qualcosa, lo fa oggi, in mezzo alla folla. Pensiamo a quello, e al resto penseremo stasera, se saremo ancora vivi.
+DAVIDE: Domani c'è la Barcolana. Duemila barche nel golfo. Se Ilić deve consegnare qualcosa, lo fa domani, in mezzo alla folla. Pensiamo a quello, e al resto penseremo dopo, se saremo ancora vivi.
 NADIA: Ecco, questo è un sì, e pure di quelli grossi. Quando la risposta è sì e non la vuoi dire, tu cominci subito a parlare di lavoro.
 (Lei accelera. Lui infila la cartella sotto il sedile, con il piede.)
 
 ---
 
-[SCENA 2 — Porticciolo della Sacchetta. Le otto e dieci. Cielo pulito, un vento leggero da nord-est. Alberi e bandiere ovunque.]
+[SCENA 2 — Porticciolo della Sacchetta. Domenica 11 ottobre, le otto e dieci. Cielo pulito, un vento leggero da nord-est. Alberi e bandiere ovunque.]
 
 BRUNO: Lei è il perito, quello dell'assicurazione che deve venire a bordo con noi? Me lo immaginavo più vecchio, con la pancia e la cravatta.
 DAVIDE: Sironi, Assicurazioni Tirrene, e la cravatta l'ho lasciata in albergo per rispetto del mare. In ufficio mi hanno detto che lei ha un posto per me.
@@ -41,15 +41,15 @@ DAVIDE: E come la riconosco, secondo lei, in mezzo a duemila barche che partono 
 LENZI (radio): Diciotto metri, scafo grigio, randa nera. Numero velico sloveno. Parte in terza fila, sul lato di Miramare, e con quella randa non può sbagliarsi.
 DAVIDE: E se Ilić consegna qualcosa a qualcuno, in mezzo al golfo, io cosa faccio? Lo guardo andar via con il binocolo?
 LENZI (radio): Lei fotografa, annota l'ora e comunica. Non interviene. Senza un'autorizzazione della Procura il protocollo è chiaro, e io non ho intenzione di violarlo per lei.
-DAVIDE: Lei cita il protocollo anche la domenica mattina, ispettore. Comincio a pensare che lo legga anche a colazione, con il caffellatte.
+DAVIDE: Lei cita il protocollo anche la domenica mattina, dottore. Comincio a pensare che lo legga anche a colazione, con il caffellatte.
 LENZI (radio): Soprattutto la domenica. È il giorno in cui la gente fa sciocchezze, perché si sente in vacanza e crede che le regole riposino.
 (Pausa. Un gabbiano si posa sul pulpito di prua e lo guarda.)
 LENZI (radio): Colombo, mi permetta una domanda personale, fuori da ogni verbale. Lei si fida del generale?
-DAVIDE: È una domanda da verbale travestita da domanda personale? Perché con lei, ispettore, non riesco mai a capire la differenza.
+DAVIDE: È una domanda da verbale travestita da domanda personale? Perché con lei, dottore, non riesco mai a capire la differenza.
 LENZI (radio): È una domanda, e basta. Non la registro e non la scrivo da nessuna parte. Le chiedo soltanto di rispondere.
 DAVIDE: Il generale mi ha insegnato il mestiere, e gli devo quasi tutto quello che so fare. E lei, invece? Si fida?
 LENZI (radio): Io non mi fido di nessuno. È il mio lavoro. Ma alcune persone le controllo più delle altre. Ne parliamo stasera, a voce. Devo farle vedere delle carte.
-DAVIDE: Carte su chi, ispettore? Non può lasciarmi tutto il giorno in mezzo al mare con una frase del genere.
+DAVIDE: Carte su chi, dottore? Non può lasciarmi tutto il giorno in mezzo al mare con una frase del genere.
 LENZI (radio): Stasera, Colombo, non per radio e non su un canale aperto. Stia attento al vento, e stia attento anche a chi le sta intorno.
 (La comunicazione si chiude. Davide resta con la radio in mano.)
 NADIA (in cuffia): Che voleva il cane da guardia, stamattina? Ti ha letto il regolamento della regata articolo per articolo?
@@ -62,7 +62,7 @@ NADIA (in cuffia): Sono sul piazzale del Faro della Vittoria. Ho un binocolo, il
 
 BRUNO: Via! Cazzate la randa, ragazzi, cazzate, mone, che quelli di Monfalcone ci passano sopra! Tutti sopravvento, e chi ha paura si tenga forte!
 (L'«Ondina» si inclina. Intorno, scafi a pochi metri, urla, risate, motori dei gommoni della giuria.)
-FURLAN (radio): Qui Furlan, dal gommone della Marina, al traverso di Miramare. Ho la «Vila» a duecento metri, prua a nord, velocità bassa. Per ora la tengo a vista senza avvicinarmi.
+FURLAN (radio): Qui Furlan, da un gommone della Marina che mi hanno prestato senza fare domande, al traverso di Miramare. Ho la «Vila» a duecento metri, prua a nord, velocità bassa. Per ora la tengo a vista senza avvicinarmi.
 NADIA (in cuffia): Confermo dal faro. La randa nera si vede anche senza binocolo. Si è infilata in mezzo alle barche grandi, come uno che a una festa cerca di non farsi notare.
 DAVIDE: Comandante, che cosa sta facendo l'equipaggio della «Vila»? Da qui vedo soltanto vele e schiene.
 FURLAN (radio): Niente di sportivo, Colombo. Vele da crociera, sei uomini a bordo, e nessuno guarda il vento. Guardano il telefono, tutti e sei, come se aspettassero un messaggio.
@@ -74,7 +74,7 @@ BRUNO: Ciò, perito, con chi parla da mezz'ora? Col Padreterno? Guardi che lass�
 DAVIDE: Parlo con l'ufficio, che non mi lascia in pace nemmeno la domenica. Vogliono sapere a che ora rientriamo in porto.
 BRUNO: Ghe disi che rientremo quando che la bora vol, e no un minuto prima. E ghe disi anche che el prosecco xe già mezzo finido.
 LENZI (radio): Colombo, aggiornamento dalla sala. La «Vila» ha spento il trasponditore. Sul radar adesso è un puntino tra mille, e io non riesco più a distinguerla. Non la perda.
-DAVIDE: Non la perdo, ispettore, la tengo nel binocolo da dieci minuti. Ha già cambiato bordo due volte senza nessun motivo di regata.
+DAVIDE: Non la perdo, dottore, la tengo nel binocolo da dieci minuti. Ha già cambiato bordo due volte senza nessun motivo di regata.
 LENZI (radio): Un'altra cosa. Una motovedetta senza piano di navigazione è uscita dal Porto Vecchio venti minuti fa. Ha i colori di un ente pubblico, ma non risulta a nessuno. Sto cercando di capire di chi è. Chiudo.
 NADIA (in cuffia): Davide, ascoltami bene. Se Lenzi vede quello che vedo io e lo passa a Roma, Roma lo sa in tempo reale. E io non so più chi c'è, a Roma, dall'altra parte del filo.
 (Davide abbassa il binocolo. Non dice niente.)
@@ -168,7 +168,7 @@ DAVIDE: Generale, Lenzi è uscito dalla sala operativa da solo, senza avvisare n
 MALASPINA (al telefono): Certo che lo sapeva. Era il suo appuntamento. Colombo, mi ascolti. Tommaso Lenzi aveva accesso a tutto. Ai fascicoli della Rinaldi, alle sue credenziali, ai registri di Sala. Era nella posizione perfetta.
 DAVIDE: Nella posizione perfetta per cosa, generale? Lo dica chiaramente, perché oggi non ho più la forza di indovinare.
 MALASPINA (al telefono): Per essere la talpa. E per far cadere la colpa su una ragazza di trentaquattro anni. Lei aveva ragione su Nadia. Gliene do atto.
-DAVIDE: Io non le ho mai detto che avevo ragione su Nadia. Non l'ho scritto in nessun rapporto, e non l'ho detto a nessuno.
+DAVIDE: Da aprile non gliel'ho più detto, generale. Non l'ho scritto in nessun rapporto da Trieste, e qui non l'ho detto a nessuno.
 MALASPINA (al telefono): No. Ma lo pensava. Si vedeva dai suoi rapporti. Troppo prudenti, troppo vuoti. Io i suoi rapporti li leggo da vent'anni, Colombo.
 DAVIDE: E il ricevitore, generale? Dove va a finire, adesso? La polizia di Trieste l'ha già chiuso in una busta di plastica.
 MALASPINA (al telefono): A Roma, con il primo volo. Lo analizzano i nostri tecnici. Non la polizia di Trieste. Con il questore ho già parlato io.
@@ -198,12 +198,12 @@ NADIA: Dimmi una cosa, e pensaci bene prima di rispondere, perché è importante
 DAVIDE: Nella destra, stretto tra le dita, come se non volesse lasciarlo nemmeno da morto.
 NADIA: E Lenzi con che mano scriveva? Tu l'hai visto lavorare per giorni, io soltanto in fotografia.
 (Davide alza la testa lentamente.)
-DAVIDE: Con la sinistra. In Capitaneria firmava i verbali con la sinistra. L'ho visto tre volte.
+DAVIDE: Con la sinistra. Scriveva sul suo taccuino nero con la sinistra, con quella matita. L'ho visto decine di volte.
 NADIA: Un mancino che muore stringendo la cosa più importante della sua vita nella mano sbagliata. A me sembra una firma, Davide, ma non la sua.
 DAVIDE: Può succedere, Nadia. Uno sta morendo, ha paura, non sceglie con quale mano tenere le cose.
 NADIA: Può succedere. E può succedere che uno, prima di morire, ti dica "uno dei nostri".
 DAVIDE: Non mi ha detto chi. Ci ha provato, credo, ma non ha fatto in tempo, e io non ho saputo fargli la domanda giusta.
-NADIA: Lo so. Ma a me sei mesi fa hanno fatto la stessa cosa. Un fascicolo perfetto. Le prove giuste nel posto giusto. Le mie password, i miei orari, le mie telefonate con Sala. Tutto pulito.
+NADIA: Lo so. Ma a me sei mesi fa hanno fatto la stessa cosa. Un fascicolo perfetto. Le prove giuste nel posto giusto. Le mie password, i miei orari, le mie presunte telefonate con Sala. Tutto pulito.
 (Lui posa la tazza sul pavimento. Tira fuori dalla tasca il vecchio telefono di Lenzi.)
 DAVIDE: Me l'ha chiesto lui. "Il mio telefono. Non quello." È spento, e ha un codice.
 NADIA: Dammelo, ci provo stanotte. Se Lenzi era paranoico come dici, il codice non sarà certo la sua data di nascita.
@@ -220,13 +220,13 @@ NADIA: Troppo pulito. Non ti sembra?
 — FINE DELL'EPISODIO 9 —
 
 <!-- 연속성 메모:
-- E08→E09: 새벽 4:40 카르소 국도, Nadia의 소형차. Davide는 Vianello 파일과 Ernesto 사진을 "옛 서류"라며 숨기고 좌석 밑에 넣음. Kovačič는 Nadia를 6개월간 숨겨 줌, Davide에 대해 "주머니 속 돌멩이 같은 비밀"이라고 말했음.
+- E08→E09: **토 10/10** 새벽 4:40 카르소 국도, Nadia의 소형차(벙커 탈출 직후, 바르콜라나 전날). 2장부터 일 10/11. Davide는 Vianello 파일과 Ernesto 사진을 "옛 서류"라며 숨기고 좌석 밑에 넣음. Kovačič는 4월 Nadia를 19일간 숨겨 주고 이후에도 도움, Davide에 대해 "주머니 속 돌멩이 같은 비밀"이라고 말했음.
 - Davide 승선 요트: 'Ondina'(Assicurazioni Tirrene 협찬), 선장 Bruno(트리에스테 방언). Davide가 Bruno의 텐더를 빌려 감 — "Tirrene가 새 배 값을 낸다"고 약속.
 - Ilić의 요트: 'Vila'(18m, 회색 선체, 검은 메인세일, 슬로베니아 세일 번호), AIS 끔. 무전 감청(채널 72, 세르비아어): "Dopo la boa. Quando gira il vento."
 - 정오 무렵 보라 돌풍(refolo). Furlan은 전복된 소형정의 민간인 구조를 택함.
 - 인수인계 장소: 구항구 앞 '구 방파제(diga vecchia)', 버려진 casotto 뒤. 총성 3발. 회색/주황 재킷 2인의 고무보트가 Muggia 방향 도주. 출처 불명 '공공기관 도색' 순찰정이 Porto Vecchio에서 출항(정체 미상).
 - Lenzi는 Capitaneria 상황실에서 혼자 란치아를 타고 나감. 마지막 말: "Non Ilić. Uno dei nostri." / "Il mio telefono… Non quello." 사망 시각 약 12:15.
-- Lenzi 오른손에 La Fenice 수신기(검은 소형 장치, 뒷면에 불꽃 속 날개 편 새 각인). Lenzi는 왼손잡이(Capitaneria에서 왼손 서명). → 조작 근거.
+- Lenzi 오른손에 La Fenice 수신기(검은 소형 장치, 뒷면에 불꽃 속 날개 편 새 각인). Lenzi는 왼손잡이(검은 수첩에 왼손으로 연필 필기). → 조작 근거.
 - Davide는 Lenzi 재킷 안주머니에서 개인용 구형 휴대전화(꺼짐, 잠금)를 몰래 챙김 → Nadia가 잠금 해제를 시도 중.
 - 오후 Capitaneria: 지역 경찰 COMMISSARIO(무명, 트리에스테 4대째) — 로마 지시로 심문 중단. "No xe tuto oro quel che lusi."
 - Malaspina 전화(Lei 유지): Lenzi = 두더지로 결론, "Presto, ma pulito", Nadia는 "집에 돌아와도 된다". → Nadia "Troppo pulito"로 대구.

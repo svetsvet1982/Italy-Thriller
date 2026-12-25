@@ -53,7 +53,7 @@ SALA: Non si avvicini, Don Davide. Resti dov'è, almeno finché non ho ripreso f
 DAVIDE: Non mi avvicino, te lo prometto. Guarda, ho le mani aperte, non ho niente, nemmeno il breviario.
 SALA: Lei ha corso con la talare. Bravo. Io, la prima volta, in seminario, sono caduto per le scale. Mi ci è voluto un anno per imparare a correre senza inciampare nell'orlo.
 DAVIDE: Dove vuoi andare, Matteo? Il Passetto finisce al Castello, e al Castello ci sono le guardie a ogni ingresso.
-SALA: Lo so dove finisce. Clemente VII ci è scappato nel 1527, con i Lanzichenecchi alle calcagna. Ce l'ha fatta, lui.
+SALA: Lo so dove finisce. Clemente VII ci è scappato nel 1527, con i Bernardichenecchi alle calcagna. Ce l'ha fatta, lui.
 DAVIDE: Lui aveva qualcuno che lo aspettava dall'altra parte, con le porte aperte e i soldati pronti.
 (Silenzio. Sala si guarda intorno: i tetti, le finestre, le terrazze.)
 SALA: Anch'io avevo qualcuno. Mi avevano detto: "Il portone sarà aperto. Sali, cammina, al Castello c'è una macchina." Ma ho capito una cosa, salendo le scale.
@@ -174,7 +174,7 @@ BENEDETTA: Lo porti via. E poi lo riporti. Questo libro ha già passato troppe P
 
 [SCENA 7 — Appartamento sicuro, Trastevere. Giovedì santo, ore 21.10. Il registro aperto sotto un microscopio digitale collegato al portatile. In lontananza, le campane tacciono: da stasera fino alla Veglia non suonano più.]
 
-NADIA (in cuffia): Più a sinistra. Fermo. Ecco, così. Dio benedica Ettore Vianello e le sue manie. Sono tre punti. Stesso formato di Venezia. Primo punto: ventidue caratteri esadecimali. Secondo punto: altri undici, la continuazione. Terzo punto… una firma in chiaro. Lettere maiuscole. "NON PRAEVALEBUNT."
+NADIA (in cuffia): Più a sinistra. Fermo. Ecco, così. Dio benedica Ettore Vianello e le sue manie. Sono tre punti. Stesso formato di Venezia. Primo punto: undici caratteri esadecimali. Secondo punto: altri dieci, la continuazione. Terzo punto… una firma in chiaro. Lettere maiuscole. "NON PRAEVALEBUNT."
 DAVIDE (piano): "Et portae inferi non praevalebunt adversum eam." Matteo, sedici, diciotto. La frase che viene subito dopo "Tu es Petrus".
 NADIA (in cuffia): Quindi è il seguito della prima frase. È il secondo pezzo, Davide. Lo abbiamo davvero, dopo tutto questo.
 DAVIDE: Trent'anni, Nadia. Ettore l'ha nascosto qui, e una suora l'ha custodito senza dire niente a nessuno.

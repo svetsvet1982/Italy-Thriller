@@ -92,7 +92,7 @@ BEPPE: Quella della cuffia? Quella che ti parlava nelle orecchie?
 DAVIDE: Come fai a saperlo? Non ti ho mai parlato di lei, né adesso né prima.
 BEPPE: Venerdì notte, nel sonno, hai detto "Nadia, stai zitta" due volte. Le pareti sono di cartongesso, pirla.
 (Davide ride. Per la prima volta da giorni. Poi torna serio.)
-DAVIDE: Ci siamo lasciati a Trieste, sul molo. Le ho detto: "Milano. Il primo dicembre. Dove sai tu."
+DAVIDE: Ci siamo lasciati a Opicina, all'alba, dopo il molo. Le ho detto: "Milano. Il primo dicembre. Dove sai tu."
 BEPPE: E se domani non viene? Se aspetti tutto il giorno in quel posto e lei non si fa vedere?
 DAVIDE: Se non viene, vuol dire che l'hanno presa. O che non si fida più di me, e non saprei dire quale delle due è peggio.
 BEPPE: E ha ragione a non fidarsi? Dimmelo onestamente, che tanto qui nessuno ci sente, a parte i topi.
@@ -108,7 +108,7 @@ BEPPE: Allora avete un problema di famiglia, voi Colombo. Il silenzio. Da noi Fu
 
 (Davide si ferma sotto il porticato. Guarda le finestre della sala di lettura. Ha in mano un libro preso a caso: un'edizione scolastica dei «Promessi sposi».)
 DAVIDE (tra sé): Otto anni fa. Novembre anche allora. Il generale mi aveva detto: "Vada a vedere la ragazza, Colombo. Mi dica se è affidabile."
-DAVIDE (tra sé): Lei era al terzo tavolo, vicino alla finestra. Un corso serale di latino. A ventisei anni. Per riparare un quattro preso a quindici.
+DAVIDE (tra sé): Lei era al terzo tavolo, vicino alla finestra. Un corso serale di latino. A ventisei anni. Il perché me l'ha detto solo otto anni dopo, a Venezia: un quattro preso a quindici.
 DAVIDE (tra sé): E io le ho detto la prima bugia: "Scusi, è libero questo posto?" Da lì in poi, con lei, non ho fatto altro che aggiungerne.
 (Entra.)
 
@@ -131,7 +131,7 @@ BIBLIOTECARIA (da lontano): Silenzio, per favore! Questa è una sala di lettura,
 (Si abbassano tutti e due sui libri, come studenti colpevoli.)
 NADIA (sottovoce): Il gatto, almeno, non mi nascondeva niente. Il gatto mi guardava e basta, e quello che pensava lo capivo.
 DAVIDE (sottovoce): Nadia, lo so cosa stai per dire, e hai ragione. Lasciami almeno spiegare prima che tu…
-NADIA (sottovoce): No. Fammi parlare. Ci ho pensato per sei settimane, guardando il mare. Nel bunker, sul confine. La cartella di Vianello. C'era una foto. Tu l'hai guardata per dieci secondi e poi l'hai messa in tasca.
+NADIA (sottovoce): No. Fammi parlare. Ci ho pensato per sei settimane, guardando il mare. In macchina, quella notte, dopo il bunker. La busta di Vianello. C'era una foto. L'hai guardata alla luce del telefono e poi l'hai messa in tasca.
 DAVIDE: L'hai vista, quindi. Sapevi tutto fin dall'inizio, e non hai detto niente nemmeno tu.
 NADIA: Io vedo tutto, Davide. È il mio mestiere. Ti ho visto diventare bianco. Ho aspettato che me lo dicessi. Un giorno, due, una settimana. Poi c'è stato Lenzi. Poi il molo. E tu niente.
 DAVIDE: Era mio padre, Nadia. L'uomo nella foto era mio padre, e io non sapevo cosa farci.
@@ -153,7 +153,7 @@ NADIA: L'ho letto nel 2021, quando sono entrata nel tuo fascicolo. Per curiosit�
 (Silenzio. Una pagina gira, al tavolo accanto. Davide tira fuori dal giaccone la foto e la posa sulla grammatica latina, tra loro due.)
 DAVIDE: Ernesto Colombo. Mio padre. Ettore Vianello. Milano, '94. Adesso è tua quanto mia.
 (Nadia guarda la foto a lungo. Poi la gira. Legge il retro.)
-NADIA: "E. e E." Che fantasia, questi due geni. Due uomini che hanno nascosto una chiave d'Europa, e si firmano come due scolari.
+NADIA: "Con E." Che fantasia, questi due geni. Due uomini che hanno nascosto una chiave d'Europa, e si firmano con un'iniziale, come due scolari.
 DAVIDE: Mi perdoni, allora? Non adesso, magari, ma almeno un po', da qui a Natale?
 NADIA: No. Non ancora. Ma ti ho portato una sfogliatella da Napoli. È di tre giorni fa. È dura come la tua testa.
 (Tira fuori dalla borsa un pacchetto di carta. Lo mette accanto alla foto. Davide lo guarda, e per un momento non riesce a parlare.)

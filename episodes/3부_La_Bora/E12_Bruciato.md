@@ -44,7 +44,7 @@ DAVIDE: Il generale Malaspina. Il mio capo da vent'anni, l'uomo che stanotte, su
 (Furlan non dice niente. Si siede sulla cassa di legno, di fronte a lui.)
 FURLAN: Mio padre era alpino. Diceva che i generali sono come la bora: non li vedi, ma piegano tutto.
 DAVIDE: E lei, adesso, che cosa fa? Ha appena ripescato l'uomo più ricercato di tutto il Friuli Venezia Giulia.
-FURLAN: Io ho giurato sulla Costituzione, Colombo. Non su un generale. Stanotte prendo Ilić. Ho la squadra pronta da tre giorni.
+FURLAN: Io ho giurato sulla Costituzione, Colombo. Non su un generale. Prendo Ilić, anche se dovrò aspettare settimane l'ordine giusto. La squadra ce l'ho pronta da tre giorni.
 DAVIDE: Al magazzino ventisei del Porto Vecchio? Deve andarci prima che lo svuotino, comandante, perché dopo stanotte ci proveranno.
 FURLAN: Come lo sa? Il numero del magazzino non l'ho scritto da nessuna parte, nemmeno nel mio rapporto.
 (Davide fruga nella tasca bagnata. Tira fuori la chiavetta nera con l'etichetta di Fenix Logistics.)
@@ -69,9 +69,9 @@ NADIA: Ho promesso. Ho mentito. Siamo pari. E comunque una napoletana non lascia
 (Lui si avvicina. Lei lo guarda dalla testa ai piedi: i vestiti della Marina, troppo grandi, i capelli ancora pieni di sale.)
 NADIA: Sembri un pescatore sfortunato, con quei vestiti della Marina e il sale nei capelli. Ti manca soltanto la barca, e un gatto che ti aspetta al porto.
 DAVIDE: Sono un pescatore sfortunato. Stanotte il mare mi ha preso, mi ha sputato fuori e non mi ha lasciato nemmeno un pesce.
-NADIA: Ho sentito tutto fino all'auricolare. Poi solo il mare. Per un'ora ho sentito il mare dentro l'orecchio. Credevo che fosse l'ultima cosa che mi restava di te.
+NADIA: Ho sentito la sua voce fino all'auricolare. Poi un tonfo, il mare per un secondo, e niente. Per sei ore, niente. Credevo che quel tonfo fosse l'ultima cosa che mi restava di te.
 DAVIDE: È stato lui, Nadia. Tutto. Venezia, Roma, Trieste. Lenzi, Milo. Il tuo fascicolo. Me l'ha raccontato come si racconta una vacanza.
-NADIA: Lo so. L'ho capito dal tono, prima che buttassi il telefono. Dava del tu a qualcuno, per la prima volta, e sembrava felice.
+NADIA: Lo so. L'avevo capito prima ancora che buttassi l'auricolare: ti ha detto in quale orecchio lo portavi, e solo lui poteva saperlo.
 (Lei tira fuori dalla tasca il vecchio telefono di Lenzi. Glielo mette in mano.)
 NADIA: È aperto. Ci ho messo tre notti. C'è un file vocale, l'ultimo. Non l'ho ascoltato.
 DAVIDE: Perché non l'hai ascoltato? Tu ascolti tutto, perfino le telefonate dei vicini. Lì dentro potrebbe esserci la prova che cerchi da sei mesi.
@@ -85,11 +85,11 @@ NADIA: Non te lo dico. Così, se ti prendono, non lo sai, e non devi nemmeno fin
 DAVIDE: Allora anche io non ti dico una cosa, e così siamo pari un'altra volta. Tu hai il tuo segreto, io il mio, e nessuno dei due parla.
 NADIA: Il sasso. Lo so. È tuo padre, vero? Lo capisco da come lo nomini, e soprattutto da come non lo nomini.
 (Davide non risponde. Lei gli tocca la guancia, dove c'è un taglio della pietra del molo.)
-NADIA: Non dirmelo. Tienilo. Ti serve più a te. Quando sarà il momento, me lo dirai guardandomi in faccia.
+NADIA: Non dirmelo. Tienilo. Serve più a te che a me. Quando sarà il momento, me lo dirai guardandomi in faccia.
 DAVIDE: Come ti ritrovo, Nadia? Senza telefono, senza nome, con la mia faccia su tutti i giornali?
 NADIA: Milano. Il primo dicembre. Dove sai tu.
-DAVIDE: Il primo dicembre. Sei settimane. Mi sembrano un'eternità, e invece passeranno in un attimo. Da quando ti ho ritrovata, non siamo mai stati lontani così a lungo.
-NADIA: Sei settimane per farti crescere la barba e diventare brutto. Non mancare, Meneghino. Se non vieni, vengo a prenderti io. E sarà peggio.
+DAVIDE: Il primo dicembre. Sette settimane. Mi sembrano un'eternità, e invece passeranno in un attimo. Da quando ti ho ritrovata, non siamo mai stati lontani così a lungo.
+NADIA: Sette settimane per farti crescere la barba e diventare brutto. Non mancare, Meneghino. Se non vieni, vengo a prenderti io. E sarà peggio.
 DAVIDE: Nadia. Mi dispiace per i sei mesi. Per non averti cercata prima. Ho creduto a un fascicolo più che a te.
 NADIA: Mi hai cercata. Con l'ordine di arrestarmi in tasca, ma mi hai cercata. Per una napoletana è quasi una dichiarazione d'amore.
 DAVIDE: Non era una dichiarazione d'amore, e lo sai benissimo anche tu. Era soltanto un uomo che faceva il suo lavoro male, e troppo tardi.
@@ -135,7 +135,7 @@ BARISTA: Io non ho visto niente. Il panino sono quattro euro. Il caffè gliel'ha
 [SCENA 5 — Un vagone merci, tra tronchi di faggio. Mezzogiorno. Il treno attraversa il Carso sloveno. Dalle fessure entra una luce a strisce. Davide è seduto contro il legno.]
 
 DAVIDE (tra sé): Bruciato. Era questa la parola. In vent'anni l'ho detta di tanti. Di un cubano a Madrid. Di un ragazzo a Beirut. "È bruciato, non serve più." Come un fiammifero.
-(Tira fuori la fotografia. Vianello giovane, in camice, accanto a un uomo con i baffi e le mani sporche di colore. Ernesto.)
+(Tira fuori la fotografia, ancora umida di mare. Vianello, trent'anni più giovane, in camice, accanto a un uomo con i baffi e le mani sporche di colore. Ernesto.)
 DAVIDE (tra sé): Papà. Avevi quarantasei anni. Come me adesso. Ridevi. Non ti ho mai visto ridere così, in tutta la mia vita.
 (Tira fuori il telefono di Lenzi. Lo accende. Lo schermo illumina il legno. Un solo file: "Per Colombo". Preme.)
 LENZI (registrazione): Colombo. Se sente questo, vuol dire che avevo ragione io. E che non sono tornato a raccontarglielo.
@@ -156,40 +156,40 @@ DAVIDE (tra sé): Lo scrivo, Tommaso. Non è stata la Rinaldi. Non sei stato tu.
 
 [SCENA 6 — Istria, una casa di pietra sopra la valle del Mirna, vicino a Motovun. Sei settimane. Ottobre, poi novembre.]
 
-(Settimana uno. Una chiave di ferro gira in una serratura arrugginita. Dentro: un tavolo, due sedie, una radio a valvole, una branda. Polvere. Sul muro, una cartina di Trieste del 1975.)
+(Settimana uno. Una piccola chiave d'ottone gira in una serratura arrugginita. Dentro: un tavolo, due sedie, una radio a valvole, una branda. Polvere. Sul muro, una cartina di Trieste del 1975.)
 DAVIDE (tra sé): La casa che nemmeno Belgrado si ricorda. Grazie, Milo. Avevi pensato a tutto, anche a questo, anche a dopo.
 (Bussano. Sulla porta, una vecchia con un fazzoletto in testa e un cesto di uova.)
-MARIJA: Dobar dan. Lei è amico di Milo? Ha la sua chiave, quindi deve esserlo per forza.
-DAVIDE: Sì, sono un amico di Milo. La chiave me l'ha fatta avere lui, attraverso una persona di cui si fidava.
-MARIJA: Milo veniva ogni estate. Quest'anno no. È morto, vero? L'ho visto in televisione, a Capodistria.
+ZORA: Dobar dan. Lei è amico di Milo? Ha la sua chiave, quindi deve esserlo per forza.
+DAVIDE: Sì, sono un amico di Milo. La chiave me l'ha data lui, l'ultima notte che l'ho visto, in un bunker sul Carso.
+ZORA: Milo veniva ogni estate. Quest'anno no. È morto, vero? L'ho visto alla televisione di Capodistria.
 DAVIDE: È morto, signora, e mi dispiace molto. Era un uomo buono, anche se faceva di tutto per sembrare il contrario.
-MARIJA: Allora lei mangia. Gli amici di Milo mangiano. Le uova sono di stamattina. Il vino è mio, non chieda di dove.
+ZORA: Allora lei mangia. Gli amici di Milo mangiano. Le uova sono di stamattina. Il vino è mio, non chieda di dove.
 (Settimana due. Pioggia sulla valle. Davide taglia la legna. Le mani sono piene di vesciche.)
-MARIJA: Lei taglia la legna come un professore. Dove ha imparato? Si vede da lontano che non è il suo mestiere.
+ZORA: Lei taglia la legna come un professore. Dove ha imparato? Si vede da lontano che non è il suo mestiere.
 DAVIDE: Da nessuna parte, purtroppo. Si vede così tanto? Credevo di cavarmela almeno un po'. A Milano la legna si compra al supermercato, già tagliata.
-MARIJA: Si vede. Mio marito diceva: un uomo che non sa tagliare la legna è un uomo che ha sempre avuto qualcuno che la tagliava per lui.
+ZORA: Si vede. Mio marito diceva: un uomo che non sa tagliare la legna è un uomo che ha sempre avuto qualcuno che la tagliava per lui.
 DAVIDE: Aveva ragione. Mio padre la tagliava per me, ogni inverno, finché le mani gliel'hanno permesso.
-MARIJA: E adesso, chi la taglia per lui? Lei è qui, in mezzo ai nostri boschi, e lui dov'è?
+ZORA: E adesso, chi la taglia per lui? Lei è qui, in mezzo ai nostri boschi, e lui dov'è?
 (Davide non risponde. Riprende l'accetta.)
 (Settimana tre. La radio a valvole, di sera. Una voce italiana, disturbata.)
 RADIO: …operazione della Marina militare nel Porto Vecchio di Trieste. Arrestato Dragan Ilić, titolare di una società di logistica. Sequestrati documenti e materiale informatico…
 DAVIDE (tra sé): Brava, comandante. Ha mantenuto la parola, come un vero soldato. Ilić in manette, e il magazzino ventisei finalmente aperto.
 RADIO: …nessuna notizia del funzionario ricercato Davide Colombo. Il generale Ruggero Malaspina ha espresso a nome del servizio "dolore e vergogna per un tradimento che nessuno poteva prevedere"…
-(Davide spegne la radio. Resta seduto al buio. Marija, sulla porta, ha sentito.)
-MARIJA: Brutte notizie? Ha spento la radio come se l'avesse morsicato. Si sieda, le scaldo un po' di vino.
+(Davide spegne la radio. Resta seduto al buio. Zora, sulla porta, ha sentito.)
+ZORA: Brutte notizie? Ha spento la radio come se l'avesse morsicato. Si sieda, le scaldo un po' di vino.
 DAVIDE: Notizie di un uomo che conoscevo. Uno che credevo di conoscere molto bene. Uno che parlava di patria come i preti parlano di Dio.
-MARIJA: Quelli che parlano così bene alla radio, da noi, prima li chiamavamo "compagni". Poi sono diventati "signori". La voce è rimasta la stessa.
+ZORA: Quelli che parlano così bene alla radio, da noi, prima li chiamavamo "compagni". Poi sono diventati "signori". La voce è rimasta la stessa.
 (Settimana quattro. Davide si guarda in uno specchio crepato. La barba è lunga, grigia sul mento. Prova un sorriso. Non ci riesce.)
 DAVIDE (tra sé): Davide Colombo. Il nome più comune di Milano. E nessuno lo vuole più. Anche mio padre, forse, non lo vorrà più sentire.
-(Settimana cinque. Sulla panca fuori, Marija sbuccia castagne. Davide è accanto a lei. La valle è piena di nebbia.)
-MARIJA: Quando la nebbia sale dal Mirna, mia madre diceva che i morti vanno a trovare i vivi.
+(Settimana cinque. Sulla panca fuori, Zora sbuccia castagne. Davide è accanto a lei. La valle è piena di nebbia.)
+ZORA: Quando la nebbia sale dal Mirna, mia madre diceva che i morti vanno a trovare i vivi.
 DAVIDE: E cosa dicono, i morti, quando vengono a trovarvi? A lei hanno mai detto qualcosa? Mio padre direbbe che sono domande da contadini, ma a me interessa.
-MARIJA: Niente. Si siedono. Guardano. Poi se ne vanno. Sono più educati dei vivi. Lei ha molti morti, signore?
+ZORA: Niente. Si siedono. Guardano. Poi se ne vanno. Sono più educati dei vivi. Lei ha molti morti, signore?
 DAVIDE: Abbastanza. Quest'anno, troppi. Un vecchio libraio, un ispettore che non mi piaceva, e altri ancora.
-MARIJA: E vivi? Ne ha ancora, qualcuno che la aspetta da qualche parte? Una moglie, dei figli, un cane che abbaia quando torna?
+ZORA: E vivi? Ne ha ancora, qualcuno che la aspetta da qualche parte? Una moglie, dei figli, un cane che abbaia quando torna?
 DAVIDE: Una figlia di quindici anni. Un padre, a Milano. E forse un'amica, se arrivo in tempo.
-MARIJA: Allora vada da loro. I morti aspettano. I vivi no.
-(Settimana sei. Mattina. Davide chiude la porta con la chiave di ferro. Lascia sul tavolo una busta per Marija. Sopra, una sola parola: hvala.)
+ZORA: Allora vada da loro. I morti aspettano. I vivi no.
+(Settimana sei. Mattina. Davide chiude la porta con la chiave d'ottone. Lascia sul tavolo una busta per Zora. Sopra, una sola parola: hvala.)
 
 ---
 
@@ -217,12 +217,12 @@ ERNESTO (al telefono): Vieni a casa, Davide. C'è la nebbia. Nessuno ti vedrà.
 <!-- 연속성 메모:
 - 몰로 탈출: Davide가 바다로 뛰어듦(경찰 2발 발포, 명중 없음), 부두 석벽을 따라 잠영 후 교각 사이에 숨음. Furlan의 무등 회색 고무보트가 구조, 해군 무전으로 "Nessun avvistamento". 볼에 부두 돌에 긁힌 상처.
 - 경찰은 23:30경 이미 출동 요청을 받았음(Davide가 몰로에 오기 전) → Malaspina가 사전에 불렀음.
-- Furlan을 몰로로 보낸 것은 Nadia(Davide가 몰로에 들어간 5분 뒤 전화: "Se lo buttano in mare, lo ripeschi."). Furlan의 아버지는 알피니. "Ho giurato sulla Costituzione, Colombo. Non su un generale." Davide는 Malaspina 이름을 Furlan에게 밝힘. 검은 USB(Fenix Logistics — Magazzino 26)를 이제야 실제로 Furlan에게 건넴. Furlan은 Ana 집 앞에 한 달간 부하 2명 배치. 공식적으로 Davide는 "익사 추정".
+- Furlan을 몰로로 보낸 것은 Nadia(Davide가 몰로에 들어간 5분 뒤 전화: "Se lo buttano in mare, lo ripeschi."). Furlan의 아버지는 알피니. "Ho giurato sulla Costituzione, Colombo. Non su un generale." Davide는 Malaspina 이름을 Furlan에게 밝힘. 검은 USB(Fenix Logistics — Magazzino 26)를 이제야 실제로 Furlan에게 건넴. Furlan은 Ana 집 앞에 한 달간 부하 2명 배치. Ilić 체포는 즉시가 아니라 '올바른 명령'을 기다린 뒤(3주차 라디오 보도). 공식적으로 Davide는 "익사 추정".
 - 수 새벽 오피치나 오벨리스크 광장: Nadia는 이스트리아에 가지 않고 기다림("Ho promesso. Ho mentito. Siamo pari."). Lenzi 폰을 3일 밤 걸려 해제, 음성 파일 제목 "Per Colombo", Nadia는 듣지 않음. Nadia는 혼자 로마 접속 기록을 추적하러 떠남(행선지 비공개). Nadia는 '돌멩이 = 아버지'를 짐작했지만 Davide가 말하지 못하게 함(사진 자체는 여전히 Davide만 앎). "Milano. Il primo dicembre. Dove sai tu." 
 - 수 9시 페르네티 화물터미널 바 TV: 혐의 = Kovačič(via San Nicolò 서점 주인)·Lenzi 살인, 신고 번호 112. 사용된 사진은 젊은 시절 신분증 사진. 바리스타는 Kovačič의 단골(슬로베니아 담배). 이스트리아 출신 크로아티아인 트럭 기사가 11시 Villa Opicina → Divača 목재 화물열차를 알려 줌(그의 할아버지는 1946년 화물칸으로 국경을 넘음).
 - Lenzi 음성 메모(토 10/10 밤 녹음): 5월부터 Rinaldi 파일 접근 기록 조사, Sala 기록 조작은 **장군 비서실 단말기**에서 야간에(Nadia가 나폴리 어머니 집에 있을 때) 이루어짐. 트리에스테 동행 감시를 역이용해 장군을 감시. 바르콜라나 '방파제' 시각·장소를 감청으로 알아냄. "Non è stata la Rinaldi. Non sono stato io. Lo scriva." 폰 비밀번호 = Lenzi의 대학 졸업일. → 4부 누명 해소 증거로 사용 가능(Davide가 폰 소지).
 - 화물열차에서 Davide 처음으로 욺. 사진 속 Ernesto: 콧수염, 물감 묻은 손, 1994년 당시 46세(지금 Davide와 같은 나이).
-- 이스트리아 은신처: Motovun 근처 Mirna 계곡 위 돌집(옛 UDBA), 쇠 열쇠, 진공관 라디오, 1975년 트리에스테 지도. 이웃 노파 **Marija**(Milo가 매년 여름 왔다고 함). 6주간 장작 패기, 수염(턱 회색).
+- 이스트리아 은신처: Motovun 근처 Mirna 계곡 위 돌집(옛 UDBA) = 8화 Milo가 벙커에서 준 **황동 열쇠**의 집(10화 Nadia도 위치를 앎), 진공관 라디오, 1975년 트리에스테 지도. 이웃 노파 **Zora**(오스미차의 Marija Kralj와 구별, Milo가 매년 여름 왔다고 함). 6주간 장작 패기, 수염(턱 회색).
 - 3주차 라디오: 해군이 Porto Vecchio에서 **Dragan Ilić 체포**, 문서·장비 압수. Malaspina는 공식 성명 "dolore e vergogna per un tradimento che nessuno poteva prevedere". Davide는 여전히 수배 중.
 - Ostrovskij: 언급 없음(행방 불명 유지).
 - 11/26(목) 23시 트레빌리오 역 1번 플랫폼 구식 공중전화(동전). Davide 차림: 수염, 작업복 점퍼, 털모자. Ernesto 첫마디 "Pronto? Chi l'è che parla, a quest'ora?" 부엌 괘종시계 소리. 긴 침묵 후 "Vieni a casa, Davide. C'è la nebbia. Nessuno ti vedrà." → 4부 1화 11/27 새벽 람브라테 화물역 도착으로 연결.

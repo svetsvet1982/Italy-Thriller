@@ -77,16 +77,16 @@ DAVIDE: Perché è l'anno in cui qualcuno ha restaurato un quadro con una chiave
 NADIA (in cuffia): Non ha nemmeno guardato l'etichetta, Davide, sapeva esattamente dov'era. Quella donna quel volume l'ha già aperto, e più di una volta.
 DAVIDE (piano): Lo so, l'ho visto anch'io. Adesso stai zitta un momento e lasciami leggere in pace.
 (Davide scorre le pagine con un dito guantato. Aprile, maggio. Si ferma.)
-DAVIDE: Quattordici aprile 1994. "Prof. Ettore Vianello, Venezia. Banco di S. Spirito, registro primo. Assistenza: dott.ssa M. Lanzi." Di nuovo il diciannove maggio. E il nove giugno. Sempre lo stesso registro. Sempre la stessa assistente.
+DAVIDE: Quattordici aprile 1994. "Prof. Ettore Vianello, Venezia. Banco di S. Spirito, registro primo. Assistenza: dott.ssa M. Bernardi." Di nuovo il diciannove maggio. E il nove giugno. Sempre lo stesso registro. Sempre la stessa assistente.
 BENEDETTA: Ettore veniva sempre di giovedì. Diceva che il giovedì i romani lavorano di più, perché il venerdì sono già stanchi.
 (Silenzio. Benedetta si accorge di quello che ha detto.)
 DAVIDE: Lei lo chiama Ettore, sorella. Non il professore, non Vianello: Ettore, come si chiama un amico.
 BENEDETTA: Ho detto il professore. Si sarà confuso lei, con tutte queste firme e tutta questa polvere.
 DAVIDE: Ha detto Ettore, e l'ha detto con la voce di chi l'ha pronunciato molte volte. Non sono qui per metterla in difficoltà, glielo assicuro.
 BENEDETTA: Allora ho sbagliato. Capita anche alle suore. Più spesso di quanto si creda, soprattutto prima di pranzo.
-DAVIDE: E la dottoressa Lanzi, invece? Il suo nome compare accanto a quello del professore tutte e tre le volte, con la stessa calligrafia.
+DAVIDE: E la dottoressa Bernardi, invece? Il suo nome compare accanto a quello del professore tutte e tre le volte, con la stessa calligrafia.
 BENEDETTA: Un'assistente laica. Una ragazza con troppi libri e pochi soldi. Non lavora qui da trent'anni.
-NADIA (in cuffia): M. Lanzi, me lo segno subito. Dammi due ore e ti dico dov'è nata, dove ha studiato e che cosa mangiava a colazione.
+NADIA (in cuffia): M. Bernardi, me lo segno subito. Dammi due ore e ti dico dov'è nata, dove ha studiato e che cosa mangiava a colazione.
 DAVIDE: Suor Benedetta, io non posso aspettare giovedì. Glielo chiedo per favore, non a nome di un ufficio, ma a nome mio.
 (Benedetta chiude il registro. Ci posa sopra le mani, piatte.)
 BENEDETTA: Torni stasera. Alle dieci. Porta laterale, quella sul Cortile della Pigna. E non mi chieda perché: qui dentro le domande le faccio io.
@@ -111,8 +111,8 @@ ANSELMO: Ci vada. Ma non vestito così: vestito da uomo. Stia in fondo, vicino a
 
 [SCENA 5 — Casa del Clero di Borgo Pio, terzo piano. La stanza di Davide: un letto stretto, un crocifisso, una finestra sui tetti. Pomeriggio. Davide si toglie il colletto e lo posa sul comodino.]
 
-NADIA (in cuffia): Ho la tua dottoressa Lanzi. Marta Lanzi, nata a Viterbo nel 1966. Laurea in paleografia alla Sapienza. Collaboratrice esterna dell'Archivio dal '92 al '96, poi sparisce da tutto.
-NADIA (in cuffia): Nel 1998, in un monastero di benedettine qui a Roma, una certa Marta Lanzi fa la professione. Nome da religiosa: Benedetta.
+NADIA (in cuffia): Ho la tua dottoressa Bernardi. Marta Bernardi, nata a Viterbo nel 1966. Laurea in paleografia alla Sapienza. Collaboratrice esterna dell'Archivio dal '92 al '96, poi sparisce da tutto.
+NADIA (in cuffia): Nel 1998, in un monastero di benedettine qui a Roma, una certa Marta Bernardi fa la professione. Nome da religiosa: Benedetta.
 DAVIDE: Lo so già, Nadia, e non ho avuto bisogno dei tuoi archivi per arrivarci. Ci sono arrivato guardandola.
 NADIA (in cuffia): Come sarebbe, lo sai già? Ci ho messo due ore e tre password che non dovrei avere, e tu lo sapevi da stamattina?
 DAVIDE: Me l'ha detto lei. Senza dirmelo. Ha preso il registro del 1994 senza guardare l'etichetta. E chiama Vianello per nome.
@@ -166,7 +166,7 @@ BENEDETTA: Camomilla delle suore. Cura tutto, tranne la curiosità. Per quella n
 DAVIDE: Grazie, sorella. Mi dispiace per stasera: l'ho messa in una posizione che non meritava.
 BENEDETTA: A me no. Erano trent'anni che non infrangevo una regola. Ho scoperto che non sono più capace. È una notizia consolante.
 (Bevono. Da lontano, la campana di San Pietro batte le undici.)
-BENEDETTA: Lei oggi mi ha chiesto chi era la dottoressa Lanzi. Non le ho mentito, le ho detto solo metà della verità. Ma prima di risponderle davvero, devo farle una domanda. Una sola.
+BENEDETTA: Lei oggi mi ha chiesto chi era la dottoressa Bernardi. Non le ho mentito, le ho detto solo metà della verità. Ma prima di risponderle davvero, devo farle una domanda. Una sola.
 BENEDETTA: Ettore mi disse, nel giugno del '94: "Se un giorno viene qualcuno a chiedere di Pietro, guardalo bene. E fagli la domanda."
 DAVIDE: Quale domanda? Vianello amava le domande più delle risposte, questo me lo ricordo bene.
 BENEDETTA: Quella che Gesù fa ai discepoli, prima di dare le chiavi. Vos autem, quem me esse dicitis? E voi, chi dite che io sia?
@@ -184,7 +184,7 @@ BENEDETTA: Grazie. Per l'ultima parte, soprattutto. Per trent'anni ho avuto paur
 DAVIDE: Non sono andato al funerale, sorella. Me l'hanno proibito, e io ho obbedito come un bravo soldato.
 BENEDETTA: Chi proibisce a un prete di andare a un funerale? Nemmeno un vescovo arriverebbe a tanto, e ne ho conosciuti di severi.
 DAVIDE: È una buona domanda. Ma lei ha già usato la sua, e io ho cercato di risponderle onestamente.
-BENEDETTA (con un mezzo sorriso): Touché. Ettore avrebbe riso. Rideva con gli occhi, senza aprire la bocca. (Una pausa.) La dottoressa Lanzi ero io. Ventotto anni, i capelli lunghi fino a qui, e un fidanzato che voleva sposarmi a settembre.
+BENEDETTA (con un mezzo sorriso): Touché. Ettore avrebbe riso. Rideva con gli occhi, senza aprire la bocca. (Una pausa.) La dottoressa Bernardi ero io. Ventotto anni, i capelli lunghi fino a qui, e un fidanzato che voleva sposarmi a settembre.
 DAVIDE: E Vianello, in tutto questo? Che cosa succedeva, in quei giovedì davanti al primo registro?
 BENEDETTA: Un giovedì mi chiese di lasciarlo solo dieci minuti con il primo registro. Disse: "Marta, ci sono cose che è meglio non vedere, così nessuno te le può chiedere." Io uscii. Contai fino a seicento, nel corridoio.
 BENEDETTA: È l'unica regola che ho infranto in vita mia. Fino a stasera, quando non ci sono riuscita.
@@ -221,8 +221,8 @@ DAVIDE: "Card. O. Ferrante."
 <!-- 연속성 메모:
 - Gianni Ruffo 시신: 3/16(월) 아침 티베리나 섬 아래 briglia(보)에서 발견, 예비 소견 익사·외상 없음. Malaspina 해명: "neutralizzata = messa in sicurezza", 일요일 밤 차를 보냈으나 Ruffo는 귀가하지 않았다 — "차가 늦게 도착"(패턴 시작). Malaspina 라틴어: "Respice finem". Ruffo 장례는 3/19(목) 그의 본당. Anselmo가 "사제복 말고 사람으로 가서 문 옆 뒤에 서라"고 권함.
 - Nadia: 토요일 밤 23:05 Davide의 보고를 Malaspina에게 직접 전달한 사람은 자신이라고 고백("죄는 반씩"). 
-- Benedetta = **Marta Lanzi**(1966년 비테르보 출생, 사피엔자 고문서학, 1992~1996 문서고 외부 협력자, 1998년 로마의 베네딕도회 수녀원에서 서원). 1994년 당시 28세, 9월에 결혼할 약혼자가 있었음(이후 파혼). Vianello를 "Ettore", Vianello는 그녀를 "Marta"라 부름. Vianello는 늘 목요일에 왔음.
-- 열람 기록(registro di sala 1994): Vianello가 **1994년 4/14, 5/19, 6/9** 산토 스피리토 은행 1권 열람, "Assistenza: dott.ssa M. Lanzi". 어느 목요일 Vianello가 "10분만 혼자 있게 해 달라"고 했고 Marta는 복도에서 600까지 셈(그녀가 평생 어긴 유일한 규칙). 그녀는 무엇을 넣었는지 보지 못함.
+- Benedetta = **Marta Bernardi**(1966년 비테르보 출생, 사피엔자 고문서학, 1992~1996 문서고 외부 협력자, 1998년 로마의 베네딕도회 수녀원에서 서원). 1994년 당시 28세, 9월에 결혼할 약혼자가 있었음(이후 파혼). Vianello를 "Ettore", Vianello는 그녀를 "Marta"라 부름. Vianello는 늘 목요일에 왔음.
+- 열람 기록(registro di sala 1994): Vianello가 **1994년 4/14, 5/19, 6/9** 산토 스피리토 은행 1권 열람, "Assistenza: dott.ssa M. Bernardi". 어느 목요일 Vianello가 "10분만 혼자 있게 해 달라"고 했고 Marta는 복도에서 600까지 셈(그녀가 평생 어긴 유일한 규칙). 그녀는 무엇을 넣었는지 보지 못함.
 - Vianello가 Marta에게 남긴 말: "누군가 베드로를 물으러 오면 잘 보고, 그 질문을 하라" → 마태 16,15 "Vos autem, quem me esse dicitis?" Davide의 답: 본명·포르타 로마나·산탐브로조·부라노에서 Vianello를 만났고 임종(2/22 밤)을 지켰다. 사제가 아니라고는 말하지 않음. Benedetta는 "당신도 이름이 여럿인 것 같다"고 짐작만 함. 아버지가 복원가였다는 말은 함(Ernesto 이름은 언급 안 함).
 - 산토 스피리토 은행 장부: 실물 대부분은 로마 국립문서고, **1871년 목록 오류로 3권만 교황청 문서고**에 남음. 1권(1605~1610)의 occhietto에 로마 대문자 "TU ES PETRUS" + 교차된 열쇠. 위치: 피냐 정원 지하 서고, **armadio 64, palchetto 3**, 미정리 문서군. 열람엔 Prefetto 서명 필요(Prefetto는 리스본 학회, 수요일 아침 팩스로 승인).
 - 반출 카드: "Estratto per consultazione riservata. **9 marzo 2026**. Card. O. Ferrante." — Davide가 로마에 도착한 날. Ferrante는 20년간 지하 서고에 온 적 없음(Benedetta).

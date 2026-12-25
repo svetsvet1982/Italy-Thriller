@@ -207,7 +207,7 @@ BEPPE: Un prete? Madonna, Davide, la tua famiglia è più strana della mia, e mi
 NADIA: Il telefono di maggio. Quello che avevi a Roma, quello che ti hanno sequestrato dopo Trieste?
 DAVIDE: Lo stesso, sì. E il server dell'Agenzia è stato ripulito, ogni file e ogni registro. Me l'hai detto tu, a ottobre.
 NADIA: Ripulito da lui. Allora questa è l'unica copia che esiste al mondo. E le chiamate del telefono di servizio si registravano in automatico. Protocollo.
-(Nadia infila la chiavetta. Sullo schermo, una lista di file. Uno solo ha un nome che fa fermare tutti: "chiamata_30-03_DonMatteo.m4a".)
+(Nadia infila la chiavetta. Sullo schermo, una lista di file. Uno solo ha un nome che fa fermare tutti: "chiamata_16-03_DonMatteo.m4a".)
 BEPPE: Chi è questo Don Matteo? Quello della televisione, con la bicicletta, che risolve i delitti a Gubbio?
 DAVIDE: No, Beppe, uno vero, o quasi vero. Un prete che sapeva troppe cose e le diceva alle persone sbagliate.
 (Nadia preme il tasto. Un fruscio. Poi una voce morbida, colta, con un sorriso dentro.)
@@ -229,6 +229,6 @@ DAVIDE: E adesso, otto mesi dopo, mi sta parlando ancora. Non lui, Nadia: quello
 - "Come ti chiami davvero?" — "Davide. Solo Davide." Giulia: "Ok. Davide." / 'papà'는 "아직 자격 없음, 레벨을 더 깨야 함" — Giulia가 "도달하면 내가 말해 줄게". (첫 'papà'는 최종화까지 아낄 것.) Giulia는 Colombina 가면을 방에 걸어 둠.
 - Chiara: 이혼 "11년 전". "Oggi eri tu… Mi ha fatto più paura." Giulia는 Chiara의 어머니 집(**레코**)으로, Chiara 여동생의 차로 이동, Giulia 휴대폰 꺼둠(3일). Chiara는 12/3 아침 '미성년자 약취 미수, 성명불상' 사건 개시 예정.
 - **USB**: 분홍색, 고양이 키링 + 쪽지. 5월 점심 때 Davide가 화장실 간 사이 Giulia가 백업(잠금코드 = Giulia 생일, "다른 여자가 있나 보려고"). 대상 = 로마 시절 업무폰(트리에스테 이후 압수, AISE 서버는 Malaspina가 삭제 → 유일한 사본). 업무폰은 통화 자동 녹음(프로토콜).
-- 파일 "chiamata_30-03_DonMatteo.m4a"(3/30 통화): Sala "domani l'archivio sarà aperto per lei". Sala가 전화를 내려놓은 뒤에도 선이 열려 있고 방 안의 다른 목소리가 들림 → 6화에서 분석.
+- 파일 "chiamata_16-03_DonMatteo.m4a"(3/16 통화): Sala "domani l'archivio sarà aperto per lei". Sala가 전화를 내려놓은 뒤에도 선이 열려 있고 방 안의 다른 목소리가 들림 → 6화에서 분석.
 - Nadia는 Beppe의 바에서 함께 지냄(현장 파트너). Beppe: Giulia를 "la tusa"라 부름.
 -->

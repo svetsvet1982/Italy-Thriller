@@ -71,9 +71,9 @@ DAVIDE: Divisa in tre, sì, e purtroppo non è un film. Di due pezzi so esattame
 ANA: Allora le dico una cosa che so da manuale, non da segreto. I sistemi di quell'epoca hanno spesso due serrature. La prima è la chiave vera. La seconda è una frase. Una sequenza di parole che genera tutto il resto.
 DAVIDE: Un seme, quindi. Una frase da cui nasce tutto il resto, come una pianta da un chicco.
 ANA: Lo chiamano così, sì. Con due pezzi e la scatola lei entra nell'ingresso. Ma senza il seme, la porta interna resta chiusa. È una casa senza maniglie.
-NADIA (in cuffia): Il terzo pezzo. Vianello lo diceva: "Nessuno dei tre basta da solo." Adesso finalmente capisco cosa voleva dire.
+NADIA (in cuffia): Il terzo pezzo. Adesso capisco perché Vianello l'ha divisa in tre: nessun pezzo, da solo, apre niente.
 ANA: Lei sa dov'è, questo seme? Me lo dica adesso, perché se lo sa, siamo già in pericolo tutti e due.
-(Davide esita. Nella tasca interna della giacca c'è la cartella di Vianello. E la fotografia.)
+(Davide esita. Nella tasca interna della giacca c'è la fotografia di Vianello ed Ernesto.)
 DAVIDE: No, non lo so. Se lo sapessi, non sarei qui a bere il caffè della sua macchinetta.
 ANA: Mente male, per uno che lavora per lo Stato. Si è toccato la giacca prima di rispondere.
 DAVIDE: Mento benissimo, glielo garantisco. Solo non con le ingegnere alle sette del mattino, che guardano le persone come guardano i grafici.
@@ -124,15 +124,15 @@ FURLAN: È morto qualcuno. Kovačič. Mi dispiace dirglielo così, in un bar, ma
 (Davide resta immobile. Il cameriere posa due caffè. Nessuno dei due li tocca.)
 DAVIDE: Quando è successo? Mi dica tutto, comandante, e non mi risparmi niente.
 FURLAN: Ieri sera, tra le dieci e mezzanotte. Nel retrobottega della libreria. Lo ha trovato la donna delle pulizie, stamattina alle sette.
-DAVIDE: Era tornato dal confine, allora. Era riuscito a tornare, nonostante quattro uomini armati e la sua età.
+DAVIDE: Era tornato dal confine, allora. Era riuscito a tornare, nonostante sei uomini armati e la sua età.
 FURLAN: Era tornato. Con un braccio fasciato. Il vicino lo ha visto aprire la serranda verso le nove.
 DAVIDE: Come l'hanno ucciso? Voglio saperlo, anche se ormai non serve più a niente. Gli devo almeno questo, dopo quello che ha fatto per me.
 FURLAN: Un colpo solo. Poi qualcuno ha messo in ordine. Molto in ordine. Troppo, per un negozio di libri vecchi.
 DAVIDE: Comandante, perché me lo dice lei e non la Questura? Lei non è nemmeno della polizia.
 FURLAN: Perché la Questura la sta cercando, Colombo. Ed è meglio che lo sappia da me, prima che le mettano le manette.
 (Pausa. Fuori, un traghetto suona la sirena.)
-FURLAN: Sulla tazzina del caffè ci sono le sue impronte. Anche sul tagliacarte. Il tagliacarte è sporco di sangue.
-DAVIDE: La tazzina sì. Ho bevuto un caffè da lui, dieci giorni fa. Il tagliacarte non l'ho mai toccato. Mai.
+FURLAN: Su un bicchierino da grappa ci sono le sue impronte. Anche sul tagliacarte. Il tagliacarte è sporco di sangue.
+DAVIDE: Il bicchierino sì. Ho bevuto una slivovka con lui, nel retrobottega, dieci giorni fa. Il tagliacarte non l'ho mai toccato. Mai.
 FURLAN: Io le credo. Il problema è che i tagliacarte non parlano. Le impronte sì.
 DAVIDE: Chi ha dato l'ordine di cercarmi? Voglio sapere da dove è partita la segnalazione, perché la Questura di Trieste non mi conosce nemmeno.
 FURLAN: La Procura, su segnalazione. La segnalazione è arrivata da Roma. Dal suo ufficio. Sironi è bruciato da ieri sera. Adesso tocca a Colombo. Le do un consiglio da soldato: non torni in albergo.
@@ -144,19 +144,19 @@ FURLAN: Allora non sparisca. Ma dorma con le scarpe, e scelga una stanza con la 
 [SCENA 6 — Canal Grande di Trieste, Ponte Rosso. Mezzogiorno. La statua di bronzo di Joyce cammina sul ponte, il cappello in testa. Davide è seduto sul bordo del canale.]
 
 NADIA (al telefono): Davide, dimmi che non è vero. Dimmi che la radio della polizia si è sbagliata.
-DAVIDE: È vero, Nadia. L'hanno trovato stamattina nel retrobottega, e la Marina me l'ha confermato un'ora fa.
+DAVIDE: È vero, Nadia. L'hanno trovato stamattina nel retrobottega, e la Marina me l'ha confermato alle nove.
 (Silenzio sulla linea. Poi un respiro rotto.)
 NADIA (al telefono): Gli avevo promesso che a Natale gli portavo i babà. Quelli veri, da Napoli. Diceva che il dolce triestino è un dolce protestante.
 DAVIDE: Era tornato per te, credo. Per vedere se eri al sicuro, prima ancora di pensare a se stesso.
 NADIA (al telefono): Non dirmi così, ti prego. Non adesso, che sono sola in questa soffitta e non ho nemmeno qualcuno da prendere a schiaffi.
 (Una pausa lunga. La sente soffiarsi il naso.)
-NADIA (al telefono): Sulla tazzina c'erano le tue impronte, vero? Me l'ha detto la radio della polizia.
-DAVIDE: Sulla tazzina e su un tagliacarte che non ho mai visto. Qualcuno ha preparato il quadro con molta cura.
+NADIA (al telefono): Sul bicchierino c'erano le tue impronte, vero? Me l'ha detto la radio della polizia.
+DAVIDE: Sul bicchierino e su un tagliacarte che non ho mai visto. Qualcuno ha preparato il quadro con molta cura.
 NADIA (al telefono): Allora è la stessa mano, quella che ha preparato il mio fascicolo. Lenzi domenica, Milo ieri. E tu domani.
 DAVIDE: Io domani sono ancora vivo, Nadia, te lo prometto. E dopodomani anche, se riesco a dormire con le scarpe.
-NADIA (al telefono): Non fare lo spiritoso. Ascoltami. Milo, il mese scorso, mi ha dato una chiave. Una vecchia chiave di ferro e un indirizzo in Istria. Ha detto: "Se va male, questa casa non la conosce nessuno. Nemmeno Belgrado se la ricorda."
+NADIA (al telefono): Non fare lo spiritoso. Ascoltami. Milo, il mese scorso, mi ha parlato di una casa in Istria. La chiave ce l'hai tu: nel bunker l'ho sentito in cuffia. Ha detto: "Se va male, questa casa non la conosce nessuno. Nemmeno Belgrado se la ricorda."
 DAVIDE: Una casa dell'UDBA? Di quelle che usavano per far passare la gente oltre il confine, quando il confine era ancora una cortina?
-NADIA (al telefono): Una delle sue. Vicino a Motovun, sopra una valle. Tienilo a mente. Non scriverlo da nessuna parte.
+NADIA (al telefono): Una delle sue. Vicino a Motovun, sopra la valle del Mirna. Tienilo a mente. Non scriverlo da nessuna parte.
 DAVIDE: E il telefono di Lenzi? Sei riuscita ad aprirlo, o ci stai ancora lavorando? Adesso è l'unica cosa che abbiamo in mano.
 NADIA (al telefono): È un osso duro. Una cartella cifrata dentro il telefono cifrato. Lenzi era un paranoico. Mi piace sempre di più, da morto.
 (Davide guarda la statua di Joyce. Una turista gli mette in testa un berretto per fare una foto.)
@@ -169,7 +169,7 @@ NADIA (al telefono): Allora dimmelo quando non sarò più al telefono. Così alm
 
 [SCENA 7 — Albergo Miramonti, la sala di lettura. Martedì, le cinque del pomeriggio. Poltrone di cuoio, giornali di Lubiana e di Vienna. Alla finestra, un uomo con il cappotto grigio e le mani dietro la schiena.]
 
-MALASPINA: Colombo. Si sieda. Ha l'aria di uno che non dorme da tre giorni. Si tolga il cappotto, qui nessuno la conosce.
+MALASPINA: Colombo. Si sieda. Ha l'aria di uno che non dorme da tre giorni. Si tolga il cappotto, qui nessuno ci disturba.
 DAVIDE: Generale, non sapevo che fosse a Trieste. Nessuno mi ha avvisato del suo arrivo, e di solito sono io a prenotarle l'albergo.
 MALASPINA: Non lo sapeva nessuno. Sono arrivato col treno delle due. Ho preferito venire a dirigere di persona. A Roma, in questi giorni, ci sono troppe orecchie.
 DAVIDE: La Questura mi cerca, generale, per l'omicidio di Kovačič. Immagino che lo sappia già, visto che la segnalazione è partita dal nostro ufficio.
@@ -212,8 +212,8 @@ NADIA (in cuffia): Non ci andare. Davide, ti prego, ascoltami almeno questa volt
 - Ana Petrič: "dottoressa"가 아니라 "ingegnera". 매일 6:30 정각 출근, 소형 전기차·자전거 헬멧. 밀라노 폴리테크니코 5년 유학("안개는 싫고 정시 기차는 좋았다"). 할머니는 Capodistria 출신. 10/1 이후 밀리초 단위 지연·야간 전력 이상을 3번 보고, 세 번째는 "Archiviata su indicazione superiore" 도장으로 반려.
 - 장치 설명(비기술적): 상자 = "문에 댄 귀", 두 조각 + 상자 = 현관까지, 두 번째 자물쇠 = 문구(seme). "Senza il seme… una casa senza maniglie." Davide는 Ana에게 Davide라는 이름과 '국가 소속'만 밝힘. Ana의 "시드 어디 있냐" 질문에 Davide가 망설임 → Nadia가 눈치챔.
 - 월 8:20 가짜 기술자(Servizi Marittimi Adriatici 출입증, 6월 만료, 새 안전화) 권총 위협 → Davide가 대화로 물러나게 함(체포 없음, 도주). 공구함 속 검은 USB + 스티커 "Fenix Logistics — Magazzino 26". Davide는 Malaspina에게 USB를 이미 Furlan(해군)에 넘겼다고 말함(사실 여부는 다음 화에서 정리 가능 — 실제로는 Davide 주머니에 있음).
-- Kovačič 사망: 월 10/12 밤 22~24시, 리브레리아 뒷방, 총 1발, 팔에 붕대(국경에서 부상 후 귀환, 21시경 셔터 여는 모습 목격). 화 7시 청소부가 발견. Davide 지문: 커피잔(10일 전 실제 방문 때) + 피 묻은 tagliacarte(조작). 수배 신고는 로마(AISE)에서 Procura로.
-- Kovačič가 지난달 Nadia에게 쇠 열쇠와 이스트리아 Motovun 근처 계곡 위 옛 UDBA 은신처 주소를 줌("Nemmeno Belgrado se la ricorda"). Nadia는 Napoli 바바를 성탄에 가져가겠다고 약속했었음.
+- Kovačič 사망: 월 10/12 밤 22~24시, 리브레리아 뒷방, 총 1발, 팔에 붕대(국경에서 부상 후 귀환, 21시경 셔터 여는 모습 목격). 화 7시 청소부가 발견. Davide 지문: 그라파 잔(10/3 서점 뒷방에서 slivovka를 마신 진짜 흔적) + 피 묻은 tagliacarte(조작). 수배 신고는 로마(AISE)에서 Procura로.
+- Kovačič가 지난달 Nadia에게 이스트리아 Motovun 근처 Mirna 계곡 위 옛 UDBA 은신처 이야기를 함("Nemmeno Belgrado se la ricorda") — 8화에서 Davide가 받은 황동 열쇠의 집과 같은 집(Nadia는 벙커에서 이어피스로 들음). Nadia는 Napoli 바바를 성탄에 가져가겠다고 약속했었음.
 - Lenzi 휴대폰: 암호화된 폴더가 있는 잠금 폰, Nadia가 해제 작업 중(화요일까지 미완).
 - Malaspina: 화 14시 기차로 트리에스테 도착, 알베르고 미라몬티 독서실에서 Davide와 대면(아직 Lei). "Festina lente", "Timeo Danaos et dona ferentes". Questura에 24시간 유예를 요청했다고 말함. Nadia를 데려오라고 요구.
 - 화 22시 전화: "Colombo, venga al Molo Audace. Stanotte. Le spiego tutto." Nadia는 가지 말라고 애원.

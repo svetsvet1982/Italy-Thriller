@@ -209,8 +209,8 @@ BEPPE: Davide. Io a diciott'anni ero un pirla. Adesso ne ho quarantasei. Sono un
 
 (Davide si siede sul letto. Tira fuori dal giaccone una vecchia fotografia in bianco e nero, consumata agli angoli. Due uomini giovani davanti a un cavalletto. Uno è Ettore Vianello. L'altro ha le mani sporche di colore e sorride.)
 DAVIDE (tra sé): Ciao, papà. Sono sei settimane che ti guardo, ogni sera, in questa foto. E ancora non riesco a riconoscerti.
-(Gira la foto. Sul retro, a matita: "Milano, '94. E. e E.")
-DAVIDE (tra sé): "Tuo padre sa sempre più di quello che dice." Me l'avevi detto tu, Ettore, a Burano, davanti a un bicchiere di vino bianco. E io non ti ho ascoltato.
+(Gira la foto. Sul retro, a matita: "Con E. — Milano, maggio '94.")
+DAVIDE (tra sé): "Tuo padre sa sempre più di quello che dice." Me l'avevi detto tu, Ettore, a Poveglia, legato a una cassa, con Lev che guardava l'orologio. E io non ti ho ascoltato.
 (Si stende vestito. Fuori, un tram lontano. Il rumore dell'acqua.)
 DAVIDE (tra sé): "Salutamelo. Si ricorda di tutto." Cosa ti ricordi, generale? Cosa ti ricordi di mio padre, che io non so?
 (Chiude gli occhi. Per la prima volta da Trieste, si addormenta.)
@@ -238,6 +238,6 @@ BEPPE: Minga, peggio della polizia. (Pausa.) C'è una ragazzina giù. Dice che �
 - **Isp. Rosaria Conte**: 시칠리아 출신(어머니의 모카포트를 **마차라**에 보관 — 10화 '마차라 델 발로 어부 아버지'와 일치), 50대, 짧은 회색 머리, 파란 패딩. 11/27 기자회견("un'impronta digitale" — 증거라는 말을 피함), 18시 Beppe의 바 방문, 명함 남김. "Io non sono Roma. Io i morti li conto." Beppe를 믿지 않지만 이해함.
 - Ernesto 집 지하실이 안뜰 밑으로 이어짐(어린 시절 놀이터, Beppe가 이빨 하나 잃음) → 2~3화 탈출로.
 - Beppe 차고 위 방(아버지가 부부싸움 때 자던 방), 철제 침대·군용 담요, 나빌리오가 보이는 작은 창. 3부 이후 첫 잠.
-- Davide 소지품: Kovačič 벙커의 **1994년 사진**(뒷면 "Milano, '94. E. e E."), 수염 6주.
+- Davide 소지품: Kovačič 벙커의 **1994년 사진**(뒷면 "Con E. — Milano, maggio '94."), 수염 6주.
 - Beppe 아버지 속담: "Ofelè fa el to mestè."
 -->

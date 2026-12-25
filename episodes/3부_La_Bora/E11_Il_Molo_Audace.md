@@ -21,7 +21,7 @@ DAVIDE: Se tra un'ora non mi senti, vai in Istria. Nella casa di Milo. Non aspet
 NADIA (in cuffia): Davide… non chiedermi questo, non adesso, non così. Non voglio pensare a quella casa senza di te.
 DAVIDE: Promettimelo, Nadia. Ho bisogno di saperlo prima di mettere piede su quel molo. Se non me lo prometti, io stanotte vengo a cercarti, e ci ammazzano tutti e due.
 NADIA (in cuffia): …Prometto. Ma sei un cretino, il più grande cretino che io abbia mai conosciuto.
-DAVIDE: Lo so. Me lo diceva sempre anche Chiara, e lei di mestiere giudica le persone.
+DAVIDE: Lo so. Me lo diceva sempre anche Chiara, e lei di mestiere accusa le persone.
 
 ---
 
@@ -41,7 +41,7 @@ MALASPINA: E lo farò. Camminiamo. La bora si sopporta meglio camminando. Stando
 (Si avviano lungo il molo. Il vento li costringe a piegarsi in avanti, spalla contro spalla.)
 MALASPINA: Lo sa perché si chiama Molo Audace? Lei che legge tutto, se lo è mai chiesto?
 DAVIDE: Per una nave, mi pare, una nave della Grande Guerra. Me l'avrà detto qualcuno a scuola, tanti anni fa.
-MALASPINA: Il cacciatorpediniere «Audace». Tre novembre 1918. Il primo a entrare nel porto. Trieste diventa italiana in una mattina di nebbia. Tutti piangevano, sul molo. Mio nonno era tra quelli.
+MALASPINA: Il cacciatorpediniere «Audace». Tre novembre 1918. Il primo a entrare nel porto. Trieste diventa italiana in una mattina di nebbia. Tutti piangevano, sul molo. Mio nonno era tra quelli: un carrettiere di Trastevere vestito da fante, a vent'anni.
 DAVIDE: Non me l'aveva mai detto, in vent'anni. Non sapevo nemmeno che la sua famiglia avesse qualcosa a che fare con Trieste.
 MALASPINA: Non le ho detto molte cose, Colombo. Era necessario. Il nostro mestiere è fatto soprattutto di cose non dette.
 DAVIDE: E stanotte non è più necessario? Che cosa è cambiato, generale, da questo pomeriggio? Alle cinque mi parlava di coincidenze e di latino, adesso mi parla di suo nonno.
@@ -65,8 +65,8 @@ DAVIDE: Io l'ho visto morire, generale, sotto le mie mani. Ha cercato di dirmi q
 MALASPINA: Lo so. Non era previsto. Lei doveva arrivare dieci minuti dopo. È stato più veloce del vento. Me ne compiaccio, in un certo senso.
 DAVIDE: Chi ha sparato, generale? Almeno questo me lo deve, dopo avermi fatto inginocchiare nel suo sangue.
 MALASPINA: Un uomo che non conosce il mio nome. Non lo conoscerà mai. È così che si lavora bene.
-DAVIDE: E Kovačič? Un vecchio di settantasei anni, con un braccio fasciato, in mezzo ai suoi libri. Mi aveva offerto un caffè e una poesia di Saba, nient'altro.
-MALASPINA: Kovačič sapeva troppo da quarant'anni. Era vecchio, ferito, e stava per raccontare a lei la parte che mancava. Le impronte sulla tazzina erano sue, Colombo. Il tagliacarte l'abbiamo aggiunto noi.
+DAVIDE: E Kovačič? Un vecchio di settantasei anni, con un braccio fasciato, in mezzo ai suoi libri. Mi aveva offerto una slivovka e una pagina di Svevo, nient'altro.
+MALASPINA: Kovačič sapeva troppo da quarant'anni. Era vecchio, ferito, e stava per raccontare a lei la parte che mancava. Le impronte sul bicchierino erano sue, Colombo. Il tagliacarte l'abbiamo aggiunto noi.
 DAVIDE: Noi. Ha detto proprio "noi", generale, e non "loro".
 MALASPINA: Noi.
 (Davide si ferma. Si gira verso di lui. Il generale continua a guardare il mare.)
@@ -108,7 +108,7 @@ MALASPINA: Lei è un uomo lento, Colombo. Meticoloso. Ha bisogno di sentire i ca
 DAVIDE: Le fughe di notizie. La motovedetta di Malamocco ritirata. L'ordine di scarcerazione arrivato da Roma in quaranta minuti.
 MALASPINA: La motovedetta l'ho ritirata io. L'ordine l'ho firmato io. Lei ha pensato a una talpa. Ha cercato la talpa per otto mesi. È stato commovente.
 DAVIDE: Vianello è morto a Poveglia, per quella chiave, e io ero lì quando è successo. Le sue ultime parole le ho sentite soltanto io.
-MALASPINA: Vianello era un uomo intelligente che aveva scelto la parte sbagliata, nel '94. Mi ha nascosto la chiave per trent'anni. Non gli ho augurato la morte. Ma non ho pianto.
+MALASPINA: Vianello era un uomo intelligente che aveva scelto la parte sbagliata, nel '94. Mi ha nascosto la chiave per trent'anni. Non gli ho augurato la morte. L'ho soltanto resa possibile. E non ho pianto.
 DAVIDE: E Ferrin? Il restauratore ripescato nel canale, quello che lavorava prima di me? L'hanno ripescato sotto il Ponte dell'Accademia, e nessuno ha mai pagato per lui.
 MALASPINA: Ferrin è stato un russo impaziente. Non tutto è opera mia, Colombo. Quasi tutto. Ci sono sempre dilettanti che rovinano il lavoro dei professionisti.
 (Davide stringe il bordo del cappotto. La voce gli si incrina, poi torna ferma.)
@@ -116,11 +116,11 @@ DAVIDE: Roma. Ruffo. L'impiegato della banca. Le ho dato il suo nome. Lei mi ha 
 MALASPINA: Ricordo, certo. Ricordo anche la sua faccia quando gliel'ho detto.
 DAVIDE: Io ho pensato a una protezione. A una casa sicura, a un uomo nascosto in campagna con un altro nome.
 MALASPINA: Lei ha pensato quello che voleva pensare. È un'arte, anche questa. L'ho vista crescere in lei, anno dopo anno.
-DAVIDE: E Sala, sul Passetto. Il colpo di fucile arrivato un secondo dopo quel nome. Un uomo di Chiesa, ucciso come un cane in un corridoio.
+DAVIDE: E Sala, sul Passetto. Il colpo di fucile arrivato mezzo minuto dopo quel nome. Un uomo di Chiesa, ucciso come un cane in un corridoio.
 MALASPINA: Sala aveva detto il nome. "La Fenice." In un corridoio vaticano, a un agente con un microfono. Un uomo che parla troppo non è più una piuma. È un problema.
 DAVIDE: E Nadia? Il suo fascicolo? Le password, i registri? Sei mesi della sua vita buttati via.
 MALASPINA: La Rinaldi è brillante. Troppo brillante. Prima o poi avrebbe visto i miei accessi. Allora le ho dato un ruolo: la colpevole. Lei, Colombo, ha fatto il resto. È venuto a Trieste a darle la caccia.
-DAVIDE: Io l'ho trovata, generale, in una grotta del Carso. E non l'ho consegnata a nessuno. Le ho dato una coperta e un panino, non le manette.
+DAVIDE: Io l'ho trovata, generale, in una grotta del Carso. E non l'ho consegnata a nessuno. Abbiamo diviso una bottiglia di terrano, non le ho messo le manette.
 MALASPINA: Lo so. Contavo su questo. Lei trova sempre tutto. È per questo che l'ho scelta. Un cane da tartufi non sa per chi scava, ma scava benissimo.
 (Silenzio. Il faro della diga lampeggia: verde, buio, verde.)
 DAVIDE: Lei mi ha usato, dall'inizio alla fine, come un cane da tartufi. E io scodinzolavo, ogni volta che lei mi lodava in riunione.
@@ -150,12 +150,12 @@ MALASPINA: È una confessione. Tutto quello che hai fatto in questi otto mesi, l
 DAVIDE: Anche Nadia nella grotta? Anche il Carso? Anche il vecchio che mi tira fuori da un bunker?
 MALASPINA: Il Carso no. Lì mi hai sorpreso. Ma i bravi allievi sorprendono sempre, ogni tanto. È il modo in cui il maestro capisce di aver lavorato bene.
 DAVIDE: Lei ha due pezzi. Ma non le bastano. Senza il terzo, la sua scatola sul fondo del golfo è soltanto ferro vecchio.
-MALASPINA: No. Me l'ha spiegato anche la tua ingegnera, senza saperlo. Le sue segnalazioni le leggevo io.
+MALASPINA: No, non mi bastano. Me l'ha spiegato anche la tua ingegnera, senza saperlo. Le sue segnalazioni le leggevo io.
 DAVIDE: Allora ha perso. Il terzo pezzo non lo trova nessuno. Vianello è morto, e il segreto se l'è portato a Poveglia.
 MALASPINA: Vianello è morto. Ma non era solo, nel '94. Un uomo solo non nasconde una chiave per trent'anni.
 (Il generale si avvicina. Parla piano, quasi all'orecchio, ma ogni parola arriva.)
 MALASPINA: Tuo padre ha qualcosa che mi appartiene. Da trent'anni.
-(Davide non respira. Nella tasca interna, contro il petto, c'è la fotografia: Vianello giovane, e accanto Ernesto.)
+(Davide non respira. Nella tasca interna, contro il petto, c'è la fotografia: Vianello ed Ernesto, trent'anni fa.)
 DAVIDE: Lasci stare mio padre, generale. Lui non c'entra niente con tutto questo. Ha restaurato quadri per cinquant'anni, non ha mai toccato una chiave.
 MALASPINA: Hai visto la foto, vero? Nella cartella del vecchio Kovačič. Te lo leggo in faccia. Non l'hai detto a nessuno. Nemmeno alla ragazza.
 DAVIDE: Mio padre ha settantotto anni. Gli tremano le mani. Non sa nemmeno che lavoro faccio.
@@ -207,7 +207,7 @@ VOCE (megafono): Davide Colombo! Polizia! Mani in alto! Non si muova!
 - 화 23:30 Rive: 보라로 가로등 사이 안전 로프. Davide → Nadia: "Se tra un'ora non mi senti, vai in Istria. Nella casa di Milo." Nadia는 '돌멩이 = 아버지'임을 짐작해 물음(Davide는 대답하지 않음).
 - 몰로 입구에서 Malaspina의 요구로 Davide가 이어피스(20년간 늘 왼쪽 귀)와 휴대폰을 바다에 버림 → Nadia와 연결 끊김. Davide는 지금 휴대폰 없음.
 - Malaspina의 할아버지는 1918.11.3 Audace 입항 때 부두에 있었음(Malaspina 주장). 1992년 29세, 브뤼셀 근무, 리라 위기 텔렉스를 봄 → 이념의 기원. (나이 63과 정합: 2026년 기준 1963년생)
-- 고백 내용: Lenzi는 5월부터 혼자 Malaspina의 기록을 조사(Malaspina는 일부러 그를 가까운 자리에 둠), 수신기를 오른손에 쥐여 둔 것은 실수로 인정. 저격자는 Malaspina 이름을 모르는 하청. Kovačič 커피잔 지문은 진짜, tagliacarte는 조작("noi"). Ostrovskij 명단의 FENICE = 본인. Il Nido 나머지 6인은 "겁먹은 노인들"(돈·공매도 목적), Ostrovskij는 베네치아 이후 Malaspina가 축출.
+- 고백 내용: Lenzi는 5월부터 혼자 Malaspina의 기록을 조사(Malaspina는 일부러 그를 가까운 자리에 둠), 수신기를 오른손에 쥐여 둔 것은 실수로 인정. 저격자는 Malaspina 이름을 모르는 하청. Kovačič 그라파 잔(bicchierino) 지문은 진짜, tagliacarte는 조작("noi"). Ostrovskij 명단의 FENICE = 본인. Il Nido 나머지 6인은 "겁먹은 노인들"(돈·공매도 목적), Ostrovskij는 베네치아 이후 Malaspina가 축출.
 - 1부: 경쟁 세력(러시아·Mala del Brenta·프랑스) = Davide를 빨리 뛰게 할 "개들", 말라모코 경비정 철수·40분 석방 지시는 본인 서명. Vianello 죽음은 방관. Ferrin은 "성급한 러시아인"(Lev)의 소행 — "Non tutto è opera mia. Quasi tutto."
 - 2부: Ruffo "La fonte è già stata neutralizzata"는 실제 살해. Sala는 'La Fenice'를 입에 올려 제거. Nadia는 Malaspina의 접속 기록을 볼 위험 → 누명.
 - Ana의 보고서들은 Malaspina가 읽고 있었음.

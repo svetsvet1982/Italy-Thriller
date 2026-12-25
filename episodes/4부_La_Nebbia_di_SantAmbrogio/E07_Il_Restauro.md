@@ -114,7 +114,7 @@ DAVIDE: Mi ha detto soltanto questo, guardandomi le mani. "Tuo padre aveva le st
 ERNESTO: Le stesse mani. (Guarda le sue mani, che tremano.) Di chi? Le sue o le tue? Perché le mie, adesso, non assomigliano più a quelle di nessuno.
 DAVIDE: Non me l'ha spiegato, papà. L'ha detto e basta, come si dice una cosa ovvia, e poi ha cambiato discorso.
 ERNESTO: Allora intendeva le tue, ne sono sicuro. Ma dimmi una cosa: Ettore ti ha visto lavorare, con un pennello in mano?
-DAVIDE: Mi ha visto fare un falso, a Venezia. Un falso molto buono, se posso dirlo da solo.
+DAVIDE: Mi ha guardato le mani dopo una notte passata a fare un falso, a Venezia. Un falso molto buono, se posso dirlo da solo.
 ERNESTO (ride piano): Ecco. Allora le tue. Perché anch'io, a quarantasei anni, ho fatto un falso molto buono. Su questo cielo. E lui mi stava guardando, come adesso io guardo te.
 DAVIDE: Papà, perché non me l'hai mai detto? Non del quadro. Di tutto il resto. Che sapevi.
 ERNESTO: Perché il giorno del tuo giuramento c'era quell'uomo. Il tuo generale. Mi ha stretto la mano. Mi ha detto: "Lei deve essere molto orgoglioso, signor Colombo." E io ho capito chi era. Ettore mi aveva parlato di un uomo di Roma con le mani morbide.

@@ -8,7 +8,7 @@
 
 (Davide e Milo Kovačič camminano in silenzio tra i ginepri. Milo ha settantasei anni, un bastone di nocciolo e uno zaino militare più vecchio di Davide.)
 MILO: Ecco, siamo arrivati, fermati qui. Metti una mano su questa pietra, mulo, e dimmi cosa senti.
-DAVIDE: Su un sasso, nel bosco, a mezzanotte? Milo, con tutto il rispetto, non mi sembra il momento per i riti.
+DAVIDE: Su un sasso, nel bosco, a quest'ora di notte? Milo, con tutto il rispetto, non mi sembra il momento per i riti.
 MILO: Su un confine. Di qua la "I", di là la "J". Jugoslavija. Un paese che non c'è più, scritto su una pietra che c'è ancora.
 (In fondo alla valle, due fari bianchi scivolano lenti su una strada sterrata. Milo abbassa Davide a terra con una mano sulla spalla.)
 MILO: Giù, subito, abbassati. È la policija.
@@ -41,7 +41,7 @@ LENZI: A Roma, chi può emettere un codice di autorizzazione operativa della Mar
 (Davide non risponde subito. Guarda il treno che parte, dietro il vetro.)
 DAVIDE: Perché lo chiede proprio a me? Io mi occupo di una collega scomparsa, non di codici della Marina.
 LENZI: Perché lei ha bevuto un bianco con la comandante Furlan, mercoledì sera, alla Sacchetta. E il giorno dopo la comandante Furlan ha chiesto una settimana di licenza. In ventidue anni di servizio non ha mai preso un giorno di ferie.
-DAVIDE: Una licenza, dopo ventidue anni. Non sapevo nemmeno che la comandante avesse una vita fuori dalla capitaneria.
+DAVIDE: Una licenza, dopo ventidue anni. Non sapevo nemmeno che la comandante avesse una vita fuori dalla Marina.
 LENZI: Leggo tutto, Colombo. Anche quello che non mi mandano. È il mio difetto, e qualcuno a Roma lo considera un vizio.
 DAVIDE: E la risposta alla sua domanda accademica, allora? Se l'ha fatta, immagino che la conosca già.
 LENZI: Poche persone, pochissime, si contano sulle dita di una mano. E nessuna, in teoria, al di fuori della Difesa. In teoria.
@@ -83,15 +83,15 @@ MILO: Signorina, mezz'ora. E il tuo milanese non ha ancora cominciato le domande
 [SCENA 4 — Una casita, la capanna di pietra dei pastori del Carso. Verso l'una. Il tetto è a tholos, di lastre sovrapposte. Si siedono dentro, al riparo dal vento.]
 
 MILO: Prima di entrare nel bunker, ti devo una verità. Quella che ti ho raccontato in libreria era una mezza verità.
-DAVIDE: Una mezza verità su Vianello? Mi ha detto che vi siete scambiati una valigia al confine, nell'ottantanove.
-MILO: Su di me. L'ottantanove, il confine, la valigia. Era tutto vero. Ma non ti ho detto per chi lavoravo, quella notte.
+DAVIDE: Una mezza verità su Vianello? Mi ha detto che vi siete visti al valico, nell'ottantanove, e che gli ha confermato quelle carte arrivate da Roma.
+MILO: Su di me. L'ottantanove, il valico, il Postino. Era tutto vero. Ma non ti ho detto per chi lavoravo, quella notte.
 DAVIDE: Lavorava per Belgrado, per l'UDBA. Questo l'avevo capito da solo, dal modo in cui guarda le porte.
-MILO: Per Belgrado, sì. E per Roma. Tutti e due. Dal 1983 fino alla fine. Ogni mese una busta da una parte e una dall'altra, e nessuna delle due sapeva dell'altra.
+MILO: Per Belgrado, sì. E per Roma. Tutti e due. Da quella notte fino alla fine. Ogni mese una busta da Belgrado e una da Ettore, e Belgrado non ha mai saputo dell'altra.
 (Silenzio. Fuori, il vento passa sui muretti con un fischio lungo.)
 DAVIDE: Quindi faceva il doppio gioco, per tutti quegli anni. E nessuno dei due se n'è mai accorto.
 MILO: Doppio gioco, sì. A te sembra una parola brutta. A me sembrava onesta: almeno dicevo la verità a due persone, invece che a nessuna.
-DAVIDE: E cosa vi siete scambiati, davvero, quella notte? Perché non era soltanto una valigia, altrimenti non me lo racconterebbe con quella faccia.
-MILO: La valigia, sì. Ma dentro c'erano due vite, la sua e la mia. Ognuno teneva l'altro per il collo, con gentilezza.
+DAVIDE: E cosa vi siete scambiati, davvero, quella notte? Perché non era soltanto una risposta, altrimenti non me lo racconterebbe con quella faccia.
+MILO: Una risposta, sì. Ma dentro c'erano due vite, la sua e la mia. Ognuno teneva l'altro per il collo, con gentilezza.
 (Milo si sfrega le mani per il freddo. Continua più piano.)
 MILO: Ettore era il mio contatto. Io gli davo i cifrari jugoslavi, lui mi dava abbastanza segreti italiani da tenermi vivo a Belgrado. Segreti veri, ma vecchi. Come le tue briciole a Lenzi.
 DAVIDE: Lei sa delle briciole che lascio a Lenzi? Pensavo che lo sapessimo solo io e Nadia.
@@ -101,7 +101,7 @@ MILO: Per soldi, all'inizio. Poi per Ettore. Era l'unico uomo, di qua o di là, 
 DAVIDE: E lo sapeva qualcuno, a parte voi due? Un segreto così di solito ha più di due custodi.
 MILO: Lo sapevano due uomini. Uno è morto a Poveglia. L'altro sono io. Adesso, stanotte, lo sai anche tu, e sei il terzo.
 DAVIDE: E Roma, allora? I suoi capi italiani avranno pure avuto un fascicolo su di lei, con un nome in codice.
-MILO: Ettore non mi ha mai registrato. Non c'è un fascicolo Kovačič, a Roma. Diceva che i fascicoli sono le prime cose che si vendono, quando cade un muro.
+MILO: Ettore non mi ha mai registrato come fonte. A Roma c'è un fascicolo Kovačič, sì, ma è quello di una spia nemica: su di noi non c'è una riga. Diceva che i fascicoli sono le prime cose che si vendono, quando cade un muro.
 DAVIDE: Aveva ragione, purtroppo. Ho visto cosa si vende a Roma, e i fascicoli vanno via per primi.
 MILO: Aveva sempre ragione, Ettore. Per questo è morto, perché chi ha sempre ragione prima o poi dà fastidio a qualcuno.
 (Milo tira fuori dalla tasca una chiave di ferro, grossa, antica.)
@@ -122,9 +122,10 @@ MILO: Sono trentadue anni che sta lì dentro. Non l'ho mai aperta, nemmeno una v
 DAVIDE: Allora la apra lei, adesso. È giusto che sia lei, dopo tutto questo tempo. Io sono soltanto uno che passava di qui.
 MILO: No, non tocca a me. Ettore l'ha scritta per qualcuno che sarebbe venuto dopo. Io sono venuto prima.
 (Davide apre la cassetta. Dentro, una cartella di cartone grigio, legata con lo spago. Una busta più piccola, gialla, incollata. Una pagina scritta a mano, con una grafia piccola e ordinata.)
-DAVIDE: È la sua scrittura, quella di Vianello. La riconosco dal registro di Venezia, con le stesse "t" tagliate di traverso.
+DAVIDE: È la sua scrittura, quella di Vianello. La riconosco dal quaderno di Burano, con le stesse "t" tagliate di traverso.
 NADIA (in cuffia): Leggi, Davide, ad alta voce. Voglio sentire ogni parola, anche quelle che fanno male.
 DAVIDE: "Trieste, 3 novembre 1994. A chi troverà questa cartella. La chiave non appartiene a nessun governo. Per questo l'ho divisa."
+(Gira il foglio verso la luce. La grafia si fa più stretta, come se Ettore avesse avuto fretta.)
 DAVIDE: "La chiave è in tre parti. La prima dorme sotto un manto azzurro, a Venezia. La seconda l'ho affidata ai banchieri dello Spirito Santo, che non chiudono mai i conti."
 NADIA (in cuffia): Venezia e Roma, le due che abbiamo già. Vai avanti, ti prego, non fermarti adesso.
 DAVIDE: "La terza l'ha nascosta, con le sue mani, il mio amico restauratore di Milano."
@@ -133,13 +134,14 @@ NADIA (in cuffia): Un restauratore di Milano. Davide… tuo padre a Milano resta
 DAVIDE: A Milano, nel '94, i restauratori erano duecento. Lo so perché mio padre li conosceva quasi tutti.
 NADIA (in cuffia): Va bene, lascia stare, non era una domanda. Continua a leggere. Tutto quello che c'è da capire lo capiremo dopo, con calma.
 DAVIDE: "Il suo nome non lo scrivo. Chi deve sapere, sa. E chi vuole la chiave non ha bandiera. Ma uno di loro porta la nostra divisa, e io gli ho stretto la mano."
-DAVIDE: "La nostra divisa." Vuol dire un militare, e un italiano. Qualcuno a cui Vianello si fidava abbastanza da stringergli la mano.
+(Abbassa il foglio. Milo, nell'ombra, non si muove.)
+DAVIDE: "La nostra divisa." Vuol dire un militare, e un italiano. Qualcuno di cui Vianello si fidava abbastanza da stringergli la mano.
 NADIA (in cuffia): Oppure uno dei nostri, uno del Servizio. Per Vianello era la stessa cosa, la stessa divisa.
 MILO: Questo è Ettore, tutto intero. Sempre elegante, anche quando aveva paura, anche quando scriveva a un morto.
 (Davide infila la busta gialla, senza aprirla, nella tasca interna della giacca. La cartella la mette nello zaino.)
 MILO: Le fotografie guardale dopo, non qui. Le fotografie sono per quando si è soli. Adesso abbiamo altro a cui pensare, e qui sotto il tempo passa in fretta.
 DAVIDE: Come sa che ci sono fotografie? Ha detto di non aver mai aperto la cassetta.
-MILO: Perché le ho scattate io, mulo. Nel novantaquattro. A Milano. Ettore mi aveva chiesto di fare il fotografo per un giorno, e io non sapevo dirgli di no.
+MILO: Perché le ho scattate io, mulo. Nel novantaquattro: quella della porta qui, le altre a Milano. Ettore mi aveva chiesto di fare il fotografo per un giorno, e io non sapevo dirgli di no.
 
 ---
 
@@ -162,7 +164,7 @@ MILO: Io a carponi per ottanta metri? Con le mie ginocchia? Mi trovano lì dentr
 (Il primo colpo rimbalza sulla porta di ferro. Poi un secondo. Milo apre lo zaino ed estrae una vecchia pistola, una Tokarev, unta e lucida.)
 MILO: Vai. Io tengo la porta. Conosco questo bunker meglio di loro. L'ho costruito io, nella mia testa, per trentadue anni.
 DAVIDE: Milo, no, non glielo permetto. Non la lascio qui da solo con quelli là fuori.
-MILO: Mulo, ascolta. Se un giorno ti bruciano, e succederà, va' in Istria. Sopra Rovigno, una casa di pietra con un fico davanti. Nessun nome sul campanello. Questa è la chiave.
+MILO: Mulo, ascolta. Se un giorno ti bruciano, e succederà, va' in Istria. Vicino a Motovun, sopra la valle del Mirna, una casa di pietra con un fico davanti. Nessun nome sul campanello. Questa è la chiave.
 (Gli mette in mano una piccola chiave d'ottone. Davide la stringe.)
 DAVIDE: Allora ci vediamo lunedì, in libreria. Mi prepari il caffè con la grappa, e non mi faccia aspettare.
 MILO: Lunedì. Se no, leggi Joyce. "La storia è un incubo da cui cerco di svegliarmi." Io adesso provo a svegliarmi. Pojdi! Vai!
@@ -197,11 +199,11 @@ DAVIDE: Niente di importante. Due vecchi davanti a un quadro, in un laboratorio 
 NADIA: Allora fammi vedere, se è niente. Due vecchi e un quadro non fanno male a nessuno.
 DAVIDE: Guida, Nadia, pensa a guidare.
 (Davide gira la foto. Sul retro, a matita, la grafia piccola e ordinata di Vianello: "Con E. — Milano, maggio '94.")
-NADIA: Davide. Fammi vedere. Non te lo chiedo una terza volta. Siamo d'accordo che non ci nascondiamo niente, ricordi?
+NADIA: Davide. Fammi vedere. È la terza volta che te lo chiedo. Siamo d'accordo che non ci nascondiamo niente, ricordi?
 DAVIDE: Guarda la strada, Nadia. Ci sono i cervi, a quest'ora, e scendono sempre dalla parte del bosco.
 (Infila la fotografia nella tasca interna della giacca, sul petto, insieme alla chiave d'ottone. Spegne la torcia. Guarda il buio fuori dal finestrino.)
 DAVIDE (tra sé): Chiedi a Ernesto.
 
 — FINE DELL'EPISODIO 8 —
 
-<!-- 연속성 메모: 화자 표기 — Kovačič = MILO, Ilić = DRAGAN (턴 집계 grep이 Č/Ć를 인식하지 못해 이름으로 표기). 국경 표석: 한쪽 "I", 다른 쪽 "J"(Jugoslavija). 슬로베니아 경찰 순찰 = 매주 금요일 23시. Milo: 76세, 개암나무 지팡이, 낡은 군용 배낭, 국경 2km 슬로베니아 쪽 출생('움직이지 않고 외국인이 됨'), Saba "scontrosa grazia" 인용, Davide를 "mulo"라 부름. Davide의 휴대폰은 Milo 조카의 과일 트럭에 실려 고리치아로 감(Davide의 공식 알리바이 = 고리치아 선주와 저녁). Lenzi(금요일 오후 역 앞 바): '학문적 질문' — 로마에서 참모본부를 거치지 않고 민간 수역 작전용 해군 승인 코드를 낼 수 있는 사람은 극소수, 이론상 국방부 밖엔 없음. Lenzi는 수요일 Davide–Furlan 만남을 알고 있음. Furlan은 사건 배제 다음 날(10/8) 1주일 휴가 신청 — 22년 복무 중 첫 휴가(트리에스테에 남아 있음, 12화 탈출 지원 가능). Lenzi는 커피를 젓기만 하고 마시지 않는 습관, 정확히 2유로를 놓고 감. Milo의 고백: 1983년부터 UDBA와 로마의 이중첩자, 연락책 = Vianello(유고 암호 ↔ 오래된 진짜 이탈리아 기밀). 로마에 'Kovačič 파일' 없음(Vianello가 등록하지 않음). 이중첩자 사실을 안 사람은 Vianello와 Milo뿐. 벙커 = 1950년대 유고 인민군 벙커, 1991년 버려짐, 돌리나 바닥 철문, 세 번째 계단을 Milo가 1994년에 제거, 왼쪽부터 일곱 번째 벽돌 뒤 녹색 탄약 상자(32년간 미개봉). Vianello 파일(1994년 11월 3일, 트리에스테): "La chiave non appartiene a nessun governo", 1조각 = 베네치아 '푸른 망토 아래', 2조각 = '성령의 은행가들', 3조각 = "il mio amico restauratore di Milano"가 직접 숨김(이름 미기재), "chi vuole la chiave non ha bandiera. Ma uno di loro porta la nostra divisa, e io gli ho stretto la mano." 사진 3장은 Milo가 1994년 밀라노에서 직접 촬영: ①책상의 젊은 Vianello ②가시덤불 없는 벙커 문 ③흰 가운의 두 남자와 이젤 위 큰 그림 — Vianello(47)와 Ernesto(46, Davide와 같은 나이, 같은 얼굴), 뒷면 연필 "Con E. — Milano, maggio '94." Davide는 사진을 Nadia에게 보여주지 않고 가슴 안주머니에 숨김(Nadia는 '밀라노 복원가 = 아버지?'를 가볍게 물었고 Davide는 부정). Ilić 일당 6~7명, 오프로더 2대, 메가폰 "Facciamo la perizia insieme." Milo는 토카레프로 철문을 지키며 남음(생사 미확인 — 10화에 피살 발견 예정), 마지막 말: Joyce "La storia è un incubo da cui cerco di svegliarmi", "Pojdi!", 슬로베니아 노래를 음정 틀리게 부름. Milo가 준 열쇠: 작은 황동 열쇠 = 이스트리아 로비니(Rovigno) 위, 무화과나무 앞 돌집, 초인종에 이름 없음(12화 6주 잠적처). 약속: "월요일, 서점에서 그라파 커피." 탈출 = 환기 통로 80m 포복 → Nadia의 낡은 Panda 4x4(무등화) → 바소비차 방면. 보라가 다시 불기 시작(일요일 레가타 무렵). -->
+<!-- 연속성 메모: 화자 표기 — Kovačič = MILO, Ilić = DRAGAN (턴 집계 grep이 Č/Ć를 인식하지 못해 이름으로 표기). 국경 표석: 한쪽 "I", 다른 쪽 "J"(Jugoslavija). 슬로베니아 경찰 순찰 = 매주 금요일 23시. Milo: 76세, 개암나무 지팡이, 낡은 군용 배낭, 국경 2km 슬로베니아 쪽 출생('움직이지 않고 외국인이 됨'), Saba "scontrosa grazia" 인용, Davide를 "mulo"라 부름. Davide의 휴대폰은 Milo 조카의 과일 트럭에 실려 고리치아로 감(Davide의 공식 알리바이 = 고리치아 선주와 저녁). Lenzi(금요일 오후 역 앞 바): '학문적 질문' — 로마에서 참모본부를 거치지 않고 민간 수역 작전용 해군 승인 코드를 낼 수 있는 사람은 극소수, 이론상 국방부 밖엔 없음. Lenzi는 수요일 Davide–Furlan 만남을 알고 있음. Furlan은 사건 배제 다음 날(10/8) 1주일 휴가 신청 — 22년 복무 중 첫 휴가(트리에스테에 남아 있음, 12화 탈출 지원 가능). Lenzi는 커피를 젓기만 하고 마시지 않는 습관, 정확히 2유로를 놓고 감. Milo의 고백: 1989년 국경의 밤(3화 회상)부터 UDBA와 로마(=Vianello 개인)의 이중첩자, 연락책 = Vianello(유고 암호 ↔ 오래된 진짜 이탈리아 기밀), 매달 베오그라드와 Ettore 양쪽에서 봉투. Vianello는 그를 정보원으로 등록하지 않음 — 로마의 Kovačič 파일(3화 Lenzi 조회: 1984 개설·1996 종결)은 '적국 첩자' 파일일 뿐 이중첩자 사실은 없음. 3화의 '1983~89년 책 이야기만'과 정합. 이중첩자 사실을 안 사람은 Vianello와 Milo뿐. 벙커 = 1950년대 유고 인민군 벙커, 1991년 버려짐, 돌리나 바닥 철문, 세 번째 계단을 Milo가 1994년에 제거, 아래에서 일곱 번째 벽돌 뒤 녹색 탄약 상자(32년간 미개봉). Vianello 파일(1994년 11월 3일, 트리에스테): "La chiave non appartiene a nessun governo", 1조각 = 베네치아 '푸른 망토 아래', 2조각 = '성령의 은행가들', 3조각 = "il mio amico restauratore di Milano"가 직접 숨김(이름 미기재), "chi vuole la chiave non ha bandiera. Ma uno di loro porta la nostra divisa, e io gli ho stretto la mano." 사진 3장은 Milo가 1994년 직접 촬영(벙커 문은 카르소, 나머지는 밀라노): ①책상의 젊은 Vianello ②가시덤불 없는 벙커 문 ③흰 가운의 두 남자와 이젤 위 큰 그림 — Vianello(47)와 Ernesto(46, Davide와 같은 나이, 같은 얼굴), 뒷면 연필 "Con E. — Milano, maggio '94." Davide는 사진을 Nadia에게 보여주지 않고 가슴 안주머니에 숨김(Nadia는 '밀라노 복원가 = 아버지?'를 가볍게 물었고 Davide는 부정). Ilić 일당 6~7명, 오프로더 2대, 메가폰 "Facciamo la perizia insieme." Milo는 토카레프로 철문을 지키며 남음(생사 미확인 — 10화에 피살 발견 예정), 마지막 말: Joyce "La storia è un incubo da cui cerco di svegliarmi", "Pojdi!", 슬로베니아 노래를 음정 틀리게 부름. Milo가 준 열쇠: 작은 황동 열쇠 = 이스트리아 **Motovun 근처 Mirna 계곡 위**, 무화과나무 앞 돌집(옛 UDBA 은신처), 초인종에 이름 없음(12화 6주 잠적처). 약속: "월요일, 서점에서 그라파 커피." 탈출 = 환기 통로 80m 포복 → Nadia의 낡은 Panda 4x4(무등화) → 바소비차 방면. 보라가 다시 불기 시작(일요일 레가타 무렵). -->

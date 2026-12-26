@@ -50,7 +50,7 @@
 ---
 
 ### 2장면 (31–62턴)
-*오후 2시. 비아 솔페리노, 「Il Riflettore」 편집국. 8월이라 반쯤 비었다. 에어컨이 덜컹거린다. 회의실 칠판의 「D-7」은 지워졌다. 그 자리에 엘레나의 글씨로 짧은 목록이 있다. 「Dopo」. 엘레나, 다비데, 마테오, 토마소가 남았다. 루카는 발도르사에서 막 돌아왔다. 쿨러에 수박 한 덩이.*
+*오후 2시. 이솔라, 「Il Riflettore」 편집국. 8월이라 반쯤 비었다. 에어컨이 덜컹거린다. 회의실 칠판의 「D-7」은 지워졌다. 그 자리에 엘레나의 글씨로 짧은 목록이 있다. 「Dopo」. 엘레나, 다비데, 마테오, 토마소가 남았다. 루카는 발도르사에서 막 돌아왔다. 쿨러에 수박 한 덩이.*
 
 31. Elena: (Indicando la lavagna con il gesso, con calma) Allora. (Pausa) Prima di partire. (Pausa) Il punto. (Pausa) Tre mesi e mezzo dopo. (Pausa) Davide.
 32. Davide: (Leggendo dal portatile) Valenti. (Pausa) Opera. (Pausa) Custodia cautelare confermata dal Riesame a maggio. (Pausa) Il processo comincia il nove ottobre. (Pausa) Roma. (Pausa) Corte d'assise. (Pausa) Ha chiesto di non avere la televisione in cella. (Pausa) Ha chiesto i giornali. (Pausa) Tutti. (Pausa) A ottobre avrà già letto ogni riga.

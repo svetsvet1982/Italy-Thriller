@@ -14,7 +14,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*6월 10일 목요일 밤 8시. 리플레토 편집국, 비알레 모란티. 팀 전원이 모였다. 탁자에 피자 상자 넷. 화이트보드에 6부 전체가 한 장에 정리돼 있다. 매장 → 두에 폰티 → 프라토 → CSG 7번 창고 → 말펜사 → 두바이. 시로니의 사진 아래 벽에 루카가 갈색 봉투를 압정으로 꽂아 두었다. 리치는 루카 바로 옆자리에 앉았다.*
+*6월 10일 목요일 밤 8시. 리플레토레 편집국, 비알레 모란티. 팀 전원이 모였다. 탁자에 피자 상자 넷. 화이트보드에 6부 전체가 한 장에 정리돼 있다. 매장 → 두에 폰티 → 프라토 → CSG 7번 창고 → 말펜사 → 두바이. 시로니의 사진 아래 벽에 루카가 갈색 봉투를 압정으로 꽂아 두었다. 리치는 루카 바로 옆자리에 앉았다.*
 
 1. Ricci: (Sedendosi accanto a Luca, aprendo il portatile) Buonasera. (Pausa) Sono il suo carceriere, stasera.
 2. Luca: (Con un mezzo sorriso) Lo so, avvocato. (Pausa) Me l'hanno detto in quattro.

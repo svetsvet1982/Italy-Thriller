@@ -85,7 +85,7 @@
 58. Ferraguti: Vinsi in primo grado. Lei vinse in appello. (Sorride) Me lo ricordo ancora. Prego, sedetevi. Dottoressa Sala. Dottor Moretti. Un caffè?
 59. Elena: No, grazie. Abbiamo poco tempo.
 60. Ferraguti: Il tempo. (Si siede lentamente) È proprio di questo che vorrei parlarvi. Del tempo. State per pubblicare un articolo che può distruggere la reputazione di aziende che danno lavoro a centinaia di persone. Perché tanta fretta?
-61. Luca: Perché un uomo è morto tre settimane fa.
+61. Luca: Perché un uomo è morto quasi un mese fa.
 62. Ferraguti: Un uomo è morto, e la magistratura indaga. Benissimo. Lasciamola lavorare. Perché i giornali devono arrivare prima dei giudici?
 63. Elena: I giornali non arrivano prima dei giudici, avvocato. Arrivano accanto. Fanno un altro mestiere.
 64. Ferraguti: Un mestiere che, mi permetta, a volte rovina la vita delle persone prima che un giudice abbia detto una sola parola. (Guarda Luca) Il dottor Moretti lo sa meglio di chiunque. Valdorsa, se non sbaglio. Duemilanove.

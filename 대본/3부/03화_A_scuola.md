@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*월요일 아침 7시 20분, 엘레나의 부엌. 비안카가 시리얼을 먹으며 휴대폰을 보고 있다. 엘레나는 커피를 따르면서 노트북을 본다. 냉장고 칠판에는 'D-54'.*
+*화요일 아침 7시 20분, 엘레나의 부엌. 비안카가 시리얼을 먹으며 휴대폰을 보고 있다. 엘레나는 커피를 따르면서 노트북을 본다. 냉장고 칠판에는 'D-54'.*
 
 1. Bianca: Mamma. Alle otto e mezza hai il colloquio con la Ghezzi. Te lo ricordi, vero?
 2. Elena: (Senza alzare gli occhi) Me lo ricordo.
@@ -29,7 +29,7 @@
 14. Elena: Nove e mezzo e vuole parlarne. Allora è una cosa buona.
 15. Bianca: O una cosa strana. Con la Ghezzi non si sa mai.
 16. Elena: (Il telefono vibra. Lo guarda) Il gruppo dei genitori. Cinquantadue messaggi da ieri sera. Cosa è successo? Una gita? I pidocchi?
-17. Bianca: (Ridendo) Mamma, tu hai il gruppo silenziato da settembre.
+17. Bianca: (Ridendo) Mamma, tu hai il gruppo silenziato dall'anno scorso.
 18. Elena: Perché ci sono cinquantadue messaggi al giorno. (Scorre) Aspetta. Questo non è sulla gita. (Legge ad alta voce) «Ciao a tutti! Vi giro questo sondaggio sulle elezioni regionali. Bastano due minuti. È importante far sentire la voce delle famiglie! Roberta, rappresentante di classe.»
 19. Bianca: La mamma di Ludovica. È gentilissima. Organizza tutte le feste.
 20. Elena: (Leggendo sotto) E qui sotto trenta risposte. «Fatto!» «Fatto anche io!» «Grazie Roberta!» Con i pollici in su.
@@ -210,8 +210,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|
 | colloquio (con i professori) | 학부모 상담 | hai il colloquio con la Ghezzi (1) |

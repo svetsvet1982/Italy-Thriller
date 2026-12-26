@@ -138,7 +138,7 @@
 111. Elena: E noi non la cerchiamo. (Pausa) Ma se un giorno fosse lei a cercare noi...
 112. Tommaso: (Guardando fuori dalla vetrina, verso la folla della Galleria) Elena. Da quando siamo entrati qui, c'è una ragazza seduta tre tavoli più in là. Da sola. Non ha ordinato niente. Ci guarda ogni trenta secondi. E ha le mani che tremano.
 113. Sara: (Senza girarsi) Com'è?
-114. Tommaso: Giovane. Trent'anni, meno. Cappotto blu. Capelli raccolti. Un badge al collo, girato al contrario.
+114. Tommaso: Giovane. Trent'anni, meno. Giacca blu. Capelli raccolti. Un badge al collo, girato al contrario.
 115. Luca: (Guardando di sfuggita, nel riflesso della vetrina) Il badge del Consiglio regionale. Lo portano tutti gli assistenti.
 116. Elena: (Molto piano) Non muovetevi. Nessuno si alza. Nessuno la guarda.
 117. Sara: Lascia fare a me.

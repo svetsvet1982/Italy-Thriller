@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*D-8 월요일 오전 9시, 편집국. 이틀 전(D-10) Antenna Lombarda 토론회 녹화본의 한 장면이 화면에 멈춰 있다. 모란디니의 얼굴 아래 자막: "Il candidato ha scelto di non rispondere."*
+*D-8 토요일 오전 9시, 편집국. 이틀 전(D-10) Antenna Lombarda 토론회 녹화본의 한 장면이 화면에 멈춰 있다. 모란디니의 얼굴 아래 자막: "Il candidato ha scelto di non rispondere."*
 
 1. Davide: (Facendo ripartire il video) Terza volta. Guardate la faccia di Ivana quando lo annuncia.
 2. Ivana: (In televisione, impassibile) Il candidato Morandini ha scelto di non rispondere alla domanda sui fondi della Fondazione Al-Noor. Passiamo alla candidata Arnaboldi.
@@ -20,19 +20,19 @@
 5. Luca: E Arnaboldi?
 6. Elena: Nove su nove. Anche quella sul marito. Male, sul marito. Ma ha risposto. (Pausa) Ieri Il Nord Quotidiano ha titolato «Arnaboldi traballa sul marito». E noi abbiamo titolato «Morandini tace tre volte». Par condicio.
 7. Tommaso: E i sondaggi?
-8. Davide: Vietati. Siamo a D-8. (Pausa) Ma il barista sotto casa mia, che non è un istituto demoscopico, dice che «da sabato si parla solo delle tre sedie vuote».
+8. Davide: Vietati. Siamo a D-8. (Pausa) Ma il barista sotto casa mia, che non è un istituto demoscopico, dice che «da giovedì si parla solo delle tre sedie vuote».
 9. Elena: (Il telefono squilla. Numero della campagna Morandini) Ecco. (Rispondendo, vivavoce) Sala.
 10. Federica: (Al telefono, voce professionale) Buongiorno, direttrice. Federica Rho, ufficio stampa del presidente Morandini.
 11. Elena: Non è ancora presidente.
 12. Federica: (Una piccola pausa) Del candidato Morandini. (Pausa) Il candidato desidera concedere un'intervista al Riflettore. Lunga. Quaranta minuti. Registrata in video da entrambe le parti. Pubblicabile integralmente.
 13. Luca: (Alzando la testa di scatto)
 14. Elena: (Guardando Luca) Perché a noi?
-15. Federica: Perché dopo sabato tutti dicono che il candidato non risponde al Riflettore. Il candidato vuole dimostrare il contrario. (Pausa) Con un intervistatore preciso. Luca Moretti.
+15. Federica: Perché dopo giovedì tutti dicono che il candidato non risponde al Riflettore. Il candidato vuole dimostrare il contrario. (Pausa) Con un intervistatore preciso. Luca Moretti.
 16. Elena: Condizioni?
 17. Federica: Nessuna sui temi. (Pausa) Una sola sul formato. Giovedì, alle diciotto. Luogo da definire. E le domande... non vogliamo vederle prima. Il candidato non ha paura delle domande.
 18. Elena: (Dopo un momento) Ha cambiato idea in fretta.
 19. Federica: Le campagne elettorali sono veloci, direttrice. (Pausa) Accettate?
-20. Elena: (Guardando Luca, che annuisce lentamente) Accettiamo. Ma il luogo lo vogliamo sapere entro mercoledì. E se ci sono altre persone presenti, oltre al candidato e a lei, ce lo dite prima.
+20. Elena: (Guardando Luca, che annuisce lentamente) Accettiamo. Ma il luogo lo vogliamo sapere entro lunedì. E se ci sono altre persone presenti, oltre al candidato e a lei, ce lo dite prima.
 21. Federica: Sarà fatto. (Chiude)
 22. Tommaso: (Dopo un silenzio) Non mi piace.
 23. Davide: Neanche a me. Sabato si nascondeva. Oggi ci chiama.
@@ -170,10 +170,10 @@
 ---
 
 ### 5장면 (136–150턴)
-*수요일 밤 11시, 편집국. 최종 질문 15개를 봉투에 넣어 봉하고 리치가 서명한다. 인터뷰 장소는 아직 오지 않았다.*
+*월요일 밤 11시, 편집국. 최종 질문 15개를 봉투에 넣어 봉하고 리치가 서명한다. 인터뷰 장소는 아직 오지 않았다.*
 
 136. Ricci: (Firmando sulla chiusura della busta) Busta chiusa. Quindici domande. Data e ora. (Pausa) Se dopo dicono che avete cambiato le domande, apriamo questa.
-137. Elena: (Guardando l'orologio) Le undici. Avevano detto entro mercoledì.
+137. Elena: (Guardando l'orologio) Le undici. Avevano detto entro lunedì.
 138. Davide: Mercoledì finisce fra un'ora.
 139. Leo: (Il telefono di Elena vibra) Eccola.
 140. Elena: (Leggendo, vivavoce) Federica Rho. (Pausa) «Gentile direttrice, l'intervista si terrà domani alle diciotto presso il Cotonificio Borsani di Pagnano, dove il candidato presenterà simbolicamente il futuro polo della Drone Valley.»

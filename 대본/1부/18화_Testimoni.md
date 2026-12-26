@@ -37,7 +37,7 @@
 ---
 
 ### 2장면 (21–60턴)
-*오전 10시, 몬차. 안토넬라의 언니 집 부엌. 창문 너머로 공원의 나무들이 보인다. 안토넬라는 30년 동안 중학교에서 이탈리아어를 가르쳤다.*
+*오전 10시, 몬차. 안토넬라의 언니 집 부엌. 창문 너머로 공원의 나무들이 보인다. 안토넬라는 20년 동안 중학교에서 이탈리아어를 가르쳤다.*
 
 21. Antonella: (Versando il caffè) Mia sorella è al lavoro. Meglio così. Lei dice che non dovrei più parlare con voi.
 22. Sara: E lei cosa pensa?
@@ -53,7 +53,7 @@
 32. Luca: Che lei racconti chi era Massimo. Con il suo nome. I soldi in contanti, le notti fuori, la paura delle ultime settimane. E quello che le disse quella sera.
 33. Antonella: «Se mi succede qualcosa, non parlare con nessuno.»
 34. Luca: Esatto.
-35. Antonella: (Alzandosi e andando alla finestra) Dottor Moretti, io ho insegnato l'italiano per trent'anni. Sa qual era il libro che i ragazzi odiavano di più?
+35. Antonella: (Alzandosi e andando alla finestra) Dottor Moretti, io ho insegnato l'italiano per vent'anni. Sa qual era il libro che i ragazzi odiavano di più?
 36. Luca: I promessi sposi.
 37. Antonella: Tutti. Tutti l'hanno odiato. E sa qual era il personaggio che io difendevo sempre, contro tutti?
 38. Sara: Lucia?
@@ -83,7 +83,7 @@
 ---
 
 ### 3장면 (61–95턴)
-*정오, 콰르토 오지아로의 바. 토마소와 다비데가 난도와 마주 앉았다. 난도는 해고 후 3주째 일자리를 찾고 있다.*
+*정오, 콰르토 오지아로의 바. 토마소와 다비데가 난도와 마주 앉았다. 난도는 해고 후 2주째 일자리를 찾고 있다.*
 
 61. Nando: Lo dico subito, così non perdiamo tempo. Il nome no.
 62. Tommaso: Non te l'abbiamo ancora chiesto.
@@ -201,7 +201,7 @@
 | ③ 번역 | "용기라는 건, 스스로에게 줄 수 있는 게 아니지요." |
 | ④ 배경 | 시골 신부 돈 압본디오는 영주 돈 로드리고의 부하들(i bravi)에게 "이 결혼은 치러져서는 안 된다(Questo matrimonio non s'ha da fare)"는 협박을 받고 렌초와 루치아의 결혼식을 미룬다. 나중에 페데리고 보로메오 추기경이 그의 비겁함을 꾸짖자, 돈 압본디오는 속으로 이 말을 하며 변명한다. 추기경은 의무를 진 사람은 두려움보다 사랑으로 용기를 찾아야 한다고 답한다. 이탈리아 학생이라면 모두 중학교와 고등학교에서 『약혼자들』을 읽기 때문에, 이 문장은 겁 많은 사람의 변명을 가리키는 관용구처럼 쓰인다. |
 | ⑤ 이 화에서의 맥락 | **43턴, 몬차의 부엌** / **138턴, 전화.** |
-| | 누가, 어떻게: 30년 동안 중학교 이탈리아어 교사였던 안토넬라가, 학생들이 비웃던 돈 압본디오를 자신은 늘 변호했다고 말한다. 아무에게도 협박받아 본 적 없는 열네 살은 겁쟁이를 쉽게 비웃는다. 실명 증언을 망설이는 자신을 돈 압본디오에 겹쳐 놓은 말이다. |
+| | 누가, 어떻게: 20년 동안 중학교 이탈리아어 교사였던 안토넬라가, 학생들이 비웃던 돈 압본디오를 자신은 늘 변호했다고 말한다. 아무에게도 협박받아 본 적 없는 열네 살은 겁쟁이를 쉽게 비웃는다. 실명 증언을 망설이는 자신을 돈 압본디오에 겹쳐 놓은 말이다. |
 | | 루카의 응답: 루카는 추기경의 답을 떠올린다(46턴). "용기가 없으면, 두려움보다 무언가를 더 사랑할 때 찾게 된다." 전차 운전사였던 아버지 레나토가 아들에게 책을 읽게 한 이야기가 덧붙는다. |
 | | 변주: 마지막 전화에서 안토넬라는 인용을 비튼다. "용기는 스스로에게 줄 수는 없어요. 하지만 빌려줄 수는 있지요(Ma se lo può prestare)." 그녀가 먼저 실명을 내놓자, 난도도 약속대로 실명을 내놓게 된다. 용기가 사람에서 사람으로 옮겨 간다. 이 화의 제목 '증인들'이 복수인 이유다. |
 | | 대비: 4장면에서 루카가 털어놓는 2009년 발도르사 사건은 정반대 경우다. 이름을 내놓지 않은 목소리들("이웃 여자", "가족의 친구")이 의견만 말했고, 루카는 그것으로 '얼음의 친구'라는 제목을 만들었다. 이름을 건 증언과 익명의 소문의 차이가 1부와 5부를 잇는다. |

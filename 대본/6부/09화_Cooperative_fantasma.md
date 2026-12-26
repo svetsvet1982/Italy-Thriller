@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*5월 12일 수요일 오전 10시, 리플레토 편집국. 다비데의 모니터 셋에 거미줄 같은 도표가 떠 있다. 동그라미 아홉 개가 화살표로 이어지고, 가운데 하나에 'Galassia Servizi'라고 적혀 있다. 루카는 밤새 일하고 와서 소파에서 자고 있다. 신발에 아직 창고 먼지가 묻어 있다.*
+*5월 12일 수요일 오전 10시, 리플레토레 편집국. 다비데의 모니터 셋에 거미줄 같은 도표가 떠 있다. 동그라미 아홉 개가 화살표로 이어지고, 가운데 하나에 'Galassia Servizi'라고 적혀 있다. 루카는 밤새 일하고 와서 소파에서 자고 있다. 신발에 아직 창고 먼지가 묻어 있다.*
 
 1. Davide: (Svegliando Luca con un caffè sotto il naso) Alzati, socio quarantasette. (Pausa) Ho trovato la musica.
 2. Luca: (Aprendo gli occhi, con la voce impastata) Che musica?
@@ -130,7 +130,7 @@
 ---
 
 ### 4장면 (101–130턴)
-*5월 13일 목요일 오전 11시, 리플레토 편집국. 엘레나의 유리방. 스피커폰으로 비고렐리. 마르티나는 오늘 아침 비고렐리 사무실에서 증인으로 진술하고 USB를 제출했다. 리치가 소개한 노동 전문 변호사가 함께 갔다.*
+*5월 13일 목요일 오전 11시, 리플레토레 편집국. 엘레나의 유리방. 스피커폰으로 비고렐리. 마르티나는 오늘 아침 비고렐리 사무실에서 증인으로 진술하고 USB를 제출했다. 리치가 소개한 노동 전문 변호사가 함께 갔다.*
 
 101. Vigorelli: (In vivavoce, con la voce asciutta) Sala. (Pausa) Non ringrazio i giornalisti. (Pausa) Ma oggi devo dire una cosa. (Pausa) Credo che sia la prima volta. (Pausa) La signora Zani mi ha detto che il giornalista le ha detto di non dargli niente. (Pausa) E di venire da me.
 102. Elena: (Guardando Luca) È la regola.

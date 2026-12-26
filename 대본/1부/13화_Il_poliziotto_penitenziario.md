@@ -86,7 +86,7 @@
 *오전 11시, 편집국. 3화에서 공보담당 발리가 약속했던 서면 답변이 도착했다. 다비데는 교도소 대드론 시스템 입찰 공고 기록을 뒤진다.*
 
 61. Elena: (Leggendo un foglio) È arrivata la nota scritta dell'amministrazione penitenziaria. Quella che il dottor Valli aveva promesso «entro quarantotto ore».
-62. Davide: Dopo dieci giorni. Puntualissimi.
+62. Davide: Dopo diciassette giorni. Puntualissimi.
 63. Elena: Ascoltate: «L'Amministrazione è pienamente consapevole del fenomeno e ha da tempo avviato le procedure per l'installazione di sistemi tecnologici avanzati di rilevamento e contrasto.»
 64. Leo: «Da tempo.» Due anni.
 65. Elena: «Si precisa che eventuali ritardi sono imputabili esclusivamente alla ditta aggiudicataria.»
@@ -156,7 +156,7 @@
 123. Ascari: (Alzandosi) Credo che la nostra conversazione possa finire qui. Le farò avere una risposta scritta, se lo ritiene necessario.
 124. Luca: Lo ritengo necessario. Entro quanto?
 125. Ascari: Entro i termini di legge.
-126. Luca: (Alzandosi anche lui) L'ultima volta che il vostro ufficio mi ha promesso una risposta «entro quarantotto ore», è arrivata dopo dieci giorni.
+126. Luca: (Alzandosi anche lui) L'ultima volta che il vostro ufficio mi ha promesso una risposta «entro quarantotto ore», è arrivata dopo diciassette giorni.
 127. Ascari: Allora sarà una bella sorpresa se arriverà prima.
 128. Luca: Un'ultima domanda. Lei è mai stato di notte al terzo raggio di San Vittore? A guardare il cielo?
 129. Ascari: (Sorpreso) Io sono un dirigente amministrativo.
@@ -181,7 +181,7 @@
 142. Tommaso: (Sorride appena) Così.
 143. Luca: (Al telefono, in vivavoce) Ci siete?
 144. Tommaso: Siamo quasi arrivati. Novità?
-145. Luca: L'ultima proroga del sistema anti-drone. Davide l'ha trovata negli atti. L'ha firmata un dirigente del ministero a Roma, tre settimane fa. Il giorno dopo che Brivio aveva detto a sua moglie che voleva smettere.
+145. Luca: L'ultima proroga del sistema anti-drone. Davide l'ha trovata negli atti. L'ha firmata un dirigente del ministero a Roma, più di un mese fa. Il giorno dopo che Brivio aveva detto a sua moglie che voleva smettere.
 146. Sara: Coincidenze.
 147. Luca: Elena vuole che le segniamo tutte.
 148. Tommaso: (Fermando la macchina a cento metri dall'ingresso nord) Siamo arrivati. Il parcheggio. Quello dei cerchi.

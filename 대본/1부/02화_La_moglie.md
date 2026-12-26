@@ -5,7 +5,7 @@
 > 유형: 🤝 관계형 · 150턴
 > 등장인물:
 > - Il Riflettore 팀: 루카 모레티(Luca), 엘레나 살라(Elena), 다비데 리치(Davide), 사라 벤투라(Sara), 토마소 베르톨리(Tommaso, 전화)
-> - 그 밖: 피살자의 아내 안토넬라 브리비오(Antonella, 전직 초등학교 교사)
+> - 그 밖: 피살자의 아내 안토넬라 브리비오(Antonella, 전직 중학교 이탈리아어 교사)
 > 인용: 단테 『신곡』 지옥편 5곡 121–123행 / 역사: 1977년 인드로 몬타넬리 피격 사건
 
 ---
@@ -97,8 +97,8 @@
 76. Antonella: (Asciugandosi gli occhi) Scusatemi. Mi ero promessa di non piangere davanti a due sconosciuti.
 77. Luca: Non deve scusarsi di niente.
 78. Antonella: Sapete cosa mi viene in mente, da ieri? Una cosa che facevo leggere ai miei alunni, quando insegnavo.
-79. Sara: Lei era maestra?
-80. Antonella: Per vent'anni, alle elementari. Dante non era nel programma, ma io leggevo lo stesso qualche verso ai più grandi. Diceva Francesca, all'Inferno: «Nessun maggior dolore / che ricordarsi del tempo felice / ne la miseria.»
+79. Sara: Lei era insegnante?
+80. Antonella: Per vent'anni, alle medie. Dante non era nel programma, ma io leggevo lo stesso qualche verso ai più grandi. Diceva Francesca, all'Inferno: «Nessun maggior dolore / che ricordarsi del tempo felice / ne la miseria.»
 81. Luca: Il quinto canto.
 82. Antonella: Lei lo conosce?
 83. Luca: Me lo faceva leggere il mio maestro. Diceva che è il verso più vero che Dante abbia mai scritto.
@@ -196,7 +196,7 @@
 | | 현대 이탈리아어 풀이: *Non c'è dolore più grande che ricordare il tempo felice quando si è nella sofferenza.* |
 | ④ 배경 | 지옥의 둘째 고리는 애욕의 죄인들이 거센 바람에 끝없이 휩쓸리는 곳이다. 단테가 리미니의 **프란체스카**에게 사연을 묻자, 그녀는 이 말로 이야기를 시작한다. 그녀는 시동생 파올로와 사랑에 빠졌다가 남편에게 함께 죽임을 당했다. 원문에서 이어지는 "e ciò sa 'l tuo dottore"(너의 스승도 그것을 안다)의 '스승'은 단테의 길잡이 베르길리우스로 읽는 것이 일반적이다. 같은 생각은 보에티우스의 『철학의 위안』에도 나온다. |
 | ⑤ 이 화에서의 맥락 | **80–86턴, 몬타넬리 공원 벤치.** |
-| | 누가, 어떻게: 20년 동안 초등학교 교사였던 안토넬라가, 교과 과정에 없는데도 고학년 아이들에게 읽어 주던 구절을 스스로 꺼낸다. |
+| | 누가, 어떻게: 20년 동안 중학교 이탈리아어 교사였던 안토넬라가, 교과 과정에 없는데도 3학년 학생들에게 읽어 주던 구절을 스스로 꺼낸다. |
 | | 의미: 비에 젖어 망가진 결혼사진, 그 빗속에서 웃던 기억이 지금 가장 큰 고통이 되었다. 그녀가 바로 이 구절의 화자인 셈이다. "행복했어요. 그런데 그땐 몰랐어요"(86턴)가 그 고백이다. |
 | | 연결: 루카가 "5곡이죠"라고 알아보고, 스승 시로니가 이 구절을 가장 진실한 시구라 했다고 말한다. 1화의 『신곡』 1곡에 이어 루카와 시로니를 잇는 실이 하나 더 생긴다. |
 | | 이 화의 역할: 범죄자 남편의 아내가 아니라 **한 사람의 슬픔**으로 그녀를 보게 만든다. 91턴 "그러면 그를 두 번 죽이는 셈이에요"로 이어진다. |

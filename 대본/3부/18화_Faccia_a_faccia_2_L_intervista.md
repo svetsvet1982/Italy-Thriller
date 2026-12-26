@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*목요일 오후 5시 40분, 파냐노 보르사니 면방직 공장. 녹슨 방적기 사이에 조명 두 개와 의자 두 개가 놓여 있다. 높은 창으로 저녁 해가 비스듬히 들어온다. 캠프 카메라 한 대와 레오의 카메라 한 대. 발렌티는 3미터 떨어진 낡은 방적기 옆 접이식 의자에 지팡이를 짚고 앉아 있다.*
+*화요일 오후 5시 40분, 파냐노 보르사니 면방직 공장. 녹슨 방적기 사이에 조명 두 개와 의자 두 개가 놓여 있다. 높은 창으로 저녁 해가 비스듬히 들어온다. 캠프 카메라 한 대와 레오의 카메라 한 대. 발렌티는 3미터 떨어진 낡은 방적기 옆 접이식 의자에 지팡이를 짚고 앉아 있다.*
 
 1. Federica: (Controllando l'orologio) Le regole, Moretti. Quaranta minuti. Due telecamere. Pubblicazione integrale, senza tagli. Il candidato può non rispondere. Il cavaliere assiste e non interviene.
 2. Luca: (Sistemando il microfono sul bavero della giacca grigia, con le maniche giuste) D'accordo.
@@ -21,7 +21,7 @@
 6. Leo: (Dietro la sua telecamera, piano) Registro.
 7. Morandini: (Entrando, giacca blu, senza cravatta, stringendo la mano a Luca) Moretti. Finalmente ci vediamo da vicino. I suoi articoli li leggo tutti. Anche quelli che mi fanno arrabbiare. Soprattutto quelli.
 8. Luca: Grazie per l'intervista.
-9. Morandini: (Sedendosi) Ringrazi la par condicio. (Ride) Dopo sabato, non potevo fare altro.
+9. Morandini: (Sedendosi) Ringrazi la par condicio. (Ride) Dopo giovedì, non potevo fare altro.
 10. Federica: (Guardando l'orologio) Diciotto in punto. Si comincia.
 11. Elena: (Fuori, in macchina con Tommaso, ascoltando l'audio dal telefono di Leo, sottovoce) Il primo punto.
 12. Luca: (Respirando) Presidente... candidato Morandini. Lei conosce la storia del Cotonificio Borsani di Pagnano?
@@ -186,7 +186,7 @@
 147. Luca: Perché me lo dice?
 148. Morandini: (Guardando il cotonificio dietro di loro, nero contro il cielo viola) Perché mio padre è caduto da un'impalcatura senza parapetto. E io, stasera, ho capito che ci sto salendo sopra. (Pausa) Non ho prove da darle. Non ho documenti. Se lo scrive domani, la denuncio. Se lo scrive sabato, a campagna chiusa... (Pausa) Faccia quello che crede, Moretti.
 149. Elena: (Dopo che Morandini è risalito in macchina, piano) Sabato è il giorno del silenzio elettorale.
-150. Luca: (Guardando le luci rosse della macchina che si allontana sulla strada della valle) E domenica si vota. (Pausa) Abbiamo tre giorni per trovare un documento. O per decidere di non scrivere niente.
+150. Luca: (Guardando le luci rosse della macchina che si allontana sulla strada della valle) E domenica si vota. (Pausa) Abbiamo quattro giorni per trovare un documento. O per decidere di non scrivere niente.
 
 ---
 

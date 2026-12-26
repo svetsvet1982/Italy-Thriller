@@ -64,7 +64,7 @@
 43. Walter: Con la ristrutturazione paghi molto meno. E nessuno deve chiedere niente ai vicini.
 44. Gemma: Nessuno ci ha chiesto niente. Quando ce ne siamo accorti, avevano già scavato le fondamenta.
 45. Tommaso: (Fotografando la colonna di cemento) E il sole?
-46. Gemma: (Ride amaramente) Il sole? Venga qui, al mio balcone. A giugno, qui c'era il sole fino a sera. Adesso, a metà ottobre, alle undici è già ombra. Quando la torre sarà finita, il sole lo vedrò in fotografia.
+46. Gemma: (Ride amaramente) Il sole? Venga qui, al mio balcone. L'estate scorsa, qui c'era il sole fino a sera. Adesso, a metà luglio, alle undici è già ombra. Quando la torre sarà finita, il sole lo vedrò in fotografia.
 47. Walter: Abbiamo fatto fare uno studio a un architetto in pensione, gratis. Con la torre finita, questo cortile avrà sole diretto quaranta minuti al giorno. D'inverno, zero.
 48. Leo: Zero.
 49. Gemma: Settantacinque anni in questo cortile, ragazzo. Mi sono sposata da qui. Ho cresciuto due figli da qui. Mio marito è uscito da quella porta in una bara. E adesso mi dicono che posso vedere il cielo solo se mi sporgo.

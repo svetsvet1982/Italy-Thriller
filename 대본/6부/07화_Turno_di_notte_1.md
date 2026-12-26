@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*5월 5일 수요일 오후 6시, 리플레토 편집국. 칠판에 카스텔 산 조반니 물류 단지 위성 사진(공개 지도)을 크게 붙였다. 7번 창고에 빨간 동그라미. 그 옆에 엘레나가 적은 규칙 다섯 줄. 4부에서 쓴 규칙을 고쳐 썼다.*
+*5월 5일 수요일 오후 6시, 리플레토레 편집국. 칠판에 카스텔 산 조반니 물류 단지 위성 사진(공개 지도)을 크게 붙였다. 7번 창고에 빨간 동그라미. 그 옆에 엘레나가 적은 규칙 다섯 줄. 4부에서 쓴 규칙을 고쳐 썼다.*
 
 1. Elena: (Indicando la lavagna) Ricci. (Pausa) Le legga lei.
 2. Ricci: (In piedi, con le mani dietro la schiena, come un professore) Uno. (Pausa) Nome vero. Documento vero. (Pausa) Se chiedono un documento, mostra il suo. (Pausa) Se non lo chiedono, non lo offre.

@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–20턴)
-*월요일 아침 8시, 람브라테에서 출발하는 루카의 낡은 판다. 레오가 조수석에 앉아 있다. 목적지는 발레 올로나의 파냐노다. 휴대폰이 울린다.*
+*목요일 아침 8시, 람브라테에서 출발하는 루카의 낡은 판다. 레오가 조수석에 앉아 있다. 목적지는 발레 올로나의 파냐노다. 휴대폰이 울린다.*
 
 1. Leo: (Guardando il telefono) Mio padre. (Rispondendo, in vivavoce) Pa'.
 2. Franco: (Al telefono, con rumore di attrezzi) Leo. Il tuo amico è passato. Sabato mattina. Quello magro con i capelli rasati ai lati.
@@ -69,7 +69,7 @@
 48. Gino: (Pensandoci) La prima volta... l'autunno scorso. Ottobre. Prima della vendemmia di mio cognato. Me lo ricordo perché la signora Fumagalli, quella del forno, me ne parlò mentre le facevo la piega a sua figlia. Era il giorno prima del matrimonio.
 49. Luca: (Fermandosi) Ottobre dell'anno scorso.
 50. Gino: Ottobre. (Pausa) Perché?
-51. Luca: Perché la Drone Valley è stata presentata un mese e mezzo fa. A settembre di quest'anno.
+51. Luca: Perché la Drone Valley è stata presentata meno di un mese fa. A settembre di quest'anno.
 52. Gino: (Smettendo di lavorare, il pettine sospeso) Ah. (Pausa) E loro comprano da un anno.
 53. Ambrogio: (Piano) Sapevano.
 54. Gino: Sapevano. (Riprendendo il pettine) Ambrogio, tu sei un genio. Te l'ho sempre detto.
@@ -175,7 +175,7 @@
 136. Elena: (Piano) Sua madre puliva le scale in Montenapoleone. Non lavorava in un cotonificio.
 137. Luca: Lo so. L'ha detto a Matteo, alla cena.
 138. Elena: Allora una delle due storie non è vera. Oppure lo sono tutte e due, in anni diversi. (Pausa) Verifica. Archivio del cotonificio. Registri del personale, se esistono ancora.
-139. Leo: (Grattandosi il collo) Il comune ha un archivio storico. Il barbiere dice che c'è un'ex maestra che lo tiene. Il giovedì.
+139. Leo: (Grattandosi il collo) Il comune ha un archivio storico. Il barbiere dice che c'è un'ex maestra che lo tiene. Il mercoledì.
 140. Elena: Giovedì. (Pausa) E Luca... insider trading sui terreni non esiste come reato, in Italia. Se uno compra terreni sapendo prima un progetto pubblico, è immorale. Ma se le informazioni le ha avute da un pubblico ufficiale...
 141. Luca: È un'altra cosa. Corruzione. O abuso d'ufficio. O rivelazione di segreti.
 142. Elena: Allora la domanda è: chi lo sapeva a ottobre dell'anno scorso? Non credo che l'abbiano indovinato per caso.
@@ -190,7 +190,7 @@
 
 ---
 
-## 생활 어휘표 — 이발소(barberia)
+## ☕ 생활 어휘표 — 이발소(barberia)
 
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|

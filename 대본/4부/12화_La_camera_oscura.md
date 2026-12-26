@@ -190,7 +190,7 @@
 
 ---
 
-## 생활 어휘표 — 필름 현상(lo sviluppo della pellicola)
+## ☕ 생활 어휘표 — 필름 현상(lo sviluppo della pellicola)
 
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|

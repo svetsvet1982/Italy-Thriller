@@ -26,10 +26,10 @@
 11. Adriana: L'estratto conto. Quello pieno di numeri che non capisco.
 12. Bianca: Quello che dice quanti soldi hai, quanti ne sono entrati e quanti ne sono usciti.
 13. Adriana: (Guardando la nipote) Ma chi te l'ha insegnato?
-14. Bianca: A scuola. Educazione finanziaria. Il giovedì.
+14. Bianca: Al campus estivo. Educazione finanziaria. Il giovedì.
 15. Adriana: Ai miei tempi a scuola s'imparava il latino. Mo' i conti correnti.
-16. Bianca: Il latino lo facciamo ancora, nonna. Il lunedì.
-17. Elena: (Infilandosi il cappotto) Ripassiamo il piano. Uno: apriamo un conto qui a Milano, vicino a casa tua. Due: facciamo arrivare la pensione sul conto nuovo. Tre: chiudiamo quello di Roma, che ti costa dieci euro al mese per niente.
+16. Bianca: Il latino lo facciamo ancora, nonna. Anche al campus. Il lunedì.
+17. Elena: (Infilandosi le scarpe) Ripassiamo il piano. Uno: apriamo un conto qui a Milano, vicino a casa tua. Due: facciamo arrivare la pensione sul conto nuovo. Tre: chiudiamo quello di Roma, che ti costa dieci euro al mese per niente.
 18. Adriana: Dieci euro al mese? Per tenere i soldi miei?
 19. Elena: Canone mensile. Più le commissioni per ogni bonifico.
 20. Adriana: Ladri. (Si mette il cappello) Tuo padre lo diceva sempre. Le banche ti prestano l'ombrello quando c'è il sole e te lo chiedono indietro quando piove.
@@ -144,7 +144,7 @@
 ---
 
 ### 4장면 (116–140턴)
-*오전 10시, 은행 옆 젤라테리아. 10월의 햇살. 비안카는 피스타치오와 초콜릿, 아드리아나는 레몬 한 스쿱. 엘레나는 커피만 마신다.*
+*오전 10시, 은행 옆 젤라테리아. 8월의 햇살. 비안카는 피스타치오와 초콜릿, 아드리아나는 레몬 한 스쿱. 엘레나는 커피만 마신다.*
 
 116. Adriana: Una banca che fa vendere i droni alle nonne. Dove andremo a finire.
 117. Bianca: Nonna, non vende i droni. Vende i soldi per fare i droni.
@@ -210,8 +210,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|
 | conto corrente | 입출금 계좌 | aprire un conto corrente (35) |

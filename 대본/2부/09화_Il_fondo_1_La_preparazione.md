@@ -30,7 +30,7 @@
 15. Tommaso: E quinto?
 16. Ricci: Quinto. (Guardando Luca) Nel momento in cui qualcuno la riconosce, Moretti, lei non finge. Dice chi è, e se ne va. Niente eroismi. La storia la scrivete il giorno dopo.
 17. Luca: D'accordo.
-18. Ricci: Bene. (Prende il cappotto) E un'ultima cosa, che non è una regola, ma un consiglio da vecchio. Chi si traveste per tanto tempo, a volte, non si ricorda più chi era sotto. Fate attenzione.
+18. Ricci: Bene. (Prende la giacca) E un'ultima cosa, che non è una regola, ma un consiglio da vecchio. Chi si traveste per tanto tempo, a volte, non si ricorda più chi era sotto. Fate attenzione.
 19. Sara: Lo so meglio di tutti, avvocato.
 20. Ricci: Lo so che lo sa, dottoressa Ventura. Per questo l'ho detto guardando lui. (Esce)
 21. Elena: (Dopo che la porta si è chiusa) Allora. Chi va?

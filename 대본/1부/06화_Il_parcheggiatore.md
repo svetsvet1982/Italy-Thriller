@@ -139,7 +139,7 @@
 105. Colnaghi: Una tragedia. Abbiamo collaborato con la polizia fin dal primo momento. Abbiamo messo a disposizione tutto.
 106. Luca: Anche le immagini delle telecamere del lato nord?
 107. Colnaghi: Purtroppo quelle telecamere erano guaste. Un problema tecnico.
-108. Luca: Da due settimane. Era stato segnalato?
+108. Luca: Da due settimane, quella notte. Era stato segnalato?
 109. Colnaghi: (Una piccola pausa) Le segnalazioni seguono le procedure. Il tecnico era stato chiamato.
 110. Luca: Quando sarebbe dovuto arrivare?
 111. Colnaghi: Non ho la data sotto mano. Posso farla cercare.

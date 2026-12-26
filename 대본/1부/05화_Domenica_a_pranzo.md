@@ -207,8 +207,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 분야 | 어휘·표현 |
 |---|---|
 | 생선 가게 | la pescheria, le orate, i gamberi rossi, al chilo, da mezzo chilo l'una, pulire, sfilettare, le squame |

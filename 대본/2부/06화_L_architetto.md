@@ -139,7 +139,7 @@
 ---
 
 ### 4장면 (111–135턴)
-*오후 2시 40분, 바 앞 인도. 소르마니가 외투를 걸친다. 비가 그쳤다. 토마소가 조금 떨어져서 길 양쪽을 살핀다.*
+*오후 2시 40분, 바 앞 인도. 소르마니가 재킷을 걸친다. 비가 그쳤다. 토마소가 조금 떨어져서 길 양쪽을 살핀다.*
 
 111. Sormani: Mi date qualche giorno?
 112. Elena: Tutti quelli che le servono.
@@ -149,7 +149,7 @@
 116. Luca: La torre resta. Il pezzo della signora Gemma resta. Continueremo a cercare in altri modi. Ci metteremo più tempo.
 117. Sormani: (Guardando la strada, le lanterne rosse appese sopra la via) Lo sa qual è la cosa più strana? Mi sento meglio. Ho detto ad alta voce, per la prima volta, quello che ho fatto. E il mondo non è crollato.
 118. Elena: Il mondo crolla raramente per una frase vera.
-119. Sormani: Mio padre sarebbe d'accordo. (Si abbottona il cappotto) Vi scrivo io. Dallo stesso indirizzo.
+119. Sormani: Mio padre sarebbe d'accordo. (Si abbottona la giacca) Vi scrivo io. Dallo stesso indirizzo.
 120. Tommaso: (Avvicinandosi) Architetto. Una cosa sola, da vecchio poliziotto.
 121. Sormani: Prego.
 122. Tommaso: Il computer del lavoro e il telefono del lavoro non sono suoi. Sono di Orobica. Tutto quello che c'è dentro, lo possono vedere loro. In qualsiasi momento.

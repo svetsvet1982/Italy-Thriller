@@ -54,7 +54,7 @@
 32. Bianca: (Impaziente) Allora? (Pausa) È brutta?
 33. Renato: (Senza alzare la testa) Signorina. (Pausa) Non è brutta. (Pausa) Questo è il problema.
 34. Elena: (Avvicinandosi) Cosa vuol dire?
-35. Renato: (Prendendo un righello di metallo, misurando i punti della falsa, poi della vera) Tre millimetri e mezzo. (Pausa) Tre millimetri e mezzo. (Pausa) Stessa tensione. Stesso filo. (Pausa) Stessa macchina, quasi certamente. (Pausa) Una Pfaff a colonna. Di quelle industriali.
+35. Renato: (Prendendo un righello di metallo, misurando i punti della falsa, poi della vera) Tre millimetri e mezzo. (Pausa) Tre millimetri e mezzo. (Pausa) Stessa tensione. Stesso filo. (Pausa) Stessa macchina, quasi certamente. (Pausa) Una tedesca a colonna. Di quelle industriali.
 36. Bianca: (Sorpresa) Stessa macchina?
 37. Renato: (Girando la falsa, toccando la pelle) E la pelle... (Pausa) La pelle è vera. (Pausa) Vitello. (Pausa) Un po' più sottile. Un po' più lucida. (Pausa) Ma è vitello. (Pausa) Ritagli. (Pausa) Vede qui? (Indicando una cucitura di giunta nascosta sotto la patta) La vera ha il pannello intero. La falsa ha due pezzi uniti. (Pausa) Pezzi avanzati. Dal taglio della vera.
 38. Elena: (Lentamente) Gli avanzi della vera.

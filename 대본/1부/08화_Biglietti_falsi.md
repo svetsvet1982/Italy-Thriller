@@ -22,7 +22,7 @@
 6. Luca: «Quelli di sopra», diceva il Mago.
 7. Elena: Bene. Scrivi tutto, Leo, con gli orari esatti. Lo facciamo vedere all'avvocato venerdì. (Prende un foglio) Intanto, però, ho una cosa diversa per questa settimana.
 8. Sara: Diversa come?
-9. Elena: Una mail di un lettore. La leggo: «Gentile redazione, ho settantotto anni e mi vergogno a scrivervi. Ho comprato due biglietti per il derby su internet, per il compleanno di mio nipote. Erano falsi. Al tornello ci hanno respinti davanti a tutti.»
+9. Elena: Una mail di un lettore. La leggo: «Gentile redazione, ho settantotto anni e mi vergogno a scrivervi. Ho comprato due biglietti per il derby d'Italia su internet, per il compleanno di mio nipote. Erano falsi. Al tornello ci hanno respinti davanti a tutti.»
 10. Davide: Biglietti falsi per il derby. Ogni anno è la stessa storia.
 11. Elena: Ogni anno la stessa storia, e ogni anno qualcuno ci casca. Continua: «Non voglio i soldi indietro, so che non li rivedrò. Voglio solo che non succeda ad altri nonni.»
 12. Sara: Che tenerezza.
@@ -206,8 +206,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 분야 | 어휘·표현 |
 |---|---|
 | 온라인 구매 | l'annuncio, il venditore, il Marketplace, il bonifico istantaneo, l'IBAN, il PDF, il codice a barre |

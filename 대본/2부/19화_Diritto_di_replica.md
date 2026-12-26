@@ -100,7 +100,7 @@
 ### 3장면 (76–110턴)
 *낮 12시 50분, 피렐로네(롬바르디아 주의회 건물) 앞 광장. 의원들이 점심을 먹으러 나온다. 루카와 레오가 카메라를 들고 기다린다. 그 옆에 다른 기자 두 명도 있다.*
 
-76. Leo: (Sottovoce) Eccolo. Cappotto blu, sciarpa rossa. Con quei due.
+76. Leo: (Sottovoce) Eccolo. Giacca blu, cravatta rossa. Con quei due.
 77. Luca: (Avvicinandosi, con calma) Consigliere Lanzani? Luca Moretti, Il Riflettore. Buongiorno.
 78. Lanzani: (Cinquantadue anni, capelli grigi tagliati corti, abbronzato, sorriso da campagna elettorale. Si ferma, sorpreso solo per un istante) Moretti. Il giornalista della macchina. (Tendendogli la mano) Mi dispiace molto per quello che le è successo. Davvero.
 79. Luca: (Stringendogliela) Grazie. Le abbiamo mandato delle domande martedì. Non ci ha risposto.

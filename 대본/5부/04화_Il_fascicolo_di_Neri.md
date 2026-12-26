@@ -183,7 +183,7 @@
 144. Luca: (Con un mezzo sorriso amaro) Ovviamente.
 145. Fabbri: Moretti. (Pausa) Ancora una cosa. Stucchi, prima di chiudere, mi ha detto una frase. Mi ha chiesto di riferirla al giornalista del Riflettore. (Pausa) Non so perché.
 146. Luca: Quale frase?
-147. Fabbri: (Leggendo dai suoi appunti) «Dica al giornalista che nel duemilanove un altro giornalista mi venne a trovare. Con un taccuino nero. Mi chiese della cassetta. Io non gli risposi. (Pausa) Mi dispiace. Era una brava persona. Aveva un cappotto troppo grande e mangiava pistacchi.»
+147. Fabbri: (Leggendo dai suoi appunti) «Dica al giornalista che nel duemilaquindici un altro giornalista mi venne a trovare. Con un taccuino nero. Mi chiese della cassetta. Io non gli risposi. (Pausa) Mi dispiace. Era una brava persona. Aveva un cappotto troppo grande e mangiava pistacchi.»
 148. Luca: (Immobile, la mano sul taccuino nero)
 149. Fabbri: (Dopo un silenzio) Era Sironi, vero?
 150. Luca: (Con la voce che non c'è quasi più, guardando la pagina con la scritta «Ricordarsi di Lanfranchi») Era Sironi. (Pausa) Era già passato da tutte le porte, dottoressa. (Pausa) Noi stiamo solo bussando di nuovo.
@@ -205,7 +205,7 @@
 | | ② **운송장 0047**(파비아 파산 기록실, 14년 만에 처음 열림). 2009년 11월 16일 11:30 파비아 검찰청 '범죄 증거물 보관소'에서 인수, 'A.S.' 서명, '서류 자료' 400g. **수신: Logistica Padana S.r.l., 지방도 182호, "콜나기 씨 앞", 17일 09:00, 수령 서명 'G.C.'** 증거물이 감시해야 할 창고로 돌아갔다. 다비데의 상업 등기 조회: **잔루카 콜나기(모르타라 출생) = 2005~2011년 Logistica Padana 운영 이사 → 2012년 Logistica Padana가 Stadio Park Service로 이름을 바꾸고 밀라노로 이전.** 1부의 "Conviene essere amici." 같은 회사, 같은 사람, 다른 이름(레모의 라벨). 실바나의 증언: **2012년 가죽 재킷에 짧은 검은 머리의 '친절한' 남자가 영장 없이 장부를 보러 왔다. 초콜릿을 들고. 다시 오지 않았다.** |
 | | ③ **두 목록**: 공식 증거물 목록 23개(2009년 12월 10일 제출) 대 네리 휴대폰 24개. **24번: "VHS, 하역장 카메라, 14~15일 밤, 15일 07:30 확보, 시청함, 미제출, 지시에 따라 택배, 운송장 0047."** 2011년 항소심 검사: "카메라 작동 기록 없음, 확보 영상 없음." 토마소: "남을 위해 증거를 지운 사람은 사라짐의 사본을 남긴다. 상대가 자기를 버릴 날을 위한 보험."(81턴) 칠판의 연대기(scripta manent). 그리고 루카가 덧붙인다. **"2009년 11월 21일 「얼음의 친구」, 그것도 글로 남았다."**(100턴) |
 | | 정정의 원칙: 엘레나 "네 옛 기사는 기억이 아니라 출처로 다뤄라. 사실과 형용사를 갈라 틀린 것만 고쳐라."(111–113턴) 리치 "빚, 약속어음, 광장 다툼은 사실이었다. 전부 거짓이었다고 쓰면 반대 방향으로 같은 실수다."(115턴) "울지 않았다"는 '이유 없는 사실'이다. "독자는 스스로 이유를 채운다. 대개 최악의 것으로."(119턴) 진정제 이야기도 쓰기 전에 확인한다. "사과도 확인한다."(121턴) 루카의 두려움: "반쯤 옳았다는 게 더 무섭다. 어느 쪽 절반인지 모두에게 설명해야 하니까. 스테파노의 어머니에게도."(123–125턴) |
-| | 훅: 'A.S.' = **아르투로 스투키**(77, 비제바노, 1992~2018 파비아 범죄 증거물 보관소). "명령서에 서명했을 뿐. 네리가 가져왔다. 서명은 담당 검사가 아니라 그날 당직 검사의 것이었다(이름은 기억 못 함). 수상한 건 늘 복사해 뒀다, 비제바노 지하실 상자에." 그리고 전언. **"2009년 검은 수첩을 든 다른 기자가 카세트를 물으러 왔다. 대답하지 않았다. 미안하다. 큰 코트에 피스타치오를 먹던 좋은 사람."** "그는 이미 모든 문을 지나갔다. 우리는 다시 두드릴 뿐이다."(150턴) |
+| | 훅: 'A.S.' = **아르투로 스투키**(77, 비제바노, 1992~2018 파비아 범죄 증거물 보관소). "명령서에 서명했을 뿐. 네리가 가져왔다. 서명은 담당 검사가 아니라 그날 당직 검사의 것이었다(이름은 기억 못 함). 수상한 건 늘 복사해 뒀다, 비제바노 지하실 상자에." 그리고 전언. **"2015년 검은 수첩을 든 다른 기자가 카세트를 물으러 왔다. 대답하지 않았다. 미안하다. 큰 코트에 피스타치오를 먹던 좋은 사람."** "그는 이미 모든 문을 지나갔다. 우리는 다시 두드릴 뿐이다."(150턴) |
 | ⑥ 언어 포인트 | **volare / manere**: 라틴어 *volant*(날다)는 이탈리아어 *volano*, *manent*(남다)는 *rimangono*(*manere* → *rimanere*)와 같은 뿌리다. *permanente*(영구적인), *volatile*(휘발성의). |
 | | **agli atti / non risulta agli atti**: '공식 기록에 (없다)'. 법률·행정의 핵심 표현이다. *mettere agli atti*(기록에 남기다), *risultare*(…로 확인되다, 75–77턴). |
 | | 기록·사법 어휘: *ufficio corpi di reato*(범죄 증거물 보관소, 37턴), *fallimento*(파산, 31턴), *visura storica*(상업 등기 이력 조회, 55턴), *depositato in cancelleria*(서기과에 제출된, 66턴), *visionata*(시청함, 70턴), *su disposizione*(지시에 따라, 70턴), *sottrazione di reperti*(증거물 은닉, 133턴), *favoreggiamento*(범인 은닉·방조, 133턴), *magistrato di turno*(당직 검사, 139턴). |

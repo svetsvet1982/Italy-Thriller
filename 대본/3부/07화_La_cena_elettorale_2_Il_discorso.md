@@ -174,14 +174,14 @@
 137. Elena: (Dal tavolo, dove non ha dormito) Leggi.
 138. Matteo: (Leggendo ad alta voce) «Matteo!!! Buongiorno! Non ci crederai. Stamattina il dottor Pessina mi ha chiamato. Ha detto che il presidente Valenti è rimasto colpitissimo da te ieri sera.»
 139. Sara: (Svegliandosi anche lei) Colpitissimo.
-140. Matteo: (Continuando) «E sai cosa ha deciso? Da mercoledì non fai più i volantini. Lavori con me e con il dottor Pessina. Alle relazioni con i donatori! I grandi donatori, quelli delle cene! Ti rendi conto? Il terzo giorno!»
+140. Matteo: (Continuando) «E sai cosa ha deciso? Da lunedì non fai più i volantini. Lavori con me e con il dottor Pessina. Alle relazioni con i donatori! I grandi donatori, quelli delle cene! Ti rendi conto? Dopo una settimana!»
 141. Davide: (Svegliato del tutto) Lo promuovono.
 142. Tommaso: (Dalla poltrona, con gli occhi chiusi) Non lo promuovono. Lo avvicinano.
-143. Matteo: (Leggendo l'ultima riga) «Pessina dice che un ragazzo che pensa deve stare dove si pensa. E che gli piacerebbe molto conoscere anche i tuoi amici di Isola. Ahahah, non so cosa voglia dire, l'ha detto ridendo. A mercoledì!!!»
+143. Matteo: (Leggendo l'ultima riga) «Pessina dice che un ragazzo che pensa deve stare dove si pensa. E che gli piacerebbe molto conoscere anche i tuoi amici di Isola. Ahahah, non so cosa voglia dire, l'ha detto ridendo. A lunedì!!!»
 144. Sala: (Silenzio)
 145. Luca: «I tuoi amici di Isola.»
 146. Elena: (Alzandosi, andando alla lavagna, dove il giorno prima aveva scritto «Valenti — presidente onorario Lumen») Sanno. Sanno e non lo dicono. E invece di cacciarti, ti tirano dentro.
-147. Matteo: (Piano) Allora cosa faccio, mercoledì?
+147. Matteo: (Piano) Allora cosa faccio, lunedì?
 148. Elena: (Scrivendo sotto il nome di Valenti, in piccolo, «tanto fumo») Non lo so ancora, Matteo. Ma ieri sera Valenti ha detto che il giornalismo è tanto fumo e poco arrosto.
 149. Matteo: Sì.
 150. Elena: (Posando il pennarello) Allora noi apriamo il forno. Piano. Con i guanti. E guardiamo cosa sta bruciando.
@@ -199,10 +199,10 @@
 | ③ 번역 | 연기는 많은데 구운 고기는 적다. 빈 수레가 요란하다, 소문난 잔치에 먹을 것 없다. |
 | ④ 배경 | 부엌에서 연기만 자욱하고 막상 접시에 나오는 고기는 손톱만 하다는 그림이다. 말이나 겉모습은 요란한데 실속이 없는 사람, 계획, 행사를 비꼴 때 쓴다. 광고, 정치 공약, 과장된 기사에 대한 비평에서 자주 쓰인다. 비슷한 말로 *Molto rumore per nulla*(셰익스피어 희극 『헛소동』의 이탈리아어 제목)가 있다. |
 | ⑤ 이 화에서의 맥락 | **46–54턴, 서재** / **129턴, 편집국** / **148–150턴.** |
-| | 누가, 어떻게: 발렌티가 언론을 깎아내릴 때 쓴다. "요즘 저널리즘이 그렇소. 연기만 많지. 큰 제목, 사진. 그런데 가 보면 고기는 조금이오. 자기 일 하는 형, 시내에 사무실 있는 세무사. 평범한 일들이지."(48턴) 리플레토의 보도(비아 만초니, 후보의 형, 회계책임자)를 '연기'로 만드는 전략이다. |
+| | 누가, 어떻게: 발렌티가 언론을 깎아내릴 때 쓴다. "요즘 저널리즘이 그렇소. 연기만 많지. 큰 제목, 사진. 그런데 가 보면 고기는 조금이오. 자기 일 하는 형, 시내에 사무실 있는 세무사. 평범한 일들이지."(48턴) 리플레토레의 보도(비아 만초니, 후보의 형, 회계책임자)를 '연기'로 만드는 전략이다. |
 | | 마테오의 반격: 마테오는 즉석에서 '할머니의 말'을 지어내 속담을 뒤집는다. "연기가 많으면 오븐을 열어 봐야 한다. 연기는 뭔가 타고 있다는 뜻이니까."(51턴) 이 말에 아고스티니가 반응하고, 발렌티는 "할머니가 현명하셨군"이라며 처음으로 경계를 드러낸다. 나중에 마테오는 고백한다. "그건 지어낸 말이에요. 오늘 밤 한 유일한 거짓말이에요." 리치의 답: "할머니에 관한 거짓말은 법적 문제가 아니라 문학이오."(130턴) |
 | | 엘레나의 결론: "우리는 오븐을 열 거야. 천천히, 장갑을 끼고. 그리고 뭐가 타는지 보자."(150턴) 서두르지 않고 검증하는 이 팀의 방식을 비유로 다시 말한다. |
-| | 발렌티라는 인물: 이 화에서 그의 화법이 드러난다. 그는 마테오가 기자냐고 **일부러 묻지 않는다**. "묻는다면 당신은 진실을 말하고 떠나거나, 거짓말을 하고 남아야 하오. 나는 둘 다 강요하고 싶지 않소."(34턴) 리플레토의 규칙을 알고, 그것으로 상대를 묶는다. 마치니가 '조르조 브라운'이라는 가명으로 죽었다는 일화로 '변장'을 정당화하고, 중앙역 짐꾼이던 소년 시절("어느 날 가방이 우리 것이 된다")로 자신을 설명한다. 그리고 "질문엔 대가가 있고, 대가는 때로 가장 어린 사람들이 치른다"는 말로 위협한다. 리치의 말처럼 법적으로는 아무것도 아니다. "모든 걸 말하면서 아무것도 말하지 않는다."(122턴) |
+| | 발렌티라는 인물: 이 화에서 그의 화법이 드러난다. 그는 마테오가 기자냐고 **일부러 묻지 않는다**. "묻는다면 당신은 진실을 말하고 떠나거나, 거짓말을 하고 남아야 하오. 나는 둘 다 강요하고 싶지 않소."(34턴) 리플레토레의 규칙을 알고, 그것으로 상대를 묶는다. 마치니가 '조르조 브라운'이라는 가명으로 죽었다는 일화로 '변장'을 정당화하고, 중앙역 짐꾼이던 소년 시절("어느 날 가방이 우리 것이 된다")로 자신을 설명한다. 그리고 "질문엔 대가가 있고, 대가는 때로 가장 어린 사람들이 치른다"는 말로 위협한다. 리치의 말처럼 법적으로는 아무것도 아니다. "모든 걸 말하면서 아무것도 말하지 않는다."(122턴) |
 | ⑥ 언어 포인트 | **arrosto**: 구운 고기(로스트). *arrosto di vitello*(송아지 로스트), *castagne arrosto*(군밤). 형용사로도 쓴다(*pollo arrosto*). |
 | | **fumo**: 연기. *andare in fumo*(연기처럼 사라지다, 수포로 돌아가다), *vendere fumo*(허풍을 팔다), *Non c'è fumo senza arrosto*(아니 땐 굴뚝에 연기 나랴, 이 속담의 반대말 격). |
 | | 역사 일화: 마치니는 1872년 피사의 친구 집에서 '조르조 브라운 박사(dottor Giorgio Brown)'라는 영국인 가명으로 숨어 지내다 죽었다. 자신이 바라던 통일 이탈리아 왕국에서 여전히 수배 중이었기 때문이다. |

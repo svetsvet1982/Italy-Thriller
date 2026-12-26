@@ -11,31 +11,31 @@
 ---
 
 ### 1장면 (1–30턴)
-*일요일 저녁 7시 반, 치타 스투디의 소르마니 아파트. 식탁에 파스타와 샐러드. 거실 한쪽에 업라이트 피아노. 소르마니는 3주째 '강제 휴가' 중이다. 이레네가 포크로 접시를 두드린다.*
+*일요일 저녁 7시 반, 치타 스투디의 소르마니 아파트. 식탁에 파스타와 샐러드. 거실 한쪽에 업라이트 피아노. 소르마니는 한 달째 '강제 휴가' 중이다. 이레네가 포크로 접시를 두드린다.*
 
 1. Irene: Papà, domani vai al lavoro?
 2. Sormani: (Versando l'acqua) No, tesoro. Domani no.
-3. Irene: Sei ancora in vacanza? Da tre settimane? Beato te. Io ho la verifica di geografia.
+3. Irene: Sei ancora in vacanza? Da un mese? Beato te. Io ho ancora tutti i compiti delle vacanze.
 4. Margherita: (Dodici anni, senza alzare gli occhi dal piatto) Non è in vacanza, Irene. Papà è sospeso.
 5. Cristina: (Posando la forchetta) Margherita.
 6. Margherita: Cosa? È vero. L'ho sentito al telefono. «Ferie forzate.» Lo so cosa vuol dire. La mamma di Giulio è stata in ferie forzate prima di essere licenziata.
 7. Irene: (Spaventata) Papà, ti licenziano?
 8. Sormani: (Guardando Cristina, poi le figlie) Nessuno mi licenzia. Non ancora. (Pausa) Ma è vero che non sono in vacanza.
 9. Cristina: Giovanni. Non a cena.
-10. Sormani: Se non a cena, quando? Sono tre settimane che parliamo sottovoce in camera da letto, come se le bambine non avessero orecchie.
+10. Sormani: Se non a cena, quando? È un mese che parliamo sottovoce in camera da letto, come se le bambine non avessero orecchie.
 11. Margherita: Abbiamo le orecchie.
 12. Irene: (Toccandosi le orecchie, seria) Io ne ho due.
 13. Sormani: (Sorridendo nonostante tutto) Lo vedo. (Pausa, poi serio) Bambine. Ascoltatemi. Papà ha fatto una cosa sbagliata al lavoro. Non ha rubato. Non ha fatto male a nessuno con le mani. Ma ha scritto delle cose che non doveva scrivere. Perché gliel'hanno chiesto. E lui ha detto sì.
 14. Irene: Come quando Federico mi ha chiesto di copiare il compito e io gliel'ho fatto copiare?
 15. Sormani: (Colpito) Un po' così. Ma più grande.
 16. Margherita: E adesso?
-17. Sormani: Adesso papà ha deciso di raccontarlo. A tutti. Due settimane fa l'ha raccontato a un magistrato. E domani lo racconterà davanti a una telecamera. Per un giornale.
+17. Sormani: Adesso papà ha deciso di raccontarlo. A tutti. Tre settimane fa l'ha raccontato a un magistrato. E domani lo racconterà davanti a una telecamera. Per un giornale.
 18. Cristina: (Alzandosi bruscamente, portando i piatti in cucina) Me l'avevi promesso. Mi avevi detto che il magistrato bastava.
 19. Sormani: (Seguendola con lo sguardo) Ti avevo detto che ci avrei pensato. Ci ho pensato.
 20. Irene: Papà va in televisione?
 21. Margherita: Non in televisione. Su un giornale online. Con il video. (A suo padre) Quel giornale? Il Riflettore? Quello della signora con il cortile e la torre?
 22. Sormani: (Sorpreso) Come lo sai?
-23. Margherita: L'abbiamo letto in classe. La prof di italiano ce l'ha fatto leggere. Per spiegarci cos'è un articolo di cronaca. (Pausa) La torre... è tua?
+23. Margherita: L'abbiamo letto per i compiti delle vacanze. La prof di italiano ce l'ha fatto leggere. Per spiegarci cos'è un articolo di cronaca. (Pausa) La torre... è tua?
 24. Sormani: (Dopo un lungo silenzio) Ci ho lavorato io. Sì.
 25. Margherita: (Guardandolo, con gli occhi di chi ha dodici anni e capisce più di quanto dovrebbe) Ah.
 26. Irene: Cosa vuol dire «ah»?
@@ -59,7 +59,7 @@
 38. Sormani: Me lo ricordo.
 39. Cristina: Quel giorno ho pensato: questo è un uomo che non mi mentirà mai. (Pausa) Ma l'onestà, a un certo punto, costa. E adesso costa a me. E a loro.
 40. Sormani: Lo so.
-41. Cristina: No, non lo sai. Tu sei a casa da tre settimane. Io vado a scuola tutti i giorni. Le altre mamme mi guardano. Una mi ha chiesto: «Tuo marito è quello di Orobica?» Come si chiede di un malato.
+41. Cristina: No, non lo sai. Tu sei a casa da un mese. Io porto le bambine al centro estivo tutti i giorni. Le altre mamme mi guardano. Una mi ha chiesto: «Tuo marito è quello di Orobica?» Come si chiede di un malato.
 42. Sormani: Mi dispiace.
 43. Cristina: E giovedì scorso, quando quel ragazzo dell'ufficio informatico è venuto a prendere il tuo computer, chi gli ha aperto la porta? Irene. In pigiama. Con il latte in mano. Lei pensava che fosse il postino.
 44. Sormani: (Chiudendo gli occhi) Lo so.
@@ -127,7 +127,7 @@
 100. Sormani: (Colpito, con gli occhi lucidi) Solo più lento.
 101. Margherita: Ho paura, però.
 102. Sormani: Anch'io.
-103. Margherita: Gli altri a scuola diranno cose. Su di te.
+103. Margherita: A settembre, a scuola, gli altri diranno cose. Su di te.
 104. Sormani: Lo so. Cosa risponderai?
 105. Margherita: (Dopo un momento) Che mio padre ha detto la verità. E che loro non sanno neanche cos'è una SCIA.
 106. Sormani: (Ridendo, finalmente) Tu sai cos'è una SCIA?
@@ -160,7 +160,7 @@
 127. Luca: Che diremo la verità su di lui. Tutta. Anche quello che ha fatto di sbagliato. E che nessuno, dopo averci letto, potrà dire che è stato un vigliacco. O un eroe. Diremo che è stato un uomo che a un certo punto ha smesso di dire sì.
 128. Cristina: (Dopo un lungo momento, si gira verso il pianoforte, poi di nuovo verso Luca) Mia figlia di dodici anni gli ha appena detto che, se non parla, è come l'ingegnere del ponte. «Solo più lento.»
 129. Luca: (Piano) Ha una figlia saggia.
-130. Cristina: Ha una figlia che ha letto il vostro giornale in classe. (Pausa) Vuole un caffè?
+130. Cristina: Ha una figlia che ha letto il vostro giornale per i compiti delle vacanze. (Pausa) Vuole un caffè?
 131. Luca: (Sorpreso) Volentieri.
 132. Sormani: (Prendendo il plico) Cosa c'è qui dentro?
 133. Luca: Il consenso. Le condizioni dell'intervista. Cosa possiamo pubblicare e cosa no. Il diritto di rileggere le sue frasi prima della pubblicazione. Ricci ha scritto tutto. Due pagine. In italiano normale.
@@ -178,7 +178,7 @@
 139. Sormani: (Correndo alla porta, aprendola: il pianerottolo è vuoto, la luce delle scale si spegne con un clic) Nessuno.
 140. Cristina: (Raccogliendo la busta, aprendola con le dita che tremano. Dentro c'è una sola fotografia. La guarda. Il viso le diventa bianco)
 141. Sormani: Cosa c'è?
-142. Cristina: (Girandogliela. È una foto delle due bambine davanti al cancello della scuola, con gli zaini, che ridono. Scattata da lontano. Sul retro, a pennarello, poche parole)
+142. Cristina: (Girandogliela. È una foto delle due bambine davanti al cancello del centro estivo, con gli zaini, che ridono. Scattata da lontano. Sul retro, a pennarello, poche parole)
 143. Sormani: (Leggendo il retro, a voce bassissima) «Che belle bambine. Domani resti a casa, architetto.»
 144. Cristina: (Si siede sul divano. Guarda la foto. Poi la porta. Poi il pianoforte. Non piange)
 145. Sormani: (Inginocchiandosi davanti a lei) Cristina. Chiamo il magistrato. Adesso. E Moretti. Domani non vado. Non vado. Hai ragione tu. Non sono Enea. Non vado.
@@ -203,7 +203,7 @@
 | ⑤ 이 화에서의 맥락 | **45–58턴, 부엌** / **145–150턴, 거실.** |
 | | 누가, 어떻게: 아내 크리스티나가 묻는다. "회사에 수백 명이 있고 다들 알았는데, 왜 당신이 말해야 해? 누가 당신에게 그 일을 맡겼어?" 소르마니는 아버지의 『신곡』에서 답을 꺼낸다. 단테가 베르길리우스에게 한 바로 그 질문이다. 크리스티나가 "그럼 당신의 세 여인은 누구냐"고 묻자, 그는 답한다. 그늘에서 이불을 너는 81세 젬마, 먼저 검사에게 가라고 한 기자 엘레나, 그리고 오늘 저녁 "아(Ah)"라고 말한 열두 살 딸(56턴). |
 | | 딸의 목소리: 다리를 지은 할아버지의 사진을 방에 붙여 둔 마르게리타가 아버지의 결심을 대신 말해 준다. "말하지 않으면 다리의 그 엔지니어랑 같아. 더 느릴 뿐이지(Solo più lento)."(99턴) 6화의 다리와 침묵이 3대에 걸쳐 이어진다. |
-| | 반전: 밤 11시 10분, 문 밑으로 두 딸이 학교 앞에서 웃는 사진이 들어온다. 뒤에는 "예쁜 아이들이네. 내일은 집에 있어요, 건축가 양반." 소르마니는 무너져 "나는 아이네이아스가 아니야, 안 갈게"라고 말한다. 그 순간 크리스티나가 바뀐다. "5분 전까지는 당신이 말할까 봐 무서웠어. 이제는 당신이 입을 다물면 무슨 일이 생길지가 무서워. 밤에 우리 건물에 들어와 우리 딸들을 찍는 사람들은 당신이 침묵한다고 멈추지 않아. 모두가 그들이 누군지 알 때만 멈춰."(148턴) 1부 17화 렌티의 딸 협박이 렌티를 멈추게 했다면, 여기서는 협박이 가족을 일으켜 세운다. |
+| | 반전: 밤 11시 10분, 문 밑으로 두 딸이 여름 캠프(centro estivo) 앞에서 웃는 사진이 들어온다. 뒤에는 "예쁜 아이들이네. 내일은 집에 있어요, 건축가 양반." 소르마니는 무너져 "나는 아이네이아스가 아니야, 안 갈게"라고 말한다. 그 순간 크리스티나가 바뀐다. "5분 전까지는 당신이 말할까 봐 무서웠어. 이제는 당신이 입을 다물면 무슨 일이 생길지가 무서워. 밤에 우리 건물에 들어와 우리 딸들을 찍는 사람들은 당신이 침묵한다고 멈추지 않아. 모두가 그들이 누군지 알 때만 멈춰."(148턴) 1부 17화 렌티의 딸 협박이 렌티를 멈추게 했다면, 여기서는 협박이 가족을 일으켜 세운다. |
 | ⑥ 언어 포인트 | **venirvi**: *venire* + *vi*(거기에 = *ci*의 문어형). 현대어로 *venirci*. **'l = il / lo**: *chi 'l concede* = *chi lo concede*(누가 그것을 허락하나). 시에서 모음 앞의 생략. |
 | | **Io non Enëa, io non Paulo sono**: 동사 *sono*를 문장 끝으로 보낸 도치. 현대어로 *Io non sono Enea, io non sono Paolo*. 이탈리아 시에서는 리듬과 강조를 위해 어순을 자주 바꾼다. |
 | | 가족·감정 어휘: *ferie forzate*(강제 휴가, 6턴), *sospeso*(정직된, 4턴), *mutuo*(주택담보대출, 32턴), *fare finta di niente*(아무 일 없는 척하다, 32턴), *bocciare*(낙제시키다, 37턴), *strofinaccio*(행주, 46턴), *viltà / vigliacco*(비겁함 / 비겁한 사람, 127턴), *avere la coscienza sporca / una torre sulla coscienza*(양심의 가책 / 양심 위의 탑, 70턴). |

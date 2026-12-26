@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*토요일 아침 8시, 편집국. 마테오가 어제 페시나와의 5분 면담을 보고한다. 모두 그를 둘러싸고 있다.*
+*월요일 아침 8시, 편집국. 마테오가 토요일에 있었던 페시나와의 5분 면담을 보고한다. 모두 그를 둘러싸고 있다.*
 
 1. Elena: Allora. Cinque minuti con Pessina. Racconta. Tutto, parola per parola.
 2. Matteo: (Ancora pallido) Erano sette minuti. Li ho contati. Mi ha offerto un caffè. Mi ha chiesto da dove venivo. Genova. Cosa avevo studiato. Scienze politiche. Poi mi ha guardato e ha detto: «Ilaria mi dice che lei conosce Mazzini a memoria.»
@@ -177,7 +177,7 @@
 
 139. Matteo: (Al telefono, agitato) Leo. Sei ancora sveglio? Scusa.
 140. Leo: Sto tornando a casa. Cosa c'è?
-141. Matteo: Ilaria mi ha appena scritto. Domani mattina mi vuole in sede alle otto. Prima degli altri.
+141. Matteo: Ilaria mi ha appena scritto. Giovedì mattina mi vuole in sede alle otto. Prima degli altri.
 142. Leo: Perché?
 143. Matteo: Dice che il dottor Pessina ha bisogno di una persona fidata per un lavoro delicato. Ha chiesto di me. Per nome. «Il ragazzo che pensa.»
 144. Leo: Che lavoro?

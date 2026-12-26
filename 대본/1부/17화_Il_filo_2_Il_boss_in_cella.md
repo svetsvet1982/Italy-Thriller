@@ -50,8 +50,8 @@
 27. Fabbri: Grazie. Le farò avere un verbale di consegna. (Più distesa) Adesso posso farvi una domanda io? Fuori verbale.
 28. Ricci: Fuori verbale non esiste, dottoressa. Ma può fare la domanda.
 29. Fabbri: (Quasi sorridendo) Lei non cambia mai, avvocato. (A Luca) Da quanto tempo lavorate su questa storia?
-30. Luca: Due settimane. Da quando hanno trovato Massimo Brivio nel parcheggio dello stadio.
-31. Fabbri: E in due settimane siete arrivati a una cella di San Vittore.
+30. Luca: Tre settimane. Da quando hanno trovato Massimo Brivio nel parcheggio dello stadio.
+31. Fabbri: E in tre settimane siete arrivati a una cella di San Vittore.
 32. Luca: Siamo arrivati a un nome. Carmine Barresi.
 33. Fabbri: (Smettendo di scrivere) Lei sa chi è Carmine Barresi?
 34. Luca: So quello che c'è nelle sentenze. Associazione mafiosa, quindici anni. In attesa di trasferimento da tre anni.
@@ -153,9 +153,9 @@
 ---
 
 ### 3장면 · 반전 (121–140턴)
-*같은 차고. 렌티가 처음으로 끝까지 말한다. 3주 동안 아무에게도 하지 못한 이야기다.*
+*같은 차고. 렌티가 처음으로 끝까지 말한다. 한 달 동안 아무에게도 하지 못한 이야기다.*
 
-121. Lenti: (Dopo un lungo silenzio) Tre settimane fa è venuto da me Massimo Brivio.
+121. Lenti: (Dopo un lungo silenzio) Un mese fa è venuto da me Massimo Brivio.
 122. Luca: (Gelato) Brivio è venuto da te?
 123. Lenti: Fuori dal carcere, alla fine del mio turno. Era disperato. Mi ha detto che voleva smettere. Che nei pacchi non c'erano più solo telefoni, e che il drone nuovo, quello grande, non serviva al carcere.
 124. Tommaso: E cosa voleva da te?
@@ -208,7 +208,7 @@
 | | 누가, 어떻게: 도박 빚 때문에 보스 돈 카르미네의 지시를 따라 감시 모니터를 '덜 보고' 마당 불을 3분씩 꺼 주던 교정 경찰 렌티가, 자신을 몰아붙이는 기자들에게 이 속담으로 조직의 구조를 털어놓는다. "나는 꼬리, 돈 카르미네는 몸통, 머리는 한 번도 본 적이 없다." 꼬리, 몸통, 머리로 이어지는 생선의 비유가 조직도가 된다. |
 | | 의미: 1부의 사람들은 모두 '꼬리' 쪽에 있었다. 주차요원 난도, 소년 케빈, 매점 주인 오르넬라, 교정 경찰 렌티. 이들을 처벌하는 것만으로는 아무것도 바뀌지 않는다. 진짜 냄새의 근원은 돈이 나오는 '머리'다. |
 | | 엘레나의 반복: 엘레나가 이 속담을 다시 말하며 "머리는 아직 보지 못했다"고 덧붙인다(143턴). 1부 결말에서 Falco Systems라는 이름으로 머리가 처음 모습을 드러낸다. |
-| | 렌티의 반전: 브리비오가 3주 전 렌티를 찾아와 도움을 청했고, 렌티가 겁에 질려 그 사실을 보스에게 알렸다. 생선의 '꼬리'가 한 작은 배신이 사람을 죽게 했다. 꼬리에도 책임은 있다. 루카는 "그를 죽인 건 때린 사람과 명령한 사람"이라고 말하면서도, 렌티에게 "아직 옳은 일을 할 수 있다"고 말한다(130턴). |
+| | 렌티의 반전: 브리비오가 사망 일주일 전, 지금으로부터 한 달 전에 렌티를 찾아와 도움을 청했고, 렌티가 겁에 질려 그 사실을 보스에게 알렸다. 생선의 '꼬리'가 한 작은 배신이 사람을 죽게 했다. 꼬리에도 책임은 있다. 루카는 "그를 죽인 건 때린 사람과 명령한 사람"이라고 말하면서도, 렌티에게 "아직 옳은 일을 할 수 있다"고 말한다(130턴). |
 | ⑥ 언어 포인트 | **puzzare**: '악취가 나다'. *puzzare di bruciato*(탄내가 나다 = 수상하다)는 관용구로 아주 자주 쓴다. 명사는 *la puzza*(악취). 반대말은 *profumare*(좋은 향이 나다). |
 | | **dalla testa**: '머리에서부터'. 출발점의 da다. *cominciare dalla fine*(끝에서부터 시작하다). |
 | | 함께 배우는 표현: *andare dritto al punto*(바로 본론으로 들어가다, 13턴), *fuori verbale*(기록에 남기지 않고, 27턴), *chiudere un occhio*(눈감아 주다, 125턴), *prendere a rate*(할부로 사다, 95턴), *fare un altro effetto*(느낌이 다르다, 73턴), *sentirsi la coscienza a posto*(양심이 편하다). |

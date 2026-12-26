@@ -1,6 +1,6 @@
 # INCHIOSTRO E OMBRE — 9부 LA RETE · 18화
 
-## Dieci anni fa (2) — Il video (10년 전 2: 영상)
+## Dodici anni fa (2) — Il video (12년 전 2: 영상)
 
 > 유형: 🔍 추리형 · 150턴 · 회수: 9·10화(이보·루포니), 15·17화(검은 상자, 노빌리)
 > 시점: 2028년 4월 6일 목요일

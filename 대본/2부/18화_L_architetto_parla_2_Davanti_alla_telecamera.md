@@ -45,8 +45,8 @@
 ### 2장면 (26–100턴)
 *녹화가 시작된다. 소르마니의 목소리는 처음에는 떨리지만, 점점 차분해진다.*
 
-26. Sormani: Mi chiamo Giovanni Sormani. Ho quarantasei anni. Sono architetto. Da sei anni sono il responsabile dei progetti di Milano per il Gruppo Edile Orobica. (Pausa) O almeno lo ero, fino a tre settimane fa.
-27. Luca: Cosa è successo tre settimane fa?
+26. Sormani: Mi chiamo Giovanni Sormani. Ho quarantasei anni. Sono architetto. Da sei anni sono il responsabile dei progetti di Milano per il Gruppo Edile Orobica. (Pausa) O almeno lo ero, fino a un mese fa.
+27. Luca: Cosa è successo un mese fa?
 28. Sormani: Mi hanno messo in ferie forzate. Il giorno dopo il mio primo incontro con un giornalista. Il vostro. E giovedì scorso, un tecnico dell'azienda è venuto a casa mia a prendere il computer e il telefono di lavoro. Ha aperto mia figlia di nove anni.
 29. Luca: Ci racconta cosa faceva, nel suo lavoro, che ora considera sbagliato?
 30. Sormani: (Respirando) Ogni progetto edilizio che cambia l'aspetto della città deve passare dalla Commissione per il paesaggio del Comune. È una commissione di esperti. Deve dare un parere indipendente. Il progettista prepara una relazione tecnica. Questo è normale. Io facevo questo.
@@ -88,7 +88,7 @@
 66. Sormani: La fiducia. La fiducia che le regole valgano per tutti. Che una commissione di esperti sia davvero una commissione di esperti. Che un terreno pubblico venga venduto al prezzo giusto. Quando quella fiducia crolla, non muore nessuno subito. Ma la gente smette di credere che valga la pena rispettare le regole. E allora, piano piano, crolla tutto il resto.
 67. Luca: (Piano) Lei ha due figlie.
 68. Sormani: Ho due figlie. Dodici e nove anni.
-69. Luca: Ieri sera, a casa vostra, qualcuno ha infilato sotto la porta una foto delle sue figlie davanti alla scuola. Con un messaggio: «Domani resti a casa.»
+69. Luca: Ieri sera, a casa vostra, qualcuno ha infilato sotto la porta una foto delle sue figlie davanti al centro estivo. Con un messaggio: «Domani resti a casa.»
 70. Sormani: (Annuendo, con la mascella serrata) Sì.
 71. Luca: E lei è qui.
 72. Sormani: Sono qui. (Pausa) Non per coraggio. Mia moglie, quando ha visto quella foto, ha detto una cosa che io non avevo capito. Che quelle persone non si fermano perché stai zitto. Si fermano solo quando tutti sanno chi sono.

@@ -110,7 +110,7 @@
 80. Matteo: (Piano) «Lanzi Ettore. (Pausa) Nato a Brescia. (Pausa) Millenovecentosessantuno. (Pausa) Consigliere indipendente dal duemilaventi.»
 81. Tommaso: (Dopo un lungo silenzio) Lanzi.
 82. Elena: (Girandosi verso di lui) Lo conosci?
-83. Tommaso: (Piano) Lo conoscevo. (Pausa) Di nome. (Pausa) Quando ero in polizia. (Pausa) Negli anni novanta. (Pausa) Era nei servizi militari. (Pausa) Un colonnello. (Pausa) Lo chiamavano tutti «il Colonnello». (Pausa) Con la C maiuscola. (Pausa) Come se ce ne fosse uno solo.
+83. Tommaso: (Piano) Lo conoscevo. (Pausa) Di nome. (Pausa) Quando ero in polizia. (Pausa) Negli anni novanta. (Pausa) Era nei servizi militari. (Pausa) Un giovane ufficiale. (Pausa) Ma lo chiamavano già tutti «il Colonnello». (Pausa) Con la C maiuscola. (Pausa) Come se ce ne fosse uno solo.
 84. Luca: (Con la voce che si stringe) Il Colonnello.
 85. Davide: (Cercando) Ettore Lanzi. (Pausa) Colonnello in congedo. (Pausa) Dal duemiladiciassette. (Pausa) E... (Pausa) Sito di Lumen Security. (Pausa) Pagina «Chi siamo». (Pausa) «Comitato consultivo: Col. (r) Ettore Lanzi, esperto di sicurezza.»
 86. Sara: (Piano) Lumen Security.

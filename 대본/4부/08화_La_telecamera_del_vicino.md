@@ -183,7 +183,7 @@
 144. Elena: Il signor Giroldi pensava che il ladro passasse davanti alla porta della vicina. (Pausa) Noi, per due giorni, abbiamo guardato te.
 145. Matteo: (Piano) E il ragazzo con il casco era un altro.
 146. Elena: Il ragazzo con il casco è sempre un altro. (Pausa) Ma per vederlo, bisogna guardare tutta la registrazione. Non solo il momento in cui si apre la porta.
-147. Sara: (Dalla sua scrivania, senza girarsi) Scritto da un Goldoni moderno.
+147. Sara: (Messaggio vocale dal palazzo di giustizia, che Matteo fa partire sul telefono, sottovoce, fra un'udienza e l'altra) Scritto da un Goldoni moderno.
 148. Matteo: (Ridendo, poi guardando la scrivania vuota di Giorgio vicino alla finestra, con il giornale piegato e la tazza lavata) Elena. La registrazione di Giorgio... da quando dobbiamo guardarla?
 149. Elena: (Seguendo il suo sguardo) Da molto prima di maggio. (Pausa) Da prima di te. Da prima di me. (Pausa) Forse dal millenovecentoottantatré.
 150. Matteo: (Guardando la tazza lavata, capovolta sul piattino, come la lascia ogni sera) In via Lecco. Con Sironi.

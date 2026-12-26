@@ -101,7 +101,7 @@
 73. Sara: (Dopo un momento) Un laboratorio di borse. (Pausa) Vicino a Lodi.
 74. Wilma: (Lasciandole le mani, tornando alla sedia, riprendendo lo scucitore, con la voce che si fa amara) Le borse. (Pausa) Allora sai già tutto. (Pausa) Guarda qui.
 75. Sara: (Avvicinandosi al costume del ragazzo, un abitino nero da collegiale degli anni venti)
-76. Wilma: (Indicando la cucitura del fianco con lo scucitore) Guarda. (Pausa) Tre millimetri e mezzo. (Pausa) Macchina industriale. (Pausa) Pfaff a colonna, scommetto. (Pausa) Bello. Dritto. (Pausa) E sbagliato.
+76. Wilma: (Indicando la cucitura del fianco con lo scucitore) Guarda. (Pausa) Tre millimetri e mezzo. (Pausa) Macchina industriale. (Pausa) Tedesca a colonna, scommetto. (Pausa) Bello. Dritto. (Pausa) E sbagliato.
 77. Sara: (Piano) Sbagliato?
 78. Wilma: Sbagliato. (Pausa) Perché un abito di scena non si cuce come una borsa. (Pausa) Un abito di scena viene cucito con i margini larghi. (Pausa) Tre centimetri, dentro. (Pausa) Perché l'attore ingrassa, dimagrisce, suda. (Pausa) Perché fra un mese l'abito lo mettono a un altro attore. (Pausa) Un abito di scena deve poter cambiare corpo. (Pausa) Come un personaggio.
 79. Sara: (Guardando il margine interno: due millimetri, rifilato a filo) Questi hanno tagliato i margini.

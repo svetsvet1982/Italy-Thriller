@@ -16,9 +16,9 @@
 1. Elena: Prima cosa. Sormani stamattina è andato da un avvocato. Una collega che gli ha indicato Ricci. Mercoledì andranno insieme in procura.
 2. Luca: Lo ha deciso davvero.
 3. Elena: Lo ha deciso. E ha chiesto di non sentirci fino a dopo mercoledì. Rispettiamolo.
-4. Davide: Seconda cosa. Il pezzo sullo stadio. Centomila lettori in tre giorni. E il calcolo di Pagnoncelli l'hanno scaricato in dodicimila.
+4. Davide: Seconda cosa. Il pezzo sullo stadio. Centomila lettori in tre giorni. E il calcolo di Pagnozzi l'hanno scaricato in dodicimila.
 5. Sara: Dodicimila persone che rifanno un conto di una perizia immobiliare. In Italia. Di venerdì sera.
-6. Davide: Tre l'hanno contestato. Due avevano ragione su un dettaglio, e abbiamo corretto. Pagnoncelli era felicissimo. Mi ha scritto una mail in maiuscolo: «FINALMENTE QUALCUNO CHE CONTROLLA.»
+6. Davide: Tre l'hanno contestato. Due avevano ragione su un dettaglio, e abbiamo corretto. Pagnozzi era felicissimo. Mi ha scritto una mail in maiuscolo: «FINALMENTE QUALCUNO CHE CONTROLLA.»
 7. Elena: E il Comune?
 8. Davide: Comunicato. «La procedura di alienazione si è svolta nel pieno rispetto delle norme, a seguito di un avviso pubblico di manifestazione di interesse aperto a tutti gli operatori.»
 9. Luca: «Aperto a tutti.»
@@ -113,7 +113,7 @@
 86. Luca: È il lavoro. (Pausa) Ma capisco cosa vuoi dire. Ti manca la parte.
 87. Sara: (Guardando fuori) Mi manca essere qualcun altro. Lo so che è strano. Quando ero Lisa, avevo paura tutto il tempo. Ma ero viva in un modo diverso. Ogni parola contava.
 88. Luca: E il dottore? Il telefono con l'applicazione? Le minacce?
-89. Sara: Ci penso ogni notte. (Si stringe la tazza) Se mi avessero chiesto, il giorno dopo il derby, se volevo rifarlo, avrei detto mai più. Adesso, un mese dopo, direi... dipende da chi devo essere.
+89. Sara: Ci penso ogni notte. (Si stringe la tazza) Se mi avessero chiesto, il giorno dopo il derby, se volevo rifarlo, avrei detto mai più. Adesso, qualche mese dopo, direi... dipende da chi devo essere.
 90. Luca: (Guardandola a lungo) Elena non ti farà entrare in un'altra curva.
 91. Sara: Non voglio un'altra curva. (Si gira verso di lui) Ma questa storia, prima o poi, avrà bisogno di qualcuno che entri dentro. Nelle stanze dove si decide. Le «altre stanze» di Valsecchi. Le cene della fondazione di Montanari.
 92. Luca: In quelle stanze non entra un'ex barista di Bergamo.
@@ -139,7 +139,7 @@
 ---
 
 ### 4장면 (111–135턴)
-*수요일 저녁 6시 반, 산탐브로조 대성당 회랑. 엘레나와 다비데가 기다린다. 브람빌라는 59세, 낡은 회색 외투를 입고 있고, 계속 출입구 쪽을 돌아본다. 전화로 두 번 거절한 끝에 나왔다.*
+*수요일 저녁 6시 반, 산탐브로조 대성당 회랑. 엘레나와 다비데가 기다린다. 브람빌라는 59세, 낡은 회색 재킷을 입고 있고, 계속 출입구 쪽을 돌아본다. 전화로 두 번 거절한 끝에 나왔다.*
 
 111. Brambilla: Ho dieci minuti. Ho detto a mia moglie che passavo in farmacia.
 112. Elena: Dieci minuti bastano, dottor Brambilla. Grazie di essere venuto.

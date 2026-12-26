@@ -47,13 +47,13 @@
 ---
 
 ### 2장면 (31–70턴)
-*오후 3시 50분. 학교가 일찍 끝난 비안카가 할머니 집에 들어온다. 배낭을 내려놓다가, 수화기를 귀에 대고 울고 있는 할머니와 탁자 위의 금반지, 귀걸이, 지폐 봉투를 본다.*
+*오후 3시 50분. 여름 캠프(campus estivo)가 일찍 끝난 비안카가 할머니 집에 들어온다. 배낭을 내려놓다가, 수화기를 귀에 대고 울고 있는 할머니와 탁자 위의 금반지, 귀걸이, 지폐 봉투를 본다.*
 
-31. Bianca: (Allegra) Nonna! Ci hanno fatto uscire prima, la prof di matematica è malata... (Si ferma) Nonna? Che succede?
+31. Bianca: (Allegra) Nonna! Ci hanno fatto uscire prima dal campus, la prof di matematica è malata... (Si ferma) Nonna? Che succede?
 32. Adriana: (Coprendo la cornetta con la mano, sottovoce, disperata) È tua madre. Ha avuto un incidente. È dai carabinieri.
 33. Bianca: (Impallidendo) La mamma?
 34. Voce: (Dalla cornetta) Signora? C'è qualcuno lì con lei?
-35. Adriana: (Alla cornetta) Sì, è... la mia nipotina. È tornata da scuola.
+35. Adriana: (Alla cornetta) Sì, è... la mia nipotina. È tornata dal campus.
 36. Voce: (Più veloce, più duro) La faccia andare in un'altra stanza, signora. Non deve sentire. Per il bene di sua madre.
 37. Bianca: (Guardando la busta, i gioielli, i soldi sul tavolo. Poi la nonna. Poi la cornetta. Qualcosa cambia nei suoi occhi)
 38. Adriana: (A Bianca, con la voce rotta) Bianca, vai in camera tua, per favore.
@@ -110,7 +110,7 @@
 83. Adriana: Allora la saluto. E le dico una cosa che diceva mia madre. A Roma. Chi nasce tondo non muore quadrato. Lei è nato truffatore, e morirà truffatore. Ma oggi, con me, ha perso. (Chiude la cornetta con un colpo secco)
 84. Bianca: (Corre ad abbracciarla) Nonna!
 85. Adriana: (Stringendola forte, e soltanto adesso cominciando a tremare davvero) Bianca mia. Bianca mia. Se non fossi arrivata tu...
-86. Bianca: Se non mi avessero fatto uscire prima da scuola...
+86. Bianca: Se non mi avessero fatto uscire prima dal campus...
 87. Adriana: Allora benedetta la professoressa di matematica malata.
 88. Marconi: (Bussando alla porta socchiusa. Un uomo in divisa, cinquant'anni, baffi grigi) Signora Adriana? Maresciallo Marconi. Carabinieri. Quelli veri.
 89. Adriana: (Aprendo, guardandolo dalla testa ai piedi) Mi faccia vedere il tesserino.

@@ -5,7 +5,7 @@
 > 유형: 📰 보도형 · 150턴
 > 등장인물:
 > - Il Riflettore 팀: 다비데(Davide), 엘레나(Elena), 루카(Luca), 사라(Sara), 토마소(Tommaso), 레오(Leo)
-> - 리치 변호사(Ricci), 테스토리 변호사(Testori, 전화), 주의원 란차니(Lanzani), 파뇬첼리(Pagnoncelli, 전화), 기자들
+> - 리치 변호사(Ricci), 테스토리 변호사(Testori, 전화), 주의원 란차니(Lanzani), 파뇨치(Pagnozzi, 전화), 기자들
 > 인용: 역사 — 1982년 6월, 암브로시아노 은행 회장 로베르토 칼비와 런던 블랙프라이어스 다리
 
 ---
@@ -78,7 +78,7 @@
 57. Tommaso: Vengo con te. E Leo, la telecamera.
 58. Davide: (Mandando la mail con le domande) Domande inviate alla segreteria di Lanzani. Ore dieci e cinquantasei. Un'ora per rispondere.
 59. Elena: (Guardando l'orologio) Un'ora. È più di quanto lui abbia dato ai residenti della Ghisolfa.
-60. Pagnoncelli: (Al telefono di Davide, in vivavoce, urlando come nelle sue mail) RAGAZZO! HO LETTO TUTTO! LA MAPPA È PERFETTA! MANCA SOLO UNA COSA IN CIMA!
+60. Pagnozzi: (Al telefono di Davide, in vivavoce, urlando come nelle sue mail) RAGAZZO! HO LETTO TUTTO! LA MAPPA È PERFETTA! MANCA SOLO UNA COSA IN CIMA!
 61. Davide: (Sorridendo) Lo so, ingegnere. Ci stiamo lavorando.
 
 ---
@@ -117,7 +117,7 @@
 90. Collega: (Il giornalista d'agenzia del giorno prima, avvicinandosi a Luca) Moretti. Il documento. Ce lo mandate?
 91. Luca: Fra mezz'ora è sul nostro sito. Con la foto, il bilancio di Falco e la dichiarazione firmata di Alessia. Potete citarci.
 92. Collega: (Con un mezzo sorriso) Siete un giornale piccolo.
-93. Luca: Undicimila abbonati, un mese fa. Oggi più di quindicimila.
+93. Luca: Undicimila abbonati, qualche mese fa. Oggi più di quindicimila.
 94. Collega: Piccolo, ma rumoroso.
 95. Tommaso: (Prendendo Luca per un braccio, guidandolo verso l'uscita) Andiamo. Prima che qualcuno si ricordi che hai una scorta e io ho sessant'anni.
 96. Luca: Cinquantasei.
@@ -168,8 +168,8 @@
 *밤 9시 반. 다들 집에 가려고 일어나는데, 레오가 켜 둔 TV에서 특보가 나온다.*
 
 131. Voce della TV: «...Edizione straordinaria. Il presidente della Regione Lombardia ha annunciato questa sera le proprie dimissioni. Lo scandalo che ha travolto il consigliere Lanzani, decisivo per la tenuta della maggioranza, ha reso impossibile, secondo il presidente, "proseguire con la serenità necessaria".»
-132. Sara: (Fermandosi con il cappotto a metà) Le dimissioni del presidente?
-133. Voce della TV: «...La legge prevede elezioni anticipate. Secondo le prime indicazioni, i lombardi torneranno alle urne fra sessanta giorni.»
+132. Sara: (Fermandosi con la giacca a metà) Le dimissioni del presidente?
+133. Voce della TV: «...La legge prevede elezioni anticipate. Secondo le prime indicazioni, i lombardi torneranno alle urne fra poco più di due mesi.»
 134. Davide: Sessanta giorni.
 135. Tommaso: (Rimettendosi a sedere) Una campagna elettorale. Proprio adesso.
 136. Elena: (Guardando la televisione, immobile, con un'espressione che nessuno di loro le ha mai visto) Sessanta giorni.

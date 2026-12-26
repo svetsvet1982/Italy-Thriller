@@ -54,7 +54,7 @@
 33. Franco: (Versando il caffè in quattro bicchierini spaiati) Zitto e bevi. (A Matteo) E tu chi sei?
 34. Matteo: Matteo. Lavoro con Leo.
 35. Franco: Un altro giornalista. (Sospirando) Questa bottega diventa una redazione.
-36. Sam: (Senza alzare gli occhi dalla ruota) Leo. Giovedì sera. Dopo l'intervista al cotonificio.
+36. Sam: (Senza alzare gli occhi dalla ruota) Leo. Martedì sera. Dopo l'intervista al cotonificio.
 37. Leo: (Sedendosi davanti a lui, su una cassa) Raccontami.
 38. Sam: Agostini è arrivato al capannone alle undici di sera. Con due persone che non avevo mai visto. Parlavano inglese. Con un accento... non so. Del Golfo, credo. (Pausa) Ci ha detto di copiare tutto il software dello sciame. Il codice. I dati dei voli. Tutti i test di Castello. Su un disco esterno.
 39. Matteo: (Piano) Tutto?
@@ -133,7 +133,7 @@
 
 101. Bianca: (Senza alzare gli occhi) Mamma. Sei viva.
 102. Elena: (Baciandola sulla testa) Sono viva. Più o meno. (Guardando il libro) Cosa studi?
-103. Bianca: Montale. La Gecchi ci fa imparare una poesia per lunedì. (Leggendo il titolo con una smorfia) «Non chiederci la parola.» (Pausa) È tristissima. Dice solo cose che non sono.
+103. Bianca: Montale. La Ghezzi ci fa imparare una poesia per lunedì. (Leggendo il titolo con una smorfia) «Non chiederci la parola.» (Pausa) È tristissima. Dice solo cose che non sono.
 104. Elena: (Sedendosi lentamente accanto a lei) Non ci credo.
 105. Bianca: Cosa?
 106. Elena: Stamattina in redazione Tommaso l'ha recitata a memoria. Questa. Proprio questa.
@@ -161,7 +161,7 @@
 128. Elena: (Con la voce che si incrina) E te l'ho mai detta, poi? La risposta?
 129. Bianca: (Sorridendo appena) Me l'hai detta l'anno scorso. Quando l'hai saputa. (Pausa) Era meno bella di una bugia. Ma era vera.
 130. Elena: (Abbracciandola forte)
-131. Bianca: (Soffocata, ridendo) Mamma. Mi soffochi. (Pausa) Vai a scrivere. Io imparo la poesia. (Pausa) E lunedì, quando la dico alla Gecchi, penso a te.
+131. Bianca: (Soffocata, ridendo) Mamma. Mi soffochi. (Pausa) Vai a scrivere. Io imparo la poesia. (Pausa) E lunedì, quando la dico alla Ghezzi, penso a te.
 132. Elena: (Alzandosi, asciugandosi gli occhi) E io domenica sera, quando aprono le urne, penso a te.
 133. Bianca: (Già con gli occhi sul libro, ripetendo a memoria) «Codesto solo oggi possiamo dirti...» (Pausa) Mamma. «Codesto» è toscano?
 134. Elena: (Sulla porta dello studio) È toscano. E un po' antico. Vuol dire «questo».

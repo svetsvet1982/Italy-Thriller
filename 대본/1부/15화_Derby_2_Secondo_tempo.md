@@ -146,8 +146,8 @@
 
 102. Sara: (Fissando il bicchierino di caffè) Ho bruciato tutto.
 103. Luca: Non hai bruciato niente.
-104. Sara: Lisa è morta. Il chiosco, la curva, il Capo, il dottore. Tutto. Non posso più tornare là dentro. Due settimane di lavoro, buttate.
-105. Tommaso: Due settimane di lavoro che ci hanno dato il quaderno con «SV» e «N-E», la quota dei chioschi, il Capo, il Biondo, la faccia del dottore e la sua macchina.
+104. Sara: Lisa è morta. Il chiosco, la curva, il Capo, il dottore. Tutto. Non posso più tornare là dentro. Una settimana di lavoro, buttata.
+105. Tommaso: Una settimana di lavoro che ci ha dato il quaderno con «SV» e «N-E», la quota dei chioschi, il Capo, il Biondo, la faccia del dottore e la sua macchina.
 106. Sara: E Ornella? Cosa le faranno, adesso?
 107. Luca: (Dopo un silenzio) Non lo so.
 108. Sara: Mi ha dato le chiavi, Luca. Mi ha salvato. E io l'ho lasciata lì, con quella gente.
@@ -213,7 +213,7 @@
 | ③ 번역 | 살아 있는 한 희망은 있다. |
 | ④ 배경 | 가장 어두운 순간에 서로를 붙잡아 주는 말이다. 병상에서, 사고 뒤에, 실패 뒤에 가족과 친구가 건네는 위로의 대명사다. 가볍게는 "아직 끝난 게 아니야" 정도로 농담처럼도 쓴다(예: 경기 막판에 지고 있을 때). |
 | ⑤ 이 화에서의 맥락 | **114–121턴, 경찰서 대기실** / **144–145턴, 엘레나의 아파트.** |
-| | 계기: 위장 신분이 드러나 2주간의 잠입이 끝난 사라는 "다 잃었다"며 무너진다. 자신을 도와준 오르넬라를 두고 온 죄책감도 크다. |
+| | 계기: 위장 신분이 드러나 일주일간의 잠입이 끝난 사라는 "다 잃었다"며 무너진다. 자신을 도와준 오르넬라를 두고 온 죄책감도 크다. |
 | | 토마소의 고백: 토마소가 처음으로 과거를 털어놓는다. 서른 살 때 실패한 작전에서 스물여섯 살 동료를 잃었고, 그날 밤 나폴리 출신 상관이 이 속담으로 그를 일으켜 세웠다. "넌 살아 있고, 그는 아니다. 그러니 그 몫까지 살아라." |
 | | 다시 쓰임: 토마소는 같은 말을 사라에게 돌려준다. "넌 살아 있다. 오르넬라도, 케빈도. 브리비오는 아니다. 우리는 그를 위해 여기 있다." 이어 루카가 시로니의 말 "취재원을 잃었을 때가 아니라 찾기를 멈췄을 때 취재는 끝난다"를 더한다. |
 | | 수미상관: 오르넬라의 문자, "당신 진짜 이름은 모르지만 나는 당신을 기억할 거예요"가 온다. 사라가 오르넬라에게 했던 약속(9화 97턴 "Mi ricorderò di te")이 거꾸로 돌아온 것이다. 엘레나가 속담의 앞부분을 말하고 사라가 뒷부분을 잇는다. 같은 속담이 위로에서 다짐으로 바뀐다. |

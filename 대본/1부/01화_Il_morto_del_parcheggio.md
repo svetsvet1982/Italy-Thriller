@@ -42,7 +42,7 @@
 21. Tommaso: (Senza alzare gli occhi dalla macchina fotografica) Il mio è senza zucchero, vero?
 22. Luca: Come sempre, Tommaso. Amaro come il tuo carattere.
 23. Tommaso: Il carattere me l'ha dato la Questura. Trent'anni di turni di notte ti cambiano.
-24. Sara: Allora, com'è andato il weekend? Qualcuno ha visto il derby?
+24. Sara: Allora, com'è andato il weekend? Qualcuno ha visto il derby d'Italia?
 25. Davide: Visto? L'ho sofferto. Se l'Inter avesse segnato quel rigore, adesso sarei di ottimo umore.
 26. Luca: Io l'ho visto da mio padre. Urlava contro la TV come se l'arbitro potesse sentirlo.
 27. Tommaso: Io invece ero allo stadio. Ma non per la partita.

@@ -50,7 +50,7 @@
 ---
 
 ### 2장면 (32–62턴)
-*오후 4시 반. 비아 솔페리노, 「Il Riflettore」 편집국. 대형 모니터에 내일 아침 1면 시안이 떠 있다. 제목은 아직 가려져 있다. 그 아래 엘레나가 서명한 한 줄이 보인다. 다비데, 마테오, 토마소, 사라(오늘 아침 시칠리아에서 돌아왔다), 루카가 둘러섰다. 엘레나가 커피를 들고 화면 앞에 선다.*
+*오후 4시 반. 이솔라, 「Il Riflettore」 편집국. 대형 모니터에 내일 아침 1면 시안이 떠 있다. 제목은 아직 가려져 있다. 그 아래 엘레나가 서명한 한 줄이 보인다. 다비데, 마테오, 토마소, 사라(오늘 아침 시칠리아에서 돌아왔다), 루카가 둘러섰다. 엘레나가 커피를 들고 화면 앞에 선다.*
 
 32. Elena: (Indicando lo schermo con la tazza) Quindici pezzi. (Pausa) Tutti chiusi. (Pausa) Tutti verificati due volte. (Pausa) Ricci li ha letti tutti. (Pausa) Alle sei di stamattina. (Pausa) Ha cambiato tre parole. (Pausa) Tre.
 33. Davide: (Senza alzare gli occhi) Quali?

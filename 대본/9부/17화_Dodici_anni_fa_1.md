@@ -1,6 +1,6 @@
 # INCHIOSTRO E OMBRE — 9부 LA RETE · 17화
 
-## Dieci anni fa (1) — Il vigile in pensione (10년 전 1: 은퇴한 경찰)
+## Dodici anni fa (1) — Il vigile in pensione (12년 전 1: 은퇴한 경찰)
 
 > 유형: 🔍 추리형 · 150턴 · 회수: 7화(레코 폐차장, 'S.N.'), 15화(비앙카의 편지), 시로니 사고
 > 시점: 2028년 4월 5일 수요일

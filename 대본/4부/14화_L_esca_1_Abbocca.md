@@ -75,7 +75,7 @@
 54. Ricci: (Con calma) Galli. Questo non lo sappiamo. (Pausa) Sappiamo che il cinque novembre Fantoni era in redazione. E che il cinque novembre la ciabatta si è accesa. (Pausa) Due fatti. Non una frase.
 55. Matteo: (Alzando gli occhi) Avvocato, io ho imparato. Due fatti non sono una frase. (Pausa) Ma due fatti, un caricabatterie e un conto a Camogli, sarebbero quasi una frase.
 56. Ricci: (Con un mezzo sorriso) Quasi.
-57. Ilenia: (Continuando a esaminare il chip, a bassa voce) C'è un'altra cosa. (Pausa) Questo chip... è lo stesso modello del cavo di marzo. E del caricabatterie di maggio. Stesso produttore. Stessa serie. (Pausa) Chi ha costruito questi tre oggetti ha comprato i pezzi tutti insieme.
+57. Ilenia: (Continuando a esaminare il chip, a bassa voce) C'è un'altra cosa. (Pausa) Questo chip... è lo stesso modello del cavo di marzo. E del caricabatterie di agosto. Stesso produttore. Stessa serie. (Pausa) Chi ha costruito questi tre oggetti ha comprato i pezzi tutti insieme.
 58. Elena: Tutti insieme. Quando?
 59. Ilenia: Dalla serie, direi fine inverno. Febbraio, marzo di quest'anno. (Pausa) Prima che arrivasse il cavo bianco in redazione.
 60. Tecnico: (Infilando la ciabatta in un sacchetto sigillato, scrivendo l'etichetta) Reperto uno. Ciabatta elettrica con dispositivo di intercettazione. Ora del sequestro: sette e diciotto.
@@ -95,23 +95,23 @@
 ### 3장면 (71–105턴)
 *같은 자리. 파브리가 천천히 읽는다.*
 
-71. Fabbri: (Al telefono) La SIM della ciabatta. (Pausa) Attivata il trenta settembre. In un negozio di telefonia di viale Monza. Con un documento d'identità. (Pausa) Intestatario: Galli Matteo. Nato a Genova.
+71. Fabbri: (Al telefono) La SIM della ciabatta. (Pausa) Attivata il ventinove settembre. In un negozio di telefonia di viale Monza. Con un documento d'identità. (Pausa) Intestatario: Galli Matteo. Nato a Genova.
 72. Matteo: (Bianco) Io?
 73. Fabbri: Con la carta d'identità numero... (Leggendo un codice) Termina con quattro-sette-uno.
 74. Matteo: (Tirando fuori il portafoglio con le mani che tremano, cercando la carta d'identità, guardandola) La mia termina con... (Pausa) Con nove-zero-tre. (Pausa) Non è la mia.
-75. Fabbri: È la sua. (Pausa) Quella vecchia. Quella che ha denunciato come smarrita il ventuno agosto. Al commissariato di Porta Venezia.
-76. Matteo: (Ricordando, piano) Il portafoglio. (Pausa) Ad agosto. Nella sede della campagna. (Pausa) L'avevo lasciato sulla scrivania dei volontari. Per dieci minuti. Quando l'ho ritrovato, c'erano i soldi. Ma non c'era la carta d'identità. (Pausa) Ilaria mi ha detto: «Sarà caduta. La trovi.» (Pausa) Non l'ho mai ritrovata. Ho fatto la denuncia e la nuova.
-77. Elena: Nella sede di Morandini. Ad agosto.
-78. Fabbri: (Al telefono) E qui viene la parte difficile. (Pausa) Il negozio ha una telecamera. Le registrazioni si cancellano dopo una settimana. Il trenta settembre è troppo lontano. (Pausa) Ma il commesso si ricorda. Perché il cliente ha pagato con una banconota da cinquecento. Cosa rara. (Pausa) Il commesso dice: «Un ragazzo giovane. Sui venticinque. Magro. Con gli occhiali. Parlava poco. Ha detto che era di Genova.»
+75. Fabbri: È la sua. (Pausa) Quella vecchia. Quella che ha denunciato come smarrita l'undici settembre. Al commissariato di Porta Venezia.
+76. Matteo: (Ricordando, piano) Il portafoglio. (Pausa) A settembre. Nella sede della campagna. (Pausa) L'avevo lasciato sulla scrivania dei volontari. Per dieci minuti. Quando l'ho ritrovato, c'erano i soldi. Ma non c'era la carta d'identità. (Pausa) Ilaria mi ha detto: «Sarà caduta. La trovi.» (Pausa) Non l'ho mai ritrovata. Ho fatto la denuncia e la nuova.
+77. Elena: Nella sede di Morandini. A settembre.
+78. Fabbri: (Al telefono) E qui viene la parte difficile. (Pausa) Il negozio ha una telecamera. Le registrazioni si cancellano dopo una settimana. Il ventinove settembre è troppo lontano. (Pausa) Ma il commesso si ricorda. Perché il cliente ha pagato con una banconota da cinquecento. Cosa rara. (Pausa) Il commesso dice: «Un ragazzo giovane. Sui venticinque. Magro. Con gli occhiali. Parlava poco. Ha detto che era di Genova.»
 79. Matteo: (Con un filo di voce) Io porto gli occhiali.
 80. Leo: (Che era entrato in silenzio) Anche metà dei ragazzi di Milano.
 81. Fabbri: (Al telefono, senza commentare) E ha firmato il modulo. «M. Galli.»
-82. Tommaso: (Entrando in quel momento, togliendosi il cappello, sentendo l'ultima frase) Il trenta settembre?
-83. Matteo: (Girandosi verso di lui) Il trenta settembre ero... (Pausa, cercando nella memoria) Era martedì. (Pausa) Ero ancora dentro la campagna. In sede? Al volantinaggio? (Pausa) Non mi ricordo.
+82. Tommaso: (Entrando in quel momento, togliendosi il cappello, sentendo l'ultima frase) Il ventinove settembre?
+83. Matteo: (Girandosi verso di lui) Il ventinove settembre ero... (Pausa, cercando nella memoria) Era martedì. (Pausa) Ero ancora dentro la campagna. In sede? Al volantinaggio? (Pausa) Non mi ricordo.
 84. Tommaso: (Guardandolo a lungo, senza espressione) Non ti ricordi.
 85. Matteo: (Disperato) Era sei settimane fa, Tommaso! Tu ti ricordi cosa facevi sei settimane fa alle... a che ora?
 86. Fabbri: (Al telefono) Alle diciassette e venti.
-87. Tommaso: (Dopo un momento) Alle diciassette e venti del trenta settembre io ero in macchina. Davanti alla sede di Morandini, in Porta Venezia. Ci andavo due volte alla settimana, durante la tua infiltrazione. Senza dirlo a nessuno. (Pausa) Me lo ricordo perché è il mio lavoro ricordarmelo. (Pausa) Non mi ricordo se quel giorno sei uscito.
+87. Tommaso: (Dopo un momento) Alle diciassette e venti del ventinove settembre io ero in macchina. Davanti alla sede di Morandini, in Porta Venezia. Ci andavo due volte alla settimana, durante la tua infiltrazione. Senza dirlo a nessuno. (Pausa) Me lo ricordo perché è il mio lavoro ricordarmelo. (Pausa) Non mi ricordo se quel giorno sei uscito.
 88. Matteo: (Abbassando gli occhi) Io non sono come te.
 89. Elena: (Con fermezza) Basta. (Pausa) Tommaso. Ti chiedo di non fare il poliziotto con Matteo.
 90. Tommaso: (Rigido) Non faccio il poliziotto. Faccio una domanda.
@@ -184,7 +184,7 @@
 145. Matteo: (Con un filo di voce) Me.
 146. Fabbri: (Dopo un silenzio) Galli. Mi sente?
 147. Matteo: La sento.
-148. Fabbri: Fra mezz'ora lei sale. E mi racconta tutto quello che ha fatto il trenta settembre. Anche se non se lo ricorda. (Pausa) Insieme lo ricostruiamo. Ora per ora.
+148. Fabbri: Fra mezz'ora lei sale. E mi racconta tutto quello che ha fatto il ventinove settembre. Anche se non se lo ricorda. (Pausa) Insieme lo ricostruiamo. Ora per ora.
 149. Matteo: (Guardando Ricci) E se non riesco a ricordare?
 150. Fabbri: (Con una voce più dolce, la prima volta) Allora lo ricostruiamo dai suoi messaggi, dalle sue foto, dalle sue celle. (Pausa) Galli. Chi costruisce un colpevole fa sempre un errore. Dimentica che il colpevole ha una vita. E le vite lasciano tracce dappertutto.
 
@@ -202,7 +202,7 @@
 | ④ 배경 | 가족의 강요로 수녀원에 들어간 제르트루데에게 수녀원 옆집에 사는 악한 에지디오가 창 너머로 말을 건다. 만초니는 그 유혹의 과정을 길게 묘사하지 않고, 그녀가 응답한 순간만 세 단어로 적는다. 그 한 번의 대답에서 몰락, 공모, 살인으로 이어지는 운명이 시작된다. 생략으로 모든 걸 말하는 문장의 대명사로, 이탈리아 학교에서 '절제된 서술'의 예로 반드시 가르친다. |
 | ⑤ 이 화에서의 맥락 | **23–27턴, 리치** / **135턴, 루카.** |
 | | 카나리아 B(마테오 책상)가 울었다. 22:18 승합차가 파냐노 옛 공장 뒷문으로 열쇠를 써서 들어간다(Olona Sviluppo = 발렌티 소유). 조종사가 굴뚝 뒤 창고와 문서에 적힌 '이웃 농가 지붕'을 손전등으로 살핀다. 22:46 짙은 아우디에서 커프스를 매만지는 남자가 내린다. **아고스티니**(Falco 루가노 지주회사 대리권자), 선거 뒤 사라졌던 그가 직접 왔다. 빈 창고, 22:58 2분간 통화하며 손짓, 23:12 철수. 리치의 말. "그 불행한 자가 대답했다. 마테오 책상의 말을 아는 사람만 올 수 있는 곳에 직접 왔다."(27턴) |
-| | 금요일 아침의 확인: 흰 멀티탭 안에 렌틸콩만 한 마이크와 SIM 통신 모듈이 있었고, 11월 5일 14:10에 처음 켜졌다. 3월 케이블, 5월 충전기와 같은 제조사·같은 시리즈 칩이다(올해 2~3월 일괄 구매). 11월 5일 오후 두 시부터 여섯 시까지 편집국에 혼자 있던 사람은 **조르조**("세스토 기사를 끝내야 하니 내가 남겠다")였다(52턴). **그러나 SIM은 '갈리 마테오' 명의**로 9월 30일 17:20 비알레 몬차 휴대폰 가게에서, 8월 21일 분실 신고한 옛 신분증(…471)으로 개통됐다. 마테오가 8월 캠프 사무실 자원봉사자 책상에 10분 둔 사이 지갑에서 신분증만 사라졌다. 점원 기억: 25세쯤, 마른 체격, 안경, "제노바 출신", 500유로 지폐, 서명 "M. Galli". 마테오는 그날을 기억하지 못한다. 마테오는 처음으로 '피해자'로 조서에 서명하지만, 같은 날 참고인 진술을 하러 간다. |
+| | 금요일 아침의 확인: 흰 멀티탭 안에 렌틸콩만 한 마이크와 SIM 통신 모듈이 있었고, 11월 5일 14:10에 처음 켜졌다. 3월 케이블, 8월 충전기와 같은 제조사·같은 시리즈 칩이다(올해 2~3월 일괄 구매). 11월 5일 오후 두 시부터 여섯 시까지 편집국에 혼자 있던 사람은 **조르조**("세스토 기사를 끝내야 하니 내가 남겠다")였다(52턴). **그러나 SIM은 '갈리 마테오' 명의**로 9월 29일 17:20 비알레 몬차 휴대폰 가게에서, 9월 11일 분실 신고한 옛 신분증(…471)으로 개통됐다. 마테오가 9월 캠프 사무실 자원봉사자 책상에 10분 둔 사이 지갑에서 신분증만 사라졌다. 점원 기억: 25세쯤, 마른 체격, 안경, "제노바 출신", 500유로 지폐, 서명 "M. Galli". 마테오는 그날을 기억하지 못한다. 마테오는 처음으로 '피해자'로 조서에 서명하지만, 같은 날 참고인 진술을 하러 간다. |
 | | 조르조의 '대답': 10시 코르네토. 마테오 책상 아래 멀티탭을 슬쩍 보고, 커피 제안을 처음 거절당한다("오늘은 아니요"). "라디오에서 금융경찰이 발레 올로나에서 단속했다더라"(121턴)며 파냐노 이야기를 꺼낸다. 루카가 짚는다. "오늘 아침 라디오에 발레 올로나 이야기는 없었다. 어젯밤 발레 올로나를 말한 '라디오'는 22:58의 전화 한 통뿐이다."(133–135턴) 파브리가 통화 기록으로 확인한다. 아고스티니가 건 번호는 **Cronache Liguri S.r.l.(카모글리) 명의 휴대폰**이었고, 기지국은 **이솔라, 비아 파스트렌고, 조르조의 집**이었다. 이것이 두 번째 '불행한 대답'이다. |
 | ⑥ 언어 포인트 | **sventurato / sventurata**: *s-*(부정) + *ventura*(운, 행운, 고어) = 불운한. 명사로도 쓴다('불행한 사람'). 비슷한 말 *sfortunato*, *disgraziato*(불행한 / 몹쓸 녀석, 구어에서는 욕에 가깝다). |
 | | **rispose**: *rispondere*의 원과거 3인칭 단수(*risposi, rispondesti, rispose…*). 서사 문체의 핵심 시제다. 같은 장면을 근과거(*ha risposto*)로 쓰면 무게가 사라진다. 26턴 토마소의 *ha risposto*와 비교해 보자. |

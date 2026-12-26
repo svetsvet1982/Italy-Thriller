@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*목요일 아침 8시, 편집국. 모란디니 캠프가 약속대로 기부자 명단을 홈페이지에 올렸다. 다비데가 밤새 표로 정리했다.*
+*토요일 아침 8시, 편집국. 모란디니 캠프가 약속대로 기부자 명단을 홈페이지에 올렸다. 다비데가 밤새 표로 정리했다.*
 
 1. Davide: Devo ammetterlo. Ha mantenuto la promessa. E in anticipo: tre giorni invece di una settimana. Trecentododici donazioni, con nome, cognome, comune e importo.
 2. Elena: Quanto in tutto?
@@ -139,7 +139,7 @@
 ---
 
 ### 4장면 (111–136턴)
-*다음 날 금요일 오전, 편집국. 다비데, 토마소, 루카가 47명의 기부자에게 전화를 돌리고 있다. 엘레나가 결과를 칠판에 적는다.*
+*다음 날 일요일 오전, 편집국. 다비데, 토마소, 루카가 47명의 기부자에게 전화를 돌리고 있다. 엘레나가 결과를 칠판에 적는다.*
 
 111. Davide: (Chiudendo il telefono) Numero diciannove. Una signora di Lissone. Pensionata. Dice di non aver mai fatto un bonifico in vita sua. Non ha l'home banking. Non sa chi sia Morandini.
 112. Elena: (Scrivendo) Diciannove: non sa niente.
@@ -162,7 +162,7 @@
 129. Luca: E il portaborse?
 130. Elena: Il portaborse non esiste. Non l'abbiamo mai sentito. Abbiamo trovato le quarantasette donazioni da soli, ordinando una tabella. È vero, no?
 131. Davide: Verissimo. Le ho trovate io. Alle tre di notte.
-132. Elena: Ecco. (Guarda la lavagna) Lunedì mandiamo le domande. Giovedì pubblichiamo, se regge. D-50.
+132. Elena: Ecco. (Guarda la lavagna) Lunedì mandiamo le domande. Sabato pubblichiamo, se regge. D-50.
 133. Tommaso: E se Pessina ti richiama?
 134. Elena: Non mi richiamerà. Ha già detto quello che voleva dire. (Pausa) Adesso aspetta che io faccia una mossa.
 135. Luca: E tu?
@@ -171,7 +171,7 @@
 ---
 
 ### 5장면 (137–150턴)
-*금요일 밤 11시 40분. 엘레나의 휴대폰에 메시지가 온다. 시모네의 개인 번호다.*
+*일요일 밤 11시 40분. 엘레나의 휴대폰에 메시지가 온다. 시모네의 개인 번호다.*
 
 137. Elena: (Leggendo, a voce bassa) «Elena. Scusa l'ora. Devo dirti una cosa.»
 138. Elena: (Scrivendo) «Dimmi.»
@@ -186,7 +186,7 @@
 147. Tommaso: (Svegliandosi del tutto) Tre modi. Qualcuno la seguiva. Qualcuno era nel bar. O qualcuno guarda il suo telefono.
 148. Elena: (Chiudendo gli occhi) Il suo telefono di lavoro. Era sul tavolo. Tutti e due i telefoni erano sul tavolo.
 149. Tommaso: Allora non era Simone che sapeva troppo. Era il suo telefono.
-150. Elena: (Guardando il «D-56» che Bianca ha già scritto sulla lavagnetta del frigo) Il pane degli altri. E anche il telefono degli altri.
+150. Elena: (Guardando il «D-55» che Bianca ha già scritto sulla lavagnetta del frigo) Il pane degli altri. E anche il telefono degli altri.
 
 ---
 

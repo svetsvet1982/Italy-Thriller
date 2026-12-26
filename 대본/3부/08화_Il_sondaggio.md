@@ -1,4 +1,4 @@
-# INCHIOSTRO E OMBRE — 3부 IL PIRELLONE · 8화 · D-42
+# INCHIOSTRO E OMBRE — 3부 IL PIRELLONE · 8화 · D-41
 
 ## Il sondaggio (여론조사)
 
@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*수요일 아침 7시 반, 편집국. 주요 일간지 1면에 큰 그래프가 실렸다. 'Morandini al 46%, Arnaboldi ferma al 31%'. 다비데가 신문을 화이트보드에 붙인다.*
+*월요일 아침 7시 반, 편집국. 주요 일간지 1면에 큰 그래프가 실렸다. 'Morandini al 46%, Arnaboldi ferma al 31%'. 다비데가 신문을 화이트보드에 붙인다.*
 
 1. Davide: Quarantasei per cento. Contro trentuno. Quindici punti di vantaggio. A quarantadue giorni dal voto.
 2. Luca: È finita, allora. Lo dicono tutti i telegiornali di stamattina.
@@ -67,8 +67,8 @@
 46. Lodi: (Togliendosi gli occhiali) Rizzi. Io ho sessantatré anni. Fra due anni vado in pensione. Insegno statistica da trentacinque anni a ragazzi che la odiano. Se non posso usarla, la statistica, per dire che un numero è falso in prima pagina, a cosa è servito tutto?
 47. Davide: Allora sì.
 48. Lodi: Sì. Ma con il calcolo. Tutto pubblicato. Ogni tabella. Così chiunque può rifarlo.
-49. Davide: (Sorridendo) Come Pagnoncelli.
-50. Lodi: Chi è Pagnoncelli?
+49. Davide: (Sorridendo) Come Pagnozzi.
+50. Lodi: Chi è Pagnozzi?
 51. Davide: Un perito in pensione. Ha rifatto il conto del prezzo dello stadio. Con la matita rossa. Ha voluto che pubblicassimo tutto, riga per riga.
 52. Lodi: (Approvando) Un uomo serio. (Pausa) Sai, Rizzi, il primo sondaggio moderno della storia fu un'umiliazione. Te l'ho raccontato a lezione?
 53. Davide: Il trentasei? Roosevelt?
@@ -145,7 +145,7 @@
 112. Matteo: Devo tornare per pranzo.
 113. Noemi: (Sedendosi, stringendo la tazza) Due minuti. (Pausa) Ottavio non manda mai nessuno con le buste. Le porta lui. O le porta quell'uomo... Agostini. (Lo guarda) Se manda te, è perché vuole che io ti veda. O che tu veda me.
 114. Matteo: Non capisco.
-115. Noemi: (Con un sorriso stanco) Neanche io. Da due mesi non capisco niente. (Pausa) Ho ventisei anni. Mi sono laureata in marketing a luglio. A settembre un signore gentile, amico di mio padre, mi ha offerto di fare l'amministratrice di una società nuova. «Una formalità», mi ha detto. «Tu firmi, gli altri lavorano. Duemila euro al mese.»
+115. Noemi: (Con un sorriso stanco) Neanche io. Da due mesi non capisco niente. (Pausa) Ho ventisei anni. Mi sono laureata in marketing a luglio. A fine luglio un signore gentile, amico di mio padre, mi ha offerto di fare l'amministratrice di una società nuova. «Una formalità», mi ha detto. «Tu firmi, gli altri lavorano. Duemila euro al mese.»
 116. Matteo: (Piano) Il dottor Pessina.
 117. Noemi: Ottavio. Mio padre era il suo autista, a Roma, tanti anni fa. (Pausa) Ho firmato. Poi sono arrivati i sondaggi. Le scuole. I messaggi ai bambini. E adesso questi. (Indicando il giornale sul tavolo, con il quarantasei) Io non so fare i sondaggi, Matteo. Non ho mai fatto una telefonata. I numeri me li dettano. Io li metto nelle tabelle.
 118. Matteo: (Senza muoversi) Perché me lo dici?

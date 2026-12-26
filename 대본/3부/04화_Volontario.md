@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 · 브리핑 (1–20턴)
-*목요일 아침 8시, 편집국 회의실. 3주 전 들어온 인턴 마테오가 처음으로 회의 테이블 한가운데에 앉아 있다. 마른 체격, 둥근 안경, 리구리아 억양.*
+*금요일 아침 8시, 편집국 회의실. 3주 전 들어온 인턴 마테오가 처음으로 회의 테이블 한가운데에 앉아 있다. 마른 체격, 둥근 안경, 리구리아 억양.*
 
 1. Elena: Matteo Galli. Ventiquattro anni. Genovese. Laurea in Scienze politiche a Pavia, centodieci e lode. Tre settimane fa è entrato qui come stagista. Finora ha fatto fotocopie e caffè.
 2. Matteo: E ho riordinato l'archivio dei bilanci regionali dal duemilasedici.

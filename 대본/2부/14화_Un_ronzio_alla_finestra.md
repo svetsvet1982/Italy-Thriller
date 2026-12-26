@@ -30,9 +30,9 @@
 15. Davide: Nessuno. È arrivato lui. Con la divisa di una ditta di assistenza. Ha detto che era la visita programmata del contratto.
 16. Elena: Abbiamo un contratto di assistenza per la stampante?
 17. Davide: (Dopo un lungo silenzio) No.
-18. Tommaso: (Piano) Sessantun giorni fa. Una settimana dopo l'articolo sulla curva.
+18. Tommaso: (Piano) Sessantun giorni fa. Dopo l'articolo sulla curva. Prima ancora che cominciassimo con i mattoni.
 19. Luca: E cosa abbiamo stampato, in sessantun giorni?
-20. Davide: (Prendendosi la testa tra le mani) Tutto. Le visure di Lugano. Il calcolo di Pagnoncelli. La perizia. Le domande a Valsecchi. La lettera del Corvo, ieri mattina. E l'atto della Camera di Commercio, dieci minuti dopo averlo trovato. L'ho stampato per attaccarlo alla lavagna.
+20. Davide: (Prendendosi la testa tra le mani) Tutto. Le visure di Lugano. Il calcolo di Pagnozzi. La perizia. Le domande a Valsecchi. La lettera del Corvo, ieri mattina. E l'atto della Camera di Commercio, dieci minuti dopo averlo trovato. L'ho stampato per attaccarlo alla lavagna.
 21. Sara: Venti minuti.
 22. Elena: (Si siede. Guarda la stampante come si guarda un ospite che ha rubato in casa) I muri hanno orecchie. Lo diceva mia nonna a Roma, quando parlavamo dei vicini. Io ridevo. Pensavo fosse un modo di dire.
 23. Tommaso: È un modo di dire che è diventato un manuale.
@@ -201,7 +201,7 @@
 | ③ 번역 | 벽에도 귀가 있다. 낮말은 새가 듣고 밤말은 쥐가 듣는다. |
 | ④ 배경 | 조심해서 말하라, 누가 엿듣고 있을지 모른다는 경고로 쓴다. 20세기에는 전쟁 포스터에서 쓰였고(2차 대전 때 이탈리아 정부 포스터 *Taci! Il nemico ti ascolta*, 조용히! 적이 듣고 있다), 오늘날에는 도청, 해킹, 스마트 기기의 개인정보 수집을 이야기할 때 다시 자주 쓴다. |
 | ⑤ 이 화에서의 맥락 | **22턴, 편집국** / **150턴, 폭발 현장.** |
-| | 누가, 어떻게: 레오가 다비데의 낡은 프린터가 인쇄한 모든 문서의 사본을 외부 서버로 보내고 있었다는 사실을 찾아낸다. 61일 전, 1부 기사 1주 뒤, 계약도 없는 '정기 점검 기술자'가 토너를 갈며 '보안 업데이트'를 했다. 1부 19화에서 레오가 "그냥 낡아서 이상한 패킷을 보낸다"고 웃어넘긴 바로 그 프린터다. 엘레나가 로마 할머니의 속담을 떠올린다. "그냥 하는 말인 줄 알았다." 토마소가 답한다. "그냥 하는 말이 사용 설명서가 됐다."(23턴) |
+| | 누가, 어떻게: 레오가 다비데의 낡은 프린터가 인쇄한 모든 문서의 사본을 외부 서버로 보내고 있었다는 사실을 찾아낸다. 61일 전, 1부 기사 뒤이자 2부 취재 시작보다 25일 앞서, 계약도 없는 '정기 점검 기술자'가 토너를 갈며 '보안 업데이트'를 했다. 1부 19화에서 레오가 "그냥 낡아서 이상한 패킷을 보낸다"고 웃어넘긴 바로 그 프린터다. 엘레나가 로마 할머니의 속담을 떠올린다. "그냥 하는 말인 줄 알았다." 토마소가 답한다. "그냥 하는 말이 사용 설명서가 됐다."(23턴) |
 | | 확장: 이 화에서 '귀'는 벽에만 있지 않다. 프린터(문서), 은행(대출 '재평가'), 광고주(4곳 철수), 그리고 밤마다 루카의 창밖 3m에 떠 있는 원격 식별 신호 없는 레이싱 드론(눈)까지. 드론은 엿보는 것이 아니라 루카가 언제 불을 끄고 켜는지, 몇 시에 나가는지 '생활 습관'을 배우고 있었다(127–128턴). |
 | | 마지막 변주: 새벽 5시 40분, 루카의 낡은 판다(어머니가 수선 일로 번 돈으로 산 차)가 폭발한다. 다친 사람은 없다. 사라가 속담을 이어 말한다. "벽에는 귀가 있다. 그리고 이제 자동차에도 적이 있다."(150턴) |
 | | 역사: 토마소와 루카가 1993년 7월 27일 밀라노 팔레스트로 거리 폭탄 테러(현대미술관 앞, 5명 사망: 시 경찰관 1명, 소방관 3명, 벤치에서 자던 남성 1명)를 떠올린다. 그때는 마피아가 국가에 전쟁을 건 '살인용 폭탄'이었고, 지금은 '겁주기용'이다. 토마소의 결론: "그들이 아직 기자를 죽이는 걸 두려워한다는 뜻이다. 그들이 두려워하는 동안 우리에겐 시간이 있다."(135턴) |
@@ -220,7 +220,7 @@
 | 원과거 | Mio nonno vide chiudere… lo chiusero… Nessuno lo chiuse (54), Mio padre mi svegliò… Si sentì (132) |
 | 미래·전미래 | ogni volta che qualcuno vorrà fermarci, saprà come fare (52), lei avrà una scorta… Arriveranno fra un'ora (143) |
 | 조건법 현재·과거 | il giornale non chiuderebbe. Sarebbe peggio. Diventerebbe (52), Dovresti (135) |
-| 접속법 4시제 | (현재) Se vuoi che ci fermiamo (49), non voglio che il giornale chiuda (51) / (반과거) Pensavo fosse un modo di dire (22), Se ci fermassimo adesso (52), aspettavano che salissi (133) / (대과거) Se tu fossi uscito cinque minuti prima (124) |
+| 접속법 4시제 | (현재) Se vuoi che ci fermiamo (49), non voglio che il giornale chiuda (51) / (반과거) Prima ancora che cominciassimo (18), Pensavo fosse un modo di dire (22), Se ci fermassimo adesso (52), aspettavano che salissi (133) / (대과거) Se tu fossi uscito cinque minuti prima (124) |
 | 가정문 | 1형: Se arriva un drone, lo vedo (73), E se non trasmette? — Allora è illegale (74–75), se la banca non ci chiude il prestito (46), E se lo chiude? — Allora tre (47–48) / 2형: Se ci fermassimo adesso, il giornale non chiuderebbe (52) / 3형(중단): Se tu fossi uscito cinque minuti prima... (124) / 비현실 과거(반과거 대용): Se volevano ucciderti, aspettavano che salissi (133) |
 | 명령법 | tu: Lascialo parlare (9), Non toccarla. Staccala… mettila (25), Chiama (25), Ripetilo (50), Porta i panini (64), Non aprire… Non accendere… Stai (81), Tieni il segnale (92), Abbassati (96), Non scendere! Resta (111), Guardami (117), Non dirlo (125), Giù! Resta giù! (107) / Lei: Non la discuta (143) / voi: La rettifica la pubblicate… Pubblicate (38), non andateci (40) / noi: andiamo a vedere (90) |
 | 기타 | 수동태 è stato aggiornato (12), sono consultabili (38), Fatto da qualcuno (141, 분사) / si 구문 Non si capisce (10), Si vede chi è il pilota (73), si pilotano (89), Non si seguono. Si fotografano e si consegnano (104), Si sentì (132) / 제룬디오 Togliendosi (1), Guardando (3, 73, 82, 116), Girandosi (7, 50), Impallidendo (13), Prendendosi (20), Interrompendolo (28), Asciugandosi (29), Staccando (30), Scattando (83), Mettendo in moto (90), Fermandosi (94), Sobbalzando (106), Correndo (109), Spingendo (136) / 간접화법 ha detto che faceva un «aggiornamento di sicurezza» (13), Ha detto che era la visita programmata (15), Sostiene che la concessione era «perfettamente legittima» (37) / 결합대명사 ve li controllo (1), Me lo ricordo (13), se ne accorge (28), se ne è già andato (87), Ce l'ho (83) |

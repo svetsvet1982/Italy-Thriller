@@ -5,7 +5,7 @@
 > 유형: 📰 보도형 · 150턴
 > 등장인물:
 > - 엘레나(Elena), 루카(Luca), 토마소(Tommaso), 다비데(Davide), 레오(Leo), 마테오(Matteo), 리치 변호사(Ricci), 비안카(Bianca)
-> - 게치 선생님(Prof.ssa Gecchi, 투표소 참관인), 카를로 모란디니(Morandini), 실비아 아르나볼디(Arnaboldi, 전화), 샘(Sam)
+> - 게치 선생님(Prof.ssa Ghezzi, 투표소 참관인), 카를로 모란디니(Morandini), 실비아 아르나볼디(Arnaboldi, 전화), 샘(Sam)
 > 인용: 1946년 6월 2일 국민투표 — 「코리에레 델라 세라」 1946년 6월 6일 자 1면 제목 "È nata la Repubblica italiana"
 
 ---
@@ -13,33 +13,33 @@
 ### 1장면 (1–30턴)
 *일요일 오후 3시, 비안카의 중학교. 교실이 투표소가 되었다. 책상을 붙여 만든 긴 탁자 뒤에 게치 선생님이 참관인 배지를 달고 앉아 있다. 엘레나가 비안카와 함께 들어온다.*
 
-1. Gecchi: (Alzando gli occhi dal registro, sorridendo) Signora Sala. E Bianca. (Pausa) Bianca, tu non puoi votare. Hai ancora cinque anni da aspettare.
+1. Ghezzi: (Alzando gli occhi dal registro, sorridendo) Signora Sala. E Bianca. (Pausa) Bianca, tu non puoi votare. Hai ancora cinque anni da aspettare.
 2. Bianca: Lo so, prof. Accompagno la mamma. (Pausa) E controllo che non sbagli.
-3. Gecchi: (Ridendo) Ottimo. Una scrutatrice in più. (A Elena) Documento e tessera elettorale, prego.
+3. Ghezzi: (Ridendo) Ottimo. Una scrutatrice in più. (A Elena) Documento e tessera elettorale, prego.
 4. Elena: (Porgendoli) Ecco.
-5. Gecchi: (Timbrando la tessera, porgendole la scheda e la matita) Cabina due. Si ricordi di non firmare la scheda e di non fare segni. Altrimenti è nulla.
+5. Ghezzi: (Timbrando la tessera, porgendole la scheda e la matita) Cabina due. Si ricordi di non firmare la scheda e di non fare segni. Altrimenti è nulla.
 6. Elena: (Entrando nella cabina, tirando la tendina)
-7. Bianca: (Piano, a Gecchi) Prof. Lei per chi vota?
-8. Gecchi: (Con un sorriso severo) Bianca. Il voto è segreto. È scritto nella Costituzione. Articolo quarantotto. Lo abbiamo studiato a marzo.
+7. Bianca: (Piano, a Ghezzi) Prof. Lei per chi vota?
+8. Ghezzi: (Con un sorriso severo) Bianca. Il voto è segreto. È scritto nella Costituzione. Articolo quarantotto. Lo abbiamo studiato a marzo.
 9. Bianca: Lo so. Era per vedere se se lo ricordava lei.
-10. Gecchi: (Ridendo piano) Hai preso da tua madre.
+10. Ghezzi: (Ridendo piano) Hai preso da tua madre.
 11. Elena: (Uscendo dalla cabina, piegando la scheda, infilandola nell'urna) Fatto.
-12. Gecchi: (Abbassando la voce, mentre non c'è nessuno in fila) Signora Sala. Ho letto il suo editoriale. Ieri. «Ciò che non sappiamo.» (Pausa) E Bianca mi ha detto che anche lei pensava a Montale. Proprio ieri.
+12. Ghezzi: (Abbassando la voce, mentre non c'è nessuno in fila) Signora Sala. Ho letto il suo editoriale. Ieri. «Ciò che non sappiamo.» (Pausa) E Bianca mi ha detto che anche lei pensava a Montale. Proprio ieri.
 13. Elena: Coincidenze.
-14. Gecchi: Non credo alle coincidenze. Credo ai buoni insegnanti di terza media. (Pausa) Domani Bianca la recita. Spero che venga bene.
+14. Ghezzi: Non credo alle coincidenze. Credo ai buoni insegnanti di terza media. (Pausa) Domani Bianca la recita. Spero che venga bene.
 15. Bianca: Viene benissimo. La so già.
-16. Gecchi: (A Elena, guardando fuori dalla finestra il cortile vuoto) Sa qual è l'affluenza alle quindici, in questo seggio? Trentuno per cento. (Pausa) Nel quarantasei, mia nonna fece due ore di fila per votare. La prima volta che votavano le donne. Si mise il vestito della domenica e il cappello.
+16. Ghezzi: (A Elena, guardando fuori dalla finestra il cortile vuoto) Sa qual è l'affluenza alle quindici, in questo seggio? Trentuno per cento. (Pausa) Nel quarantasei, mia nonna fece due ore di fila per votare. La prima volta che votavano le donne. Si mise il vestito della domenica e il cappello.
 17. Elena: Anche la mia. A Viterbo. (Pausa) Non aveva mai votato in vita sua. Aveva trentotto anni. Mi raccontava che le tremavano le mani. Che aveva paura di sbagliare la croce.
 18. Bianca: E per chi votò?
 19. Elena: Per la Repubblica. (Pausa) Me lo disse solo quando io avevo vent'anni. Fino ad allora diceva sempre: «Il voto è segreto.»
-20. Gecchi: (Sorridendo) Come la Costituzione.
+20. Ghezzi: (Sorridendo) Come la Costituzione.
 21. Bianca: E vinse?
 22. Elena: Vinse. Di poco. Dodici milioni contro dieci. (Pausa) E qualcuno disse che i conti erano sbagliati. Ci furono ricorsi. Proteste. Per una settimana nessuno sapeva bene cosa fosse l'Italia.
-23. Gecchi: Poi il Corriere uscì con quel titolo. In prima pagina. Grande così. (Allargando le mani) «È nata la Repubblica italiana.»
+23. Ghezzi: Poi il Corriere uscì con quel titolo. In prima pagina. Grande così. (Allargando le mani) «È nata la Repubblica italiana.»
 24. Bianca: (Dopo un momento) E se avesse vinto la Monarchia?
-25. Gecchi: (Guardandola con affetto) Allora tu oggi studieresti la storia di un re. E io sarei qui a timbrare tessere con una corona sopra.
+25. Ghezzi: (Guardandola con affetto) Allora tu oggi studieresti la storia di un re. E io sarei qui a timbrare tessere con una corona sopra.
 26. Elena: (Prendendo Bianca per mano) Grazie, professoressa.
-27. Gecchi: (Mentre escono) Signora Sala. (Pausa) Stanotte, quando conterete i voti... si ricordi di sua nonna con le mani che tremavano. Ogni scheda è una persona che ha avuto paura di sbagliare la croce.
+27. Ghezzi: (Mentre escono) Signora Sala. (Pausa) Stanotte, quando conterete i voti... si ricordi di sua nonna con le mani che tremavano. Ogni scheda è una persona che ha avuto paura di sbagliare la croce.
 28. Elena: (Fermandosi sulla porta) Me lo ricorderò.
 29. Bianca: (Fuori, nel cortile) Mamma. Che cos'è lo spoglio?
 30. Elena: È quando apri le urne e conti le schede, una per una. Ad alta voce. Davanti a tutti. (Pausa) È la parte più noiosa e più bella della democrazia.
@@ -202,7 +202,7 @@
 | ④ 배경 | 2차 대전과 파시즘이 끝난 뒤, 이탈리아인은 군주제냐 공화제냐를 투표로 정했다. 같은 날 제헌의회 선거도 치렀다. 여성이 전국 단위 투표에 처음 참여한 선거다(그해 3월 지방선거가 처음이었다). 결과는 공화제 약 1,270만 표(54.3%), 군주제 약 1,070만 표(45.7%). 남부는 군주제, 북부는 공화제가 우세했다. 군주제 쪽이 개표 부정을 주장해 이의 신청과 소요가 이어졌고, 6월 13일 국왕 움베르토 2세가 포르투갈로 망명하면서 상황이 정리됐다. 6월 2일은 지금 '공화국의 날'(*Festa della Repubblica*) 국경일이다. |
 | ⑤ 이 화에서의 맥락 | **16–25턴, 게치 선생님·엘레나·비안카** / **58턴, 리치("46년에도 이틀 동안 그랬다")** / **100턴, 다비데의 패러디.** |
 | | 투표소가 된 비안카의 학교에서 두 할머니 이야기가 나온다. 게치의 할머니는 주일 옷에 모자를 쓰고 두 시간 줄을 섰다. 엘레나의 할머니(비테르보)는 서른여덟 살에 처음 투표했는데 손이 떨려 표시를 잘못할까 봐 겁냈다. 무엇을 찍었는지는 엘레나가 스무 살이 되어서야 말해 주었다. 게치가 엘레나에게 당부한다. "오늘 밤 표를 셀 때, 투표용지 한 장 한 장이 표시를 잘못할까 봐 겁냈던 사람이라는 걸 기억하세요."(27턴) 개표에서는 47.5 대 47.5 동률이 나오고, 새벽 2시에 승부가 갈린다. 최종 결과는 아르나볼디 49.7, 모란디니 46.0이다. 다비데가 지친 목소리로 말한다. "롬바르디아 공화국이 태어났다."(100턴) |
-| | 1946년과 지금: 1946년에도 결과가 나온 뒤 '숫자가 틀렸다'는 주장으로 일주일이 흔들렸다. 이 화의 진짜 결과도 개표 다음 날 나온다. 9시 Falco-Stormwing 51% 발표, 9시 20분 리플레토 보도(총리실 답신), 11시 총리실의 직권 특별권한 절차 개시와 거래 정지. 엘레나의 깨달음: 토요일에 보도했다면 Falco는 일요일 하루 동안 소급 신고로 수습할 수 있었다(122턴). |
+| | 1946년과 지금: 1946년에도 결과가 나온 뒤 '숫자가 틀렸다'는 주장으로 일주일이 흔들렸다. 이 화의 진짜 결과도 개표 다음 날 나온다. 9시 Falco-Stormwing 51% 발표, 9시 20분 리플레토레 보도(총리실 답신), 11시 총리실의 직권 특별권한 절차 개시와 거래 정지. 엘레나의 깨달음: 토요일에 보도했다면 Falco는 일요일 하루 동안 소급 신고로 수습할 수 있었다(122턴). |
 | ⑥ 언어 포인트 | **È nata**: *nascere*의 근과거. 조동사는 *essere*이고 과거분사는 주어(*la Repubblica*, 여성)에 맞춘다. *È nato un bambino / È nata una bambina*. |
 | | **spoglio**: *spogliare*(벗기다, 펼치다)에서 온 말로 '개표'다. *lo spoglio delle schede*. *scrutinio*(개표·집계, 학교에서는 '성적 사정')와 비슷한 말이다. |
 | | 선거 어휘: *seggio*(투표소), *scrutatore / scrutatrice*(개표 참관인), *tessera elettorale*(유권자 카드), *scheda*(투표용지), *cabina*(기표소), *urna*(투표함), *scheda nulla*(무효표, 5턴), *affluenza*(투표율, 16턴), *sezioni scrutinate*(개표 완료 투표구, 39턴), *testa a testa*(박빙, 31턴), *exit poll*. 법률·수사 어휘: *perquisizione*(압수수색, 137턴), *sequestrare*(압수하다, 138턴), *parte offesa*(피해자, 138턴), *committente*(의뢰인, 140턴), *avviare d'ufficio*(직권으로 개시하다, 118턴), *retrodatato*(소급 날짜를 적은, 122턴). |

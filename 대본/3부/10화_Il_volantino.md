@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*월요일 아침 8시, 편집국. 제보 메일함에 사진 한 장이 들어왔다. 콰르토 오지아로 거리에 붙은 A4 전단지. 다비데가 화면에 띄운다.*
+*토요일 아침 8시, 편집국. 제보 메일함에 사진 한 장이 들어왔다. 콰르토 오지아로 거리에 붙은 A4 전단지. 다비데가 화면에 띄운다.*
 
 1. Davide: (Leggendo ad alta voce) «Sapete chi vi chiede il voto? Rosa Carnevali. Infermiera a Niguarda. Nel duemilaventi rubava la morfina dei malati di Covid e la vendeva. Chiedete in ospedale. Tutti sanno. Nessuno parla.» Firmato: «Cittadini onesti di Quarto Oggiaro.»
 2. Sara: (Facendo una smorfia) Cittadini onesti. Senza nome.
@@ -91,7 +91,7 @@
 64. Sara: (Sconvolta) Ogni foglio a colori che stampiamo dice chi l'ha stampato e quando?
 65. Davide: Su molte stampanti, sì. Lo hanno messo i produttori tanti anni fa, d'accordo con alcuni governi, per combattere i falsari di banconote. Nessuno lo dice ai clienti. Ma è documentato. Ci sono ricercatori che hanno pubblicato come leggerlo.
 66. Elena: E questo lo hai letto?
-67. Davide: (Indicando lo schermo, dove ha scritto dei numeri sotto la griglia) Data: venerdì scorso. Ore diciannove e dodici. Numero di serie: questo. E il modello si capisce dalla forma della griglia. È una stampante professionale. Non da casa. Da copisteria.
+67. Davide: (Indicando lo schermo, dove ha scritto dei numeri sotto la griglia) Data: ieri, venerdì. Ore diciannove e dodici. Numero di serie: questo. E il modello si capisce dalla forma della griglia. È una stampante professionale. Non da casa. Da copisteria.
 68. Tommaso: Una copisteria. Di Milano ce ne sono duecento.
 69. Davide: Sì. Ma questo modello costa ventimila euro. Ce l'hanno in poche. E i produttori, per l'assistenza, registrano dove sono installate. Non lo dicono a me, naturalmente. (Pausa) Però...
 70. Leo: Però?
@@ -174,7 +174,7 @@
 ---
 
 ### 5장면 (136–150턴)
-*다음 날 화요일 새벽 6시 10분, 니과르다 병원 직원 출입구. 로사가 교대를 마치고 나온다. 토마소가 기다린다. 이어 오전 10시, 편집국.*
+*다음 날 일요일 새벽 6시 10분, 니과르다 병원 직원 출입구. 로사가 교대를 마치고 나온다. 토마소가 기다린다. 이어 오전 10시, 편집국.*
 
 136. Rosa: (Vedendo Tommaso, fermandosi) Lei. Già? Avete trovato qualcosa?
 137. Tommaso: Abbiamo trovato chi ha stampato i volantini. E chi li ha fatti stampare. (Pausa) Si sieda un momento, signora.

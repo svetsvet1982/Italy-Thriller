@@ -209,8 +209,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|
 | monolocale / bilocale / trilocale | 원룸 / 방 하나+거실 / 방 둘+거실 | Bilocale. Una camera da letto e un soggiorno (11) |

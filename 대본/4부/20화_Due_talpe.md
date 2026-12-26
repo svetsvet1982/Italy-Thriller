@@ -22,7 +22,7 @@
 7. Tommaso: Cerruti ha parlato?
 8. Fabbri: (Aprendo una cartellina spessa) Sei ore. Fino alle quattro di stamattina. Con un avvocato d'ufficio che si è addormentato due volte. (Pausa) Ha parlato. Tanto. Piangendo.
 9. Ricci: Cosa ha detto?
-10. Fabbri: (Leggendo dai suoi appunti) Che lavorava per Ottica Celeste da tre anni. Che i voli sulla casa di Moretti glieli ordinava Agostini, per conto di Specula. Che la carta d'identità di Galli l'ha presa lui, ad agosto, nella sede di Morandini. Su ordine di Agostini. (Pausa) Che la SIM l'ha attivata lui. Su ordine di Agostini. Che la ciabatta l'ha costruita lui, in un magazzino a Rho. (Pausa) E che l'ha consegnata a Fantoni. In un sacchetto del supermercato. A Camogli.
+10. Fabbri: (Leggendo dai suoi appunti) Che lavorava per Ottica Celeste da tre anni. Che i voli sulla casa di Moretti glieli ordinava Agostini, per conto di Specula. Che la carta d'identità di Galli l'ha presa lui, a settembre, nella sede di Morandini. Su ordine di Agostini. (Pausa) Che la SIM l'ha attivata lui. Su ordine di Agostini. Che la ciabatta l'ha costruita lui, in un magazzino a Rho. (Pausa) E che l'ha consegnata a Fantoni. In un sacchetto del supermercato. A Camogli.
 11. Tommaso: E Fantoni l'ha messa sotto la scrivania del ragazzo.
 12. Fabbri: Il cinque novembre. Come sappiamo. (Pausa) Fantoni, stanotte, ha confermato tutto. Non ha voluto un avvocato. Ha detto: «Ne ho avuti troppi, di amici. Un avvocato in più non mi serve.»
 13. Ricci: (Con un mezzo sorriso amaro) Fantoni che fa le battute anche in cella.
@@ -165,7 +165,7 @@
 132. Tommaso: (Avvicinandosi, a Bianca, con un mezzo sorriso) Signorina. Il finale di Goldoni. (Pausa) Te lo racconto io, domani a colazione. Era una promessa.
 133. Bianca: (Guardandolo) Lei è quello del campanile.
 134. Tommaso: Sono quello del campanile. (Pausa) E sono tornato per colazione. Con un giorno di ritardo.
-135. Bianca: (Seria, porgendogli la mano come una grande) Il tempo è galantuomo, signor Tommaso. Lo dice la prof Gecchi.
+135. Bianca: (Seria, porgendogli la mano come una grande) Il tempo è galantuomo, signor Tommaso. Lo dice la prof Ghezzi.
 
 ---
 
@@ -201,7 +201,7 @@
 | ③ 번역 | 시간은 신사다. 시간이 결국 진실을 밝히고 정의를 바로잡는다. |
 | ④ 배경 | *galantuomo*(= *galante* + *uomo*)는 '정직하고 공정한 신사, 약속을 지키는 사람'이다. 지금 당장은 억울해도 시간이 흐르면 진실이 드러나고 공정한 판결이 내려진다는 믿음을 담은 말이다. 억울한 사람에게 건네는 위로이자, 조급한 사람에게 하는 충고로 쓴다. |
 | ⑤ 이 화에서의 맥락 | **76–80턴, 마르타** / **95턴, 마르타가 루카에게** / **123–124, 135턴** / **150턴, 루카.** |
-| | 4부의 매듭: ① 아고스티니는 23:10 키아소를 넘어 루가노로 돌아갔다. 남은 길은 국제 사법공조(*rogatoria*)뿐이다. ② 버려진 체루티의 6시간 진술. 루카 집 비행, 8월 마테오 신분증 탈취, SIM 개통, 로 창고에서 멀티탭 제작, 카모글리에서 슈퍼마켓 봉지에 담아 조르조에게 전달. 모두 아고스티니의 지시였다. ③ 조르조는 변호사 없이 전부 자백했다. "친구는 너무 많았다. 변호사 하나 더는 필요 없다."(12턴) ④ 네리는 침묵한다(로마에서 온 비싼 변호사, "누가 돈을 대는지 짐작한다"). 그러나 휴대폰 포렌식에서 **'Inchiostro 2016' 사진 40장 중 마지막 3장이 커브 직후 약 30m 상공에서 찍혔다. 드론이다**(18–20턴). 파브리가 시로니 사망 사건 재수사를 요청한다. "시간은 신사다." |
+| | 4부의 매듭: ① 아고스티니는 23:10 키아소를 넘어 루가노로 돌아갔다. 남은 길은 국제 사법공조(*rogatoria*)뿐이다. ② 버려진 체루티의 6시간 진술. 루카 집 비행, 9월 마테오 신분증 탈취, SIM 개통, 로 창고에서 멀티탭 제작, 카모글리에서 슈퍼마켓 봉지에 담아 조르조에게 전달. 모두 아고스티니의 지시였다. ③ 조르조는 변호사 없이 전부 자백했다. "친구는 너무 많았다. 변호사 하나 더는 필요 없다."(12턴) ④ 네리는 침묵한다(로마에서 온 비싼 변호사, "누가 돈을 대는지 짐작한다"). 그러나 휴대폰 포렌식에서 **'Inchiostro 2016' 사진 40장 중 마지막 3장이 커브 직후 약 30m 상공에서 찍혔다. 드론이다**(18–20턴). 파브리가 시로니 사망 사건 재수사를 요청한다. "시간은 신사다." |
 | | 보도의 원칙(📰): 실명 조르조, 동기(빚)는 쓰되 경마는 한 줄, '울티마 노티치아' 농담은 금지("61세 남자의 몰락을 웃음거리로 삼지 않는다", 39턴). 마테오가 50행 「만들어진 범인」을 쓴다. 토마소는 루포 건을 자기 이름으로 싣자고 한다. "남의 이름은 파일로, 우리 이름은 침묵으로 다루면 그들과 같다."(47턴) 엘레나는 손드리오의 약속대로 "변호한 뒤에" 그 부분을 직접 쓴다. 시로니에 대해서는 "살해됐다"고 쓰지 않는다. 리치: "아는 것과 느끼는 것은 다르다."(56턴) 엘레나의 원칙 "Portami fatti, non versi"는 시로니의 1999년 기사에서 루카가 찾은 말이었다. "6년 동안 그를 위해 일한 셈이다."(60턴) 조르조의 딸 베로니카(로카르노 억양)는 "아빠가 연금 서류라고 했다"며 울고 묻는다. "아빠가 나빴나요?" 엘레나: "아니요. 편집국에서 가장 친절한 사람이었어요. 그래서 더 어려워요."(113턴) "그 말 아버지도 했어요. 시간은 신사라고."(124턴) |
 | | 마르타의 해석: "어릴 땐 시간이 모자 쓴 신사인 줄 알았다. 이제는 시간이 혼자 아무것도 안 한다는 걸 안다. 누군가 10년 동안 한 달에 한 상자를 열고, 필름을 현상하고, 둘째 토요일마다 이유도 모르고 달려야 시간이 신사가 된다."(80턴) 40번째 상자는 시로니가 2015년 크리스마스에 남긴 말대로 루카의 몫이다. **"친구 하나를 잃고 다른 하나를 되찾은 날"** 이 바로 어제였지만, 마르타는 아직 주지 않는다. "분노가 다른 것이 됐을 때 와라."(88–95턴) → 9부 '시로니 유품' 복선. |
 | | 5부로: 밤 10:40, 파비아에서 온 **로사리아 만테가차**(71). 아들 **파올로 만테가차**는 2009년 발도르사에서 친구인 약사 **스테파노 제를리**를 살해한 혐의로 징역 21년, 15년째 볼라테 교도소에 있다(당시 27세, 세 번의 재판 내내 무죄 주장). 항소심에서 변호인이 요구한 '제를리 농가 맞은편 창고 CCTV 비디오테이프'는 "제출된 적 없다, 존재하지 않는다"고 했다. 그 증거물 보관 책임자가 네리였다. 파브리의 문자: **"VHS 창고 — 미제출 — 택배로 전달 — 운송장 n. 0047."** "테이프는 있었어요."(149턴) 그리고 그녀는 루카에게 말한다. "2009년에 내 아들을 '얼음의 친구'라고 부른 사람이 당신이죠."(140턴) 루카가 칠판의 SPECULA를 지우고 **VALDORSA**라고 쓴다. "이번엔 우리가 시간을 돕는다."(150턴) |

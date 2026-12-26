@@ -18,13 +18,13 @@
 3. Matteo: (Con le mani strette intorno alla tazza) Il caricabatterie del primo giorno. Quello con la luce blu. (Pausa) Me l'ha regalato Giorgio.
 4. Elena: (Immobile)
 5. Luca: (Piano) Giorgio.
-6. Matteo: Il primo giorno. A maggio. In cucina, in redazione. Mi ha visto con il mio cavo vecchio, tutto rotto. Ha detto: «Questo è indegno di un giornalista.» Ha aperto il cassetto e me ne ha dato uno nuovo. (Pausa) E ieri sera, quando gli ho detto che Ilenia stava controllando quello vecchio, me ne ha dato un altro. Questo. (Indicando il sacchetto)
+6. Matteo: Il primo giorno. Ad agosto. In cucina, in redazione. Mi ha visto con il mio cavo vecchio, tutto rotto. Ha detto: «Questo è indegno di un giornalista.» Ha aperto il cassetto e me ne ha dato uno nuovo. (Pausa) E ieri sera, quando gli ho detto che Ilenia stava controllando quello vecchio, me ne ha dato un altro. Questo. (Indicando il sacchetto)
 7. Ricci: (Prendendo il sacchetto con due dita, guardandolo controluce) Hai testimoni? Del primo giorno?
 8. Matteo: (Dopo un momento) No. Eravamo soli in cucina. (Pausa) Ieri sera eravamo soli in redazione.
 9. Ricci: (Posando il sacchetto) Quindi è la tua parola contro la sua.
 10. Matteo: (Con la voce che sale) È la verità.
 11. Elena: (Con calma) Matteo. Nessuno dice che non è la verità. (Pausa) L'avvocato dice una cosa diversa. Dice che, se domani Giorgio nega, noi abbiamo solo la tua parola. (Pausa) E la tua parola, per un magistrato, oggi vale quanto la sua.
-12. Matteo: (Abbassando gli occhi) Lui ha quarant'anni di carriera. Io cinque mesi.
+12. Matteo: (Abbassando gli occhi) Lui ha quarant'anni di carriera. Io neanche tre mesi.
 13. Luca: Non è questione di carriera.
 14. Matteo: È sempre questione di carriera. (Pausa) Scusa, Luca. Non ho dormito.
 15. Leo: (Mettendogli una mano sulla spalla) Ilenia ha il caricabatterie di ieri. Gliel'ho portato io alle quattro di notte. Con la macchina di Tommaso. (Pausa) Fra un'ora ci chiama.
@@ -56,8 +56,8 @@
 35. Ilenia: Pulito. Un caricabatterie normale. Prodotto in Cina. Venduto in tutti i supermercati. Dentro c'è solo quello che deve esserci. Nessun computer. Nessun programma. Niente. (Pausa) Ho controllato tre volte.
 36. Matteo: (Con un filo di voce) Ma la luce blu...
 37. Ilenia: La luce blu ce l'hanno tutti. (Pausa) Mi dispiace, Matteo.
-38. Luca: E il primo? Quello di maggio?
-39. Ilenia: Il primo è modificato. Questo lo confermo. Uguale al cavo di marzo. (Pausa) Ma dal caricabatterie non posso dire chi l'ha comprato. Né chi l'ha regalato. (Pausa) Posso dire che era nella borsa di Matteo. E che Matteo l'ha usato per cinque mesi.
+38. Luca: E il primo? Quello di agosto?
+39. Ilenia: Il primo è modificato. Questo lo confermo. Uguale al cavo di marzo. (Pausa) Ma dal caricabatterie non posso dire chi l'ha comprato. Né chi l'ha regalato. (Pausa) Posso dire che era nella borsa di Matteo. E che Matteo l'ha usato per più di due mesi.
 40. Ricci: (Lentamente) Cioè, se lo diciamo a un magistrato: il caricabatterie infetto era di Galli. Quello pulito era di Fantoni.
 41. Matteo: (Alzandosi di scatto, la sedia che stride) No. Non è così. Me li ha dati tutti e due lui.
 42. Elena: (Alzando una mano) Matteo. Siediti. Bianca dorme.
@@ -69,7 +69,7 @@
 48. Ilenia: (Chiudendo) Dormi un po'. Sembri me dopo un esame.
 49. Ricci: (Dopo un silenzio) Allora. Mettiamola come la metterebbe un magistrato. Freddamente. (Pausa) Scusa, Matteo. Devo farlo.
 50. Matteo: (A voce bassa) Fallo.
-51. Ricci: Un ragazzo arriva al giornale a maggio. Dal primo giorno, il suo telefono comincia a mandare dati fuori. A luglio, il giornale decide di mandarlo dentro una campagna elettorale. Lui ci va. Ci resta cinque settimane, accanto a Pessina. (Pausa) Quando lo scoprono, accusa il collega più vecchio e più amato. Con un caricabatterie che risulta pulito.
+51. Ricci: Un ragazzo arriva al giornale ad agosto. Dal primo giorno, il suo telefono comincia a mandare dati fuori. A settembre, il giornale lo manda dentro una campagna elettorale. Ci resta cinque settimane, accanto a Pessina. (Pausa) Quando lo scoprono, accusa il collega più vecchio e più amato. Con un caricabatterie che risulta pulito.
 52. Matteo: (Pallido) Detto così...
 53. Ricci: Detto così, sembra una storia. (Pausa) E un pubblico ministero che vuole chiudere in fretta la scrive così.
 54. Leo: (Duro) Ma non è così.
@@ -81,7 +81,7 @@
 60. Luca: (Fermandosi)
 61. Matteo: Una sera. La seconda settimana. Pessina mi ha offerto un passaggio a casa sotto la pioggia. In macchina mi ha detto: «Galli, lei è sprecato in un giornale che la paga quattrocento euro. Da noi ne prenderebbe duemila. E farebbe politica vera.» (Pausa) Per un'ora, in quella macchina calda, ho pensato: duemila euro. Mia madre fa la cassiera.
 62. Elena: E poi?
-63. Matteo: Poi sono sceso. Sono salito a casa. Ho guardato la foto di mia nonna sul frigorifero. E ho scritto tutto nel taccuino. Anche quello che avevo pensato. (Pausa) È nella pagina del diciassette agosto. Se vuoi, te la faccio leggere.
+63. Matteo: Poi sono sceso. Sono salito a casa. Ho guardato la foto di mia nonna sul frigorifero. E ho scritto tutto nel taccuino. Anche quello che avevo pensato. (Pausa) È nella pagina del diciassette settembre. Se vuoi, te la faccio leggere.
 64. Elena: (Dopo un lungo silenzio) Non serve.
 65. Ricci: (Piano) Questa risposta, Matteo, vale più di un caricabatterie. (Pausa) Chi mente dice «mai».
 
@@ -103,7 +103,7 @@
 76. Tommaso: Lasciami finire. (Pausa) Non dico che è colpevole. Dico che, se fosse vero, sarebbe la cosa più normale del mondo. Un ragazzo di ventiquattro anni, senza soldi, con una madre che fa la cassiera. Cinque settimane a sentire che è sprecato. (Pausa) Ho visto poliziotti migliori di lui cadere in meno tempo.
 77. Elena: (Dopo un silenzio) Lui me l'ha detto. Stamattina. Che per un'ora ci ha pensato. In una macchina sotto la pioggia.
 78. Tommaso: (Sorpreso) Te l'ha detto lui?
-79. Elena: Senza che glielo chiedessi due volte. (Pausa) E l'ha scritto nel taccuino quella sera stessa. Il diciassette agosto.
+79. Elena: Senza che glielo chiedessi due volte. (Pausa) E l'ha scritto nel taccuino quella sera stessa. Il diciassette settembre.
 80. Tommaso: (Dopo un lungo silenzio) Allora ho detto una cosa stupida. (Pausa) Chi zoppica davvero non scrive sul taccuino che ha avuto voglia di zoppicare. Lo nasconde.
 81. Elena: (Con un mezzo sorriso) Ti stai scusando?
 82. Tommaso: Sto ragionando ad alta voce. È diverso. (Pausa) Però il proverbio vale anche al contrario, sai.
@@ -176,7 +176,7 @@
 137. Elena: (Al telefono, a casa) Ho una figlia di tredici anni che guarda una serie coreana a tutto volume. Sono sveglia.
 138. Davide: Mi avevi chiesto di controllare tutto quello che c'è di pubblico a nome di Matteo. Per proteggerlo. Per sapere cosa possono usare contro di lui.
 139. Elena: Sì.
-140. Davide: (Esitando) Ho trovato una cosa. (Pausa) C'è una società di pagamenti online. Una di quelle con la carta virtuale. Registrata in Lituania. (Pausa) A giugno è stato aperto un conto a nome di Galli Matteo. Nato a Genova. Codice fiscale giusto. Documento d'identità caricato. (Pausa) La sua carta d'identità.
+140. Davide: (Esitando) Ho trovato una cosa. (Pausa) C'è una società di pagamenti online. Una di quelle con la carta virtuale. Registrata in Lituania. (Pausa) A fine luglio è stato aperto un conto a nome di Galli Matteo. Nato a Genova. Codice fiscale giusto. Documento d'identità caricato. (Pausa) La sua carta d'identità.
 141. Elena: (Silenzio) Lui lo sa?
 142. Davide: Non credo. È uno di quei conti che apri dal telefono in cinque minuti. Con la foto del documento e un selfie. (Pausa) Il selfie è una foto di Matteo. Presa da lontano. Ritagliata. (Pausa) La stessa foto che c'era nel fascicolo di Specula. Matteo davanti al nostro portone.
 143. Elena: (Lentamente) Qualcuno ha aperto un conto a suo nome. Con le foto di Specula.
@@ -201,10 +201,10 @@
 | ③ 번역 | 절름발이와 같이 다니는 사람은 절뚝거리는 법을 배운다. 나쁜 친구와 어울리면 물든다. |
 | ④ 배경 | 사귀는 사람이 사람을 바꾼다는 경고로, 부모가 자식의 친구를 두고 할 때 많이 쓴다. 오늘날에는 신체 장애를 비유로 쓰는 말이라 조심스럽게 쓰는 편이다. 자주 짝을 이루는 속담은 "*Dimmi con chi vai e ti dirò chi sei*"(누구와 다니는지 말해 주면 네가 누군지 말해 주겠다)이다. |
 | ⑤ 이 화에서의 맥락 | **74–86턴, 토마소** / **110–111턴, 레오와 마테오** / **147턴, 엘레나.** |
-| | '용의자 1, 마테오'라는 기획 제목대로 의심이 신참에게 쏠린다. 두 번째 충전기가 깨끗하게 나오면서(33턴) 마테오의 증언은 '그의 말 대 조르조의 말'이 된다. 리치가 검사의 눈으로 정리한 이야기는 그럴듯하다. 5월 입사, 곧바로 감염된 휴대폰, 페시나 곁의 5주, 정체가 드러나자 가장 사랑받는 선배를 지목(51턴). 토마소가 이 속담을 꺼낸다. "그게 사실이라도 세상에서 가장 평범한 일일 것이다."(76턴) |
+| | '용의자 1, 마테오'라는 기획 제목대로 의심이 신참에게 쏠린다. 두 번째 충전기가 깨끗하게 나오면서(33턴) 마테오의 증언은 '그의 말 대 조르조의 말'이 된다. 리치가 검사의 눈으로 정리한 이야기는 그럴듯하다. 8월 입사, 곧바로 감염된 휴대폰, 페시나 곁의 5주, 정체가 드러나자 가장 사랑받는 선배를 지목(51턴). 토마소가 이 속담을 꺼낸다. "그게 사실이라도 세상에서 가장 평범한 일일 것이다."(76턴) |
 | | 뒤집기 1: 엘레나의 단 하나의 질문, "넘어가고 싶었던 순간이 있었나?"에 마테오는 "네"라고 답한다. 비 오는 밤 페시나의 차, "여기선 2천 유로", 그리고 그날 수첩에 그 생각까지 적었다(58–63턴). 리치가 말한다. "거짓말하는 사람은 '절대'라고 한다."(65턴) 토마소도 물러선다. "정말 절뚝이는 사람은 절뚝이고 싶었다고 수첩에 쓰지 않는다."(80턴) |
 | | 뒤집기 2: 토마소가 속담을 거꾸로 읽는다. "절뚝이는 사람과 오래 걸으면 그게 보통 걸음인 줄 안다. 이 편집국에 절뚝이는 사람이 있다면, 우리는 몇 달째 그와 걷고 있다."(84턴) "몇 년째"라는 엘레나의 말에 토마소가 굳는다. |
-| | 뒤집기 3: 마테오 이름으로 6월에 개설된 리투아니아 결제 계좌가 있었다. Specula 사진으로 만든 셀카, 루가노 신탁사에서 들어온 1,000유로 세 번, 그리고 오늘 15:12 정의궁 네트워크에서의 로그인. "그들은 그가 걷기도 전에 절뚝이는 다리를 만들어 놓았다."(147턴) |
+| | 뒤집기 3: 마테오 이름으로 7월 말에 개설된 리투아니아 결제 계좌가 있었다. Specula 사진으로 만든 셀카, 루가노 신탁사에서 들어온 1,000유로 세 번, 그리고 오늘 15:12 정의궁 네트워크에서의 로그인. "그들은 그가 걷기도 전에 절뚝이는 다리를 만들어 놓았다."(147턴) |
 | | 레오의 고백: 그도 1~2초는 의심했다. 열여덟 살 때 훔친 드론 부품을 팔았다는 누명을 써 석 달 동안 아버지 프랑코에게까지 의심받았고, 진범이 잡히자 아버지가 침대에 앉아 5분 만에 "미안하다" 한 마디를 했다(118–122턴). 그래서 마테오에게는 석 달을 겪게 하지 않겠다고 한다. 조르조가 1화에서 한 말, "범인은 떠는 사람이 아니라 커피를 건네는 사람"을 둘이 다시 떠올린다(127–135턴). |
 | ⑥ 언어 포인트 | **zoppo / zoppicare**: 다리를 저는 / 절뚝거리다. 비유로 많이 쓴다. *un ragionamento che zoppica*(앞뒤가 안 맞는 논리), *Il mio inglese zoppica*(내 영어는 서툴다). |
 | | **imparare a + 부정사**: '…하는 법을 배우다'. *imparare a nuotare*. *insegnare a qualcuno a fare*(누구에게 …하는 법을 가르치다, 127턴 *Mi ha insegnato a fare il caffè*). |

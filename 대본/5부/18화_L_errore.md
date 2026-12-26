@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*3월 15일 월요일 오전 9시, 리플레토 편집국 회의실. 화이트보드에 엘레나가 한 줄 써 두었다. 'L'ERRORE — chi, come, quando.' 팀 전원이 둘러앉았다. 루카만 서 있다. 카르카노와 스피커폰이 연결되어 있다.*
+*3월 15일 월요일 오전 9시, 리플레토레 편집국 회의실. 화이트보드에 엘레나가 한 줄 써 두었다. 'L'ERRORE — chi, come, quando.' 팀 전원이 둘러앉았다. 루카만 서 있다. 카르카노와 스피커폰이 연결되어 있다.*
 
 1. Carcano: (Al vivavoce, con voce stanca) Ho visto il DVD. Venerdì pomeriggio. In tribunale a Pavia. Con il procuratore, il perito della procura e la professoressa Oldani. (Pausa) Quattro ore.
 2. Elena: E?

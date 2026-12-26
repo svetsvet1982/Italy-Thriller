@@ -129,10 +129,10 @@
 ---
 
 ### 4장면 (101–135턴)
-*밤 8시, 트리엔날레 뒤편 정원 앞 복도. 강연이 끝나고 박수 소리가 잦아든다. 발세키가 혼자 코트를 입고 있다. 백발에 짙은 안경, 우아한 이탈리아어를 쓴다.*
+*밤 8시, 트리엔날레 뒤편 정원 앞 복도. 강연이 끝나고 박수 소리가 잦아든다. 발세키가 혼자 재킷을 입고 있다. 백발에 짙은 안경, 우아한 이탈리아어를 쓴다.*
 
 101. Luca: Architetto Valsecchi? Luca Moretti, Il Riflettore. Ha due minuti?
-102. Valsecchi: (Abbottonandosi il cappotto, con un sorriso cortese) Il Riflettore. Ho letto l'articolo sulla torre della Ghisolfa. Molto... emotivo. Una signora anziana, un cortile, le lenzuola. Molto ben scritto.
+102. Valsecchi: (Abbottonandosi la giacca, con un sorriso cortese) Il Riflettore. Ho letto l'articolo sulla torre della Ghisolfa. Molto... emotivo. Una signora anziana, un cortile, le lenzuola. Molto ben scritto.
 103. Luca: Grazie. Riguarda proprio la torre.
 104. Valsecchi: Allora le dirò quello che ho detto stasera. Milano non può più crescere in larghezza. Deve crescere in altezza. Le torri sono il futuro. Che piaccia o no alle signore del Novecento.
 105. Luca: Lei era presente alla seduta della commissione che ha dato il parere favorevole alla torre.
@@ -144,7 +144,7 @@
 111. Luca: È pubblico.
 112. Valsecchi: Molte cose sono pubbliche, dottor Moretti. Anche le sedute della commissione. Anche il mio numero di telefono. (Rimette gli occhiali) Quella consulenza è finita prima che io entrassi nella commissione.
 113. Luca: La scheda è stata tolta dal sito un anno fa. E il fatturato del suo studio, l'anno dopo la sua nomina, è passato da trecentomila euro a più di un milione.
-114. Valsecchi: (Le mani tornano sul cappotto, tirano il colletto) Ho avuto anni buoni. Succede, nella mia professione.
+114. Valsecchi: (Le mani tornano sulla giacca, tirano il colletto) Ho avuto anni buoni. Succede, nella mia professione.
 115. Luca: Allora basterà dirlo. Se la consulenza è finita prima della nomina, ci mandi un documento, una data, un contratto chiuso. E lo scriveremo.
 116. Valsecchi: (Guardando Tommaso, poi Leo, poi di nuovo Luca) Voi non capite come funziona Milano.
 117. Luca: Ce lo spieghi.

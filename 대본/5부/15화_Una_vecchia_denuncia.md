@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*2월 15일 월요일 오전 10시, 리플레토 편집국 입구. 모두 발도르사 칠판 앞에 모여 있을 때 초인종이 울린다. 마테오가 문을 연다. 회색 코트의 여자가 두꺼운 서류철을 가슴에 안고 서 있다. 왼쪽 귀에 보청기를 꼈다.*
+*2월 15일 월요일 오전 10시, 리플레토레 편집국 입구. 모두 발도르사 칠판 앞에 모여 있을 때 초인종이 울린다. 마테오가 문을 연다. 회색 코트의 여자가 두꺼운 서류철을 가슴에 안고 서 있다. 왼쪽 귀에 보청기를 꼈다.*
 
 1. Loredana: (Parlando un po' troppo forte, come chi non si sente bene) Buongiorno. È qui il giornale? (Pausa) Quello che ha scritto della torcia?
 2. Matteo: (Sorpreso) Sì. (Pausa) Prego, entri.

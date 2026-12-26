@@ -204,8 +204,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 분야 | 어휘·표현 |
 |---|---|
 | 바·아페리티보 | l'aperitivo, il buffet, servitevi pure, uno spritz all'Aperol, il Campari spritz, un bianco fermo / della casa, il Negroni sbagliato, un analcolico, un Campari soda, l'acqua frizzante, le focaccine, le olive, la pizzetta, i salatini |

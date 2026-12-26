@@ -19,7 +19,7 @@
 6. Elena: Dal morto. Si comincia sempre dal morto.
 7. Tommaso: (Attaccando al centro della lavagna una foto di Massimo Brivio) Massimo Brivio. Quarantun anni. Ex elettricista. Il Mago dei motori.
 8. Sara: (Piano) Ogni notte usciva con quel drone.
-9. Elena: Bene. Adesso, intorno a lui, tutte le persone che abbiamo incontrato in due settimane. Una per una.
+9. Elena: Bene. Adesso, intorno a lui, tutte le persone che abbiamo incontrato in tre settimane. Una per una.
 10. Luca: Ci vorrà tutta la mattina.
 
 ---
@@ -193,7 +193,7 @@
 | ③ 번역 | 모든 매듭은 결국 빗(바디)에 걸린다. 감춰 둔 잘못이나 문제는 언젠가 반드시 드러난다는 뜻이다. |
 | ④ 배경 | 실을 빗질하거나 베를 짤 때, 엉킨 매듭은 처음에는 보이지 않다가 빗살에 걸리는 순간 드러난다. 이 비유에서 나온 말로, 거짓말·비리·미뤄 둔 문제가 결국 표면으로 올라온다는 경고이자 예언이다. 한국어의 '꼬리가 길면 밟힌다', '감추는 것은 드러나게 마련'과 비슷하다. |
 | ⑤ 이 화에서의 맥락 | **140턴, 편집국 화이트보드 앞.** |
-| | 화이트보드 장면: 이 화는 문자 그대로 **실(filo)을 잇는 화**다. 팀은 2주 동안 만난 사람과 회사를 화이트보드에 붙이고 빨간 실로 잇는다. 매듭이 하나씩 드러난다. 주차장의 절반은 '바레시' 가문 사람의 것이고, 그 가문의 두목 돈 카르미네는 바로 드론이 날아가는 산 비토레 제3동에 있다. |
+| | 화이트보드 장면: 이 화는 문자 그대로 **실(filo)을 잇는 화**다. 팀은 3주 동안 만난 사람과 회사를 화이트보드에 붙이고 빨간 실로 잇는다. 매듭이 하나씩 드러난다. 주차장의 절반은 '바레시' 가문 사람의 것이고, 그 가문의 두목 돈 카르미네는 바로 드론이 날아가는 산 비토레 제3동에 있다. |
 | | 엘레나의 비틀기: 로코의 전화로 보스의 감방 휴대폰에 사라의 "Pioggia"가 실시간으로 도착했다는 사실이 밝혀지자, 엘레나가 속담을 비튼다. "모든 매듭은 빗에 걸린다. 하지만 가끔은 그 빗이 엉뚱한 손에 있다." 진실이 드러나는 것은 기자들만이 아니다. 상대도 이쪽의 매듭을 하나하나 빗질하고 있었다. |
 | | 반전과 원칙: 반전(83–120턴)은 사라의 위장 휴대폰에 몰래 깔린 메시지 전달 앱이다. 비온도가 '일 코보' 입구에서 한 시간 동안 휴대폰을 맡아 둔 그때였다. 팀은 이것을 자신들의 실수로 받아들인다. 엘레나는 "실수는 모두의 것이다. 기록해 두고 다시 하지 않는다"고 말한다. 매듭을 숨기지 않는 것이 이 팀의 원칙이다. |
 | | 마지막 장면: 법률사무소의 경고장이 오고, 엘레나는 "알고 있다는 걸 알리는 것"이라고 읽는다. 양쪽 모두의 매듭이 빗에 걸리기 시작한다. |

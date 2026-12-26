@@ -129,7 +129,7 @@
 ---
 
 ### 4장면 (101–135턴)
-*저녁 8시, 산시로 서민 아파트 4층. 레나토의 부엌. 식탁 위에 혈압약 상자 세 개가 놓여 있다. 루카가 새로 산 버튼식 휴대폰을 만지작거린다.*
+*저녁 8시, 산시로 서민 아파트 3층. 레나토의 부엌. 식탁 위에 혈압약 상자 세 개가 놓여 있다. 루카가 새로 산 버튼식 휴대폰을 만지작거린다.*
 
 101. Renato: (Guardando il telefono nuovo del figlio) Cos'è quella roba? Il telefono di tuo nonno?
 102. Luca: Più o meno. (Pausa) Papà. Devo dirti una cosa.

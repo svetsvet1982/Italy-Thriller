@@ -30,9 +30,9 @@
 15. Davide: Non lo so. Ma sa cose che sanno solo in pochi. Chi ha accesso ai movimenti bancari di Ceresio. O chi siede vicino a qualcuno che ce l'ha.
 16. Luca: O chi vuole che crediamo che sappia.
 17. Davide: (Guardandolo) Anche.
-18. Elena: (Entrando con il cappotto ancora addosso) Perché siete qui alle sette? Cosa è successo?
+18. Elena: (Entrando con la borsa ancora in spalla) Perché siete qui alle sette? Cosa è successo?
 19. Luca: Una lettera anonima, Elena.
-20. Elena: (Fermandosi sulla porta, togliendosi lentamente la sciarpa) Fammela leggere. Tutta. Due volte.
+20. Elena: (Fermandosi sulla porta, togliendosi lentamente gli occhiali da sole) Fammela leggere. Tutta. Due volte.
 21. Davide: (Girando lo schermo verso di lei)
 22. Elena: (Legge in silenzio. Poi una seconda volta. Poi si siede) Bene. Adesso ascoltatemi tutti e due. Questa è la cosa più pericolosa che ci sia arrivata da quando lavoriamo a questa storia.
 23. Davide: Perché? Ci dà una pista.

@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*목요일 아침 7시, 편집국. 두바이 기사(「Il drone di Dubai」)가 막 올라갔다. 모란디니 캠프의 반응이 30분 만에 왔다.*
+*화요일 아침 7시, 편집국. 두바이 기사(「Il drone di Dubai」)가 막 올라갔다. 모란디니 캠프의 반응이 30분 만에 왔다.*
 
 1. Davide: (Leggendo dal telefono) Comunicato di Lombardia Avanti. «L'articolo del Riflettore è l'ennesimo tentativo di gettare fango su un sindaco che ha fatto il suo dovere in una missione istituzionale. Il candidato non conosce l'Associazione Lombardia Domani né i suoi finanziatori.»
 2. Luca: Non conosce l'associazione che gli paga i sondaggi.

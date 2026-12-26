@@ -166,7 +166,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*5월 22일 토요일 오전 11시, 리플레토 편집국. 루카가 테레사에 관한 기사를 쓴다. 엘레나가 어깨 너머로 읽는다. 사라는 책상에 다리를 올리고 마일라의 그림을 본다. 테레사가 사라에게 준 전단 원본이다. 루카의 휴대폰이 울린다. 테레사다.*
+*5월 22일 토요일 오전 11시, 리플레토레 편집국. 루카가 테레사에 관한 기사를 쓴다. 엘레나가 어깨 너머로 읽는다. 사라는 책상에 다리를 올리고 마일라의 그림을 본다. 테레사가 사라에게 준 전단 원본이다. 루카의 휴대폰이 울린다. 테레사다.*
 
 131. Teresa: (Al telefono, con la voce tesa, diversa) Giornalista. (Pausa) Stamattina alle otto sono andata con Faith all'ufficio della cooperativa. (Pausa) Per il turno.
 132. Luca: E?

@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–26턴)
-*월요일 아침 7시, 편집국. 화이트보드 맨 위에 엘레나가 금요일 밤에 쓴 'D-60'이 그대로 있다. 엘레나가 오늘은 의자에 앉지 않고 보드 앞에 서 있다.*
+*수요일 아침 7시, 편집국. 화이트보드 맨 위에 엘레나가 어젯밤 늦게 쓴 'D-60'이 그대로 있다. 엘레나가 오늘은 의자에 앉지 않고 보드 앞에 서 있다.*
 
 1. Elena: Buongiorno. Da oggi, per sessanta giorni, questa redazione fa politica. Non la fa nel senso dei partiti. La guarda. Da vicino.
 2. Leo: (Sbadigliando) Io di politica non so niente. L'ultima volta che ho votato è stato... mai.

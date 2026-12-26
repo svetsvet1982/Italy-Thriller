@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 · 브리핑 (1–25턴)
-*일요일 아침, 편집국. 어젯밤 늦게 모두 모여 결정했다. 마테오는 오늘 아침 손으로 장부를 베끼는 일을 거절했다. 지금 그 결과를 보고하는 중이다.*
+*목요일 아침, 편집국. 어젯밤 늦게 모두 모여 결정했다. 마테오는 오늘 아침 손으로 장부를 베끼는 일을 거절했다. 지금 그 결과를 보고하는 중이다.*
 
 1. Matteo: Alle otto ero in sede. Ilaria mi ha portato in una stanza con un registro di carta, tipo quelli dei notai, e una pila di fogli scritti a mano. Ho fatto come avevamo deciso stanotte.
 2. Elena: Cioè?

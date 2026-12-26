@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*D-12 금요일 오전 11시, 편집국. 모두 TV 앞에 서 있다. 모란디니 캠프의 긴급 기자회견이다. 마테오는 8일 전 캠프를 나왔고, 그 뒤로 토마소의 소파에서 지낸다.*
+*D-12 화요일 오전 11시, 편집국. 모두 TV 앞에 서 있다. 모란디니 캠프의 긴급 기자회견이다. 마테오는 사흘 전 캠프를 나왔고, 그 뒤로 토마소의 소파에서 지낸다.*
 
 1. Davide: (Alzando il volume) Comincia.
 2. Morandini: (In televisione, serio, davanti a un pannello blu, accanto a Pessina) Buongiorno. Oggi devo denunciare un fatto grave. Per cinque settimane, un giornalista del Riflettore si è infiltrato nella nostra campagna. Con un nome vero e una storia falsa. Fingendosi un volontario.
@@ -34,7 +34,7 @@
 19. Davide: Alcune hanno la data stampata nell'angolo. Come le vecchie macchine fotografiche.
 20. Elena: Allora la prima domanda non è «chi ha tradito Matteo». La prima domanda è: da quando sapevano?
 21. Tommaso: (Annuendo) Prima il quando. Poi il chi. Si fa così anche in questura.
-22. Matteo: (Piano) Io ho pensato a una cosa per otto giorni. (Pausa) Forse è colpa mia. Forse ho sbagliato qualcosa. Un messaggio. Una parola.
+22. Matteo: (Piano) Io ho pensato a una cosa per tre giorni. (Pausa) Forse è colpa mia. Forse ho sbagliato qualcosa. Un messaggio. Una parola.
 23. Elena: Forse. O forse no. Lo scopriamo. (Pausa) Ma prima di cominciare, una regola. Da questo momento, quello che diciamo su questa storia resta in questa stanza. Niente chat. Niente telefonate. Niente mail.
 24. Leo: (Lentamente) Stai dicendo che pensi che sia qualcuno di noi.
 25. Elena: Sto dicendo che non lo so. E che, finché non lo so, mi comporto come se potesse esserlo. (Pausa) Fidarsi è bene. Non fidarsi è meglio.

@@ -5,7 +5,7 @@
 > 유형: 🔍 취재형 (🛸 비행 포함) · 150턴
 > 등장인물:
 > - Il Riflettore 팀: 다비데(Davide), 레오(Leo), 토마소(Tommaso), 루카(Luca), 엘레나(Elena)
-> - 리치 변호사(Ricci, 전화), 파뇬첼리(Pagnoncelli), 현장 경비원
+> - 리치 변호사(Ricci, 전화), 파뇨치(Pagnozzi), 현장 경비원
 > 인용: 조반니 베르가 단편 「재산(La roba)」(1880) "Roba mia, vientene con me!"
 
 ---
@@ -35,50 +35,50 @@
 20. Luca: (Sorpreso) Hai fatto tutto da solo?
 21. Leo: Con Ricci. Lui ha controllato ogni parola. Mi ha detto: «Se voli un metro più in alto, ti difendo io, ma ti tolgo anche il drone per un mese.»
 22. Elena: (Sorride) Bravo. Allora domani si vola. Tommaso, vai con lui.
-23. Leo: E possiamo portare Pagnoncelli?
-24. Davide: Pagnoncelli?
+23. Leo: E possiamo portare Pagnozzi?
+24. Davide: Pagnozzi?
 25. Leo: Ha misurato quel terreno nel duemilasei. Se cambia qualcosa, lui lo vede subito. Meglio di qualsiasi drone.
 
 ---
 
 ### 2장면 (26–60턴)
-*목요일 오전 9시 반, 경기장 남쪽 끝 공공 보도. 철망 담장 너머로 옛 버스 차고지가 보인다. 레오가 비행 전 점검을 한다. 파뇬첼리는 접이식 의자와 2006년 지도가 든 노란 서류철을 들고 왔다.*
+*목요일 오전 9시 반, 경기장 남쪽 끝 공공 보도. 철망 담장 너머로 옛 버스 차고지가 보인다. 레오가 비행 전 점검을 한다. 파뇨치는 접이식 의자와 2006년 지도가 든 노란 서류철을 들고 왔다.*
 
-26. Pagnoncelli: (Sedendosi sulla sedia pieghevole) Alla mia età, gli appostamenti si fanno seduti.
+26. Pagnozzi: (Sedendosi sulla sedia pieghevole) Alla mia età, gli appostamenti si fanno seduti.
 27. Tommaso: Anche alla mia, ingegnere. Ma io non ho la sedia.
-28. Pagnoncelli: Gliela presto quando mi alzo. (Aprendo la cartellina) Allora. Nel duemilasei, qui c'erano tre capannoni del deposito degli autobus, un'officina, un distributore di gasolio. Il distributore era la parte inquinata. Lo abbiamo tolto l'anno dopo.
+28. Pagnozzi: Gliela presto quando mi alzo. (Aprendo la cartellina) Allora. Nel duemilasei, qui c'erano tre capannoni del deposito degli autobus, un'officina, un distributore di gasolio. Il distributore era la parte inquinata. Lo abbiamo tolto l'anno dopo.
 29. Leo: (Montando le eliche) Adesso cosa vede?
-30. Pagnoncelli: (Alzandosi, guardando attraverso la rete) Da qui? Poco. Un muro di lamiere nuove. Alto tre metri. (Si acciglia) Quello non c'era.
+30. Pagnozzi: (Alzandosi, guardando attraverso la rete) Da qui? Poco. Un muro di lamiere nuove. Alto tre metri. (Si acciglia) Quello non c'era.
 31. Tommaso: Quando è stato messo?
-32. Pagnoncelli: Non lo so. Io qui non vengo da vent'anni. Ma nel duemilasei la recinzione era una rete bassa, mezza rotta. Ci entravano i ragazzi a giocare a pallone.
+32. Pagnozzi: Non lo so. Io qui non vengo da vent'anni. Ma nel duemilasei la recinzione era una rete bassa, mezza rotta. Ci entravano i ragazzi a giocare a pallone.
 33. Leo: (Controllando il telefono) Batterie al cento per cento. GPS agganciato. Venti satelliti. L'autorizzazione è attiva. (Guarda Tommaso) Mi dai l'ora?
 34. Tommaso: Nove e cinquantotto.
 35. Leo: Allora aspettiamo due minuti. Non decollo neanche un secondo prima. Ricci mi ammazza.
-36. Pagnoncelli: (Divertito) Un giovane che rispetta gli orari. Allora il mondo non è perduto.
+36. Pagnozzi: (Divertito) Un giovane che rispetta gli orari. Allora il mondo non è perduto.
 37. Leo: Non sono io. È il registro dei voli. Ogni decollo è registrato. Se parto alle nove e cinquantanove, lo vedono.
-38. Pagnoncelli: Come il catasto. Tutto registrato. (Pausa) Mi piace questo drone.
+38. Pagnozzi: Come il catasto. Tutto registrato. (Pausa) Mi piace questo drone.
 39. Tommaso: (Guardando il viale) C'è un'auto della vigilanza che passa per la seconda volta.
 40. Leo: Siamo sul marciapiede pubblico. L'autorizzazione è in regola. Non sorvolo nessuno. Non credo che possano dirci niente.
 41. Tommaso: Lo so. Lo dico per dire. (Pausa) Le dieci.
 42. Leo: (Il drone si alza con un ronzio, sale dritto fino a sessanta metri) Decollo alle dieci e zero zero. Quota sessanta.
-43. Pagnoncelli: (Guardando lo schermo del telefono di Leo, con la lente d'ingrandimento) Oh.
+43. Pagnozzi: (Guardando lo schermo del telefono di Leo, con la lente d'ingrandimento) Oh.
 44. Leo: Cosa?
-45. Pagnoncelli: Gira a destra. Piano. (Indica lo schermo) Lì. Dove c'era l'officina.
+45. Pagnozzi: Gira a destra. Piano. (Indica lo schermo) Lì. Dove c'era l'officina.
 46. Leo: (Facendo ruotare la telecamera) C'è... una piattaforma di cemento nuova. Grande. Con dei cerchi dipinti sopra.
-47. Pagnoncelli: Contali.
+47. Pagnozzi: Contali.
 48. Leo: (Zoomando) Uno, due... dodici. Dodici cerchi bianchi, con una H in mezzo. E dei numeri.
 49. Tommaso: Piazzole d'atterraggio.
 50. Leo: Piazzole per droni. Quelle dei centri logistici sono così. Le ho viste nei video delle fiere.
-51. Pagnoncelli: (Senza staccare gli occhi) E lì dietro, dove c'era il capannone grande... quei container. Uno, due, tre... sei container. E un'antenna.
+51. Pagnozzi: (Senza staccare gli occhi) E lì dietro, dove c'era il capannone grande... quei container. Uno, due, tre... sei container. E un'antenna.
 52. Leo: (Avvicinando l'inquadratura, sempre a sessanta metri) Sui container c'è una scritta. Aspetta. Lo zoom digitale... «FALCO. AREA TEST. ACCESSO RISERVATO.»
 53. Tommaso: (Piano) Area test.
-54. Pagnoncelli: Su un terreno pubblico.
+54. Pagnozzi: Su un terreno pubblico.
 55. Leo: Su un terreno che il Comune non ha ancora finito di vendere.
-56. Pagnoncelli: (Sedendosi lentamente) Nel duemilasei, quando l'avevo misurata, quest'area era della città. Con i soldi della città l'abbiamo pulita. E adesso c'è il nome di un privato sopra i container. Prima ancora che abbia pagato.
+56. Pagnozzi: (Sedendosi lentamente) Nel duemilasei, quando l'avevo misurata, quest'area era della città. Con i soldi della città l'abbiamo pulita. E adesso c'è il nome di un privato sopra i container. Prima ancora che abbia pagato.
 57. Tommaso: (Guardando la strada) Arriva la vigilanza. Stavolta si ferma.
 58. Leo: Siamo in regola.
 59. Tommaso: Lo so. Tu continua a volare. Parlo io.
-60. Pagnoncelli: (Stringendo la cartellina al petto) E io guardo.
+60. Pagnozzi: (Stringendo la cartellina al petto) E io guardo.
 
 ---
 
@@ -88,37 +88,37 @@
 61. Guardia: Che cosa state facendo? Qui non si può volare. È un'area privata.
 62. Tommaso: Buongiorno. Noi siamo sul marciapiede, che è pubblico. Il drone ha un'autorizzazione dell'autorità per l'aviazione civile, valida fino alle dieci e quaranta. Vuole vederla?
 63. Guardia: (Esitante) L'area è privata.
-64. Tommaso: L'area è del Comune di Milano. Lo dice il catasto. (Indicando Pagnoncelli) E lo dice anche il signore, che l'ha misurata per lo Stato.
-65. Pagnoncelli: (Alzando la cartellina) Duemilasei. Firmato da me.
+64. Tommaso: L'area è del Comune di Milano. Lo dice il catasto. (Indicando Pagnozzi) E lo dice anche il signore, che l'ha misurata per lo Stato.
+65. Pagnozzi: (Alzando la cartellina) Duemilasei. Firmato da me.
 66. Guardia: (Prendendo la radio) Devo chiamare il capo.
 67. Tommaso: Lo chiami pure. Noi rimaniamo qui. In silenzio. Fino alle dieci e quaranta. Poi ce ne andiamo.
 68. Guardia: (Allontanandosi verso l'auto, parlando nella radio)
 69. Leo: (Sottovoce) Tommaso, guarda qui. Una persona esce da un container. Camice giallo. Sta guardando in su. Verso di me.
 70. Tommaso: Non sorvolarlo.
 71. Leo: Non lo sorvolo. Mi sposto a est. Lontano da lui. (Muove il drone) Ecco.
-72. Pagnoncelli: (Che intanto ha ripreso a guardare lo schermo con la lente) Ragazzo. Torna un attimo sul cemento delle piazzole. Più in basso, verso il bordo.
+72. Pagnozzi: (Che intanto ha ripreso a guardare lo schermo con la lente) Ragazzo. Torna un attimo sul cemento delle piazzole. Più in basso, verso il bordo.
 73. Leo: Non posso scendere sotto i sessanta... posso solo zoomare.
-74. Pagnoncelli: Zooma. (Pausa) Ecco. Vedi quella linea scura? Quella che attraversa il cemento in diagonale?
+74. Pagnozzi: Zooma. (Pausa) Ecco. Vedi quella linea scura? Quella che attraversa il cemento in diagonale?
 75. Leo: Sì. Una crepa?
-76. Pagnoncelli: Non è una crepa. È un giunto. Hanno colato il cemento in due volte. Il primo pezzo ha un colore più scuro. È più vecchio di almeno sei mesi. Il secondo, quello delle piazzole, è recente.
+76. Pagnozzi: Non è una crepa. È un giunto. Hanno colato il cemento in due volte. Il primo pezzo ha un colore più scuro. È più vecchio di almeno sei mesi. Il secondo, quello delle piazzole, è recente.
 77. Tommaso: Quindi?
-78. Pagnoncelli: Quindi qualcuno ha cominciato a lavorare qui almeno sei mesi fa. Quando lo stadio non era ancora nemmeno stato venduto.
+78. Pagnozzi: Quindi qualcuno ha cominciato a lavorare qui almeno sei mesi fa. Quando lo stadio non era ancora nemmeno stato venduto.
 79. Leo: (Piano) Sei mesi fa.
-80. Pagnoncelli: (Abbassando la lente, guardando oltre la rete, le lamiere, i container) Sapete cosa mi fa venire in mente? Una novella di Verga. La roba.
+80. Pagnozzi: (Abbassando la lente, guardando oltre la rete, le lamiere, i container) Sapete cosa mi fa venire in mente? Una novella di Verga. La roba.
 81. Leo: Non l'ho letta.
-82. Pagnoncelli: Nessuno la legge più. Male. (Si sistema sulla sedia) C'era un contadino siciliano, Mazzarò. Povero, poverissimo. Lavorava le terre di un barone. E giorno dopo giorno, con la fatica, con l'avarizia, comprò un pezzo di terra. Poi un altro. Poi la terra del barone stesso.
+82. Pagnozzi: Nessuno la legge più. Male. (Si sistema sulla sedia) C'era un contadino siciliano, Mazzarò. Povero, poverissimo. Lavorava le terre di un barone. E giorno dopo giorno, con la fatica, con l'avarizia, comprò un pezzo di terra. Poi un altro. Poi la terra del barone stesso.
 83. Tommaso: Un uomo che si è fatto da solo.
-84. Pagnoncelli: Un uomo che si è mangiato tutto. Dove guardavi, era tutta roba di Mazzarò. Gli uliveti, le vigne, i pascoli, le mandrie. Non aveva moglie, non aveva figli, non aveva amici. Aveva la roba.
+84. Pagnozzi: Un uomo che si è mangiato tutto. Dove guardavi, era tutta roba di Mazzarò. Gli uliveti, le vigne, i pascoli, le mandrie. Non aveva moglie, non aveva figli, non aveva amici. Aveva la roba.
 85. Leo: E poi?
-86. Pagnoncelli: E poi diventò vecchio. E capì che doveva morire. E che la roba sarebbe rimasta lì, senza di lui. Allora prese un bastone e cominciò a girare per il cortile. Ammazzava le anatre e i tacchini a bastonate, gridando: «Roba mia, vientene con me!»
+86. Pagnozzi: E poi diventò vecchio. E capì che doveva morire. E che la roba sarebbe rimasta lì, senza di lui. Allora prese un bastone e cominciò a girare per il cortile. Ammazzava le anatre e i tacchini a bastonate, gridando: «Roba mia, vientene con me!»
 87. Leo: (Sconvolto) Ammazzava le anatre?
-88. Pagnoncelli: Perché non poteva portarsele nella tomba. Se non era più sua, non doveva essere di nessuno. (Guardando i container) Io ho fatto il perito per quarant'anni. Ho conosciuto tanti Mazzarò. Gente che compra terreni come se potesse portarseli dietro. Ma questi, qui, sono peggio.
+88. Pagnozzi: Perché non poteva portarsele nella tomba. Se non era più sua, non doveva essere di nessuno. (Guardando i container) Io ho fatto il perito per quarant'anni. Ho conosciuto tanti Mazzarò. Gente che compra terreni come se potesse portarseli dietro. Ma questi, qui, sono peggio.
 89. Tommaso: Perché?
-90. Pagnoncelli: Perché Mazzarò almeno la sua roba se l'era comprata. Con la fatica. Questi si prendono la roba degli altri. Prima ancora di comprarla. (Pausa) E la roba degli altri, qui, è la nostra.
+90. Pagnozzi: Perché Mazzarò almeno la sua roba se l'era comprata. Con la fatica. Questi si prendono la roba degli altri. Prima ancora di comprarla. (Pausa) E la roba degli altri, qui, è la nostra.
 91. Leo: (Guardando l'orologio del telefono) Dieci e trentacinque. Devo rientrare.
 92. Tommaso: Rientra.
 93. Leo: (Il drone scende piano verso di loro) Atterraggio alle dieci e trentotto. Due minuti prima della fine.
-94. Pagnoncelli: Due minuti prima. (Sorride) Ragazzo, se fossi stato il mio assistente nel duemilasei, ti avrei fatto assumere al catasto.
+94. Pagnozzi: Due minuti prima. (Sorride) Ragazzo, se fossi stato il mio assistente nel duemilasei, ti avrei fatto assumere al catasto.
 95. Leo: (Ridendo) Grazie. Credo.
 96. Guardia: (Tornando verso di loro, con il telefono in mano, nervoso) Il mio capo dice che dovete darmi le immagini. Che è un'area sensibile.
 97. Tommaso: Il tuo capo si sbaglia. Le immagini sono state riprese legalmente da uno spazio aereo autorizzato. Restano a noi. Se il tuo capo pensa che abbiamo violato qualche legge, può fare una denuncia. Gli lascio il numero del nostro avvocato.
@@ -131,10 +131,10 @@
 104. Guardia: (Allontanandosi) Meglio così.
 105. Leo: (Mettendo il drone nella custodia) Tommaso. Questa è la seconda guardia che dice cinque e trenta.
 106. Tommaso: Elena ne voleva tre. Ne mancano una.
-107. Pagnoncelli: (Chiudendo la sedia pieghevole) Ne manca una, si dice. Una è femminile. (Ai due, che lo guardano) Ho insegnato italiano ai miei figli per vent'anni. Ognuno ha le sue manie.
+107. Pagnozzi: (Chiudendo la sedia pieghevole) Ne manca una, si dice. Una è femminile. (Ai due, che lo guardano) Ho insegnato italiano ai miei figli per vent'anni. Ognuno ha le sue manie.
 108. Tommaso: (Ridendo) Ne manca una.
 109. Leo: E le immagini?
-110. Pagnoncelli: Le immagini portatele alla vostra direttrice. E portate anche questa. (Dà a Leo la cartellina gialla) La mia relazione del duemilasei. Una copia. Così chi guarda può confrontare. Prima e dopo.
+110. Pagnozzi: Le immagini portatele alla vostra direttrice. E portate anche questa. (Dà a Leo la cartellina gialla) La mia relazione del duemilasei. Una copia. Così chi guarda può confrontare. Prima e dopo.
 
 ---
 
@@ -153,13 +153,13 @@
 120. Elena: (Annuendo) Ogni pezzo, preso da solo, è legale. Una concessione temporanea. Un bando con dei requisiti. Una clausola nel contratto di vendita.
 121. Davide: Come la perizia di Stime Lombarde. Ogni numero si può difendere. Ma tutti vanno nella stessa direzione.
 122. Luca: La moneta che esce sempre testa.
-123. Elena: Va bene. Questo lo possiamo scrivere. Tutto è documentato: il bilancio regionale, l'emendamento notturno, il bando, la determina del Comune, le immagini legali di Leo, la relazione di Pagnoncelli del duemilasei. Nessuna fonte anonima.
-124. Leo: E le piazzole di cemento vecchio di sei mesi? Quello che ha detto Pagnoncelli?
+123. Elena: Va bene. Questo lo possiamo scrivere. Tutto è documentato: il bilancio regionale, l'emendamento notturno, il bando, la determina del Comune, le immagini legali di Leo, la relazione di Pagnozzi del duemilasei. Nessuna fonte anonima.
+124. Leo: E le piazzole di cemento vecchio di sei mesi? Quello che ha detto Pagnozzi?
 125. Elena: Quello lo scriviamo come sua valutazione, con il suo nome. È un perito, sa quello che dice. Ma non lo scriviamo come un fatto.
 126. Davide: Le guardie a cinque e trenta?
 127. Tommaso: Due. Ne manca una.
 128. Elena: (A Tommaso, sorpresa) Hai detto «ne manca una» e non «ne mancano una».
-129. Tommaso: Me l'ha insegnato Pagnoncelli stamattina.
+129. Tommaso: Me l'ha insegnato Pagnozzi stamattina.
 130. Elena: (Ridendo) Quell'uomo deve venire a lavorare qui.
 131. Luca: Titolo?
 132. Leo: (Pensandoci) «Un euro all'anno.»
@@ -201,13 +201,13 @@
 | ③ 번역 | "내 재산아, 나와 함께 가자!" |
 | ④ 배경 | 가난한 농부 마차로(Mazzarò)는 남작의 땅에서 일하다 근면과 인색함으로 땅을 하나씩 사 모은다. 결국 남작의 땅까지 손에 넣고, 시칠리아 평원의 올리브밭, 포도밭, 목장, 가축이 모두 '마차로의 재산'이 된다. 아내도 자식도 친구도 없이 오직 재산만 가진 그는 늙어서 죽음을 깨닫자 지팡이를 들고 마당을 돌며 오리와 칠면조를 때려죽이면서 이렇게 외친다. 무덤에 가져갈 수 없다면 아무의 것도 되어서는 안 된다는 것이다. 이탈리아어 *roba*는 '물건, 재산, 소유물'을 모두 뜻하는 일상어로, 이 단편 이후 탐욕스러운 소유욕을 가리키는 상징어가 되었다. |
 | ⑤ 이 화에서의 맥락 | **80–90턴, 경기장 남쪽 담장 앞.** |
-| | 누가, 어떻게: 2006년 이 땅을 국가 감정사로 측정하고 공공 비용으로 정화한 파뇬첼리가, 레오의 드론 화면에서 'FALCO. AREA TEST'라고 적힌 컨테이너 여섯 개와 착륙장 열두 개를 본 뒤 이 이야기를 꺼낸다. 아직 시가 매각을 끝내지도 않은 공공 부지다. |
-| | 비틀기: 파뇬첼리의 결론은 마차로보다 더 아프다. "마차로는 적어도 자기 재산을 피땀으로 샀다. 이 사람들은 남의 재산을, 사기도 전에 가져간다. 그리고 여기서 남의 재산이란 우리 것이다."(90턴) 시는 7개월 전 이 땅을 연 1유로에 Falco에 '임시 사용'하게 했다. 한 달 뒤 주정부 보조금 4천만 유로의 공모가 '이미 시작된 실험'을 요건으로 걸었다. 조각 하나하나는 합법이지만, 7화의 동전처럼 모든 조각이 한 방향을 가리킨다. |
+| | 누가, 어떻게: 2006년 이 땅을 국가 감정사로 측정하고 공공 비용으로 정화한 파뇨치가, 레오의 드론 화면에서 'FALCO. AREA TEST'라고 적힌 컨테이너 여섯 개와 착륙장 열두 개를 본 뒤 이 이야기를 꺼낸다. 아직 시가 매각을 끝내지도 않은 공공 부지다. |
+| | 비틀기: 파뇨치의 결론은 마차로보다 더 아프다. "마차로는 적어도 자기 재산을 피땀으로 샀다. 이 사람들은 남의 재산을, 사기도 전에 가져간다. 그리고 여기서 남의 재산이란 우리 것이다."(90턴) 시는 7개월 전 이 땅을 연 1유로에 Falco에 '임시 사용'하게 했다. 한 달 뒤 주정부 보조금 4천만 유로의 공모가 '이미 시작된 실험'을 요건으로 걸었다. 조각 하나하나는 합법이지만, 7화의 동전처럼 모든 조각이 한 방향을 가리킨다. |
 | | 훅과의 연결: 화면의 마지막 3초에 컨테이너 뒤 주차장의 회색 세단, 번호판 **FG 7…**이 잡힌다. 1부 더비의 밤에 쿠르바 승합차에서 긴 상자를 옮겨 실은 '박사'의 차다. 1부(교도소 드론)와 2부(땅과 돈)가 처음으로 같은 장소에서 만난다. |
 | ⑥ 언어 포인트 | **vientene**: *venirsene*(떠나오다, 함께 가 버리다)의 명령형 2인칭 단수. *vieni* + *te* + *ne* → *vientene*. 같은 구조로 *vattene*(꺼져, 가 버려), *andatevene*(너희 가 버려). *-sene* 동사는 출발·이탈의 뉘앙스를 더한다. |
 | | **roba**: 일상어에서 아주 자주 쓴다. *Di chi è questa roba?*(이 물건 누구 거야?), *roba da matti*(미친 짓이다), *bella roba!*(잘했다, 반어). |
 | | 드론·행정 어휘: *autorizzazione al volo / spazio aereo controllato*(비행 허가 / 관제 공역, 17턴), *quota*(고도, 19턴), *decollo / atterraggio*(이륙 / 착륙, 42, 93턴), *piazzola d'atterraggio*(착륙장, 49턴), *albo pretorio*(관보 게시판, 112턴), *determinazione dirigenziale*(국장 결정, 112턴), *concessione temporanea / canone simbolico*(임시 사용 허가 / 상징적 사용료, 113–114턴), *emendamento*(수정안, 3턴), *bilancio di previsione*(예산안, 1턴), *giunto*(콘크리트 이음매, 76턴). |
-| | 문법 메모: 파뇬첼리의 교정 "*Ne manca una*, 단수 여성형이다"(107턴). *mancare*는 주어(*una*)에 일치하므로 *ne mancano una*는 틀린 말이다. *Ne mancano due*(두 개 모자라다). |
+| | 문법 메모: 파뇨치의 교정 "*Ne manca una*, 단수 여성형이다"(107턴). *mancare*는 주어(*una*)에 일치하므로 *ne mancano una*는 틀린 말이다. *Ne mancano due*(두 개 모자라다). |
 
 ---
 

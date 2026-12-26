@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*화요일 아침 9시, 편집국. 리치 변호사가 등기우편 한 통을 들고 왔다. 모란디니 캠프 변호인단이 통신규제기관(AGCOM)에 제출한 진정서 사본이다.*
+*월요일 아침 9시, 편집국. 리치 변호사가 등기우편 한 통을 들고 왔다. 모란디니 캠프 변호인단이 통신규제기관(AGCOM)에 제출한 진정서 사본이다.*
 
 1. Ricci: (Posando la lettera sul tavolo) Buongiorno. Vi porto un regalo. Esposto all'AGCOM. Contro il Riflettore. Per violazione della par condicio.
 2. Elena: (Leggendo l'intestazione) Lo studio legale di Morandini.
@@ -88,11 +88,11 @@
 ---
 
 ### 3장면 (66–100턴)
-*목요일 오후 2시, 파냐노 시청 지하의 역사기록관. 철제 선반, 습기 냄새, 형광등 하나. 테레사 보시가 커다란 장부를 내려놓는다. 루카와 레오가 와 있다.*
+*수요일 오후 2시, 파냐노 시청 지하의 역사기록관. 철제 선반, 습기 냄새, 형광등 하나. 테레사 보시가 커다란 장부를 내려놓는다. 루카와 레오가 와 있다.*
 
 66. Teresa: (Soffiando la polvere da un registro rilegato in tela verde) Registro del personale del Cotonificio Borsani. Dal millenovecentocinquanta al millenovecentosessantacinque. (Pausa) Quando la fabbrica chiuse, nel duemiladue, gli ultimi impiegati portarono qui tutte le carte. Volevano che qualcuno se ne ricordasse.
 67. Leo: E qualcuno se ne ricorda?
-68. Teresa: Io. Il giovedì pomeriggio. (Sorridendo) Ho insegnato in questo paese per quarant'anni. Metà dei nonni di oggi li ho bocciati io.
+68. Teresa: Io. Il mercoledì pomeriggio. (Sorridendo) Ho insegnato in questo paese per quarant'anni. Metà dei nonni di oggi li ho bocciati io.
 69. Luca: Signora Bossi, cerchiamo una donna di nome Valenti. Operaia. Fra gli anni cinquanta e sessanta.
 70. Teresa: (Sfogliando con le dita bagnate) Valenti. Valenti. (Pausa) Ci sono le schede alfabetiche. V. (Trovando) Eccola. Valenti Angela. Nata a Pagnano nel millenovecentotrentadue. Filatrice. Assunta il tre marzo millenovecentoquarantasette. A quindici anni.
 71. Leo: A quindici anni.
@@ -145,7 +145,7 @@
 112. Pessina: Moretti, Moretti. Patti chiari, amicizia lunga. Non lo dice anche il suo avvocato? (Pausa) Io le propongo un patto chiaro. Lei mi propone una guerra. In guerra, non ci sono amici.
 113. Luca: Dottor Pessina. Ascolti la nostra regola. È chiara anche questa. (Pausa) Noi non facciamo patti con le fonti sul contenuto degli articoli. Mai. Se lei ha documenti veri su Arnaboldi, li mandi senza condizioni. Li verificheremo. Se sono veri, li pubblicheremo. Anche domani. Anche prima di Pagnano. (Pausa) E il pezzo su Pagnano uscirà quando sarà verificato. Né prima né dopo.
 114. Pessina: (Silenzio. Poi, più piano) La sua direttrice, vent'anni fa, era più ragionevole.
-115. Luca: (Guardando Elena, che non si muove) La mia direttrice, vent'anni fa, ha fatto un patto con lei. E l'ha scritto lei stessa, due settimane fa, in prima pagina. Lo trova sul nostro sito. (Pausa) Non ce ne sarà un secondo.
+115. Luca: (Guardando Elena, che non si muove) La mia direttrice, vent'anni fa, ha fatto un patto con lei. E l'ha scritto lei stessa, dieci giorni fa, in prima pagina. Lo trova sul nostro sito. (Pausa) Non ce ne sarà un secondo.
 116. Pessina: (Dopo un lungo silenzio, con una risata breve) Bravo. Davvero. (Pausa) Allora le dico un'altra cosa, gratis. Senza patti. (Pausa) Controlli bene chi ha in casa. Non tutti i patti si fanno per telefono. Alcuni si fanno con la tessera da volontario.
 117. Luca: (Gelido) Cosa vuol dire?
 118. Pessina: Voglio dire che, se fossi in lei, comincerei a chiedermi da quanto tempo lo so. (Chiude)
@@ -201,8 +201,8 @@
 | ③ 번역 | 약속이 분명하면 우정이 오래간다. 계산은 정확하게, 우정은 길게. |
 | ④ 배경 | 돈, 일, 역할을 처음부터 분명히 정해 두면 나중에 싸울 일이 없다는 생활의 지혜다. 이탈리아인은 동업 계약, 집세, 친구에게 빌려준 돈 이야기를 꺼낼 때 이 말로 어색함을 푼다. 리치의 어머니가 월요일마다 우유 배달부에게 주간 외상값을 치르며 했다는 말(23턴)이 그 쓰임이다. |
 | ⑤ 이 화에서의 맥락 | **22–23턴, 리치** / **64–65턴, 엘레나와 이바나** / **112–115턴, 페시나와 루카** / **133턴, 리치** / **150턴, 레오.** |
-| | '분명한 약속'이 다섯 번 나온다. ① 법이 정한 약속: 리치가 par condicio(2000년 법률 제28호)를 설명한다. 방송은 시간이 엄격히 같아야 하고, 신문은 편집 자유가 있되 유료 선거광고 균등과 투표 15일 전 여론조사 공표 금지를 지킨다. "법은 가끔 어리석지만 모두에게 같다."(21턴) ② 토론회 약속: 모란디니 측은 '진행 중인 수사' 질문을 빼 달라는 조건을 건다. 엘레나는 그 조건을 받지 않고 규칙을 문서로 만든다. "답변 거부는 생방송에서 알린다."(58–60턴) ③ 페시나의 '분명한 약속': 아르나볼디 남편 회사 자료를 줄 테니 파냐노 기사를 선거 뒤로 미루라는 제안이다. 루카는 리플레토의 약속으로 맞선다. "우리는 기사 내용을 두고 취재원과 거래하지 않는다."(113턴) ④ 리치와 팀의 약속: "먼저 전화해라, 나중이 아니라." ⑤ 레오의 마지막 대사는 팀이 마테오와 한 약속이다. "들키면 정체를 밝히고 나온다." |
-| | 같은 말의 두 얼굴: 페시나가 말하는 *patti chiari*는 거래다. 리플레토가 말하는 *patti chiari*는 모두에게 미리 공개한 규칙이다. 엘레나의 2005년이 앞의 것이었다면(115턴), 지금의 리플레토는 뒤의 것이 되려고 한다. |
+| | '분명한 약속'이 다섯 번 나온다. ① 법이 정한 약속: 리치가 par condicio(2000년 법률 제28호)를 설명한다. 방송은 시간이 엄격히 같아야 하고, 신문은 편집 자유가 있되 유료 선거광고 균등과 투표 15일 전 여론조사 공표 금지를 지킨다. "법은 가끔 어리석지만 모두에게 같다."(21턴) ② 토론회 약속: 모란디니 측은 '진행 중인 수사' 질문을 빼 달라는 조건을 건다. 엘레나는 그 조건을 받지 않고 규칙을 문서로 만든다. "답변 거부는 생방송에서 알린다."(58–60턴) ③ 페시나의 '분명한 약속': 아르나볼디 남편 회사 자료를 줄 테니 파냐노 기사를 선거 뒤로 미루라는 제안이다. 루카는 리플레토레의 약속으로 맞선다. "우리는 기사 내용을 두고 취재원과 거래하지 않는다."(113턴) ④ 리치와 팀의 약속: "먼저 전화해라, 나중이 아니라." ⑤ 레오의 마지막 대사는 팀이 마테오와 한 약속이다. "들키면 정체를 밝히고 나온다." |
+| | 같은 말의 두 얼굴: 페시나가 말하는 *patti chiari*는 거래다. 리플레토레가 말하는 *patti chiari*는 모두에게 미리 공개한 규칙이다. 엘레나의 2005년이 앞의 것이었다면(115턴), 지금의 리플레토레는 뒤의 것이 되려고 한다. |
 | ⑥ 언어 포인트 | **명사구 속담**: 동사 없이 명사와 형용사 두 쌍으로 된 속담은 'A이면 B'라는 조건으로 읽는다. *Anno nuovo, vita nuova*(새해엔 새 삶), *Occhio non vede, cuore non duole*(눈이 못 보면 마음도 안 아프다), *Moglie e buoi dei paesi tuoi*(아내와 소는 고향에서). |
 | | 언론·선거 어휘: *esposto*(진정서, 1턴), *par condicio*(라틴어 '동등한 조건', 이탈리아에서는 선거 방송 균등 규정을 가리킨다), *archiviare / archiviato*(사건을 종결하다 / 종결된, 11턴), *testata*(언론사·매체, 28턴), *diretta / montaggio*(생방송 / 편집, 41턴), *segreto istruttorio*(수사상 비밀, 58턴), *spazi pubblicitari*(광고 시간, 55턴), *sedia vuota*(빈 의자 — 불참 후보를 상징하는 방송 관행, 53·62턴). |
 | | 노동사 어휘: *filatrice / filatura*(방적공 / 방적 부서, 70–72턴), *turno di notte*(야간 근무, 72턴), *maggiorazione*(할증 수당, 74턴), *astensione dal lavoro*(작업 거부 — 파업을 돌려 말한 회사 문서 표현, 72턴), *referenze*(추천서, 80턴). |

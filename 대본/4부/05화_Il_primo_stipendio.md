@@ -177,7 +177,7 @@
 138. Matteo: In mano. (Pausa) Prima era in carica. Perché?
 139. Leo: Ilenia ha aperto il tuo caricabatterie. Quello del primo giorno. Quello con la luce blu.
 140. Matteo: (Sveglio di colpo, sedendosi sul letto) E?
-141. Leo: (Lentamente) È uguale a quello di marzo. Lo stesso modello modificato. Con lo stesso piccolo computer dentro. (Pausa) Il tuo telefono vecchio, quello che hai distrutto la notte della focaccia... era infetto da maggio. Dal primo giorno.
+141. Leo: (Lentamente) È uguale a quello di marzo. Lo stesso modello modificato. Con lo stesso piccolo computer dentro. (Pausa) Il tuo telefono vecchio, quello che hai distrutto la notte della focaccia... era infetto da agosto. Dal primo giorno.
 142. Matteo: (Immobile) Dal primo giorno.
 143. Leo: Per questo Pessina sapeva della focaccia. (Pausa) Non credo che tu l'abbia detto a nessuno. Non l'hai detto tu. L'ha sentito il tuo telefono.
 144. Matteo: (Con un filo di voce) Quindi... non sono stato io.

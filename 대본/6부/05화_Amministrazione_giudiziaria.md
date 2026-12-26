@@ -166,7 +166,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*4월 30일 금요일 오전 11시, 리플레토 편집국 엘레나의 유리방. 엘레나, 루카, 사라, 토마소, 리치. 왕쥔은 수요일 아침 변호인과 검찰에 갔다. 여섯 청년은 협회 숙소에 있다. 아페이가 그날 밤 리리 식당에서 그린 연필 그림이 엘레나의 책상 위에 있다. 문이 열린 방, 원탁, 국그릇 여섯 개.*
+*4월 30일 금요일 오전 11시, 리플레토레 편집국 엘레나의 유리방. 엘레나, 루카, 사라, 토마소, 리치. 왕쥔은 수요일 아침 변호인과 검찰에 갔다. 여섯 청년은 협회 숙소에 있다. 아페이가 그날 밤 리리 식당에서 그린 연필 그림이 엘레나의 책상 위에 있다. 문이 열린 방, 원탁, 국그릇 여섯 개.*
 
 131. Elena: (Con il disegno di A Fei in mano) Allora. (Pausa) Cosa possiamo scrivere?
 132. Ricci: (Contando sulle dita) Possiamo scrivere che la Varenna è in amministrazione giudiziaria. È pubblico. (Pausa) Possiamo scrivere che l'amministratrice è entrata alla Due Ponti. Pubblico. (Pausa) Possiamo scrivere che una lavoratrice, con nome e cognome, ha detto a verbale che nella stanza «di ottone» si lavorava di notte. (Pausa) Se lei vuole.

@@ -5,7 +5,7 @@
 > 유형: 🕵 색출형 · 150턴
 > 등장인물:
 > - 엘레나(Elena), 루카(Luca), 토마소(Tommaso), 다비데(Davide), 사라(Sara), 레오(Leo), 마테오(Matteo), 리치 변호사(Ricci)
-> - 조르조 판토니(Giorgio Fantoni, 61, 전 법원 출입기자, 5월부터 리플레토 협력자), 라우라 파브리 검사(PM Laura Fabbri), 세르조 네리 수사관(Isp. Sergio Neri, 50대, 검찰청 사법경찰)
+> - 조르조 판토니(Giorgio Fantoni, 61, 전 법원 출입기자, 5월부터 리플레토레 협력자), 라우라 파브리 검사(PM Laura Fabbri), 세르조 네리 수사관(Isp. Sergio Neri, 50대, 검찰청 사법경찰)
 > 인용: 단테 『신곡』 지옥편 34곡 61–63행 "Quell'anima là sù c'ha maggior pena… è Giuda Scarïotto"
 
 ---
@@ -24,12 +24,12 @@
 9. Elena: Quindi qualcuno, prima del quattordici luglio, sapeva due cose. Primo: che Morandini si sarebbe candidato. Secondo: che noi avremmo mandato Matteo dentro la sua campagna.
 10. Tommaso: La prima la sapeva Pessina. Ovvio.
 11. Elena: La prima sì. (Pausa) La seconda no. La seconda la sapevamo solo noi.
-12. Matteo: (Piano) Il nove luglio. La terrazza.
-13. Elena: (Annuendo) Il nove luglio. Sulla terrazza. Faceva caldo. Avevamo appena chiuso la storia di Lanzani. Avevamo comprato il gelato. (Pausa) E io dissi: «Se Morandini si candida, e si candiderà, Matteo entra come volontario.»
+12. Matteo: (Piano) Il nove luglio. La sera che mi ha telefonato.
+13. Elena: (Annuendo) Il nove luglio. Sulla terrazza. Faceva caldo. Avevamo appena chiuso la storia di Lanzani. Avevamo comprato il gelato. (Pausa) E io dissi: «Se Morandini si candida, e si candiderà, Matteo entra come volontario.» (Pausa) Matteo, quella sera, non c'era. La mattina aveva firmato il contratto qui, con me. Cominciava ad agosto. Alle undici l'ho chiamato a Genova.
 14. Sara: Io ero a Siracusa.
 15. Davide: Io ero all'ospedale con mia sorella. Partoriva.
 16. Leo: Io ero a Lambrate. Mio padre aveva la febbre.
-17. Elena: (Scrivendo cinque nomi sulla lavagna, uno sotto l'altro) Quella sera, sulla terrazza, eravamo in cinque. (Pausa) Io. Luca. Tommaso. Matteo. (Pausa, voltandosi) E Giorgio.
+17. Elena: (Scrivendo cinque nomi sulla lavagna, uno sotto l'altro) Quella sera, sulla terrazza, eravamo in quattro. Più uno al telefono. (Pausa) Io. Luca. Tommaso. Matteo, da Genova. (Pausa, voltandosi) E Giorgio.
 18. Giorgio: (Togliendosi gli occhiali, senza scomporsi) E Giorgio. Con la granita al limone, se ricordo bene.
 19. Luca: (A disagio) Elena. Non è un'accusa.
 20. Elena: Non è un'accusa. È una lista. (Pausa) Cinque persone sapevano. Cinque giorni dopo, Specula apre un fascicolo. Scrive proprio la cosa che dicevamo sul tetto. (Pausa) O uno dei cinque ha parlato. O qualcuno ci ascoltava.
@@ -117,25 +117,25 @@
 90. Elena: (Chiudendo la discussione) Allora. Nessuno di noi ricorda di aver parlato. (Pausa) Quindi o qualcuno mente. O qualcuno ha parlato senza saperlo. O qualcuno ci ascoltava senza che ce ne accorgessimo.
 91. Giorgio: (Alzandosi, con calma) Io ho una proposta. Visto che l'ispettore Neri voleva i telefoni... diamo a Leo i nostri telefoni. Non alla procura. A Leo. Lui li controlla. Solo per le cose tecniche. Programmi strani. Senza leggere niente.
 92. Leo: (Dalla porta, che ha aperto in quel momento con il caffè) Io?
-93. Giorgio: Tu. Sei l'unico che non era sulla terrazza. E l'unico che sa la differenza fra un telefono e un registratore. (Pausa) Comincia dal mio.
+93. Giorgio: Tu. Del nove luglio non sapevi niente. E l'unico che sa la differenza fra un telefono e un registratore. (Pausa) Comincia dal mio.
 94. Elena: (Guardando Giorgio, poi gli altri) D'accordo. Se nessuno è contrario.
 95. Tommaso: (Dopo un istante di esitazione) D'accordo.
 96. Luca: D'accordo.
 97. Matteo: (Tirando fuori il telefono nuovo) D'accordo. (Pausa) Ma il mio è nuovo. Quello vecchio l'ho distrutto la notte della focaccia.
 98. Leo: (Prendendo i telefoni, uno per uno) E il caricabatterie? Il computer? Il tablet?
-99. Matteo: Il computer è quello della redazione. Il caricabatterie... (Pausa) Me l'hanno regalato. A maggio. Quando sono arrivato. È nella borsa.
+99. Matteo: Il computer è quello della redazione. Il caricabatterie... (Pausa) Me l'hanno regalato. Ad agosto. Quando sono arrivato. È nella borsa.
 100. Leo: (Distratto, contando i telefoni) Cinque telefoni. Mi servono due giorni.
 
 ---
 
 ### 4장면 (101–135턴)
-*오후 3시, 편집국 옥상 테라스. 7월 9일에 다섯 명이 젤라토를 먹던 바로 그곳이다. 마테오가 난간에 기대어 있다. 레오가 올라온다.*
+*오후 3시, 편집국 옥상 테라스. 7월 9일에 네 명이 젤라토를 먹던 바로 그곳이다. 마테오가 난간에 기대어 있다. 레오가 올라온다.*
 
-101. Leo: (Sedendosi sul muretto accanto a lui) Qui è dove l'avete detto?
-102. Matteo: Qui. Quella sedia era di Elena. Quella di Giorgio. Tommaso stava in piedi, vicino all'antenna. Luca seduto per terra. Io lì, sul muretto. Dove sei tu.
+101. Leo: (Sedendosi sul muretto accanto a lui) Qui è dove l'hanno detto?
+102. Matteo: Qui. Quella sedia era di Elena. Quella di Giorgio. Tommaso stava in piedi, vicino all'antenna. Luca seduto per terra. (Pausa) Me l'hanno raccontato dopo. Io ero a Genova, ad aspettare una telefonata.
 103. Leo: (Guardandosi intorno) Da qui si vedono tre palazzi. Con duecento finestre. (Pausa) Se qualcuno avesse avuto un microfono direzionale su uno di quei balconi, avrebbe sentito tutto.
 104. Matteo: (Speranzoso) Allora può darsi che sia stato quello.
-105. Leo: Può essere. (Pausa) Ma un microfono direzionale costa, va puntato, e devi sapere quando salirete sul tetto. Nessuno sale mai sul tetto. Quella sera ci siete saliti per caso. Perché faceva caldo.
+105. Leo: Può essere. (Pausa) Ma un microfono direzionale costa, va puntato, e devi sapere quando salgono sul tetto. Nessuno sale mai sul tetto. Quella sera ci sono saliti per caso. Perché faceva caldo.
 106. Matteo: (Abbassando lo sguardo) Quindi è uno di noi.
 107. Leo: Quindi è più probabile che sia uno di voi. O un telefono di uno di voi. (Pausa) È diverso.
 108. Matteo: Per te è diverso. (Pausa) Per loro, stamattina, ero il primo della lista. Ho visto come mi guardava Tommaso.
@@ -148,7 +148,7 @@
 115. Leo: (Smettendo di ridere) Dimmi.
 116. Matteo: Quando sono entrato nella campagna... la seconda settimana, Pessina mi ha detto una frase. Mi ha detto: «Galli, lei è genovese, si è laureato a Pavia con una tesi su Mazzini, ama la focaccia.» (Pausa) La focaccia, Leo. Era la nostra parola d'ordine.
 117. Leo: (Immobile) Glielo hai detto a Elena?
-118. Matteo: Gliel'ho detto. Lei ha pensato che fosse una coincidenza. Che tutti i genovesi amano la focaccia. (Pausa) Sarà anche vero. Ma la parola d'ordine l'abbiamo decisa sul tetto. Il nove luglio. (Pausa) Prima, a nessuno della campagna avevo mai parlato di focaccia.
+118. Matteo: Gliel'ho detto. Lei ha pensato che fosse una coincidenza. Che tutti i genovesi amano la focaccia. (Pausa) Sarà anche vero. Ma la parola d'ordine me l'ha data Tommaso. In riunione, in redazione. La mattina che sono entrato nella campagna. (Pausa) Prima, a nessuno della campagna avevo mai parlato di focaccia.
 119. Leo: (Lentamente) Quindi chi ha parlato... ha raccontato anche la parola d'ordine.
 120. Matteo: Ha raccontato tutto. (Pausa) Come se avesse preso appunti.
 121. Leo: (Guardando i palazzi intorno) O come se qualcuno avesse registrato.
@@ -201,7 +201,7 @@
 | ③ 번역 | 「저 위에서 가장 큰 벌을 받는 영혼은」 / 스승이 말했다. 「가룟 유다다. / 머리는 (입) 안에 있고 다리는 밖에서 버둥거린다.」 |
 | ④ 배경 | 단테의 지옥은 아래로 갈수록 죄가 무겁다. 맨 밑 얼음 호수 코키토스에는 배신자들이 갇혀 있다. 친족 배신(카이나), 조국 배신(안테노라), 손님 배신(톨로메아), 은인 배신(주데카). 중심의 루치페로는 머리가 셋이고, 세 입이 각각 은인과 주군을 배신한 세 사람을 씹는다. 가운데 입에 유다, 양옆에 카이사르를 죽인 브루투스와 카시우스다. 단테는 살인자보다 배신자를 더 깊이 둔다. 신뢰를 깨는 일이 공동체를 무너뜨리기 때문이다. *Giuda*는 이탈리아어에서 지금도 '배신자'의 대명사다(*Sei un Giuda!*). |
 | ⑤ 이 화에서의 맥락 | **81–85턴, 루카의 낭독** / **141–145턴, 파브리의 전화** / **150턴, 루카.** |
-| | 4부의 질문 "우리 안의 두더지는 누구인가?"가 시작된다. 7월 9일 옥상 젤라토 모임에서 "모란디니가 나오면 마테오를 넣는다"는 말을 들은 사람은 다섯 명이다. 엘레나, 루카, 토마소, 마테오, 그리고 5월부터 일을 돕는 전 법원 출입기자 조르조 판토니. 루카는 시로니가 연필로 메모를 남긴 『신곡』을 꺼내 34곡을 읽는다. "배신자는 무언가를 가져가는 게 아니다. 신뢰를 가져간다."(85턴) |
+| | 4부의 질문 "우리 안의 두더지는 누구인가?"가 시작된다. 7월 9일 옥상 젤라토 모임에서 "모란디니가 나오면 마테오를 넣는다"는 말을 들은 사람은 네 명, 엘레나, 루카, 토마소, 그리고 5월부터 일을 돕는 전 법원 출입기자 조르조 판토니다. 그날 아침 계약서에 서명하고 8월 출근을 앞두고 있던 마테오는 그날 밤 제노바에서 엘레나의 전화로 들었다. 그래서 아는 사람은 다섯이다. 루카는 시로니가 연필로 메모를 남긴 『신곡』을 꺼내 34곡을 읽는다. "배신자는 무언가를 가져가는 게 아니다. 신뢰를 가져간다."(85턴) |
 | | 마지막 전화에서 이 인용이 암호가 된다. Specula의 '사람 출처' 코드명이 바로 'GIUDA'이고, 첫 사용은 2015년 시로니 파일이다. 시로니가 죽기 전날 루카 책상에 남긴 책갈피가 왜 34곡에 꽂혀 있었는지, 그 의미가 바뀐다. 문학 수업이 아니라 경고였다(150턴). |
 | | 극적 아이러니: 시청자는 기획상 진짜 두더지가 조르조이고 핸들러가 네리라는 걸 아직 모른다. 그러나 장면 곳곳에 단서가 있다. 조르조만 Specula 조회 기록이 '0건'이다(43턴). "먼저 나서는 사람부터 보라"는 그의 말(27턴), "범인은 떠는 사람이 아니라 커피를 건네는 사람"(80턴), 그리고 135턴의 커피. 네리는 휴대폰 포렌식 사본을 '자발적으로' 요구하고(57턴), 시로니를 "얼굴만"(*di vista*) 안다고 말한다(36턴). 마테오의 충전기는 '편집국 누군가'가 첫날 준 선물이다(131–134턴). |
 | ⑥ 언어 포인트 | **c'ha**: *che ha*의 고어·시어 축약이다(*che* → *c'*). 현대 구어의 *c'ha*(= *ci ha*, 그가 가지고 있다)와 철자는 같지만 다른 말이다. |
@@ -215,8 +215,8 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | l'abbiamo (3), L'ho letto (4), non ho mai visto (4), è diventato (8), Ho controllato (21), l'abbiamo cambiata (23), Me l'ha insegnato (27), non mi sono offerto (28), sei stato fotografato (29), Ho letto… avete scritto (34), è successo (36), Abbiamo sequestrato (63), ha detto (54, 66), ho cenato… Non le ho detto (70), Ho parlato (70, 76), sono stato… Ho parlato… Gli ho detto (71), Siamo andati… Non abbiamo parlato… l'ho lasciato (72), sono andato… Ha sposato (76), ho parlato… Le ho detto… mi ha detto (77), è entrato (79), ti ha lasciato? — Me l'ha lasciato (86–87), Me l'hanno regalato… sono arrivato (99), l'avete detto (101), ci siete saliti (105), Ho visto (108), mi ha difeso (110), Mi ha insegnato (111–112), non ho detto (114), sono entrato… mi ha detto (116), Gliel'ho detto. Lei ha pensato (118), l'abbiamo decisa (118), se n'è andata (125), Non l'ho mai aperto (130), te l'ha regalato? (131), Ha detto (132), Vi ho portato (135), hanno recuperato (137), ha dato (141) / lavoravamo… sentivi (49), Pensavo che fosse (50), Specula non pedinava… Interrogava (37), faceva… passava (39), era (7, 70), Faceva caldo (13, 105), eravamo (17), ero (14–16, 70, 72), dicevamo (20), Partoriva (15), aveva la febbre (16), conoscevano (54), mi faceva… Diceva (81), stava… Tommaso (102), guardava (108), dicevano… era colpa (125), Li distinguevo (125), non ce la faceva (127) |
-| 대과거 | Avevamo appena chiuso… Avevamo comprato (13), Mi avevi detto (49), non avevo mai parlato (118) |
+| 근과거·반과거 | l'abbiamo (3), L'ho letto (4), non ho mai visto (4), è diventato (8), Ho controllato (21), l'abbiamo cambiata (23), Me l'ha insegnato (27), non mi sono offerto (28), sei stato fotografato (29), Ho letto… avete scritto (34), è successo (36), Abbiamo sequestrato (63), ha detto (54, 66), ho cenato… Non le ho detto (70), Ho parlato (70, 76), sono stato… Ho parlato… Gli ho detto (71), Siamo andati… Non abbiamo parlato… l'ho lasciato (72), sono andato… Ha sposato (76), ho parlato… Le ho detto… mi ha detto (77), è entrato (79), ti ha lasciato? — Me l'ha lasciato (86–87), Me l'hanno regalato… sono arrivato (99), l'hanno detto (101), ci sono saliti (105), Ho visto (108), mi ha difeso (110), Mi ha insegnato (111–112), non ho detto (114), sono entrato… mi ha detto (116), Gliel'ho detto. Lei ha pensato (118), l'abbiamo decisa (118), se n'è andata (125), Non l'ho mai aperto (130), te l'ha regalato? (131), Ha detto (132), Vi ho portato (135), hanno recuperato (137), ha dato (141) / lavoravamo… sentivi (49), Pensavo che fosse (50), Specula non pedinava… Interrogava (37), faceva… passava (39), era (7, 70), Faceva caldo (13, 105), eravamo (17), ero (14–16, 70, 72, 102), dicevamo (20), Partoriva (15), aveva la febbre (16), conoscevano (54), mi faceva… Diceva (81), stava… Tommaso (102), guardava (108), dicevano… era colpa (125), Li distinguevo (125), non ce la faceva (127) |
+| 대과거 | Avevamo appena chiuso… Avevamo comprato… aveva firmato (13), Mi avevi detto (49), non avevo mai parlato (118) |
 | 원과거 | io dissi (13), Me lo disse… nel novantatré (80), disse 'l maestro (83, 원문) |
 | 미래·전미래 | Ci arriveremo (33), Non indagheremo (66), Lo saremo (64), si candiderà (13), Lo guardo dopo (131, 현재로 미래) |
 | 조건법 현재·과거 | comincerei (25), dovrebbe saperlo (81), non dovrei chiamarla (137), sospetterei (79), saresti… Saresti (123), sarei stato io (122, 과거) / si sarebbe candidato… avremmo mandato (9), avrei fatto (77), avrebbe sentito (103) |

@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*2월 8일 월요일 밤 11시 50분, 리플레토 편집국. 다비데만 남아 서버 백업을 돌리고 있다. 웹사이트 제보 양식으로 메시지가 하나 들어온다. 다비데는 읽자마자 루카에게 전화한다. 20분 뒤 루카와 엘레나가 외투도 벗지 않고 다비데의 모니터 앞에 서 있다.*
+*2월 8일 월요일 밤 11시 50분, 리플레토레 편집국. 다비데만 남아 서버 백업을 돌리고 있다. 웹사이트 제보 양식으로 메시지가 하나 들어온다. 다비데는 읽자마자 루카에게 전화한다. 20분 뒤 루카와 엘레나가 외투도 벗지 않고 다비데의 모니터 앞에 서 있다.*
 
 1. Davide: (Indicando lo schermo) È arrivato alle undici e quarantotto. Dal modulo delle segnalazioni. (Pausa) Nessun nome. Un indirizzo mail fatto stasera.
 2. Elena: (Leggendo ad alta voce) «Per Luca Moretti. (Pausa) Sono quello che guidava il camion. Quattordici novembre duemilanove, mezzanotte e cinquanta. (Pausa) Quello che ha sentito il barista. (Pausa) Non sono stato io a dire "Vai a dormire, nonno". Ma c'ero.»
@@ -166,7 +166,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*2월 9일 화요일 밤 9시 30분, 리플레토 편집국. 칠판 VALDORSA 아래에 루카가 새 줄을 적었다. '00:45 T. → camion. "Il farmacista è caduto."' 그 옆에 물음표 셋. 휴대폰이 울린다. 로사리아 만테가차다.*
+*2월 9일 화요일 밤 9시 30분, 리플레토레 편집국. 칠판 VALDORSA 아래에 루카가 새 줄을 적었다. '00:45 T. → camion. "Il farmacista è caduto."' 그 옆에 물음표 셋. 휴대폰이 울린다. 로사리아 만테가차다.*
 
 131. Rosaria: (Al telefono, con una voce che Luca non le ha mai sentito, quasi giovane) Moretti. (Pausa) Mi scusi l'ora.
 132. Luca: Signora. Non si preoccupi.

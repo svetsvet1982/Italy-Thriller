@@ -205,8 +205,7 @@
 
 ---
 
-## 이 화의 생활 어휘
-
+## ☕ 생활 어휘표
 | 분야 | 어휘·표현 |
 |---|---|
 | 매점·바 | il chiosco, il banco, la spina, birra piccola / media, il panino con la salamella, le bibite, lo scontrino, la cassa, il resto, l'incasso, gli stracci, il grembiule |

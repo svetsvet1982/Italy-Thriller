@@ -11,15 +11,15 @@
 ---
 
 ### 1장면 (1–30턴)
-*1부 사건 일주일 뒤 월요일 아침 9시, 편집국. 화이트보드가 깨끗하게 지워지고 맨 위에 'MATTONI'라고 적혀 있다. 엘레나가 얇은 보고서를 들고 있다.*
+*1부 사건 몇 달 뒤, 7월 6일 월요일 아침 9시, 편집국. 화이트보드가 깨끗하게 지워지고 맨 위에 'MATTONI'라고 적혀 있다. 엘레나가 얇은 보고서를 들고 있다.*
 
-1. Davide: (Entrando con un sacchetto di cornetti) Notizia del giorno: gli abbonati. In una settimana ne abbiamo guadagnati tremila e duecento.
+1. Davide: (Entrando con un sacchetto di cornetti) Notizia del giorno: gli abbonati. Dall'articolo sulla curva ne abbiamo guadagnati tremila e duecento.
 2. Elena: E quanti ne abbiamo persi?
 3. Davide: Quaranta. Quasi tutti con lo stesso commento: «Basta parlare male del calcio.»
 4. Tommaso: Quaranta tifosi offesi. È un prezzo che posso pagare.
 5. Elena: Tremila nuovi abbonati sono tremila persone che si aspettano qualcosa da noi. Non dimenticatelo. (Alzando il fascicolo) Prima di cominciare, volevo leggervi una cosa. È il rapporto semestrale di un osservatorio contro la corruzione.
 6. Leo: Lo leggi a voce alta? Come a scuola?
-7. Elena: Come a scuola. Ascolta. «Nel primo semestre dell'anno, in Italia, sono state aperte trentotto nuove indagini per corruzione legate ad appalti pubblici. Gli indagati sono trecentottantasei.»
+7. Elena: Come a scuola. Ascolta. «Nel secondo semestre dell'anno scorso, in Italia, sono state aperte trentotto nuove indagini per corruzione legate ad appalti pubblici. Gli indagati sono trecentottantasei.»
 8. Sara: Trecentottantasei in sei mesi.
 9. Elena: E il settore con più casi? L'edilizia e l'urbanistica. Mattoni. (Posa il fascicolo) Più di un terzo.
 10. Luca: Quindi Davide aveva ragione. Si segue il cemento.
@@ -152,7 +152,7 @@
 *그날 저녁 7시, 편집국. 레오가 찍은 사진을 대형 모니터에 띄운다. 토마소는 망원 렌즈로 찍지 못한 것을 아쉬워한다.*
 
 121. Leo: Ho fatto cinquanta foto. Ufficialmente, al drone in vetrina. (Ingrandisce) Ma in quattro, sullo sfondo, c'è il retro del palco.
-122. Tommaso: Fammi vedere. (Si avvicina) Cappotto lungo, grigio. Capelli corti, brizzolati. Cinquanta, cinquantacinque anni. Sempre di spalle o di tre quarti.
+122. Tommaso: Fammi vedere. (Si avvicina) Completo grigio. Capelli corti, brizzolati. Cinquanta, cinquantacinque anni. Sempre di spalle o di tre quarti.
 123. Davide: Non abbastanza per una ricerca d'immagine. La faccia non si vede.
 124. Sara: (Senza guardare lo schermo) Non ho bisogno della faccia.
 125. Elena: Sara.

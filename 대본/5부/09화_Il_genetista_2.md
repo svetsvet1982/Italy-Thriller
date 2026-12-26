@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*12월 21일 월요일 오전 8시 30분, 리플레토 편집국. 사라가 손톱 밑에 아직 흙이 낀 채 들어온다. 토요일에 아델레의 텃밭에 다녀왔다. 엘레나와 루카가 커피를 들고 기다린다. 사라는 앉기 전에 먼저 말한다.*
+*12월 21일 월요일 오전 8시 30분, 리플레토레 편집국. 사라가 손톱 밑에 아직 흙이 낀 채 들어온다. 토요일에 아델레의 텃밭에 다녀왔다. 엘레나와 루카가 커피를 들고 기다린다. 사라는 앉기 전에 먼저 말한다.*
 
 1. Sara: (Togliendosi la sciarpa) Prima che mi chiediate qualcosa. (Pausa) Io non ho chiesto niente. (Pausa) Niente. Ho zappato quattro ore. Ho legato le rose. Ho mangiato la minestra. (Pausa) Non ho chiesto niente.
 2. Elena: (Posando la tazza) Ti crediamo.
@@ -48,7 +48,7 @@
 ---
 
 ### 2장면 (31–65턴)
-*3주 뒤. 2027년 1월 12일 화요일 오후 5시, 마젠타 거리의 카르카노 변호사 사무실. 한 시간 전 올다니의 감정서가 코르테 다시제에 제출되어 공식 문서가 되었다. 카르카노가 직접 리플레토에 전화했다. 회의 테이블에 엘레나, 루카, 리치. 올다니가 안경을 이마에 올리고 서 있다.*
+*3주 뒤. 2027년 1월 12일 화요일 오후 5시, 마젠타 거리의 카르카노 변호사 사무실. 한 시간 전 올다니의 감정서가 코르테 다시제에 제출되어 공식 문서가 되었다. 카르카노가 직접 리플레토레에 전화했다. 회의 테이블에 엘레나, 루카, 리치. 올다니가 안경을 이마에 올리고 서 있다.*
 
 31. Carcano: (Posando sul tavolo tre copie rilegate) Novantaquattro pagine. (Pausa) Depositate alle sedici. Sono atti del procedimento. (Pausa) Potete leggerle. Potete scriverne. (Pausa) Ma prima le ascoltate da lei. Perché, se le leggete da soli, sbagliate.
 32. Oldani: (Senza sedersi) Ho tre cose da dirvi. E una cosa che non posso dirvi. (Pausa) Cominciamo dalle tre.
@@ -131,7 +131,7 @@
 ---
 
 ### 4장면 (102–130턴)
-*같은 날 밤 9시, 리플레토 편집국. 모두 남아 있다. 마테오가 표를 띄우고 루카가 기사를 쓴다. 리치가 원고 위에 빨간 펜을 들고 있다. 엘레나가 제목 줄을 몇 번이고 지운다.*
+*같은 날 밤 9시, 리플레토레 편집국. 모두 남아 있다. 마테오가 표를 띄우고 루카가 기사를 쓴다. 리치가 원고 위에 빨간 펜을 들고 있다. 엘레나가 제목 줄을 몇 번이고 지운다.*
 
 102. Elena: (Leggendo lo schermo di Luca ad alta voce) «Valdorsa, la scienza riapre il caso.» (Pausa) No.
 103. Luca: Perché no?

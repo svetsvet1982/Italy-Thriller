@@ -43,7 +43,7 @@
 
 21. Vittoria: Buongiorno. Il suo nome, prego?
 22. Luca: Marelli. Luca Marelli.
-23. Vittoria: (Scorrendo il tablet) Dottor Marelli, da Lugano. Benvenuto. Posso prendere il suo cappotto?
+23. Vittoria: (Scorrendo il tablet) Dottor Marelli, da Lugano. Benvenuto. Posso prendere il suo ombrello?
 24. Luca: (Porgendolo senza guardarla, come gli ha insegnato Sara) Grazie.
 25. Vittoria: La colazione è servita nella sala delle colonne. La presentazione comincia alle nove e un quarto. (Abbassando la voce, con un sorriso complice) Il caffè è ottimo. Le brioche meno.
 26. Luca: (Quasi sorridendo, poi trattenendosi) Allora prenderò il caffè.
@@ -127,7 +127,7 @@
 96. Luca: (Senza esitare) Un consulente di Lugano. Uno che conosce l'avvocato Bernasconi.
 97. Spinelli: (Rilassandosi completamente) Ah, Bernasconi! Allora siamo in famiglia. Mi saluti Reto.
 98. Luca: Non mancherò.
-99. Vittoria: (Nell'ingresso, porgendogli il cappotto) Il caffè era buono, dottore?
+99. Vittoria: (Nell'ingresso, porgendogli l'ombrello) Il caffè era buono, dottore?
 100. Luca: Ottimo. Aveva ragione. Le brioche meno.
 101. Vittoria: (Ridendo) Gliel'avevo detto. Arrivederci.
 102. Luca: (Uscendo nella luce grigia della strada. Si ferma un istante sul marciapiede. Respira. Si gira a sinistra)

@@ -11,17 +11,17 @@
 ---
 
 ### 1장면 (1–30턴)
-*금요일 아침 7시, 편집국. 밤새 쓴 엘레나의 글이 6시에 올라갔다. 제목은 「2005년, 내가 한 일」. 다비데가 조회수와 반응을 읽는다.*
+*월요일 아침 7시, 편집국. 주말 내내 쓴 엘레나의 글이 6시에 올라갔다. 제목은 「2005년, 내가 한 일」. 다비데가 조회수와 반응을 읽는다.*
 
 1. Davide: (Davanti allo schermo, con il caffè) Pubblicato alle sei. Sono le sette. Trentamila letture.
 2. Elena: (Entrando, senza cappotto, con gli occhi rossi di chi non ha dormito) Non dirmi i numeri. Dimmi le parole.
 3. Davide: Le parole. (Scorrendo) Ce ne sono di tutti i tipi. «Ipocrita.» «Coraggiosa.» «Troppo tardi.» «Finalmente una che lo dice.» (Pausa) E una signora di Lodi che scrive: «Anch'io, nel duemilacinque, ho fatto finta di non vedere una cosa. Mio marito. Grazie.»
 4. Elena: (Sedendosi) Quella la tengo.
-5. Luca: (Arrivando, con il giornale di carta in mano) Il Corriere Lombardo stamattina ha la seconda puntata. Ma è debole. Dice le stesse cose di ieri sera, con meno dettagli di quelli che hai scritto tu.
+5. Luca: (Arrivando, con il giornale di carta in mano) Il Corriere Lombardo stamattina ha la seconda puntata. Ma è debole. Dice le stesse cose di sabato sera, con meno dettagli di quelli che hai scritto tu.
 6. Elena: Perché io ho scritto tutto. (Pausa) Leggimi l'inizio. Voglio sentire se regge, letto da un altro.
 7. Luca: (Leggendo dal telefono) «Nel novembre del duemilacinque, a Roma, un dirigente di partito mi consegnò una busta. Dentro c'erano documenti veri su un partito avversario. Li verificai. Li pubblicai. Vinsi un premio. Quello che non scrissi mai è che, nei mesi successivi, evitai di fare domande sul partito di quell'uomo. Nessuno me lo chiese. Lo decisi da sola. Fu una scelta. E fu sbagliata.»
 8. Elena: (Ascoltando, immobile) Regge?
-9. Luca: Regge. (Pausa) Soprattutto la frase dopo. «Quell'uomo oggi lavora per uno dei candidati alla presidenza della Lombardia. Da settembre, tutti gli articoli del Riflettore che lo riguardano sono firmati da un altro giornalista. Lo abbiamo deciso perché io non posso essere imparziale su di lui. I lettori hanno il diritto di saperlo.»
+9. Luca: Regge. (Pausa) Soprattutto la frase dopo. «Quell'uomo oggi lavora per uno dei candidati alla presidenza della Lombardia. Da due settimane, tutti gli articoli del Riflettore che lo riguardano sono firmati da un altro giornalista. Lo abbiamo deciso perché io non posso essere imparziale su di lui. I lettori hanno il diritto di saperlo.»
 10. Tommaso: (Entrando con il cane, che ormai lo segue anche in redazione) Ha telefonato Ricci. Dice: «Brava. Ma la prossima volta svegliatemi prima di pubblicare, non dopo.»
 11. Elena: (Con un mezzo sorriso) La prossima volta.
 12. Sara: (Entrando, togliendosi il casco della bici) Abbiamo un problema di altro tipo.
@@ -59,7 +59,7 @@
 38. Tommaso: Quella del cugino.
 39. Graziella: Quella del cugino. (Pausa) Io testimoniai al processo. Mi costò molto. Due colleghi non mi salutarono più per anni. E lui... lui patteggiò e tornò a casa.
 40. Sara: E adesso?
-41. Graziella: Adesso, tre settimane fa, una mia ex collega, che lavora ancora all'ufficio acquisti, mi ha chiamata. Piangeva. (Prendendo un foglio) Mi ha raccontato che un uomo era andato a trovare il nuovo direttore dell'ospedale. Un uomo che si presentava come «consulente della futura presidente». E che aveva chiesto informazioni sulla prossima gara per le pulizie. Quella per l'appalto che scade fra sei mesi.
+41. Graziella: Adesso, dieci giorni fa, una mia ex collega, che lavora ancora all'ufficio acquisti, mi ha chiamata. Piangeva. (Prendendo un foglio) Mi ha raccontato che un uomo era andato a trovare il nuovo direttore dell'ospedale. Un uomo che si presentava come «consulente della futura presidente». E che aveva chiesto informazioni sulla prossima gara per le pulizie. Quella per l'appalto che scade fra sei mesi.
 42. Tommaso: Bettoni.
 43. Graziella: Bettoni. Lei l'ha riconosciuto. Era lì, nel corridoio, quando è uscito dall'ufficio del direttore. (Pausa) E ha detto al direttore, davanti alla segretaria: «Fra due mesi le cose cambiano. Conviene a tutti che la gara sia scritta bene.»
 44. Sara: (Prendendo appunti) «Scritta bene.»
@@ -68,7 +68,7 @@
 47. Graziella: (Scuotendo la testa) No. Ha paura. Ha cinquantadue anni e un mutuo. (Pausa) Ma ha fatto una cosa. Ha scritto tutto in una mail a sé stessa, il giorno stesso. Con l'ora. E me l'ha girata.
 48. Sara: Possiamo vederla?
 49. Graziella: (Girando il telefono) Potete vederla. Non potete fotografarla. Non potete scrivere il suo nome. Neanche il reparto.
-50. Tommaso: (Leggendo con attenzione) Venerdì diciannove settembre. Undici e quaranta. «Oggi è venuto R.B. dal direttore. Ha detto: fra due mesi le cose cambiano.» (Pausa) È precisa.
+50. Tommaso: (Leggendo con attenzione) Venerdì diciotto settembre. Undici e quaranta. «Oggi è venuto R.B. dal direttore. Ha detto: fra due mesi le cose cambiano.» (Pausa) È precisa.
 51. Graziella: È sempre stata precisa. Per questo ha paura.
 52. Sara: Signora Viganò. Una domanda difficile. Lei vota?
 53. Graziella: (Sorpresa, poi ridendo) Sì. Ho sempre votato a sinistra. Ho votato per Arnaboldi alle primarie. (Pausa) È per questo che vi ho scritto. Non a un giornale di destra. A voi.
@@ -107,14 +107,14 @@
 80. Tommaso: Non un reato. Una frase. Detta da un condannato per bandi truccati, al direttore di un ospedale, in nome di una candidata che non ha ancora vinto. (Pausa) Se l'avesse detta un uomo di Morandini, l'avremmo scritta?
 81. Elena: (Dopo un momento) Sì. L'avremmo scritta. Con le stesse cautele. (Pausa) E quindi la scriviamo. Ma prima dobbiamo fare due telefonate. A Bettoni. E ad Arnaboldi.
 82. Luca: Diritto di replica.
-83. Elena: Diritto di replica. E una domanda precisa, per ciascuno. (Pausa) A Bettoni: è andato in ospedale il diciannove settembre? A che titolo? Cosa ha detto? (Pausa) Ad Arnaboldi: ha ricevuto la lettera della signora Viganò a giugno? Se l'ha ricevuta, perché Bettoni è ancora nella sua campagna?
+83. Elena: Diritto di replica. E una domanda precisa, per ciascuno. (Pausa) A Bettoni: è andato in ospedale il diciotto settembre? A che titolo? Cosa ha detto? (Pausa) Ad Arnaboldi: ha ricevuto la lettera della signora Viganò a giugno? Se l'ha ricevuta, perché Bettoni è ancora nella sua campagna?
 84. Davide: E se dicono «no comment»?
 85. Elena: Scriviamo «no comment». E scriviamo che glielo abbiamo chiesto, quando, e come.
 86. Luca: (Componendo il numero) Bettoni per primo.
 87. Bettoni: (Al telefono, in vivavoce, voce cordiale, quasi allegra) Pronto, Bettoni.
-88. Luca: Dottor Bettoni, sono Luca Moretti del Riflettore. Vorremmo chiederle conto di una visita all'ospedale di Monza, il diciannove settembre.
+88. Luca: Dottor Bettoni, sono Luca Moretti del Riflettore. Vorremmo chiederle conto di una visita all'ospedale di Monza, il diciotto settembre.
 89. Bettoni: (Dopo un breve silenzio, sempre cordiale) Il Riflettore. Quello della direttrice che prendeva le buste a Roma. (Ride) Leggo, leggo.
-90. Luca: Era all'ospedale il diciannove settembre?
+90. Luca: Era all'ospedale il diciotto settembre?
 91. Bettoni: Ero all'ospedale. Ci vado spesso. Ho un'età in cui gli ospedali si frequentano. (Ride)
 92. Luca: Ha incontrato il direttore generale?
 93. Bettoni: Ho incontrato un vecchio amico. Che è anche direttore generale. Abbiamo preso un caffè. È vietato prendere un caffè con un amico, adesso?
@@ -129,7 +129,7 @@
 ---
 
 ### 4장면 (101–135턴)
-*다음 날 토요일 오전 10시, 이솔라 지구의 아르나볼디 캠프 사무소. 후보가 직접 만나겠다고 했다. 엘레나는 오지 않고 루카와 사라가 간다.*
+*다음 날 화요일 오전 10시, 이솔라 지구의 아르나볼디 캠프 사무소. 후보가 직접 만나겠다고 했다. 엘레나는 오지 않고 루카와 사라가 간다.*
 
 101. Arnaboldi: (In piedi, vicino alla finestra, giacca blu, capelli corti grigi) Moretti. Ho letto i suoi articoli su Dubai. Bravo. (Pausa) E ho letto l'articolo della sua direttrice ieri. Coraggioso. (Pausa) E adesso venite da me. Era inevitabile.
 102. Luca: Non era inevitabile. È arrivata una segnalazione. L'abbiamo verificata.
@@ -139,7 +139,7 @@
 106. Sara: L'ha letta?
 107. Arnaboldi: L'ho letta. A luglio. (Pausa) E ho pensato: Renzo ha pagato. Ha patteggiato, ha fatto il suo. Ha diritto a una seconda possibilità. È quello che io dico in tutti i comizi. Che le persone possono cambiare. Che le carceri devono rieducare. Che una condanna non è un tatuaggio.
 108. Sara: E adesso?
-109. Luca: (Spingendo un secondo foglio: la trascrizione della mail della collega, senza nomi) Il diciannove settembre il dottor Bettoni è andato dal direttore dell'ospedale di Monza. Si è presentato come consulente della futura presidente. Ha parlato della prossima gara per le pulizie. Ha detto: «Conviene a tutti che la gara sia scritta bene.»
+109. Luca: (Spingendo un secondo foglio: la trascrizione della mail della collega, senza nomi) Il diciotto settembre il dottor Bettoni è andato dal direttore dell'ospedale di Monza. Si è presentato come consulente della futura presidente. Ha parlato della prossima gara per le pulizie. Ha detto: «Conviene a tutti che la gara sia scritta bene.»
 110. Arnaboldi: (Leggendo. Il viso si irrigidisce) Chi l'ha scritto?
 111. Luca: Una persona che era lì. Non possiamo dire chi.
 112. Arnaboldi: (Dopo un lungo silenzio) Lo sapevate che fra due settimane c'è il dibattito in televisione? Che sono a quattro punti? Che se uscite con questo, domani tutti i giornali di destra titolano «Anche Arnaboldi ha il suo Pessina»?
@@ -154,7 +154,7 @@
 121. Luca: Le persone, a volte, non sanno quello che non vogliono sapere.
 122. Arnaboldi: (Girandosi di scatto) Chi l'ha detto?
 123. Luca: La mia direttrice. L'altra notte. Di sé stessa.
-124. Arnaboldi: (Dopo un lungo silenzio, prendendo il telefono) Restate. Voglio che sentiate. (Componendo il numero) Renzo. Sono Silvia. (Pausa) No, ascoltami tu. Sei andato a Monza il diciannove? (Pausa) Non mi interessa se era un amico. (Pausa) Renzo. Da questo momento non fai più parte della campagna. Né del comitato. Né di niente. (Pausa) No. Ti avevo dato una seconda possibilità. Te la sei giocata in un corridoio d'ospedale. (Chiude)
+124. Arnaboldi: (Dopo un lungo silenzio, prendendo il telefono) Restate. Voglio che sentiate. (Componendo il numero) Renzo. Sono Silvia. (Pausa) No, ascoltami tu. Sei andato a Monza il diciotto? (Pausa) Non mi interessa se era un amico. (Pausa) Renzo. Da questo momento non fai più parte della campagna. Né del comitato. Né di niente. (Pausa) No. Ti avevo dato una seconda possibilità. Te la sei giocata in un corridoio d'ospedale. (Chiude)
 125. Sara: (Piano) Lo scriviamo.
 126. Arnaboldi: (Sedendosi, stanca) Scrivetelo. Scrivete tutto. Anche che ho ricevuto la lettera a giugno e non ho fatto niente. Anche quello. (Pausa) Scrivete che ho sbagliato per tre mesi. E che l'ho capito oggi, grazie a voi. Non ve lo dico per farvi piacere. Ve lo dico perché altrimenti lo scriverete lo stesso. E preferisco che lo scriviate con le mie parole.
 127. Luca: Lo scriveremo con le sue parole.
@@ -170,7 +170,7 @@
 ---
 
 ### 5장면 (136–150턴)
-*일요일 아침 8시, 편집국. 기사 「아르나볼디, 2012년 유죄 판결 받은 고문을 해임」이 올라간다. 엘레나는 따로 쓴 글 한 편을 읽고 있다.*
+*수요일 아침 8시, 편집국. 기사 「아르나볼디, 2012년 유죄 판결 받은 고문을 해임」이 올라간다. 엘레나는 따로 쓴 글 한 편을 읽고 있다.*
 
 136. Davide: Pubblicato. Titolo: «Arnaboldi licenzia il consulente condannato. "Ho sbagliato per tre mesi."»
 137. Elena: (Leggendo) Bene. Equilibrato. (Pausa) E il pezzo su Morandini e i droni del Castello resta in prima pagina. Non lo spostiamo.

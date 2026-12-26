@@ -14,7 +14,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*6월 3일 목요일 오전 11시. 리플레토 편집국, 비알레 모란티. 루카는 어제 피아첸차에서 여섯 시간 진술을 했다. 손목에 시계 자국이 없다. 화이트보드에 '흰색 스코다 / 노란 통행증 / 말펜사 / 두바이' 네 줄. 레오는 드론 케이스를 발밑에 두었다.*
+*6월 3일 목요일 오전 11시. 리플레토레 편집국, 비알레 모란티. 루카는 어제 피아첸차에서 여섯 시간 진술을 했다. 손목에 시계 자국이 없다. 화이트보드에 '흰색 스코다 / 노란 통행증 / 말펜사 / 두바이' 네 줄. 레오는 드론 케이스를 발밑에 두었다.*
 
 1. Elena: (Davanti alla lavagna) Allora. (Pausa) Quattro parole. (Pausa) Skoda bianca. (Pausa) Pass giallo. (Pausa) Malpensa. (Pausa) Dubai. (Pausa) Dove cominciamo?
 2. Leo: (Subito) Non da me. (Pausa) Lo dico prima che qualcuno lo pensi. (Pausa) Intorno a Malpensa non si vola. (Pausa) È zona proibita. (Pausa) Chilometri. (Pausa) Non ci provo neanche. (Pausa) Neanche con il permesso del Papa.
@@ -163,7 +163,7 @@
 ---
 
 ### 5장면 (126–150턴)
-*6월 7일 월요일 오후 6시. 리플레토 편집국. 다니엘레 로타가 아침에 변호사와 함께 피아첸차 검찰에 자진 출석했다. 파브리 검사와 관세청 말펜사 세관의 이레네 발다치가 화상회의로 연결된다.*
+*6월 7일 월요일 오후 6시. 리플레토레 편집국. 다니엘레 로타가 아침에 변호사와 함께 피아첸차 검찰에 자진 출석했다. 파브리 검사와 관세청 말펜사 세관의 이레네 발다치가 화상회의로 연결된다.*
 
 126. Fabbri: (In videochiamata) Rota ha parlato quattro ore. (Pausa) Ci ha dato i nomi di due colleghi della Ticino. (Pausa) E la data. (Pausa) Le scatole di martedì sono ancora a Malpensa. (Pausa) Domenica il volo era pieno. (Pausa) Partono giovedì. (Pausa) Dieci giugno. (Pausa) Ventidue e quaranta.
 127. Elena: (Piano) Giovedì.

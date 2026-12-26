@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*토요일 아침 8시, 편집국. 엘레나가 모두를 불러 모았다. 화이트보드 앞이 아니라 창가에 서 있다. 그녀답지 않게 손에 아무것도 들고 있지 않다.*
+*수요일 아침 8시, 편집국. 엘레나가 모두를 불러 모았다. 화이트보드 앞이 아니라 창가에 서 있다. 그녀답지 않게 손에 아무것도 들고 있지 않다.*
 
 1. Elena: Prima di cominciare, devo dirvi una cosa. Su di me.
 2. Leo: (Smettendo di mangiare il cornetto)
@@ -167,7 +167,7 @@
 134. Elena: (Piano) Lo so. La conosco da vent'anni.
 135. Tommaso: (Avvicinandosi, mettendole una mano sulla spalla) Elena. L'hai detto stamattina. Da oggi Pessina è di Luca.
 136. Elena: (Annuendo, senza girarsi) Da oggi Pessina è di Luca.
-137. Luca: (Prendendo il pennarello, scrivendo alla lavagna, sotto «Stormwing»: «Dubai — marzo, anno scorso — foto del Comune») Domande lunedì. Pubblichiamo giovedì. D-33.
+137. Luca: (Prendendo il pennarello, scrivendo alla lavagna, sotto «Stormwing»: «Dubai — marzo, anno scorso — foto del Comune») Domande venerdì. Pubblichiamo martedì. D-33.
 
 ---
 
@@ -220,7 +220,7 @@
 | 근과거·반과거 | mi ha detto (3, 13), l'hai sentita (3), sono salita… sono scesa (5), Mi sono detta (9), Ho detto (11), Non l'ho scritto (11), Mi hai insegnato (23), hai sbagliato (24), ha trovato (25), Ho guardato (26, 125), è stata creata (28), Hanno fatto (28), Ho letto (80), mi è tornato (93), Me lo sono ripetuto (93), ha pagato… Le ha pubblicate (107), Nessuno ha mai guardato (109), L'ho confrontato… Ho confrontato (118, 120), ha preso (125), ha detto (132), L'hai detto (135) / faceva concorrenza (7), sapevo… me li dava (9), aveva gli stessi problemi… Avevo delle voci (11), Era ancora sindaco (82), Ero con lui (82), Non era nel programma (84), aveva in mano (86), Era la prima volta che lo vedevo (90), voleva riparare… stava diventando (99), non trovava (112), Che gli faceva fretta (114), Era una foto (109) |
 | 대과거 | non l'avevo mai visto (84), Che non aveva viaggiato… Era arrivato (88), Non ero mai entrato (76), Nessuno l'aveva mai guardata (138) |
 | 원과거 | me li diede… li verificai… li pubblicai… finì… vinsi (7), Non li verificai… Non li cercai (11), andò (82), organizzai (82), ci fu… non fui invitato… Mi dissero… tornò… Mi disse (84), ripartì (88), Leonardo lo dipinse… ci mise (112), la trovò?… usò (113–114) |
-| 미래·전미래 | Pessina userà questa storia (15), un presidente della Regione amico potrà dire (62), Pubblichiamo giovedì (137, 현재로 미래) |
+| 미래·전미래 | Pessina userà questa storia (15), un presidente della Regione amico potrà dire (62), Pubblichiamo martedì (137, 현재로 미래) |
 | 조건법 현재·과거 | chi lasceresti fuori (19), lo diresti (102), Carlo saprebbe (103) / ci sarebbe finito (11), sarebbe diventata serva (99) |
 | 접속법 4시제 | (현재) voglio che la sappiate (15), che nessuno sappia chi è (148) / (과거) non credo che Simone l'abbia mai detta (128) / (반과거) perché li pubblicassi (7), Se tu dovessi scegliere (19), Prima che arrivasse (90), Se lo dicessi (103) / (대과거) se avessi scritto (11) |
 | 가정문 | 1형: Se Falco e Stormwing fanno un'azienda…, quella è (52), E se chi deve firmare è…? — Allora avete (55–56) / 2형: Se tu dovessi scegliere…, chi lasceresti fuori? (19), Se lo dicessi a un magistrato, domani Carlo saprebbe (103) / 3형: se avessi scritto…, ci sarebbe finito anche lui (11) / 혼합: se vinceva lui, sarebbe diventata serva (99, 구어의 반과거 가정) |

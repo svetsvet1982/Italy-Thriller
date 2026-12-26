@@ -5,7 +5,7 @@
 > 유형: 🔍 취재형 · 150턴
 > 등장인물:
 > - Il Riflettore 팀: 다비데(Davide), 루카(Luca), 엘레나(Elena), 레오(Leo)
-> - 아르투로 파뇬첼리 공학박사(Ing. Arturo Pagnoncelli, 78세, 전직 국토청 부동산 감정사), 레나토 모레티(Renato, 루카의 아버지), 바 주인 잔니(Gianni), 단골 노인 에르메스(Ermes)
+> - 아르투로 파뇨치 공학박사(Ing. Arturo Pagnozzi, 78세, 전직 국토청 부동산 감정사), 레나토 모레티(Renato, 루카의 아버지), 바 주인 잔니(Gianni), 단골 노인 에르메스(Ermes)
 > 인용: 니콜로 마키아벨리 『군주론』 17장 "li uomini sdimenticano più presto la morte del padre che la perdita del patrimonio"
 
 ---
@@ -21,7 +21,7 @@
 6. Luca: L'hai letta tutta?
 7. Davide: Due volte. Non ci ho capito metà. (Pausa) Io so leggere un bilancio. Ma una perizia immobiliare è un'altra lingua. Ci sono parole come «valore di trasformazione», «indice di edificabilità», «costi di bonifica»... Capisco le parole, non capisco se i numeri sono giusti.
 8. Elena: Allora ci serve qualcuno che parli quella lingua.
-9. Davide: Ce l'ho. Si chiama Arturo Pagnoncelli. Ingegnere. Ha fatto il perito per lo Stato per quarant'anni, all'ufficio del territorio. Valutava i terreni pubblici. Adesso è in pensione.
+9. Davide: Ce l'ho. Si chiama Arturo Pagnozzi. Ingegnere. Ha fatto il perito per lo Stato per quarant'anni, all'ufficio del territorio. Valutava i terreni pubblici. Adesso è in pensione.
 10. Luca: Come l'hai trovato?
 11. Davide: Mi ha scritto lui. Dopo l'articolo della signora Gemma. Una mail lunghissima, tutta in maiuscolo, con tre errori di battitura e una frase che mi ha colpito: «Se volete sapere quanto vale davvero lo stadio, chiedete a un vecchio che ha stimato terreni per tutta la vita e non ha più niente da perdere.»
 12. Leo: Tutta in maiuscolo?
@@ -42,53 +42,53 @@
 ---
 
 ### 2장면 (26–70턴)
-*오전 10시 반, 치타 스투디의 오래된 아파트 5층. 벽마다 지도와 측량도, 오래된 항공사진이 붙어 있다. 파뇬첼리는 체크무늬 조끼에 확대경을 목에 걸고 있다.*
+*오전 10시 반, 치타 스투디의 오래된 아파트 5층. 벽마다 지도와 측량도, 오래된 항공사진이 붙어 있다. 파뇨치는 체크무늬 조끼에 확대경을 목에 걸고 있다.*
 
-26. Pagnoncelli: (Aprendo la porta) Lei è il signor Rizzi? Più giovane di quanto pensassi. E lei è Moretti. Entrate, entrate. Attenti al gatto, si chiama Catasto.
+26. Pagnozzi: (Aprendo la porta) Lei è il signor Rizzi? Più giovane di quanto pensassi. E lei è Moretti. Entrate, entrate. Attenti al gatto, si chiama Catasto.
 27. Luca: (Scavalcando un gatto grigio) Catasto?
-28. Pagnoncelli: Gli ho dato il nome dell'unica istituzione italiana che non mi ha mai deluso. (Indicando il tavolo coperto di carte) Ho stampato la perizia. Centoquaranta pagine. L'ho letta tre volte, con la matita rossa.
+28. Pagnozzi: Gli ho dato il nome dell'unica istituzione italiana che non mi ha mai deluso. (Indicando il tavolo coperto di carte) Ho stampato la perizia. Centoquaranta pagine. L'ho letta tre volte, con la matita rossa.
 29. Davide: (Guardando i fogli pieni di segni rossi) Vedo.
-30. Pagnoncelli: Sedetevi. Vi spiego come si stima un terreno. Poi vi spiego come si stima un terreno quando qualcuno vuole un certo prezzo.
+30. Pagnozzi: Sedetevi. Vi spiego come si stima un terreno. Poi vi spiego come si stima un terreno quando qualcuno vuole un certo prezzo.
 31. Luca: C'è differenza?
-32. Pagnoncelli: (Sorride, finalmente) C'è tutta la differenza del mondo. (Prende un foglio bianco) Allora. Per sapere quanto vale un terreno dove si deve costruire, si fa un conto semplice. Quanto varrà quello che ci costruirai? Meno quanto ti costerà costruirlo. Meno il tuo guadagno giusto. Quello che resta è il valore del terreno. Si chiama valore di trasformazione.
+32. Pagnozzi: (Sorride, finalmente) C'è tutta la differenza del mondo. (Prende un foglio bianco) Allora. Per sapere quanto vale un terreno dove si deve costruire, si fa un conto semplice. Quanto varrà quello che ci costruirai? Meno quanto ti costerà costruirlo. Meno il tuo guadagno giusto. Quello che resta è il valore del terreno. Si chiama valore di trasformazione.
 33. Davide: Fin qui ci sono.
-34. Pagnoncelli: Bene. Allora i numeri importanti sono tre. Primo: quanto si può costruire. Secondo: a quanto si potrà vendere. Terzo: quanto costerà preparare il terreno. Se vuoi abbassare il prezzo, ti basta toccare uno di questi tre. Se vuoi abbassarlo molto, li tocchi tutti e tre.
+34. Pagnozzi: Bene. Allora i numeri importanti sono tre. Primo: quanto si può costruire. Secondo: a quanto si potrà vendere. Terzo: quanto costerà preparare il terreno. Se vuoi abbassare il prezzo, ti basta toccare uno di questi tre. Se vuoi abbassarlo molto, li tocchi tutti e tre.
 35. Luca: E nella perizia?
-36. Pagnoncelli: (Aprendo la perizia a pagina trentaquattro) Primo numero. Quanto si può costruire. La perizia usa l'indice del piano attuale: zero virgola tre metri quadri per ogni metro quadro di terreno. Cioè poco. Perché oggi, quella, è un'area per lo sport.
+36. Pagnozzi: (Aprendo la perizia a pagina trentaquattro) Primo numero. Quanto si può costruire. La perizia usa l'indice del piano attuale: zero virgola tre metri quadri per ogni metro quadro di terreno. Cioè poco. Perché oggi, quella, è un'area per lo sport.
 37. Davide: Ma la cordata ci costruirà un quartiere intero.
-38. Pagnoncelli: Esatto. E il nuovo piano, che il Comune sta preparando, darà un indice di zero virgola nove. Il triplo. La perizia lo dice a pagina cento: «Eventuali future variazioni urbanistiche non sono state considerate.» (Batte il dito sulla carta) Non sono state considerate! Come vendere un'auto contando le ruote e non il motore.
+38. Pagnozzi: Esatto. E il nuovo piano, che il Comune sta preparando, darà un indice di zero virgola nove. Il triplo. La perizia lo dice a pagina cento: «Eventuali future variazioni urbanistiche non sono state considerate.» (Batte il dito sulla carta) Non sono state considerate! Come vendere un'auto contando le ruote e non il motore.
 39. Luca: Quindi lo stadio è stato valutato come se dovesse restare uno stadio per sempre.
-40. Pagnoncelli: Per sempre. E poi venduto a chi lo abbatterà fra due anni. (Gira pagina) Secondo numero. Il prezzo di vendita. La perizia prende i prezzi delle case in zona San Siro di cinque anni fa. Cinque anni fa! Quando le case nuove, in quella zona, si vendevano a quattromila euro al metro. Oggi ne valgono settemila. E le torri del nuovo quartiere, quando saranno finite, ne varranno diecimila.
+40. Pagnozzi: Per sempre. E poi venduto a chi lo abbatterà fra due anni. (Gira pagina) Secondo numero. Il prezzo di vendita. La perizia prende i prezzi delle case in zona San Siro di cinque anni fa. Cinque anni fa! Quando le case nuove, in quella zona, si vendevano a quattromila euro al metro. Oggi ne valgono settemila. E le torri del nuovo quartiere, quando saranno finite, ne varranno diecimila.
 41. Davide: (Scrivendo veloce) Prezzi vecchi di cinque anni.
-42. Pagnoncelli: E il terzo numero. Il mio preferito. (Gira fino a pagina settantotto) I costi di bonifica. Cioè quanto costa pulire il terreno dall'inquinamento prima di costruire. La perizia dice: novanta milioni.
+42. Pagnozzi: E il terzo numero. Il mio preferito. (Gira fino a pagina settantotto) I costi di bonifica. Cioè quanto costa pulire il terreno dall'inquinamento prima di costruire. La perizia dice: novanta milioni.
 43. Luca: È tanto?
-44. Pagnoncelli: (Si toglie gli occhiali) Signor Moretti. Nel duemilasei io ero all'ufficio del territorio. E fui io a firmare la stima per la bonifica di una parte di quell'area, il vecchio deposito degli autobus a sud dello stadio. Ci andai di persona. Feci i carotaggi con i tecnici. Il terreno era pulito per due terzi. La parte inquinata fu bonificata l'anno dopo, con soldi pubblici.
+44. Pagnozzi: (Si toglie gli occhiali) Signor Moretti. Nel duemilasei io ero all'ufficio del territorio. E fui io a firmare la stima per la bonifica di una parte di quell'area, il vecchio deposito degli autobus a sud dello stadio. Ci andai di persona. Feci i carotaggi con i tecnici. Il terreno era pulito per due terzi. La parte inquinata fu bonificata l'anno dopo, con soldi pubblici.
 45. Davide: Quindi una parte della bonifica che la perizia conta oggi... è già stata fatta.
-46. Pagnoncelli: Fatta e pagata. Con i soldi di tutti. Vent'anni fa. (Mostra una cartellina gialla, consumata) Ecco la mia relazione del duemilasei. Me la sono portata a casa quando sono andato in pensione. Una copia, per ricordo. È un documento pubblico. Dovrebbe essere anche negli archivi del Comune.
+46. Pagnozzi: Fatta e pagata. Con i soldi di tutti. Vent'anni fa. (Mostra una cartellina gialla, consumata) Ecco la mia relazione del duemilasei. Me la sono portata a casa quando sono andato in pensione. Una copia, per ricordo. È un documento pubblico. Dovrebbe essere anche negli archivi del Comune.
 47. Luca: Dovrebbe?
-48. Pagnoncelli: Se qualcuno non l'ha persa. (Rimette gli occhiali) Allora, mettiamo insieme i tre numeri. Indice vecchio, prezzi vecchi, una bonifica gonfiata. Il valore che esce è duecentodieci milioni.
+48. Pagnozzi: Se qualcuno non l'ha persa. (Rimette gli occhiali) Allora, mettiamo insieme i tre numeri. Indice vecchio, prezzi vecchi, una bonifica gonfiata. Il valore che esce è duecentodieci milioni.
 49. Davide: E se rifacessimo il conto con numeri onesti?
-50. Pagnoncelli: L'ho fatto stanotte. Non riuscivo a dormire. (Prende un foglio scritto a mano, con una grafia ordinata) Con l'indice nuovo, i prezzi di oggi e la bonifica vera... il terreno vale fra quattrocentoventi e quattrocentosessanta milioni.
+50. Pagnozzi: L'ho fatto stanotte. Non riuscivo a dormire. (Prende un foglio scritto a mano, con una grafia ordinata) Con l'indice nuovo, i prezzi di oggi e la bonifica vera... il terreno vale fra quattrocentoventi e quattrocentosessanta milioni.
 51. Luca: (Piano) Il doppio.
-52. Pagnoncelli: Il doppio. Più o meno. Io non sono infallibile. Ho una matita rossa, non una sfera di cristallo. Ma mi creda: non mi sbaglio di duecento milioni.
+52. Pagnozzi: Il doppio. Più o meno. Io non sono infallibile. Ho una matita rossa, non una sfera di cristallo. Ma mi creda: non mi sbaglio di duecento milioni.
 53. Davide: Chi ha firmato la perizia?
-54. Pagnoncelli: Una società privata. «Stime Lombarde Srl.» Mai sentita, prima di questa. E la cosa che mi fa più arrabbiare non è il prezzo.
+54. Pagnozzi: Una società privata. «Stime Lombarde Srl.» Mai sentita, prima di questa. E la cosa che mi fa più arrabbiare non è il prezzo.
 55. Luca: Cosa, allora?
-56. Pagnoncelli: Che non è sbagliata. È fatta benissimo. Ogni numero, da solo, si può difendere. L'indice? È quello in vigore. I prezzi? Erano quelli ufficiali, cinque anni fa. La bonifica? È una stima prudente. (Batte il pugno sul tavolo, piano) Ogni singola scelta è difendibile. Ma tutte vanno nella stessa direzione. Sempre verso il basso. Una perizia onesta sbaglia un po' in su e un po' in giù. Questa sbaglia solo da una parte.
+56. Pagnozzi: Che non è sbagliata. È fatta benissimo. Ogni numero, da solo, si può difendere. L'indice? È quello in vigore. I prezzi? Erano quelli ufficiali, cinque anni fa. La bonifica? È una stima prudente. (Batte il pugno sul tavolo, piano) Ogni singola scelta è difendibile. Ma tutte vanno nella stessa direzione. Sempre verso il basso. Una perizia onesta sbaglia un po' in su e un po' in giù. Questa sbaglia solo da una parte.
 57. Davide: Come una moneta che esce sempre testa.
-58. Pagnoncelli: Bravo, ragazzo. Come una moneta che esce sempre testa. Al terzo lancio ti diverti. Al decimo, controlli la moneta.
+58. Pagnozzi: Bravo, ragazzo. Come una moneta che esce sempre testa. Al terzo lancio ti diverti. Al decimo, controlli la moneta.
 59. Luca: Ingegnere, lei sarebbe disposto a dire queste cose con il suo nome?
-60. Pagnoncelli: (Guardandolo a lungo) Ho settantotto anni, signor Moretti. Mia moglie è morta. I miei figli vivono a Londra e mi chiamano la domenica. Il mio gatto si chiama Catasto. Cosa mi possono fare? Togliermi la pensione?
+60. Pagnozzi: (Guardandolo a lungo) Ho settantotto anni, signor Moretti. Mia moglie è morta. I miei figli vivono a Londra e mi chiamano la domenica. Il mio gatto si chiama Catasto. Cosa mi possono fare? Togliermi la pensione?
 61. Davide: Quindi sì?
-62. Pagnoncelli: Sì. Con nome, cognome e matita rossa. (Pausa) Ma a una condizione.
+62. Pagnozzi: Sì. Con nome, cognome e matita rossa. (Pausa) Ma a una condizione.
 63. Luca: Quale?
-64. Pagnoncelli: Che pubblichiate anche il mio calcolo. Tutto. Riga per riga. Non solo «un esperto dice che vale il doppio». Voglio che chiunque possa rifare il conto a casa sua. Se ho sbagliato, voglio che me lo dicano.
+64. Pagnozzi: Che pubblichiate anche il mio calcolo. Tutto. Riga per riga. Non solo «un esperto dice che vale il doppio». Voglio che chiunque possa rifare il conto a casa sua. Se ho sbagliato, voglio che me lo dicano.
 65. Davide: (Sorridendo per la prima volta da quando è entrato) Questa è la condizione più bella che abbia mai sentito.
-66. Pagnoncelli: È la regola del mio mestiere. Una stima che non si può controllare non è una stima. È un'opinione con il timbro.
+66. Pagnozzi: È la regola del mio mestiere. Una stima che non si può controllare non è una stima. È un'opinione con il timbro.
 67. Luca: Una stima che non si può controllare...
-68. Pagnoncelli: Scrivetela. Ve la regalo. (Accompagnandoli alla porta) E un'ultima cosa. Chiedete al Comune chi ha scelto Stime Lombarde. E perché. Le perizie su beni pubblici così grandi, ai miei tempi, le faceva lo Stato. Non un privato mai sentito.
+68. Pagnozzi: Scrivetela. Ve la regalo. (Accompagnandoli alla porta) E un'ultima cosa. Chiedete al Comune chi ha scelto Stime Lombarde. E perché. Le perizie su beni pubblici così grandi, ai miei tempi, le faceva lo Stato. Non un privato mai sentito.
 69. Davide: Lo chiederemo.
-70. Pagnoncelli: (Al gatto, che è salito sul tavolo, sulle carte) Catasto, scendi. Quella è una perizia importante. (Ai giornalisti) Buona caccia.
+70. Pagnozzi: (Al gatto, che è salito sul tavolo, sulle carte) Catasto, scendi. Quella è una perizia importante. (Ai giornalisti) Buona caccia.
 
 ---
 
@@ -144,7 +144,7 @@
 111. Elena: La richiesta di accesso agli atti è stata protocollata. Trenta giorni per rispondere. Se va bene.
 112. Leo: L'impiegato ci ha guardato come se avessimo chiesto le chiavi della cassaforte.
 113. Elena: Le abbiamo chieste, in un certo senso. (A Davide) Il perito?
-114. Davide: (Mostrando il foglio di Pagnoncelli) Il doppio. Con il calcolo, riga per riga. Ce lo lascia pubblicare. Con il nome.
+114. Davide: (Mostrando il foglio di Pagnozzi) Il doppio. Con il calcolo, riga per riga. Ce lo lascia pubblicare. Con il nome.
 115. Elena: (Leggendo, in silenzio, per un lungo momento) È solido. Ogni passaggio si può controllare.
 116. Luca: Era la sua condizione. «Una stima che non si può controllare è un'opinione con il timbro.»
 117. Elena: (Sorride) Mi piace questo ingegnere. E Stime Lombarde?
@@ -173,13 +173,13 @@
 *밤 10시, 편집국. 다비데 혼자 남아 의결서의 마지막 부록을 다시 읽고 있다. 그러다 루카에게 전화한다.*
 
 136. Davide: (Al telefono) Luca, scusa. Sei ancora sveglio?
-137. Luca: (Al telefono) Sto rileggendo i conti di Pagnoncelli. Cosa c'è?
+137. Luca: (Al telefono) Sto rileggendo i conti di Pagnozzi. Cosa c'è?
 138. Davide: L'allegato D della delibera. L'ultimo. Quello che nessuno legge, perché si chiama «Disposizioni accessorie al contratto di compravendita».
 139. Luca: E?
 140. Davide: C'è una clausola. Articolo nove. Te la leggo. «L'acquirente potrà cedere a terzi, anche prima del pagamento integrale del prezzo, una porzione dell'area non superiore a un terzo della superficie complessiva, purché destinata ad attività di interesse pubblico o a servizi innovativi per la mobilità urbana.»
 141. Luca: Servizi innovativi per la mobilità urbana.
 142. Davide: Un terzo dell'area. Prima ancora di averla pagata.
-143. Luca: (Lentamente) Pagnoncelli ha parlato del vecchio deposito degli autobus. A sud dello stadio. Quello bonificato nel duemilasei.
+143. Luca: (Lentamente) Pagnozzi ha parlato del vecchio deposito degli autobus. A sud dello stadio. Quello bonificato nel duemilasei.
 144. Davide: Sì.
 145. Luca: Tagliabue, l'agente immobiliare, ha detto «a sud dello stadio, dove ci sono i parcheggi e i capannoni, faranno un centro per i droni». E Castelli, all'Open Day: «il nuovo hub logistico che sorgerà a Milano Ovest».
 146. Davide: E la parte sud dello stadio, quella del deposito, misura... (Si sente il rumore dei tasti) Un terzo della superficie totale. Quasi esatto.
@@ -203,7 +203,7 @@
 | ⑤ 이 화에서의 맥락 | **130–134턴, 편집국.** |
 | | 누가, 어떻게: 루카가 아버지 레나토의 말을 전한다. "연금에서 100유로를 떼어 갔다면 모두 광장에 나갔을 거다. 모두의 것에서 2억 유로를 떼어 갔는데 우리는 카드놀이를 했다."(96턴) 엘레나가 마키아벨리 17장으로 답한다. |
 | | 비틀기: 마키아벨리의 말은 '자기' 재산에 대한 것이다. 엘레나는 그것을 뒤집는다. "모두의 재산(patrimonio di tutti)에는 울어 줄 아들이 없다. 다들 남의 것이라고 생각하니까. 이번 주 우리 일은 그 아들을 울게 하는 거다."(134턴) 공공재산이 헐값에 팔릴 때 사람들이 분노하지 않는 이유, 그리고 기자가 하는 일을 한 문장에 담았다. |
-| | 이 화의 숫자: 시는 경기장과 주변 부지를 2억1천만 유로에 팔았다. 국토청에서 40년 일한 감정사 파뇬첼리의 계산으로는 4억2천~4억6천만 유로다. 감정서는 ① 현행 용적률(0.3, 새 계획은 0.9), ② 5년 전 시세, ③ 부풀린 정화 비용(2006년 공공 비용으로 이미 일부 정화)을 썼다. "하나하나는 다 변명할 수 있다. 그런데 모두 한 방향, 아래로만 틀린다. 늘 앞면만 나오는 동전."(56–58턴) 감정을 맡은 Stime Lombarde는 매수 컨소시엄의 최대 주주 오로비카에게서 감정 의뢰를 세 번 받은 적이 있다. |
+| | 이 화의 숫자: 시는 경기장과 주변 부지를 2억1천만 유로에 팔았다. 국토청에서 40년 일한 감정사 파뇨치의 계산으로는 4억2천~4억6천만 유로다. 감정서는 ① 현행 용적률(0.3, 새 계획은 0.9), ② 5년 전 시세, ③ 부풀린 정화 비용(2006년 공공 비용으로 이미 일부 정화)을 썼다. "하나하나는 다 변명할 수 있다. 그런데 모두 한 방향, 아래로만 틀린다. 늘 앞면만 나오는 동전."(56–58턴) 감정을 맡은 Stime Lombarde는 매수 컨소시엄의 최대 주주 오로비카에게서 감정 의뢰를 세 번 받은 적이 있다. |
 | | 이탈리아 현안과의 연결: 밀라노에서는 실제로 공공 경기장과 주변 부지 매각가를 두고 감정의 적정성 논쟁과 수사가 이어졌다. 이 화의 숫자와 회사는 모두 허구이며 구조만 빌렸다. |
 | ⑥ 언어 포인트 | **più presto… che…**: '~보다 더 빨리'. 비교의 *che*는 두 명사·동사·구를 비교할 때 쓴다. *Preferisco leggere che guardare la TV*. *presto*는 '일찍, 곧'이지만 옛 이탈리아어와 문어에서는 '빨리(= rapidamente)'의 뜻도 있다. |
 | | **patrimonio**: 개인의 재산, 공공 자산(*patrimonio pubblico*), 문화유산(*patrimonio culturale*, *patrimonio dell'UNESCO*). 어원은 *pater*(아버지)로, '아버지에게서 물려받은 것'이다. 마키아벨리가 *padre*와 *patrimonio*를 나란히 놓은 것은 우연이 아니다. |

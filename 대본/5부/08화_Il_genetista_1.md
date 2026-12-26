@@ -167,7 +167,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*화요일 밤 9시, 리플레토 편집국. 다들 퇴근했다. 칠판에는 VALDORSA 아래 연대표가 길게 이어진다. 루카가 분필로 '2012.4.17 — reperto 19 — Neri'를 적는다. 엘레나는 책상에 걸터앉아 있다. 엘레나의 휴대폰이 울린다. 파브리 검사다.*
+*화요일 밤 9시, 리플레토레 편집국. 다들 퇴근했다. 칠판에는 VALDORSA 아래 연대표가 길게 이어진다. 루카가 분필로 '2012.4.17 — reperto 19 — Neri'를 적는다. 엘레나는 책상에 걸터앉아 있다. 엘레나의 휴대폰이 울린다. 파브리 검사다.*
 
 131. Fabbri: (Al telefono, in vivavoce, con il rumore di una stazione dietro) Sala. Sono a Brescia. Ho finito adesso. (Pausa) Sette ore con i colleghi. (Pausa) Il fascicolo Varisco è loro. Io non ne saprò più niente. Ed è giusto così.
 132. Elena: Come sta?

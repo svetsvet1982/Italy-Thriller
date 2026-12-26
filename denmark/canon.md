@@ -3,7 +3,7 @@
 > 모든 화는 이 표와 `Hverdag_paa_Noerrebro_기획서.md`를 따른다. 여기 없는 세부 사항을 새로 만들었다면 해당 부의 `notes_partN.md`에 기록한다.
 
 ## 장소
-- **Thomsens Cykler**: Jægersborggade 27, 1층. 건물 소유주는 투자회사 **Hjem & Kapital A/S**(가상). 요나스는 상가 임차인. 위층(2~4층)은 일반 임대 세대.
+- **Thomsens Cykler**: Jægersborggade 27, 1층. 건물 소유주는 투자회사 **Hjem & Kapital A/S**(가상). 요나스는 상가 임차인. 위층(1.~4. sal = 한국식 2~5층)은 일반 임대 세대.
 - **A/B Jægersborg**(주택조합): 바로 옆 Jægersborggade 29. 요나스는 2층(2. sal) 소형 안델, 잉에르는 3층, 조합장 프레벤은 1층. 뒷마당(gården)을 27번지와 공유.
 - 동네 카페 **Kaffebaren**(가상): 같은 거리. 누카가 아르바이트.
 - 벤트의 집: Amager, Sundbyvester Plads 근처 임대 아파트.
@@ -19,7 +19,7 @@
 - **Emil Rasmussen** (19): 쌍둥이 누나 **Clara**. 부모는 Valby 거주. 8화 추첨에서 **에밀은 징집 번호를 뽑고**, 클라라는 면제 번호였지만 **자원 입대** 신청. 에밀은 **2027년 2월** Høvelte 병영 입대(복무 11개월). 57화는 실제 제대가 아니라, 기본훈련을 마치고 휴가를 나온 에밀이 **복무가 끝나면 견습생으로 돌아오겠다고 계약서에 서명**하는 화로 처리한다.
 - **Inger Madsen** (78): 전직 뇌레브로 도서관 사서(35년). 1971~74 크리스티아니아 거주. 남편 **Poul** 사별. 요나스에게 장난처럼 *De*를 쓰라고 함. 현금파.
 - **Ida Lindqvist** (33): 아버지 **Lars**(스웨덴인), 어머니 **Hanne**(덴마크인). Malmö Möllevången 거주. Novo Nordisk 바그스베어(Bagsværd) 데이터 분석가 → 21화 해고 → 41화 녹색기술 스타트업 **Carbonix**(가상) 입사. 커피는 *fika*라 부름.
-- **Yusuf Demir** (35): 남동생 **Deniz**(22, 59화 커밍아웃). 요나스와 초등학교 동창.
+- **Yusuf Demir** (35): 남동생 **Deniz**(22, 59화 커밍아웃). 요나스와 고등학교(gymnasium) 1학년(1.g) 때부터 같은 반 친구.
 - **Nuka Petersen** (30): 누크 출신, 어머니 **Aviaja**, 할머니 세대 spiralsagen 피해 이야기는 조심스럽게. 코펜하겐대 북극학 석사과정.
 - **Preben Holck** (62): 아내 **Birthe**. 전직 세무 공무원. *ifølge vedtægterne* 입버릇.
 - **Olena Kovalenko** (44): 하르키우 출신 기계공학 엔지니어. 아들 **Andrii**(15)와 함께 거주. 남편은 우크라이나에 있음. 53화 가족 재결합 대상은 **노모 Halyna**.

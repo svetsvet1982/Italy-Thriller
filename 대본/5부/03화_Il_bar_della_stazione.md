@@ -35,7 +35,7 @@
 19. Sironi: (Assaggiando) È onesto.
 20. Remo: (Con un mezzo sorriso) Onesto. (Pausa) Lei sa parlare dei vini. Come i preti delle vedove.
 21. Luca: (Indicando la foto sul muro) Sua figlia?
-22. Remo: (Ammorbidendosi) Mia figlia. Valentina. Quindici anni fa. Adesso fa l'insegnante a Vigevano. (Pausa) Quella foto gliela fece Stefano. Il farmacista. Aveva dieci anni, lui. Gli avevano regalato una macchina fotografica per la cresima. E fotografava tutto il paese.
+22. Remo: (Ammorbidendosi) Mia figlia. Valentina. Quattordici anni fa. Adesso fa l'insegnante a Vigevano. (Pausa) Quella foto gliela fece Stefano. Il farmacista. Aveva dieci anni, lui. Gli avevano regalato una macchina fotografica per la cresima. E fotografava tutto il paese.
 23. Luca: (Sorpreso) Stefano Zerli?
 24. Remo: Stefano. (Pausa) Era il bambino più gentile di Valdorsa. (Pausa) Tutte le foto delle comunioni dal novantacinque al duemila le ha fatte lui. Gratis. Per esercitarsi.
 25. Sironi: (Guardando la foto con attenzione) Bella luce.
@@ -130,7 +130,7 @@
 ---
 
 ### 4장면 (101–131턴)
-*오후 5시, 바 앞 벤치. 6시 기차를 기다린다. 시로니가 피스타치오를 까며 담배를 피우지 않는 담뱃갑을 만지작거린다. 2009년의 버튼식 휴대폰이 울린다. 화면에 'Giorgio'.*
+*오후 5시, 바 앞 벤치. 6시 기차를 기다린다. 시로니가 피스타치오를 까며 피우지도 않는 담뱃갑을 만지작거린다. 2009년의 버튼식 휴대폰이 울린다. 화면에 'Giorgio'.*
 
 101. Sironi: (Rispondendo, con una voce che Luca non gli ha mai sentito, allegra) Giorgio! (Pausa) Sì, a Valdorsa. (Pausa) No, non ancora. (Pausa) Senti, ti chiamo stasera, ho il ragazzo con me. (Pausa) Sì, quello nuovo. Il Moretti. (Pausa) Lo porto da te in tribunale lunedì. Fagli vedere il palazzo. (Pausa) Ciao, ladro di formaggio.
 102. Luca: (Quando ha chiuso) Ladro di formaggio?
@@ -169,7 +169,7 @@
 ### 5장면 (132–150턴)
 *저녁 6시, 밀라노행 완행열차. 객차는 거의 비었다. 시로니는 졸고, 루카는 창밖 어둠을 본다. 시로니의 휴대폰이 울린다. 그는 졸린 채 받는다.*
 
-132. Sironi: (Al telefono, mezzo addormentato) Pronto. (Pausa, svegliandosi di colpo) Crippa. (Pausa) Sì. (Pausa) Sì, sono sul treno. (Pausa) Domani? Roma? (Pausa) Il processo del Caso... sì. Me l'ero dimenticato. (Pausa) Va bene. Parto alle sei. (Pausa) E Valdorsa? (Pausa) No, Crippa, Valdorsa non è finita. (Pausa) Chi la segue? (Pausa, guardando Luca) Il ragazzo?
+132. Sironi: (Al telefono, mezzo addormentato) Pronto. (Pausa, svegliandosi di colpo) Crippa. (Pausa) Sì. (Pausa) Sì, sono sul treno. (Pausa) Domani? Roma? (Pausa) Il processo del caso... sì. Me l'ero dimenticato. (Pausa) Va bene. Parto alle sei. (Pausa) E Valdorsa? (Pausa) No, Crippa, Valdorsa non è finita. (Pausa) Chi la segue? (Pausa, guardando Luca) Il ragazzo?
 133. Luca: (Raddrizzandosi di colpo sul sedile)
 134. Sironi: (Al telefono, dopo un lungo silenzio) È troppo giovane, Crippa. (Pausa) Ha quattro giorni di telefono e due di paese. (Pausa) Lo so che non c'è nessun altro. (Pausa) Va bene. (Pausa) Ma i pezzi li passi tu. Personalmente. Non il turno. (Pausa) Promesso? (Pausa) Va bene.
 135. Sironi: (Chiudendo, guardando Luca a lungo) Domani parto per Roma. Una settimana. Un processo che segue Giorgio con me. (Pausa) Valdorsa è tua. Da solo.
@@ -191,7 +191,7 @@
 
 ---
 
-## 생활 어휘표 — 시골 역 앞 바(il bar di paese)
+## ☕ 생활 어휘표 — 시골 역 앞 바(il bar di paese)
 
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|
@@ -242,7 +242,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ti ha chiesto (9), ha chiamato… l'ha visto (10), abbiano già fatto (13), ha risposto (15), le ha fatte (24), ha studiato (26), se l'è portata (26), Non ha fatto in tempo (28), avete scritto (35, 37), Gli altri giornali hanno scritto (37), Mi è piaciuto (37), L'ho letto (37), non parla… da domenica (39), Lo abbiamo visto (49), l'hanno ingrandito (50), Gli hanno risposto (50), è passato (54), Ho guardato… mi ha svegliata (56), è uscito (56), Ho gridato… ha rallentato (57–58), mi ha guardato (59), Ho visto (61), Mi ha detto… mi è sembrato (61), sono andato (63), L'ha detto? (64), Nessuno me l'ha chiesto… sono venuti… ha chiesto (65), non ho detto (66), è venuto (68), È entrato… Ha chiesto (70), Ha bevuto… ho visto (72), Gli ho detto… si è guardato… Ha detto: «Ho spostato»… Ha lasciato… è uscito (74), ha trovato (76), Ce l'hanno detto (77), Ci ho lavorato… Mi hanno mandato (91), Remo ti ha detto (123), Ci ho pensato (124), hai visto (123) / chiudiamo (46), era su… guarda (46), protesta (50), portano (50), erano due (54), era ancora giù (56), Di solito tirano (59), era rotto (61), Mia madre era (61), Avevo cinquantadue anni, non ero (63), apro (70), beve (70), Aveva la giacca… Era bianca (72), Sapeva (83), era piccolo (85), facevo… non andava (91), Arrivavano… Ripartivano (93), Cambiavano (94–95), Fotografava (26), Diceva (28, 103), Era il bambino (24), Mi rubava… diceva (103), Non avevamo (103), Andava (111), non potevano (111), mandava (113), sembrano (131) |
+| 근과거·반과거 | ti ha chiesto (9), ha chiamato… l'ha visto (10), ha risposto (15), le ha fatte (24), ha studiato (26), se l'è portata (26), Non ha fatto in tempo (28), hanno scritto (35), avete scritto (37), Gli altri giornali hanno scritto (37), Mi è piaciuto (37), L'ho letto (37), Lo abbiamo visto (49), l'hanno ingrandito (50), Gli hanno risposto (50), è passato (54), Ho guardato… mi ha svegliata (56), è uscito (56), Ho gridato… ha rallentato (57–58), mi ha guardato (59), Ho visto (61), Mi ha detto… mi è sembrato (61), sono andato (63), L'ha detto? (64), Nessuno me l'ha chiesto… sono venuti… ha chiesto (65), non ho detto (66), è venuto (68), È entrato… Ha chiesto (70), Ha bevuto… ho visto (72), Gli ho detto… si è guardato… Ha detto: «Ho spostato»… Ha lasciato… è uscito (74), ha trovato (76), Ce l'hanno detto (77), Ci ho lavorato… Mi hanno mandato (91), Remo ti ha detto (123), Ci ho pensato (124), hai visto (123) / era su (46), erano due (54), era ancora giù (56), era rotto (61), Mia madre era (61), Avevo cinquantadue anni, non ero (63), Aveva la giacca… Era bianca (72), Sapeva (83), era piccolo (85), facevo… non andava (91), Arrivavano… Ripartivano (93), Cambiavano (94–95), Fotografava (26), Diceva (28, 103), Era il bambino (24), Mi rubava… diceva (103), Non avevamo (103), Andava (111), non potevano (111), mandava (113) |
 | 대과거 | Gli avevano regalato (22), Me l'ero dimenticato (132), aveva già chiuso (117) |
 | 원과거 | gliela fece (22), Io chiesi (93), comprai… Si chiamava… Visse (105), tornò e disse… gli chiese… disse (111), ci tornò? — Ci tornò… guarì (112–113), capii (115) |
 | 미래·전미래 | quando saprò, verrò (98), Ti insegnerà (107), Ti diranno… Ti mostreranno (139), parleranno (143), passerà (137) |
@@ -250,4 +250,4 @@
 | 접속법 4시제 | (현재) aspetti che sia lui (17) / (과거) credi che abbiano già fatto (13), Lei pensa che Paolo sia andato… che non abbia rubato (89), penso che Paolo sia andato (90) / (반과거) Remo non voleva che parlassi (39), voleva che restasse (26), Come se se ne accorgesse (74), Prima che si sapesse (68) / (대과거) Se fossi tornato su il giorno dopo (117) |
 | 가정문 | 1형: se non parlo, scoppio (39), Se vuole raccontarla (43), Se arrivi tu e fai la stessa domanda, ti risponde (15), E se Crippa è in ferie... (145), E se ci va? — Allora telefona (146–147) / 3형(혼합): Se fossi tornato su il giorno dopo, forse avrebbe ancora il forno (117) |
 | 명령법 | tu: fai il caffè (41), Fagli vedere (101), Mettilo (131), Dimmelo (127), Ascoltami (139), ricordati (139), chiedi (143), Non preoccuparti (145), telefona (147), Non promettere. Fallo (149) / voi: Mangiate (31) |
-| 기타 | 수동태 — / si 구문 Si sente (46), che si impara (107), si ricordano (131), Non si fa. Ci si sporca… si sta attenti (121), Ti si legge in faccia (125) / 제룬디오 asciugando (1), Gridando (1), Togliendosi (4), Sospirando (10), Guardandosi (14, 93), Arrivando (18), posandoli (18), Assaggiando (19, 32), Indicando (21), Ammorbidendosi (22), Guardando (25, 37, 48, 65, 68, 89, 97, 109, 117, 122, 130, 135, 139, 150), Asciugandosi, voltandosi (30), Posando (31, 53), Mangiando (34), Sedendosi (35, 66), Fermandosi (36, 51, 69, 79, 92), Abbassando (39, 91, 126), Annuendo (46, 119, 144), Trattenendo (55), Girandosi (58, 80), Avvicinandosi (59), Scuotendo (61), Alzando (78), Esitando (81), Pensandoci (83), tirando (96), Scrivendo (100), Rispondendo (101), Ridendo (103, 106), Sorridendo (104), Annotando (108), Arrossendo (124), Alzandosi (131), svegliandosi (132), Raddrizzandosi (133), Chiudendo (135, 147), Tirando… rimettendolo (139), appoggiando (147) / 간접화법 Dice che l'ha visto… e che ha gli occhi (10), Gli hanno risposto che portano… E che il sanitario non dorme (50), Diceva che le facce… E che un giorno avrebbe fatto (28), diceva che era il gatto (103), Ha detto: «…» (74) / 결합대명사 gliela fece (22), se l'è portata (26), me l'ha chiesto (65), Ce l'hanno detto (77), se ne accorgesse (74), Me l'ero dimenticato (132), Fagli (101), Glielo prometto (148), Dimmelo (127), Ce l'ho (126), Mettilo (131) |
+| 기타 | 수동태 — / si 구문 Si sente (46), che si impara (107), si ricordano (131), Non si fa. Ci si sporca… si sta attenti (121), Ti si legge in faccia (125) / 제룬디오 asciugando (1), Gridando (1), Togliendosi (4), Sospirando (10), Guardandosi (14, 93), Arrivando (18), posandoli (18), Assaggiando (19, 32), Indicando (21), Ammorbidendosi (22), Guardando (25, 37, 48, 65, 68, 89, 97, 109, 117, 122, 130, 135, 139, 150), Asciugandosi, voltandosi (30), Posando (31, 53), Mangiando (34), Sedendosi (35, 66), Fermandosi (36, 51, 69, 79, 92), Abbassando (39, 91, 126), Annuendo (46, 119, 144), Trattenendo (55), Girandosi (58, 80), Avvicinandosi (59), Scuotendo (61), Alzando (78), Esitando (81), Pensandoci (83), tirando (96), Scrivendo (100), Rispondendo (101), Ridendo (103, 106), Sorridendo (104), Annotando (108), Arrossendo (124), Alzandosi (131), svegliandosi (132), Raddrizzandosi (133), Chiudendo (135, 147), Tirando… rimettendolo (139), appoggiando (147) / 간접화법 Dice che l'ha visto… e che ha gli occhi (10), Gli hanno risposto che portano… E che il sanitario non dorme (50), Diceva che le facce… E che un giorno avrebbe fatto (28), diceva che era il gatto (103), Ha detto: «…» (74) / 결합대명사 gliela fece (22), se l'è portata (26), me l'ha chiesto (65), Ce l'hanno detto (77), se ne accorgesse (74), Me l'ero dimenticato (132), Glielo prometto (148), Dimmelo (127), Ce l'ho (126) |

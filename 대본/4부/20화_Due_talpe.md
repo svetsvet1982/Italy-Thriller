@@ -26,7 +26,7 @@
 11. Tommaso: E Fantoni l'ha messa sotto la scrivania del ragazzo.
 12. Fabbri: Il cinque novembre. Come sappiamo. (Pausa) Fantoni, stanotte, ha confermato tutto. Non ha voluto un avvocato. Ha detto: «Ne ho avuti troppi, di amici. Un avvocato in più non mi serve.»
 13. Ricci: (Con un mezzo sorriso amaro) Fantoni che fa le battute anche in cella.
-14. Fabbri: Non era una battuta. (Pausa) Era la cosa più triste che ho sentito questa settimana.
+14. Fabbri: Non era una battuta. (Pausa) Era la cosa più triste che abbia sentito questa settimana.
 15. Tommaso: E Neri?
 16. Fabbri: (Chiudendo la cartellina) Neri non parla. Ha un avvocato molto costoso. Arrivato da Roma alle sei di stamattina. (Pausa) Non so chi lo paga.
 17. Ricci: (Piano) Lo immaginiamo.
@@ -41,7 +41,7 @@
 26. Ricci: (Mettendogli una mano sul braccio) Bertoli.
 27. Tommaso: (Dopo un lungo silenzio) Dieci anni. (Pausa) Ogni secondo sabato del mese.
 28. Fabbri: (Con dolcezza, per la prima volta) Domani è il secondo sabato?
-29. Tommaso: (Guardando il calendario sul muro) No. (Pausa) È il terzo. (Pausa) Ma ci vado lo stesso.
+29. Tommaso: (Guardando il calendario sul muro) No. (Pausa) È il terzo. (Pausa) Ma ci vado oggi stesso.
 30. Fabbri: Allora porti a Marta la notizia. (Pausa) E il quaderno vero me lo riporti lunedì.
 
 ---
@@ -170,7 +170,7 @@
 ---
 
 ### 5장면 (136–150턴)
-*밤 10시 40분, 편집국. 다들 퇴근했다. 엘레나와 루카만 남았다. 초인종이 울린다. 문 앞에 회색 외투를 입은 60대 후반 여자가 서 있다. 손에 비닐 파일을 꼭 쥐고 있다.*
+*밤 10시 40분, 편집국. 다들 퇴근했다. 엘레나와 루카만 남았다. 초인종이 울린다. 문 앞에 회색 외투를 입은 70대 초반 여자가 서 있다. 손에 비닐 파일을 꼭 쥐고 있다.*
 
 136. Rosaria: (Sulla soglia, con la voce stanca ma ferma) Scusate l'ora. (Pausa) Ho preso il treno da Pavia alle otto. Ho letto il vostro articolo sul telefono di mia nipote. (Pausa) Mi chiamo Rosaria Mantegazza.
 137. Elena: (Facendola entrare) Prego. Si sieda.
@@ -182,7 +182,7 @@
 143. Luca: (Immobile, con la voce che non esce) Signora... (Pausa) Sì. Ero io.
 144. Rosaria: (Aprendo il fascicolo, tirando fuori un foglio ingiallito) Questo è l'elenco dei reperti del processo. Del duemilanove. (Pausa) L'ispettore che li aveva in custodia si chiamava Sergio Neri. (Pausa) Al processo d'appello, il mio avvocato chiese di vedere una cosa. Una videocassetta. La telecamera di un magazzino davanti alla cascina degli Zerli. (Pausa) Gli dissero che non era mai stata depositata. Che non esisteva.
 145. Elena: (Prendendo il foglio con delicatezza)
-146. Rosaria: Per quindici anni mi hanno detto che quella cassetta non esisteva. (Pausa) Stamattina, nel vostro giornale, ho letto che l'ispettore Neri aveva una cartella sul telefono. Che si chiama «Valdorsa — reperti».
+146. Rosaria: Per quindici anni mi hanno detto che quella cassetta non esisteva. (Pausa) Stasera, nel vostro giornale, ho letto che l'ispettore Neri aveva una cartella sul telefono. Che si chiama «Valdorsa — reperti».
 147. Luca: (Guardando Elena, poi Rosaria) Signora. Domani mattina andiamo dalla dottoressa Fabbri. Con lei. E con il nostro avvocato.
 148. Elena: (Il telefono vibra. Un messaggio. Leggendo, la faccia che cambia) Fabbri. (Pausa, leggendo ad alta voce) «Sala. Una cosa sola, poi dormo. Nella cartella Valdorsa del telefono di Neri c'è una riga che non capisco. "VHS magazzino — non depositata — consegnata a corriere — bolla n. 0047." Lei sa cosa vuol dire?»
 149. Rosaria: (Portandosi la mano alla bocca) La cassetta. (Pausa) Esisteva.
@@ -215,12 +215,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha fatto rientro (1), È passato… lei gli ha detto (3), ha lasciato (6), ha parlato? (7), si è addormentato (8), Ha parlato (8), Cosa ha detto? (9), l'ha presa… l'ha attivata… l'ha costruita… l'ha consegnata (10), l'ha messa (11), ha confermato… Non ha voluto… Ha detto (12), ho sentito (14), l'hanno finita (18), sono state scattate (18), ha solo guardato (22), ha archiviato (22), Ho chiesto (24), abbia mai scritto (31), Ha confessato (35, 71), l'ha meritata (39), ti ha messo (46), ti ho promesso (48), Mi hai difeso… avevo spento (49), hai portato (50), ha chiesto (54, 73), L'hai citato (59), ha avvisato (62), ha mandato (71), Me l'ha detto… Mi ha chiamato… ha appena finito (82), non l'ha mai letta. Gliel'ho sempre negata (86), è venuto (88), ha cambiato (88), ha rimesso (113), l'ha chiamata (107), Mi ha spiegato… Mi ha detto (108), ha fatto (109), ha confessato. Ha detto (115), Ho letto (118, 128, 138, 146), hanno già fatto (118), Hai fatto bene (125), Ho detto (126), ha venduto (127), mi hai detto (128), è appena tornato (131), sono tornato (134), Ho preso… Ho letto (136), Lo hanno condannato (142), ha sempre detto… è stato lui… ha mai creduto (142), mi hanno detto (146) / lavorava (10), glieli ordinava (10), Era la cosa più triste (14), aveva sul telefono (22), era seduta (31), era uno di noi (35), eri dentro (50), dicevi (49), regalava… Diceva (68), le faceva… non si arrabbiava. Diceva… continuava (78), pensavo… passava (78), aspettava (97), scriveva (95), sapeva… Diceva (99), firmavo… mi portava… Diceva… erano (110), Mi diceva (110), conosceva (112), Era… Non era… Era la persona (113), Lo diceva (120, 124), faceva (120), portava… faceva ridere (128), si chiamava (144), esisteva (146, 149) |
-| 대과거 | Gliel'aveva regalato (66–67), avevo spento (49), L'avevo presa da lui? — l'aveva presa (57–58), li aveva in custodia (144), aveva una cartella (146), era stata depositata (144) |
+| 근과거·반과거 | ha fatto rientro (1), È passato… lei gli ha detto (3), ha lasciato (6), ha parlato? (7), si è addormentato (8), Ha parlato (8), Cosa ha detto? (9), l'ha presa… l'ha attivata… l'ha costruita… l'ha consegnata (10), l'ha messa (11), ha confermato… Non ha voluto… Ha detto (12), l'hanno finita (18), sono state scattate (18), ha solo guardato (22), ha archiviato (22), Ho chiesto (24), Ha confessato (35, 71), l'ha meritata (39), ti ha messo (46), ti ho promesso (48), Mi hai difeso… avevo spento (49), hai portato (50), ha chiesto (54, 73), L'hai citato (59), ha avvisato (62), ha mandato (71), Me l'ha detto… Mi ha chiamato… ha appena finito (82), non l'ha mai letta. Gliel'ho sempre negata (86), è venuto (88), ha cambiato (88), ha rimesso (113), l'ha chiamata (107), Mi ha spiegato… Mi ha detto (108), ha fatto (109), ha confessato. Ha detto (115), Ho letto (118, 128, 146), hanno già fatto (118), Hai fatto bene (125), Ho detto (126), ha venduto (127), mi hai detto (128), è appena tornato (131), sono tornato (134), Ho preso… Ho letto (136), Lo hanno condannato (142), ha sempre detto… è stato lui… ha mai creduto (142), mi hanno detto (146) / lavorava (10), glieli ordinava (10), Era la cosa più triste (14), aveva sul telefono (22), era seduta (31), era uno di noi (35), eri dentro (50), dicevi (49), regalava… Diceva (68), le faceva… non si arrabbiava. Diceva… continuava (78), pensavo… passava (78), aspettava (97), scriveva (95), sapeva… Diceva (99), firmavo… mi portava… Diceva… erano (110), Mi diceva (110), conosceva (112), Era… Non era… Era la persona (113), Lo diceva (120, 124), faceva (120), portava… faceva ridere (128), li aveva in custodia… si chiamava (144), aveva una cartella (146), esisteva (146, 149) |
+| 대과거 | Gliel'aveva regalato (66–67), avevo spento (49), L'avevo presa da lui? — l'aveva presa (57–58), era stata depositata (144) |
 | 원과거 | Mi disse (69, 88), gli chiesi (90), Il mio avvocato chiese… Gli dissero (144) |
 | 미래·전미래 | saprà… saprà (50), non scriverà (108), Non lo scriveremo (109), Lo racconterà (115), Tornerò (96), Te lo racconto io domani (132), Quando avrà perso… e ne avrà ritrovato (90, 전미래), quando sarà pronto (88, 90), sarà diventata (95, 전미래) |
 | 조건법 현재·과거 | sembrerebbe (35), Lo riscriverei (104) / non sarebbe così solo (142) / Sironi ti avrebbe detto… mi avrebbe detto (56–57) |
-| 접속법 4시제 | (현재) Non voglio che lo legga (62), Dio mi perdoni (142) / (과거) la storia più difficile che… abbia mai scritto (31) / (반과거) Se lo chiamassimo (35), pensavo che il tempo fosse un signore (78) / (대과거) Se gli avessi creduto subito (142) |
+| 접속법 4시제 | (현재) Non voglio che lo legga (62), Dio mi perdoni (142) / (과거) la storia più difficile che… abbia mai scritto (31), la cosa più triste che abbia sentito (14) / (반과거) Se lo chiamassimo (35), pensavo che il tempo fosse un signore (78) / (대과거) Se gli avessi creduto subito (142) |
 | 가정문 | 1형: Se scriviamo di Giorgio…, siamo come loro (47), se Tobia le chiede del nonno... (121) / 2형: Se lo chiamassimo «un collaboratore», sembrerebbe (35) / 3형(혼합): Se gli avessi creduto subito, forse oggi non sarebbe così solo (142) |
 | 명령법 | Lei: porti… me lo riporti (30), Si sieda (137), Gli dica (123) / tu: scrivi (49), Vieni (84), Torna (95), Portalo… dille (99) / voi: Ditemelo (70), Non scrivete… Scrivete (54) |
 | 기타 | 수동태 sono state scattate (18), era stata depositata (144), è intestato (108), Pubblicato (101) / si 구문 non si salva (130–131) / 제룬디오 Leggendo (1, 10, 103, 138, 148), Posando (4, 70), Aprendo (8, 144), Piangendo (8, 110), Chiudendo (16, 25, 111), Guardando (24, 29, 56, 61, 64, 66, 74, 80, 92, 101, 113, 131, 133, 147, 150), Mettendogli (26), Indicando (31), Entrando (43, 128), togliendosi (43), Girandosi (44), Alzandosi (46, 65, 84, 85, 98, 107), Annuendo (50, 96), Fermandosi (53), abbassando (57), Prendendo (63, 99, 145, 150), prendendo… portandola… annaffiarla (65), Toccandosi (69), andando (84, 99, 107), Mettendo (86), Toccandogli (97), dandoglielo (99), rispondendo (105), Abbracciandola (129), Avvicinandosi (132, 139), porgendogli (135), Facendola (137), Sedendosi (138), tirando (144), Portandosi (149), cancellandolo, scrivendo (150) / 간접화법 «Il nostro assistito… ha fatto rientro» (1), Che lavorava… Che i voli… glieli ordinava… Che la carta… l'ha presa (10), Mi ha detto anche che il conto… è intestato… Che io non sapevo niente. Che lei non scriverà (108), Diceva che erano pratiche (110), Papà diceva sempre che il Riflettore era (120), Gli dissero che non era mai stata depositata. Che non esisteva (144) / 결합대명사 glieli ordinava (10), Ne ho avuti (12), Lo immaginiamo (17–18), me lo riporti (30), Lo voglio scrivere (42), Ditemelo (70), Me l'ha detto (82), Gliel'ho sempre negata (86), me la nega (87), Dagliela (88), te la do (93), dandoglielo (99), Te lo racconto (132), Gliel'aveva regalato (66) |

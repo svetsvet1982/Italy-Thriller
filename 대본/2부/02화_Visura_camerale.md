@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–25턴)
-*화요일 아침 8시, 편집국. 루카가 어젯밤 받은 문자를 화면에 띄워 놓았다. 다비데는 평소보다 피곤해 보인다.*
+*금요일 아침 8시, 편집국. 루카가 어젯밤 받은 문자를 화면에 띄워 놓았다. 다비데는 평소보다 피곤해 보인다.*
 
 1. Tommaso: «Era una buona domanda. Ma era quella sbagliata.» (Restituendo il telefono) Hai risposto?
 2. Luca: No.
@@ -54,7 +54,7 @@
 33. Luca: E Altavia, in Lussemburgo?
 34. Davide: Trentunomila euro. Il minimo per una società anonima lussemburghese. Sede legale presso uno studio che domicilia altre trecento società. Nessun dipendente.
 35. Luca: Nessuno?
-36. Davide: Zero. Ha un bilancio con milioni di partecipazioni e nessuno che ci lavori. (Girando lo schermo) Guarda la voce «costi del personale». Zero, zero, zero, tre anni di fila.
+36. Davide: Zero. Ha un bilancio con milioni in partecipazioni e nessuno che ci lavori. (Girando lo schermo) Guarda la voce «costi del personale». Zero, zero, zero, tre anni di fila.
 37. Luca: (Guardando) Una società fantasma con un portafoglio vero.
 38. Davide: Una scatola. Le chiamiamo così. Scatole cinesi, scatole vuote. Ci metti dentro una cosa, la chiudi, e dentro ne metti un'altra.
 39. Luca: (Guardando dal finestrino il lago che compare fra gli alberi) Come hai imparato tutto questo?
@@ -62,9 +62,9 @@
 41. Luca: Tuo padre era commercialista?
 42. Davide: (Ride senza allegria) Mio padre era cassiere in una piccola banca di Sesto San Giovanni. Trent'anni allo stesso sportello. Conosceva tutti i clienti per nome.
 43. Luca: E poi?
-44. Davide: E poi, nel duemilaotto, la banca fu comprata da un'altra banca. Che fu comprata da un'altra ancora. In due anni cambiarono tre nomi sull'insegna. Al terzo nome, mio padre, che in trent'anni non aveva mai saltato un giorno di lavoro, ricevette una lettera. Esubero.
+44. Davide: E poi, nel duemilaotto, la banca fu comprata da un'altra banca. Che fu comprata da un'altra ancora. In due anni l'insegna cambiò nome tre volte. Al terzo nome, mio padre, che in trent'anni non aveva mai saltato un giorno di lavoro, ricevette una lettera. Esubero.
 45. Luca: Mi dispiace.
-46. Davide: Avevo quattordici anni. Ricordo che una sera mi fece sedere al tavolo della cucina e mi disse: «Davide, io non ho mai capito chi fosse il mio padrone. Cambiava ogni sei mesi e non aveva mai una faccia.»
+46. Davide: Avevo undici anni. Ricordo che una sera mi fece sedere al tavolo della cucina e mi disse: «Davide, io non ho mai capito chi fosse il mio padrone. Cambiava ogni sei mesi e non aveva mai una faccia.»
 47. Luca: (Piano) E tu hai deciso di trovare le facce.
 48. Davide: Ho deciso di imparare a leggere i bilanci. Che è la stessa cosa, ma con più numeri. (Pausa) Non dirlo agli altri. Rovinerebbe la mia reputazione di cinico.
 49. Luca: Il segreto è al sicuro.
@@ -113,7 +113,7 @@
 86. Luca: Terzo piano. Come Ceresio.
 87. Davide: (Piano) Eccolo. Il pigro.
 88. Luca: Saliamo?
-89. Davide: Saliamo. Ma ricordati Elena. Niente domande aggressive.
+89. Davide: Saliamo. Ma ricordati cosa ha detto Elena. Niente domande aggressive.
 90. Simona: (Al terzo piano, dietro un banco elegante e vuoto, con un auricolare) Buongiorno. Posso aiutarvi?
 91. Luca: Buongiorno. Siamo giornalisti, di Milano. Il Riflettore. Cercavamo l'avvocato Bernasconi.
 92. Simona: L'avvocato riceve solo su appuntamento. Volete lasciare un biglietto?
@@ -178,11 +178,11 @@
 139. Luca: E adesso?
 140. Davide: (Girando lo schermo) Quattro.
 141. Luca: (Guardando) Bernasconi è sparito.
-142. Davide: Pagina aggiornata alle quattordici e venti. Due ore e mezza dopo la nostra visita. Quando siamo arrivati al bar, la segretaria aveva già chiamato qualcuno.
+142. Davide: Pagina aggiornata alle tredici e venti. Due ore e mezza dopo la nostra visita. Quando siamo arrivati al bar, la segretaria aveva già chiamato qualcuno.
 143. Luca: E la visura?
 144. Davide: La visura no. Quella non si cambia in un pomeriggio. Ci vuole un'assemblea, un verbale, un deposito. Ma il sito sì. Il sito si cambia con un clic.
 145. Luca: Hanno visto il coperchio e hanno provato a rimetterlo.
-146. Davide: (Aprendo la cartella sul desktop, la foto della pagina di stamattina con data e ora) Troppo tardi. La pagina vecchia ce l'ho io. E l'archivio online l'ha salvata alle dieci e cinquanta.
+146. Davide: (Aprendo la cartella sul desktop, la foto della pagina di stamattina con data e ora) Troppo tardi. La pagina vecchia ce l'ho io. E l'archivio online l'ha salvata a mezzogiorno e dieci.
 147. Luca: (Lentamente) Quindi adesso sappiamo una cosa in più.
 148. Davide: Cosa?
 149. Luca: Che a Falco qualcuno legge il Riflettore con molta attenzione. E che ha paura di un nome su un sito.
@@ -202,8 +202,8 @@
 | ④ 배경 | 냄비(pentola)는 계획이고, 뚜껑(coperchio)은 그것을 덮어 감추는 마지막 장치다. 뚜껑 없는 냄비에서는 김과 냄새가 새어 나온다. 이탈리아 수사 기사나 법정 보도에서 정교한 범죄가 사소한 실수로 들통났을 때 자주 쓰는 속담이다. 비슷한 속담으로 *Le bugie hanno le gambe corte*(거짓말은 다리가 짧다)가 있다. |
 | ⑤ 이 화에서의 맥락 | **123턴, 루가노 호숫가 카페** / **150턴, 돌아오는 열차.** |
 | | 누가, 어떻게: 다비데가 할머니에게서 들은 속담이라며 꺼낸다. 다섯 개 회사, 세 나라, 신탁회사까지 동원한 '냄비'는 정교했다. 그런데 루가노 회사 Ceresio Partners의 단독 이사 레토 베르나스코니가 Falco Systems 이사회의 다섯 번째 이사이기도 했다. 같은 이름이 있어서는 안 될 두 곳에 함께 있었다. 그것이 '덮지 못한 뚜껑'이다. |
-| | 변주: 마지막 장면에서 Falco 웹사이트의 이사회 명단에서 베르나스코니의 사진이 사라진다. 방문 두 시간 반 만이다. 다비데는 속담을 뒤집는다. "악마가 냄비를 만들었고, 이제 처음으로 뚜껑을 찾고 있다." 그러나 공식 등기는 하루 만에 바뀌지 않고, 다비데는 이미 화면과 PDF와 온라인 아카이브에 원본을 저장해 두었다(131–133, 146턴). |
-| | 다비데의 이야기: 2부는 다비데가 앞에 서는 부다. 은행 창구 직원이던 아버지가 2008년 금융위기 뒤 은행이 세 번 팔리는 동안 이름이 바뀐 간판 아래서 해고된 이야기(44–46턴)가 그가 '얼굴 없는 주인'을 찾는 이유가 된다. "나는 내 주인이 누군지 끝내 몰랐다. 반년마다 바뀌었고 얼굴이 없었다." |
+| | 변주: 마지막 장면에서 Falco 웹사이트의 이사회 명단에서 베르나스코니의 사진이 사라진다. 방문 두 시간 반 만이다. 다비데는 속담을 뒤집는다. "악마가 냄비를 만들었고, 이제 처음으로 뚜껑을 찾고 있다." 그러나 공식 등기는 한나절 만에 바뀌지 않고, 다비데는 이미 화면과 PDF와 온라인 아카이브에 원본을 저장해 두었다(131–133, 146턴). |
+| | 다비데의 이야기: 2부는 다비데가 앞에 서는 부다. 은행 창구 직원이던 아버지가 2008년 금융위기 뒤 은행이 두 차례 인수되며 간판 이름이 세 번 바뀌는 사이 해고된 이야기(44–46턴)가 그가 '얼굴 없는 주인'을 찾는 이유가 된다. "나는 내 주인이 누군지 끝내 몰랐다. 반년마다 바뀌었고 얼굴이 없었다." |
 | ⑥ 언어 포인트 | **pentola / coperchio**: 부엌 어휘. *pentola a pressione*(압력솥), *padella*(프라이팬), *tegame*(낮은 냄비). *coperchio*는 '뚜껑', 병뚜껑은 *tappo*. |
 | | 경제 어휘: *capitale sociale*(자본금, 26턴), *sede legale*(법적 소재지, 34턴), *amministratore unico*(단독 이사, 56턴), *consiglio di amministrazione*(이사회, 117턴), *domiciliazione*(주소 대행, 94턴), *società di carta / scatola vuota / scatole cinesi*(서류상 회사 / 빈 상자 / 중첩된 위장 회사, 20, 38턴), *esubero*(감원 대상, 44턴), *frontalieri*(국경 통근자, 6턴). |
 | | 함께 배우는 표현: *farsi vivo*(연락해 오다, 11턴), *non c'è bilancio che tenga*(어떤 대차대조표도 소용없다, 50턴), *a forza di*(~한 끝에, ~하면서, 70턴), *risparmiare su*(~에서 아끼다, 127턴). |
@@ -222,4 +222,4 @@
 | 접속법 4시제 | (현재) che ci lavori (36), è probabile che qualcuno… risparmi (127) / (과거) Penso che la segretaria abbia già telefonato (135) / (반과거) chi fosse il mio padrone (46), Se l'avvocato volesse (99), Se fossi… volessi (101) / (대과거) Se l'avessero voluto nascondere (126), Se l'avessero fatto (127) |
 | 가정문 | 1형: Se vuole parlarci, si farà vivo (11) / 2형: Se l'avvocato volesse parlarci, questo è il mio numero (99, 혼합), Se fossi un cliente e volessi…, quanto costerebbe…? (101) / 3형: Se l'avessero voluto nascondere bene, avrebbero usato (126) / 혼합형: Se l'avessero fatto, io adesso starei (127) |
 | 명령법 | tu: Guarda (36), Senti (54), Dimmi (55), Leggi (77, 106), Ripeti (79), Vai avanti (81), ricordati (89), Scrivilo (130), Non dirlo (48) / voi: Andate (25) / noi: rivediamo (54), Saliamo (88), Andiamo (110) / Lei: Ecco a lei (104) |
-| 기타 | 수동태 la banca fu comprata (44), Pagina aggiornata (142) / si 구문 si vedono gli amministratori (56), Quella non si cambia… Il sito si cambia (144), Si chiama (23) / 제룬디오 Restituendo (1), Girando (36, 140), Contando (73), Smettendo (79), Sfogliando (106), Digitando (131) / 간접화법 mi disse: «…» (46), Mia nonna diceva sempre: il diavolo fa… (123) / 결합대명사 Glielo farò avere (100), ce l'ho io (146), Ci può dire (93), lo dici (63) |
+| 기타 | 수동태 la banca fu comprata (44), Pagina aggiornata (142) / si 구문 si vedono gli amministratori (56), Quella non si cambia… Il sito si cambia (144), Si chiama (23) / 제룬디오 Restituendo (1), Girando (36, 140), Contando (73), Smettendo (79), Sfogliando (106), Digitando (131) / 간접화법 mi disse: «…» (46), Mia nonna diceva sempre: il diavolo fa… (123) / 결합대명사 Glielo farò avere (100), ce l'ho io (146) |

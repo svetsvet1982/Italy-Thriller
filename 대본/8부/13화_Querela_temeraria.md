@@ -39,7 +39,7 @@
 19. Ricci: (Guardandolo, con una specie di tenerezza) Matteo. (Pausa) È questo il punto. (Pausa) È tutto legale. (Pausa) Falco ha diritto di farci causa. (Pausa) Noi abbiamo diritto di difenderci. (Pausa) E tra i due diritti c'è il tempo. (Pausa) Il tempo è la loro arma. (Pausa) Non la legge.
 20. Andrea: (Dal fondo del tavolo, piano) E perché adesso?
 21. Ricci: (Girandosi verso di lui) Cosa?
-22. Andrea: (Con calma) Gli articoli su Falco sono di due anni. (Pausa) Perché la causa arriva adesso? (Pausa) Una settimana dopo l'arresto di Luca. (Pausa) Un giorno dopo la perquisizione.
+22. Andrea: (Con calma) Gli articoli su Falco sono di due anni fa. (Pausa) Perché la causa arriva adesso? (Pausa) Una settimana dopo l'arresto di Luca. (Pausa) Un giorno dopo la perquisizione.
 23. Tommaso: (Girandosi dalla finestra, guardando Andrea con un interesse nuovo) Buona domanda.
 24. Andrea: (Sostenendo lo sguardo) Me l'hai insegnata tu. (Pausa) «Quando arriva una cosa, chiediti perché arriva adesso.»
 25. Tommaso: (Dopo un momento) Non l'ho mai detto.
@@ -66,7 +66,7 @@
 40. Elena: (Piano) Quanto tempo abbiamo?
 41. Galbiati: (Posando la teiera) Il consiglio vota il diciotto. (Pausa) Due settimane. (Pausa) Se i sei votano per uscire, il quindici per cento va sul mercato. (Pausa) E indovina chi si è già fatto avanti per comprarlo?
 42. Davide: (Dopo un momento, con un presentimento) Chi?
-43. Galbiati: (Aprendo un cassetto, tirando fuori una lettera su carta pesante, avorio, con un piccolo faro argentato stampato nell'angolo) Questa è arrivata martedì. (Pausa) Il giorno dopo la perquisizione.
+43. Galbiati: (Aprendo un cassetto, tirando fuori una lettera su carta pesante, avorio, con un piccolo faro argentato stampato nell'angolo) Questa è arrivata mercoledì. (Pausa) Il giorno dopo la perquisizione.
 44. Elena: (Prendendo la lettera, leggendo, la faccia che si chiude) «Fondazione Lumen. (Pausa) Programma per il pluralismo dell'informazione. (Pausa) Siamo interessati a rilevare la quota del Fondo nel Riflettore. (Pausa) Al valore nominale. (Pausa) Per garantire la continuità della testata in un momento difficile.»
 45. Davide: (Con un riso secco, senza allegria) Per garantire la continuità.
 46. Galbiati: (Con amarezza) Il faro. (Pausa) Lo stesso faro che c'è sulle borse di studio. (Pausa) Sugli ospedali. (Pausa) Sulle mostre. (Pausa) Il professore è dappertutto. (Pausa) Adesso vuole anche voi.
@@ -223,7 +223,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ne ho lette (1), Avete scritto… ha venduto… Avete usato… Avete accostato… Avete insinuato (5), Avete messo (7), Me l'hai insegnata (24), Non l'ho mai detto (25), L'ho promesso (29), Ti ho dato (31), ti ho regalato… me l'hai insegnato (33), si è riunito (35), ha stampato (39), si è già fatto avanti (41), è arrivata (43), Non te l'ho fatta leggere (62, 64), Ci siamo già visti… Mi ha parlato (67), mi ha offerto (68), ha rifiutato… Ha fatto bene… Vi ho chiesto (69), L'ha inventato (73), mi hai battuto (96), L'ho sempre saputo (96), Ha detto… ha ricevuto… È uscito… È rientrato… Ha firmato (98), ha telefonato (99), L'hai detto (111), Me l'ha data… ho preso (127), L'ho trovata… te ne sei andata… L'ho messa… Sono andata… è arrivato (129), Non sono riuscita (131), Hanno stampato… Sono passata (133), Lo hai letto (134), l'ho rimesso (135), Me l'ha spiegata (141), non hanno trovato (143), hanno detto… L'ha raccontata (145), Ho controllato (147) / Ricordi (31), aveva paura… non aveva (39), Diceva (54, 75, 122), chiamava (54), eri… aveva ragione… lo sapevo (96), era contrario… era seduto (98), Erano per la clinica (114), Era di mio nonno… Faceva (127), Avevo… non riuscivo (131), diceva (132), c'era (133, 136), recitava (137), Sapevano (139) |
+| 근과거·반과거 | Ne ho lette (1), Avete scritto… ha venduto… Avete usato… Avete accostato… Avete insinuato (5), Avete messo (7), Me l'hai insegnata (24), Non l'ho mai detto (25), L'ho promesso (29), Ti ho dato (31), ti ho regalato… me l'hai insegnato (33), si è riunito (35), ha stampato (39), si è già fatto avanti (41), è arrivata (43), Non te l'ho fatta leggere (62, 64), Ci siamo già visti… Mi ha parlato (67), mi ha offerto (68), ha rifiutato… Ha fatto bene… Vi ho chiesto (69), L'ha inventato (73), mi hai battuto (96), L'ho sempre saputo (96), Ha detto… ha ricevuto… È uscito… È rientrato… Ha firmato (98), ha telefonato (99), L'hai detto (111), Me l'ha data… ho preso (127), L'ho trovata… te ne sei andata… L'ho messa… Sono andata… è arrivato (129), Non sono riuscita (131), Hanno stampato… Sono passata (133), Lo hai letto (134), l'ho rimesso (135), Me l'ha spiegata (141), non hanno trovato (143), hanno detto… L'ha raccontata (145), Ho controllato (147) / aveva paura… non aveva (39), Diceva (54, 75, 122), chiamava (54), eri… aveva ragione… lo sapevo (96), era contrario… era seduto (98), Erano per la clinica (114), Era di mio nonno… Faceva (127), Avevo… non riuscivo (131), diceva (132), c'era (133, 136), recitava (137), Sapevano (139) |
 | 대과거 | avevano ritirato (27–28) |
 | 원과거 | Manzoni lo scrisse nel milleottocentoquaranta (94) |
 | 미래·전미래 | compreranno (57), lo scoprirà (150), Te lo dico (29, 117, 현재로 미래) / 전미래 Quando le avrete raccolte (58) |

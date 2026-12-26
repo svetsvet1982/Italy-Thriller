@@ -4,7 +4,7 @@
 
 > 유형: 🎭 잠입형 · 150턴 (브리핑 25 / 준비·입장 35 / 만찬 75 / 훅 15)
 > 등장인물:
-> - 마테오(Matteo), 사라(Sara), 엘레나(Elena), 리치 변호사(Ricci), 토마소(Tommaso)
+> - 마테오(Matteo), 사라(Sara), 엘레나(Elena), 리치 변호사(Ricci), 토마소(Tommaso), 루카(Luca), 다비데(Davide), 레오(Leo)
 > - **아우구스토 발렌티(Augusto Valenti, 68세, Fondazione Lumen 명예 이사장, 이 화에서 처음 등장)**, 오타비오 페시나(Pessina), 카를로 모란디니(Morandini), 브루노 카스텔리(Castelli), 일라리아(Ilaria), 케이터링 지배인 괄티에로(Gualtiero, 60세), '소맷부리의 남자'(1부의 '박사'), 손님들
 > 인용: 니콜로 마키아벨리 『군주론』 18장 "bisogna adunque essere golpe a conoscere e' lacci, e lione a sbigottire e' lupi" (발렌티의 첫 인용)
 
@@ -24,7 +24,7 @@
 9. Tommaso: La cena.
 10. Matteo: La cena di raccolta fondi. Cinquemila euro a persona. Ottanta invitati. Alla Fondazione Lumen. Il catering è sotto organico, mancano due aiuto camerieri. Mi ha messo nella lista.
 11. Luca: (Piano) Ti ha messo nella lista. Lui.
-12. Elena: (Dopo un lungo silenzio) È un altro esame. Ieri ti ha chiesto dove facevi lo stage. Stamattina ti ha offerto i nomi dei donatori, e tu hai detto di no. Adesso ti porta dove ci sono i donatori in carne e ossa.
+12. Elena: (Dopo un lungo silenzio) È un altro esame. Venerdì ti ha chiesto dove facevi lo stage. Stamattina ti ha offerto i nomi dei donatori, e tu hai detto di no. Adesso ti porta dove ci sono i donatori in carne e ossa.
 13. Ricci: E stavolta è legale. Un aiuto cameriere a una cena. Lavoro vero, pagato dal catering. Nessun documento da copiare. Ascolti, servi, ricordi. Quello che senti in una sala con ottanta persone non è riservato.
 14. Tommaso: Ma è la Fondazione Lumen. Dove Luca è entrato con gli occhiali. Dove il Colonnello aspettava «il giornalista».
 15. Elena: (A Matteo) Puoi dire di no.
@@ -129,7 +129,7 @@
 
 91. Valenti: (Continuando, con la voce bassa e precisa di chi non ha bisogno di alzarla) «Bisogna adunque essere golpe a conoscere e' lacci, e lione a sbigottire e' lupi.»
 92. Morandini: (Ridendo, un po' a disagio) Golpe? Mi sembra un colpo di Stato.
-93. Valenti: (Senza ridere) «Golpe» è la volpe. In fiorentino antico. Bisogna essere volpe per riconoscere le trappole, e leone per spaventare i lupi. (Pausa) Machiavelli lo scrisse nel millecinquecentotredici. In esilio. In una casa di campagna sopra Firenze, dopo che i Medici lo ebbero fatto torturare. Sei tratti di corda. Non confessò niente, perché non aveva niente da confessare. Poi tornò a casa e scrisse il libro più onesto sulla disonestà che sia mai stato scritto.
+93. Valenti: (Senza ridere) «Golpe» è la volpe. In fiorentino antico. Bisogna essere volpe per riconoscere le trappole, e leone per spaventare i lupi. (Pausa) Machiavelli lo scrisse nel millecinquecentotredici. In esilio. In una casa di campagna fuori Firenze, dopo che i Medici lo ebbero fatto torturare. Sei tratti di corda. Non confessò niente, perché non aveva niente da confessare. Poi tornò a casa e scrisse il libro più onesto sulla disonestà che sia mai stato scritto.
 94. Castelli: (Dall'altra parte del tavolo) E lei, presidente? È volpe o leone?
 95. Valenti: (Guardando Castelli, poi la sala, poi, per un secondo appena, Matteo con la caraffa d'acqua in mano) Io, ingegnere, sono quello che sceglie quando essere l'uno e quando essere l'altro. (Pausa) Il problema dei leoni, diceva Machiavelli, è che non si accorgono dei lacci. E il problema delle volpi è che non spaventano nessuno.
 96. Morandini: E io cosa dovrei essere?
@@ -138,7 +138,7 @@
 99. Matteo: (Versando l'acqua nel bicchiere di Bortolin, al tavolo accanto, con le orecchie che bruciano)
 100. Bortolin: (Ad alta voce, al suo vicino) Acqua? Io voglio il vino, ragazzo!
 101. Matteo: (Sorridendo, pensando al vino) Arriva subito il sommelier, signore.
-102. Bortolin: (Guardandolo per un secondo, poi tornando al suo piatto) Bravo. Tutti questi giovani al Nord, così educati. Al Veneto non ne trovi più.
+102. Bortolin: (Guardandolo per un secondo, poi tornando al suo piatto) Bravo. Tutti questi giovani a Milano, così educati. In Veneto non ne trovi più.
 103. Valenti: (Al tavolo uno, a voce più bassa, a Castelli) Bruno. Il Riflettore.
 104. Castelli: (Piano) Lo so, presidente.
 105. Valenti: Ottavio mi dice che la signora Sala si interessa ai nostri amici di via Manzoni. E al fratello di Carlo.
@@ -225,7 +225,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | mi ha portato… Ho fatto (1), Ho detto… ho fatto vedere… è scoppiata (3), ho rifiutato (5), è passato… Ha guardato… Ha sorriso… ha detto (8), Mi ha messo (10–11), ti ha chiesto… ti ha offerto (12), Mi ha mandato (44), ha fatto (78), Me l'ha raccontato (78), Ho servito… è finita (115), Ti ho cercato (121), gli ho stretto… Mi ha chiesto… mi ha detto (125), ho avuto paura (127), ha appena finito (129), Ho visto passare (140) / ero in sede (1), mi toglieva (5), facevi (12), c'era un uomo… Lo chiamavano (38), mi mostrava → Ilaria gli mostrava (8), aspettava (14), doveva finirci (115), come mi chiamavo… venivo (125) |
+| 근과거·반과거 | mi ha portato… Ho fatto (1), Ho detto… ho fatto vedere… è scoppiata (3), ho rifiutato (5), è passato… Ha guardato… Ha sorriso… ha detto (8), Mi ha messo (10–11), ti ha chiesto… ti ha offerto (12), Mi ha mandato (44), ha fatto (78), Me l'ha raccontato (78), Ho servito… è finita (115), Ti ho cercato (121), gli ho stretto… Mi ha chiesto… mi ha detto (125), ho avuto paura (127), ha appena finito (129), Ho visto passare (140) / ero in sede (1), mi toglieva (5), facevi (12), c'era un uomo… Lo chiamavano (38), gli mostrava (8), aspettava (14), doveva finirci (115), come mi chiamavo… venivo (125) |
 | 대과거 | come avevamo deciso (1), mi aveva messo (66), me l'aveva suggerita (79), Ti avevo detto (113), dopo che i Medici lo ebbero fatto torturare (93, 선과거 trapassato remoto) |
 | 원과거 | lo scrisse… Non confessò… tornò… scrisse (93) |
 | 미래·전미래 | nessuno capirà (3), farà (8), nessuno saprà (16), comparirà (82), saprà come parlarle (109), la faremo (97), sceglierà (138), cercherà (138), Arriva subito (101, 현재로 미래) |
@@ -233,4 +233,4 @@
 | 접속법 4시제 | (현재) Dicono che sia (68), Che faccia paura… che i lombardi lo amino (97), Dicono che… siano famosi (129), Prima che tu vada (149) / (과거) il libro più onesto… che sia mai stato scritto (93) / (반과거) Come se un professore ti dicesse… e tu non sapessi (127) / (대과거) Se avessi ricopiato… e l'avessi portata (6) |
 | 가정문 | 1형: Se ricopio io, nessuno capirà (3), Se non vado, nessuno saprà (16), Se non lo guardo, cade. — Se lo guardi, cade di più (27–28), Se insiste, vuol dire (36), Se manca qualcuno, entri tu (47), Se lo vedi, non guardarlo (40) / 3형: Se avessi ricopiato…, avresti violato… e noi non avremmo potuto (6) |
 | 명령법 | tu: Cammina… non guardare… Guarda (26), sorridi… versi (34), ascoltami (47), Entra (55), Mettiti… sorridi (58), Vai (85), vai a lavare (119), vieni… non fare (135), non guardarlo… pensa (40), Vieni (24) / voi: Sedetevi (75) / Lei: Non si preoccupi (107), Non la perda (125) |
-| 기타 | 수동태 sia mai stato scritto (93), è sotto organico (10) / si 구문 Il vassoio si porta con il corpo (28), il padrone di casa non si nomina. Si serve (60), La carta non si hackera. Si brucia (84), lo si capisce (90), non si porta… non si ascolta (115), si scopre (140) / 제룬디오 Ridendo (4, 33, 92, 123), Prendendo (24, 86), Camminando (27, 87), Riprovando (29), Dandogli (42, 58), Scorrendo (45), Porgendo (50), guardandola (51), scrivendo (56, 120), Ricordando (63), Abbassando (68), Ripetendo (71), Continuando (91), Posando (97), Versando (99), Indietreggiando (110), Bloccando (111), Battendosi (117), Appoggiandosi (121), Smettendo (128), Asciugandosi (132), Esitando (133), Girandosi (146), Mettendo (150) / 간접화법 Pessina mi ha detto che ti aveva messo al catering (66), Ottavio mi dice che la signora Sala si interessa (105), Mi ha chiesto come mi chiamavo e da dove venivo (125), Ha detto che gli piacciono i ragazzi (149) / 결합대명사 te lo ripeto (38), dirtelo (38), Me l'ha raccontato (78), me l'aveva suggerita (79), me l'ha detto (127) |
+| 기타 | 수동태 sia mai stato scritto (93) / si 구문 Il vassoio si porta con il corpo (28), il padrone di casa non si nomina. Si serve (60), La carta non si hackera. Si brucia (84), lo si capisce (90), non si porta… non si ascolta (115), si scopre (140) / 제룬디오 Ridendo (4, 33, 92, 123), Prendendo (24, 86), Camminando (27, 87), Riprovando (29), Dandogli (42, 58), Scorrendo (45), Porgendo (50), guardandola (51), scrivendo (56, 120), Ricordando (63), Abbassando (68), Ripetendo (71), Continuando (91), Posando (97), Versando (99), Indietreggiando (110), Bloccando (111), Battendosi (117), Appoggiandosi (121), Smettendo (128), Asciugandosi (132), Esitando (133), Girandosi (146), Mettendo (150) / 간접화법 Pessina mi ha detto che ti aveva messo al catering (66), Ottavio mi dice che la signora Sala si interessa (105), Mi ha chiesto come mi chiamavo e da dove venivo (125), Ha detto che gli piacciono i ragazzi (149) / 결합대명사 te lo ripeto (38), dirtelo (38), Me l'ha raccontato (78), me l'aveva suggerita (79), me l'ha detto (127) |

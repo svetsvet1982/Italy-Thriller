@@ -5,7 +5,7 @@
 > 유형: 🕵 색출형 · 150턴
 > 등장인물:
 > - 마테오(Matteo), 리치 변호사(Ricci), 토마소(Tommaso), 엘레나(Elena), 레오(Leo), 루카(Luca), 사라(Sara), 다비데(Davide)
-> - 파브리 검사(Fabbri), 일라리아(Ilaria, 전화), 로자(Rosa, 마테오의 할머니, 전화), 일레니아(Ilenia, 전화)
+> - 파브리 검사(Fabbri), 로자(Rosa, 마테오의 할머니, 전화), 일레니아(Ilenia, 전화)
 > 인용: 속담 "Non tutto il male vien per nuocere"
 
 ---
@@ -81,7 +81,7 @@
 60. Matteo: (Con un filo di voce) Perché?
 61. Tommaso: (Guardando altrove, verso la finestra) Perché eri un ragazzo di ventiquattro anni dentro la casa di Pessina. E io sono stato un ragazzo di ventiquattro anni dentro la questura. (Pausa) Qualcuno, allora, mi guardava da fuori. Un vecchio ispettore. Me lo disse vent'anni dopo, al suo pensionamento. (Pausa) Ho pensato che fosse giusto rifarlo.
 62. Matteo: (Senza riuscire a parlare)
-63. Tommaso: E la settimana scorsa, intorno al tavolo, ti ho guardato come un sospettato. Con le stesse mani che ti avevano fotografato per proteggerti. (Pausa) Scusa. Di nuovo.
+63. Tommaso: E stamattina, intorno al tavolo, ti ho guardato come un sospettato. Con le stesse mani che ti avevano fotografato per proteggerti. (Pausa) Scusa. Di nuovo.
 64. Matteo: (Dopo un lungo silenzio, abbracciandolo, goffamente, come Luca qualche giorno prima) Non chiedere scusa. (Pausa) Mi hai salvato con un campanile.
 65. Tommaso: (Dandogli due colpi sulla schiena, imbarazzato, guardando intorno) Piano. Siamo al palazzo di giustizia. Ci guardano gli uscieri.
 66. Matteo: (Staccandosi, ridendo e asciugandosi gli occhi) Pino?
@@ -103,11 +103,11 @@
 76. Matteo: (Abbassando la testa, senza riuscire a dire niente per un momento) Grazie.
 77. Fabbri: Non ringrazi me. Ringrazi un campanile. (Pausa) E il signor Bertoli, che lo fotografa da trent'anni.
 78. Tommaso: (Rigido, imbarazzato) Dottoressa.
-79. Fabbri: (Prendendo un altro foglio) E adesso, la parte che vi interessa. (Pausa) Chi ha attivato la SIM. (Pausa) Ho mostrato al commesso di viale Monza sei fotografie. Sei ragazzi giovani, magri, con gli occhiali. Fra cui il pilota di Ottica Celeste. La foto del portellone di Bertoli, ingrandita. E il volto del noleggio del furgone, che la Finanza ha preso stamattina dalla società di Lugano.
+79. Fabbri: (Prendendo un altro foglio) E adesso, la parte che vi interessa. (Pausa) Chi ha attivato la SIM. (Pausa) Ho mostrato al commesso di viale Monza sei fotografie. Sei ragazzi giovani, magri, con gli occhiali. Fra cui il pilota di Ottica Celeste. La foto del portellone di Bertoli, ingrandita. E la foto del documento usato per il noleggio del furgone, che la Finanza ha preso stamattina dalla società di Lugano.
 80. Ricci: E?
 81. Fabbri: Il commesso l'ha riconosciuto. Senza esitare. (Pausa) Dario Cerruti. Ventisei anni. Pilota di droni con licenza. Dipendente di Ottica Celeste. (Pausa) Nato a Sestri Ponente.
 82. Matteo: (Alzando la testa di scatto) Genova.
-83. Fabbri: Genova. (Pausa) Quando ha detto al commesso «sono di Genova», non mentiva. (Pausa) Era la cosa più vera che abbia detto.
+83. Fabbri: Genova. (Pausa) Quando ha detto al commesso «sono di Genova», non mentiva. (Pausa) Era la cosa più vera che avesse detto.
 84. Tommaso: Hanno scelto un genovese. Magro. Con gli occhiali. (Pausa) Per fare Matteo.
 85. Fabbri: E con le cuffie da trecento euro. (Pausa, a Matteo) Quelle che lei ha visto ad agosto. Nella sede. Il giorno del portafoglio.
 86. Matteo: (Lentamente) Era lui. Con i volantini. Il fattorino con le cuffie.
@@ -215,12 +215,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ha capito? — Ho capito (1–2), Ho lasciato… sono tornato (4), Non ci ho fatto caso (8), ha denunciato (14), Ho rifatto… Non ci ho più pensato (15), Ci ho pensato (17), L'ho distrutto… mi ha scoperto… Ho distrutto (19), l'ha distrutto (21), Li ho già chiesti (21), ha agganciato (23), Me l'ha chiesto (28), Gli hanno insegnato (32), Ho scattato (38), ha appena salvato (47), l'ho inquadrato… Me l'ha insegnato (48), mi ha detto (56), Hai sbagliato (57), Non te l'ho mai detto (59), Ho pensato (61), ti ho guardato (63), Mi hai salvato (64), Me l'ha presentato… Gliel'ha presentato (68), Ho mostrato (79), ha preso (79), l'ha riconosciuto (81), ha detto (83), Hanno scelto (84), ha visto (85), Ha preso… Ha attivato… ha messo (87), è stato lasciato (89), è tornato (91), L'hanno messa (94), è mai entrato (94), ha usato (75), Ti hanno fatto (109), abbiamo sospettato… Ti ho chiesto (111), ti ho detto (112), Mi hai detto (113), Ha detto (116), hanno fatto (122), Me l'ha raccontato… gli ha chiesto (127), ti hanno fatto… ti hanno insegnato (133), mi ha risposto. Gli ho mandato (139), Sono passati (147) / Ero (4, 17, 38, 58), c'era… Mancava (4), c'era (5), conoscevo (6), Venivano (8), erano… pensavo (11), Mancavano (17), c'era (17), era (23, 25), fotografava. Era (34), Cercavo… Volevo… usciva (40), non lo sapeva… Lo facevo (40), dice (46), guardava (53, 61), eri (61, 131), mi guardava (61), non mentiva. Era (83), faceva (127), dicevo… piangevi… chiamavano (131), leggevi (133), poteva (133) |
+| 근과거·반과거 | Ha capito? — Ho capito (1–2), Ho lasciato… sono tornato (4), Non ci ho fatto caso (8), ha denunciato (14), Ho rifatto… Non ci ho più pensato (15), Ci ho pensato (17), L'ho distrutto… mi ha scoperto… Ho distrutto (19), l'ha distrutto (21), Li ho già chiesti (21), ha agganciato (23), Me l'ha chiesto (28), Gli hanno insegnato (32), Ho scattato (38), ha appena salvato (47), l'ho inquadrato… Me l'ha insegnato (48), mi ha detto (56), Hai sbagliato (57), Non te l'ho mai detto (59), Ho pensato (61), ti ho guardato (63), Mi hai salvato (64), Me l'ha presentato… Gliel'ha presentato (68), Ho mostrato (79), ha preso (79), l'ha riconosciuto (81), ha detto (83), Hanno scelto (84), ha visto (85), Ha preso… Ha attivato… ha messo (87), è stato lasciato (89), è tornato (91), L'hanno messa (94), è mai entrato (94), ha usato (75), Ti hanno fatto (109), abbiamo sospettato… Ti ho chiesto (111), ti ho detto (112), Mi hai detto (113), Ha detto (116), hanno fatto (122), Me l'ha raccontato… gli ha chiesto (127), ti hanno fatto… ti hanno insegnato (133), mi ha risposto. Gli ho mandato (139), Sono passati (147) / Ero (4, 17, 38), c'era… Mancava (4), c'era (5), conoscevo (6), Venivano (8), erano… pensavo (11), Mancavano (17), c'era (17), era (25), fotografava. Era (34), Cercavo… Volevo… usciva (40), non lo sapeva… Lo facevo (40), guardava (53, 61), eri (58, 61, 131), mi guardava (61), non mentiva. Era (83), faceva (127), dicevo… piangevi… chiamavano (131), leggevi (133), poteva (133) |
 | 대과거 | Che era venuto (6), Mi ero sbagliato… Si era sbagliato (72–73), ti avevano fotografato (63), ci avevo pensato (112), avevi pensato (111) |
 | 원과거 | Me lo disse vent'anni dopo (61) |
 | 미래·전미래 | Ti verrà mal di schiena (57), Quando scriverai (135), Arriverà lunedì (150) |
 | 조건법 현재·과거 | sarebbe un buon ispettore (95), sarei un pessimo ispettore (96) / non ti avrei creduto (113) |
-| 접속법 4시제 | (현재) Che uno… mi spieghi (31), Qualcosa che dica (33), qualcosa che leghi (98) / (과거) il peggior difensore… che abbia mai visto (27), la cosa più vera che abbia detto (83) / (반과거) Ho pensato che fosse giusto (61) / (대과거) Se mi avessi detto di no (113) |
+| 접속법 4시제 | (현재) Che uno… mi spieghi (31), Qualcosa che dica (33), qualcosa che leghi (98) / (과거) il peggior difensore… che abbia mai visto (27) / (반과거) Ho pensato che fosse giusto (61) / (대과거) la cosa più vera che avesse detto (83), Se mi avessi detto di no (113) |
 | 가정문 | 1형: Se la rimettiamo…, chi ascolta… continua (100), Se lei è d'accordo (105) / 3형(혼합): Se mi avessi detto di no, forse oggi non ti avrei creduto (113) |
 | 명령법 | Lei: Scriva (10, 20, 21, 29, 73), Lo descriva (10), Lo dica (41), Venga (51), passi (53), Non ringrazi… Ringrazi (77), Non confonda (129) / tu: Non chiedere (64), Ascoltami (129), Non te lo dimenticare (135) / voi: Entrate (70) |
 | 기타 | 수동태 è sentito (1), era intestata (21), è stato lasciato (89), Pagato… Ricaricata (139) / si 구문 si possono truccare (48), si prova (135) / 제룬디오 Pensandoci (6), Alzando (7, 22, 82, 106, 107), Chiudendo (11, 54, 149), Scambiando (12), Guardando (23, 29, 35, 58, 61, 65, 71, 95, 114), Respirando (24, 74), Abbassando (26, 76), Firmando (33), scorrendo (36, 42), Aprendo (38, 70), Fermandosi (44, 55), ingrandendola (44), Ingrandendo (46), Ridendo (50, 66, 120, 124), chiudendo… prendendo (54), Alzandosi (56), Porgendogli (57), abbracciandolo (64), Dandogli (65), Staccandosi… asciugandosi (66), Prendendo (79), Brontolando (97), Tornando (98), Annuendo (103), Sorridendo (115), Componendo… mettendo (118), Rispondendo (136), Avvicinandosi (138), Facendo (147) / 간접화법 Ricci mi ha detto che hai… che c'è una foto (56), Me l'ha raccontato Matteo. Che c'era uno alto… E che poi gli ha chiesto scusa (127), Ha detto di chiamarla (116) / 결합대명사 Li ho già chiesti (21), Me l'ha chiesto (28), Le porto (50), Me l'ha insegnato (48), Glielo dico (54), te l'ho mai detto (59), Me lo disse (61), Me l'ha presentato… Gliel'ha presentato (68), L'hanno messa (94), la rimettiamo (100), Me l'ha raccontato (127), te lo dimenticare (135) |

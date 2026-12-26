@@ -58,7 +58,7 @@
 37. Morandini: Mi è sembrato... (Pausa) Mi è sembrato che mio fratello avesse finalmente un lavoro importante, dopo anni di villette e di capannoni. (Pausa) Non ho pensato al resto.
 38. Elena: (In macchina, piano) Ha detto sì. Due volte.
 39. Tommaso: (Guardando la strada) La porta è aperta.
-40. Luca: Parliamo di Dubai. La Fondazione Al-Noor ha versato un milione e duecentomila euro all'associazione Lombardia Domani, che sostiene la sua campagna. Il presidente di Al-Noor è anche amministratore delegato di Stormwing. Che sul suo sito annuncia una partnership con Falco. (Pausa) Lei ha incontrato i dirigenti di Stormwing a Dubai, a marzo?
+40. Luca: Parliamo di Dubai. La Fondazione Al-Noor ha versato un milione e duecentomila euro all'associazione Lombardia Domani, che sostiene la sua campagna. Il presidente di Al-Noor è anche amministratore delegato di Stormwing. Che sul suo sito annuncia una partnership con Falco. (Pausa) Lei ha incontrato i dirigenti di Stormwing a Dubai, a marzo dell'anno scorso?
 41. Morandini: Ho fatto un viaggio istituzionale. Ho incontrato molte persone.
 42. Luca: A una cena che non era nel programma ufficiale. C'era un modellino di un drone Stormwing sul tavolo.
 43. Morandini: (Sorridendo, ma senza allegria) Lei sa molte cose su una cena a cui non era invitato.
@@ -69,7 +69,7 @@
 48. Luca: Non le ho chiesto se se ne occupa. Le ho chiesto se lo sapeva.
 49. Morandini: (Irritato) Mi stanno facendo la stessa domanda da tre settimane, Moretti.
 50. Luca: E da tre settimane lei non risponde. (Pausa) Lo sapeva?
-51. Morandini: (Respirando, poi cambiando tono, più morbido, la voce bassa) Sa, Moretti... mio padre mi diceva sempre una cosa. Faceva il muratore. A Clusone. Quando avevo dodici anni, mi portò a vedere il Giro d'Italia. La tappa del Presolana. Eravamo sul bordo della strada, con il panino nella carta del giornale. E quando passarono i corridori, lui mi disse: «Carlo, guarda. Quelli in testa non si girano mai indietro. Guardano la strada davanti.» (Pausa) Io ho sempre fatto così. Guardo la strada davanti. Non le cene di marzo.
+51. Morandini: (Respirando, poi cambiando tono, più morbido, la voce bassa) Sa, Moretti... mio padre mi diceva sempre una cosa. Faceva il muratore. A Clusone. Quando avevo dodici anni, mi portò a vedere il Giro d'Italia. La tappa della Presolana. Eravamo sul bordo della strada, con il panino nella carta del giornale. E quando passarono i corridori, lui mi disse: «Carlo, guarda. Quelli in testa non si girano mai indietro. Guardano la strada davanti.» (Pausa) Io ho sempre fatto così. Guardo la strada davanti. Non le cene di marzo.
 52. Luca: (Lascia passare due secondi. Poi, esattamente con le stesse parole) Sapeva che Al-Noor finanziava la sua campagna?
 53. Morandini: (Fermandosi. La mascella che si irrigidisce) Le ho appena risposto.
 54. Luca: Mi ha raccontato una bella storia di suo padre. Non mi ha risposto. (Pausa) Sapeva che Al-Noor finanziava la sua campagna?
@@ -161,7 +161,7 @@
 128. Valenti: (Avvicinandosi a Luca, mentre i tecnici smontano le luci, a voce bassa, solo per lui) Moretti. Lei ha fatto un buon primo punto. (Pausa) Gliel'ha insegnato sua madre, vero? La signora Giovanna. Prima di andarsene.
 129. Luca: (Gelido) Come sa di mia madre?
 130. Valenti: (Sorridendo, con dolcezza) Io so sempre prima. Gliel'ho detto. (Pausa) Ma non si preoccupi per suo padre. Io non faccio del male ai vecchi tranvieri. Né alle sarte. Mai. (Pausa) È l'unica regola che ho.
-131. Luca: (Dopo un lungo silenzio) Sa che cosa avrebbe detto sua madre, stasera? Se l'avesse vista seduto qui, a guardare un uomo raccontare la morte di suo padre?
+131. Luca: (Dopo un lungo silenzio) Sa che cosa avrebbe detto sua madre, stasera? Se l'avesse visto seduto qui, a guardare un uomo raccontare la morte di suo padre?
 132. Valenti: (Fermandosi. Per la prima volta, il sorriso sparisce) Lei non sa niente di mia madre.
 133. Luca: So che chiese di essere pagata per il buio. (Pausa) Lei, stasera, ha pagato qualcuno per restare al buio.
 134. Valenti: (Guardandolo a lungo. Poi, appoggiandosi al bastone, girandosi verso l'uscita) Buonasera, Moretti. (Pausa, senza voltarsi) Ci rivedremo. Prima di quanto crede.
@@ -184,7 +184,7 @@
 145. Luca: (Immobile) Il golden power. Il governo deve autorizzare.
 146. Morandini: Il governo lo saprà lunedì. Come tutti. (Pausa) Augusto prende i soldi, Stormwing prende la tecnologia, e io... io dovevo fare il presidente che taglia il nastro.
 147. Luca: Perché me lo dice?
-148. Morandini: (Guardando il cotonificio dietro di loro, nero contro il cielo viola) Perché mio padre è caduto da un'impalcatura senza parapetto. E io, stasera, ho capito che ci sto salendo sopra. (Pausa) Non ho prove da darle. Non ho documenti. Se lo scrive domani, la denuncio. Se lo scrive sabato, a urne chiuse... (Pausa) Faccia quello che crede, Moretti.
+148. Morandini: (Guardando il cotonificio dietro di loro, nero contro il cielo viola) Perché mio padre è caduto da un'impalcatura senza parapetto. E io, stasera, ho capito che ci sto salendo sopra. (Pausa) Non ho prove da darle. Non ho documenti. Se lo scrive domani, la denuncio. Se lo scrive sabato, a campagna chiusa... (Pausa) Faccia quello che crede, Moretti.
 149. Elena: (Dopo che Morandini è risalito in macchina, piano) Sabato è il giorno del silenzio elettorale.
 150. Luca: (Guardando le luci rosse della macchina che si allontana sulla strada della valle) E domenica si vota. (Pausa) Abbiamo tre giorni per trovare un documento. O per decidere di non scrivere niente.
 
@@ -207,7 +207,7 @@
 | ⑥ 언어 포인트 | **sia arbitra / lasci**: *iudico (che)…* 뒤의 접속법 현재다. 의견·판단 동사 뒤에는 접속법이 온다(*Credo che sia vero*). 마키아벨리 시대에도 같은 규칙이었다. |
 | | **arbitro / arbitra**: 심판, 결정권자. 축구 심판도 *arbitro*다. *essere arbitro del proprio destino*(자기 운명의 주인이 되다). |
 | | **governare la propria metà**: 이 화에서 만든 표현. *governare*는 '통치하다' 외에 '다스리다, 관리하다'(*governare la casa*, 살림하다; *governare il timone*, 키를 잡다)라는 뜻도 있다. |
-| | 이 화의 핵심 어휘: *imbracatura / parapetto / impalcatura / soppalco*(안전벨트 / 난간 / 비계 / 중이층, 62·69턴), *conflitto d'interessi*(이해충돌, 36턴), *depositare*(서류를 제출하다, 34턴), *scricchiolare*(삐걱거리다, 94턴), *silenzio elettorale*(선거 침묵 기간, 투표 전날부터 선거운동 금지, 149턴), *urne chiuse*(투표 마감 후, 148턴), *studio notarile*(공증 사무소, 144턴). |
+| | 이 화의 핵심 어휘: *imbracatura / parapetto / impalcatura / soppalco*(안전벨트 / 난간 / 비계 / 중이층, 62·69턴), *conflitto d'interessi*(이해충돌, 36턴), *depositare*(서류를 제출하다, 34턴), *scricchiolare*(삐걱거리다, 94턴), *silenzio elettorale*(선거 침묵 기간, 투표 전날부터 선거운동 금지, 149턴), *a campagna chiusa*(선거운동이 끝난 뒤, 148턴), *studio notarile*(공증 사무소, 144턴). |
 
 ---
 
@@ -220,7 +220,7 @@
 | 원과거 | ne licenziarono… trovò… andarono (18), mi portò… passarono… mi disse (51), Cadde (69), Mia madre ricevette (71), Mi dissero (86), glielo disse… me lo disse (87–90), entrò… Fu cacciata… chiese… Quella fu… la decisero… la governò… Andò… Lavò… mi mandò… fu umiliata (100), chiese (133) |
 | 미래·전미래 | tornerà a produrre (13), lo scoprirà (118), Sarà integrale (126), glielo chiederà… glielo chiederò (125), Ci rivedremo (134), annuncerà (144), lo saprà (146) |
 | 조건법 현재·과거 | direbbe (74), Direbbe (75) / avrebbe presentato (34), ci sarebbe stato (30), sarei stato un mobile (94), avrebbero preso (102), che sarebbe andata così (82), che avrebbe pianto (137), avrebbe detto (131) |
-| 접속법 4시제 | (현재) Faccia finta che non ci sia (5), cosa c'entri (21), la fortuna sia arbitra… ne lasci (98), chiunque vinca (144), Non che io sappia (113) / (과거) Non credo che la mia campagna l'abbia mai fatto (113) / (반과거) Chiedevano che il turno… fosse pagato (18), prima che lei presentasse (28), Mi è sembrato che mio fratello avesse (37) / (대과거) se il terreno fosse diventato (28), Se avessero aspettato (102), Se l'avesse vista (131) |
-| 가정문 | 1형: Se qualcuno ha comprato…, lo chieda a loro (29), Se qualcuno di loro ha fatto…, lo scoprirà (118), Se lo scrive domani, la denuncio (148) / 2형: Se suo padre fosse vivo, cosa direbbe? (74) / 3형: Se avessero aspettato un anno, avrebbero preso il quadruplo (102), Sa che cosa avrebbe detto sua madre…? Se l'avesse vista (131) |
+| 접속법 4시제 | (현재) Faccia finta che non ci sia (5), cosa c'entri (21), la fortuna sia arbitra… ne lasci (98), chiunque vinca (144), Non che io sappia (113) / (과거) Non credo che la mia campagna l'abbia mai fatto (113) / (반과거) Chiedevano che il turno… fosse pagato (18), prima che lei presentasse (28), Mi è sembrato che mio fratello avesse (37) / (대과거) se il terreno fosse diventato (28), Se avessero aspettato (102), Se l'avesse visto (131) |
+| 가정문 | 1형: Se qualcuno ha comprato…, lo chieda a loro (29), Se qualcuno di loro ha fatto…, lo scoprirà (118), Se lo scrive domani, la denuncio (148) / 2형: Se suo padre fosse vivo, cosa direbbe? (74) / 3형: Se avessero aspettato un anno, avrebbero preso il quadruplo (102), Sa che cosa avrebbe detto sua madre…? Se l'avesse visto (131) |
 | 명령법 | Lei: Non dica… Faccia finta (5), Ringrazi (9), Lasci stare (25), Continui (25, 79), lo chieda (29), Mi permetta (94), Non mi ringrazi (58), faccia le domande (114), Pubblichi… Non la tagli (125), non si preoccupi (130), Ascolti (142), Faccia (148) / tu: Siediti (77), guarda (51, 직접화법) / noi: Parliamo (40), Facciamo una pausa (76) |
 | 기타 | 수동태 sono stati comprati (26), è stata depositata (34), È stata confermata (44), Fu cacciata… fu umiliata (100), Fondato… Chiuso (13) / si 구문 Si vede (5), si giudica (5), Si comincia (10), si può governare (104) / 제룬디오 Controllando (1), Sistemando (2), Annuendo (5), Entrando… stringendo (7), Sedendosi (9, 78), ascoltando (11), Respirando (12, 51, 83), aprendo (13), Guardandosi (13), Sorridendo (15, 43, 104, 116, 130), Interrompendo (23, 55), alzando (25, 112), Guardando (39, 47, 62, 86, 106, 113, 127, 134, 148, 150), cambiando (51), Alzando (56, 69), rendendosi (56), Passandosi (58), chiudendo (60), trattenendo (70), Ignorandola (73), Asciugandosi (79), appoggiandosi (94, 134), avvicinandosi (96, 128, 142), restando (96, 123), Toccando (98), recitando (98), portando (100), Fissando (110), Fermando (122), Togliendosi (124), girandosi (134), Smontando (135), Abbracciando (136), Vedendo… mettendosi (139), sussurrando (142) / 간접화법 Mi ha detto che erano soldi puliti. Che era… Che non era affar mio (56), Il costruttore aveva detto che costavano troppo (69) / 결합대명사 gliel'ha fatta (3), Me l'aveva detto (35), Me l'ha detto (56), glielo disse… me lo disse (87–90), Glielo leggo (98), ne lasci (98), glielo chiederà… glielo chiederò (125), gliel'ha insegnato (128), Gliel'ho detto (130), me lo dice (147) |

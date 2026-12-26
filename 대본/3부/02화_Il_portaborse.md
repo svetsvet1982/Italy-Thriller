@@ -13,7 +13,7 @@
 ### 1장면 (1–25턴)
 *목요일 아침 8시, 편집국. 모란디니 캠프가 약속대로 기부자 명단을 홈페이지에 올렸다. 다비데가 밤새 표로 정리했다.*
 
-1. Davide: Devo ammetterlo. Ha mantenuto la promessa. Una settimana esatta. Trecentododici donazioni, con nome, cognome, comune e importo.
+1. Davide: Devo ammetterlo. Ha mantenuto la promessa. E in anticipo: tre giorni invece di una settimana. Trecentododici donazioni, con nome, cognome, comune e importo.
 2. Elena: Quanto in tutto?
 3. Davide: Trecentoquarantamila euro. La metà da una ventina di imprenditori, con donazioni grosse, regolari, tutte sopra la soglia e tutte dichiarate. Il resto da gente normale. Cinquanta euro, cento, duecento.
 4. Tommaso: Un candidato pulito.
@@ -86,7 +86,7 @@
 65. Elena: E le scale?
 66. Simone: (Guardando la funicolare) Le scale le salgo e le scendo ogni giorno. Su per portare le carte a Pessina. Giù per dire ai volontari che va tutto bene. Su. Giù. Le scale di un altro.
 67. Elena: (Dopo un lungo silenzio) Perché mi sta raccontando tutto questo?
-68. Simone: Perché lei ha guardato il file. (Pausa) E perché ieri sera, tornando a casa, ho contato le buche di via Borgo Palazzo. Per abitudine. Sono di nuovo novantotto.
+68. Simone: Perché lei ha guardato il file. (Pausa) E perché ieri sera, tornando a casa, ho contato le buche di via Borgo Palazzo. Per abitudine. Ce ne sono di nuovo novantotto.
 69. Elena: Novantotto.
 70. Simone: Novantotto. Nessuno le ripara più. Carlo è in campagna elettorale per tutta la Lombardia. Bergamo non gli serve più.
 71. Elena: Simone... posso chiamarla Simone?
@@ -150,7 +150,7 @@
 117. Tommaso: Uno su venti.
 118. Davide: E un'altra cosa. (Mostrando il foglio) Il ragazzo di Seregno e altri cinque lavorano tutti per la stessa ditta. Una cooperativa di logistica. «Brianza Servizi Integrati.»
 119. Elena: Chi c'è dentro?
-120. Davide: Visura. Presidente: un pensionato di settantasei anni. Il solito. Ma la cooperativa ha un solo grande cliente. (Pausa) Il magazzino di Orobica a Agrate.
+120. Davide: Visura. Presidente: un pensionato di settantasei anni. Il solito. Ma la cooperativa ha un solo grande cliente. (Pausa) Il magazzino di Orobica ad Agrate.
 121. Luca: Orobica. Di nuovo.
 122. Elena: (Molto calma) Va bene. Questo è un pezzo. Ma non ancora oggi.
 123. Davide: Perché no? Abbiamo quattordici persone che non sanno di aver donato!
@@ -178,7 +178,7 @@
 139. Elena: (Leggendo la risposta, il viso che si irrigidisce) «Stasera, alla riunione di staff, Pessina ha detto una frase. Davanti a tutti. Ha detto: "Qualcuno, in questa squadra, ieri sera ha preso la funicolare." Poi ha sorriso e ha cambiato argomento.»
 140. Elena: (Scrivendo, veloce) «Ti ha visto qualcuno?»
 141. Elena: (Leggendo) «Non lo so. Il bar era vuoto. Ma Pessina sa cose che non dovrebbe sapere. Da sempre.»
-142. Elena: (Si alza, va alla finestra. Scrive) «Ascoltami. Domani non andare in ufficio. Dici che hai la febbre. Lunedì ti chiamo da un altro numero.»
+142. Elena: (Si alza, va alla finestra. Scrive) «Ascoltami. Domani non andare in ufficio. Di' che hai la febbre. Lunedì ti chiamo da un altro numero.»
 143. Elena: (Leggendo l'ultimo messaggio, piano) «Va bene. E Elena... grazie per ieri. Ho dormito. Per la prima volta da quattro mesi.»
 144. Elena: (Posando il telefono. Dopo un momento, lo riprende e chiama)
 145. Tommaso: (Al telefono, assonnato) Elena?
@@ -201,7 +201,7 @@
 | ③ 번역 | "너는 맛보게 되리라. 남의 빵이 얼마나 짠지를, 남의 계단을 오르내리는 길이 얼마나 고된지를." |
 | ④ 배경 | 실제로 단테는 1302년 정치 싸움에 져서 피렌체에서 추방되었고, 다시는 고향에 돌아가지 못한 채 1321년 라벤나에서 죽었다. 망명 기간 동안 베로나의 스칼라 가문 등 여러 후원자의 집에 머물렀다. '남의 빵'과 '남의 계단'은 남에게 얹혀사는 망명자의 굴욕을 가리킨다. 짠맛에는 문화적 설명이 붙는다. 토스카나 빵은 전통적으로 소금을 넣지 않는다(*pane sciapo*). 그래서 피렌체 사람에게 다른 지방의 빵은 유난히 짜게 느껴진다. 실제로 짜다는 뜻과, 눈물처럼 쓰다는 뜻이 함께 담겨 있다. |
 | ⑤ 이 화에서의 맥락 | **58–66턴, 베르가모 알타의 바.** |
-| | 누가, 어떻게: 문학 학사 논문을 단테로 썼던 보좌관 시모네가 자기 처지를 이 구절로 설명한다. 9년 전 그는 거리의 구덩이 123개를 직접 세어 모란디니에게 들고 갔고, 그 구덩이를 1년 만에 다 메웠다. "나는 보좌관이었지만 가방엔 진짜가 들어 있었다."(42턴) 4개월 전 회계책임자 페시나가 온 뒤로 그는 서류를 후보가 아니라 페시나에게 나른다. "자기 집에서, 사랑하던 사람의 캠프에서 넉 달째 짠 빵을 먹고 있다." 오르내리는 계단은 바로 앞에서 불빛을 켜고 오르내리는 베르가모의 푸니콜라레와 겹친다. |
+| | 누가, 어떻게: 문학 학사 논문을 단테로 썼던 보좌관 시모네가 자기 처지를 이 구절로 설명한다. 9년 전 그는 거리의 구덩이 123개를 직접 세어 모란디니에게 들고 갔고, 그 구덩이를 1년 만에 다 메웠다. "나는 보좌관이었지만 가방엔 진짜가 들어 있었다."(42턴) 4개월 전 회계책임자 페시나가 온 뒤로 그는 서류를 후보가 아니라 페시나에게 나른다. "자기 집에서, 사랑하던 사람의 캠프에서 넉 달째 짠 빵을 먹고 있다." 남의 계단은 바로 앞에서 불을 밝히고 오르내리는 베르가모의 푸니콜라레와 겹친다. |
 | | 엘레나의 대답: 엘레나는 토스카나 빵이 싱겁다는 것을 안다(아레초 출신 할머니). 그 작은 공감이 두 사람을 Lei에서 tu로 옮긴다(95–97턴). 그리고 시모네를 '배신자'가 아니라 '나침반'으로 정의한다. "배신자는 구덩이 123개를 499유로짜리 송금 47건으로 바꾼 사람이다."(98턴) |
 | | 정보원 보호: 엘레나는 시모네에게 문서를 받지 않는다. 대신 공개된 기부자 명단 속 47명에게 직접 전화해 확인한다(4장면). 20명 중 14명은 기부한 사실을 모르고, 그중 여러 명이 오로비카 창고에 인력을 대는 같은 협동조합 직원이다. 기사는 정보원의 말이 아니라 기자가 검증한 사실로 쓴다. |
 | ⑥ 언어 포인트 | **sa di sale**: *sapere di* + 명사 = '~맛이 나다, ~냄새가 나다'. *Questa minestra sa di poco*(이 수프는 싱겁다 = 별것 없다), *Sa di bruciato*(탄 맛이 난다), *Mi sa che…*(~인 것 같다, 구어). |
@@ -216,12 +216,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ha mantenuto (1), ho fatto… Ho ordinato (5), Ho risposto (28), L'ho lasciato (30), ho pensato (32), ha guardato (32–33), Le abbiamo chiuse (42), è arrivato… ha smesso (46), mi ha dato… Mi ha detto (48), Gli ho chiesto… mi ha risposto (50), Sono arrivati (52), Ci ho provato… Gli ho detto… Mi ha messo… mi ha detto (54), ho contato (68), Ho dormito (143) / ero un laureato… Mandavo (38), Avevo un foglio… veniva chiusa. Era il lavoro (42), Ero il suo portaborse (42), era sindaco → (38), portava le paste (90), Lo conoscevo (92), Aveva ragione (92), mangiavo… mi sembrava (63), si mangiava (63), la seguiva (147), Era il suo telefono (149) |
+| 근과거·반과거 | Ha mantenuto (1), ho fatto… Ho ordinato (5), Ho risposto (28), L'ho lasciato (30), ho pensato (32), ha guardato (32–33), Le abbiamo chiuse (42), è arrivato… ha smesso (46), mi ha dato… Mi ha detto (48), Gli ho chiesto… mi ha risposto (50), Sono arrivati (52), Ci ho provato… Gli ho detto… Mi ha messo… mi ha detto (54), ho contato (68), Ho dormito (143) / ero un laureato… Mandavo (38), Avevo un foglio… veniva chiusa. Era il lavoro (42), Ero il suo portaborse (42), portava le paste (90), Lo conoscevo (92), Aveva ragione (92), mangiavo… mi sembrava (63), si mangiava (63), la seguiva (147), Era il suo telefono (149) |
 | 대과거 | Avevo fatto la tesi (38), che era appena diventato sindaco (38), Le avevo contate io (40), su cui avevo fatto la tesi (56) |
 | 원과거 | venne a presentare… Parlò (38), andai… gli dissi… rise e mi disse (40) |
 | 미래·전미래 | dovrà lasciare (58), Tu proverai (58), lo vorrà dare, lo darà (76), non scriverò… sarà lei (78), telefoneremo (80), noi lo confermeremo… non diremo (104), Non mi richiamerà (134), sarà pubblicato (124) |
 | 조건법 현재·과거 | Potrebbe essere (12–13), non dovrebbe sapere (141), conterei ancora (74) / non ero sicura che l'avrebbe fatto (27) |
 | 접속법 4시제 | (현재) che possa far capire (78), che si possa fare (128), Non sa chi sia Morandini (111) / (과거) credo che Carlo non abbia capito (89) / (반과거) Prima ancora che Lanzani cadesse. Prima che la candidatura fosse ufficiale (46), Non pensavo che… potessero essere (89) / (대과거) Se Pessina non fosse mai arrivato (74) |
 | 가정문 | 1형: Se qualcuno guarda bene, trova il mio nome. Se nessuno guarda, va bene così (32), Se dicono di aver donato, bene (80), Se dici di sì, noi lo confermeremo (104), Se sbagliamo un nome, Morandini fa (128) / 혼합형: Se Pessina non fosse mai arrivato, adesso conterei ancora le buche (74) |
-| 명령법 | Lei: Me lo dica (57), Non me lo dia (76), non mi scriva… lo lasci (82), ascolti (75), stia attento (92) / tu: Caricali (48), Fidati (54), Non ringraziarmi. Dormi (100), Rispondi (102), decidi (104), non mentire (104), Dimmi (138), Ascoltami (142) / noi: Possiamo darci del tu? (95) |
-| 기타 | 수동태 veniva chiusa (42), sarà pubblicato (124) / si 구문 Si chiama frazionamento (11), si è messa d'accordo (12), si mangiava (63), si possa fare (128) / 제룬디오 Avvicinandosi (6), Prendendo (21), Alzandosi (26, 107), Girando (36), tornando (40, 68), Abbassando… guardando (48), traducendo (59), Impallidendo (85), Chiudendo (111, 113), Scrivendo (112, 138), Mostrando (118), Leggendo (137, 139), Svegliandosi (147) / 간접화법 Dice di non aver mai fatto un bonifico (111), Dice che il suo datore di lavoro gli ha chiesto (113), Pessina ha detto una frase (139) / 결합대명사 Me lo dica (57), Non me lo dia (76), te lo dico (98), Me l'ha detto (92), Le ho trovate (131) |
+| 명령법 | Lei: Me lo dica (57), Non me lo dia (76), non mi scriva… lo lasci (82), ascolti (75), stia attento (92) / tu: Caricali (48), Fidati (54), Non ringraziarmi. Dormi (100), Rispondi (102), decidi (104), non mentire (104), Dimmi (138), Ascoltami (142) |
+| 기타 | 수동태 veniva chiusa (42), sarà pubblicato (124) / si 구문 Si chiama frazionamento (11), si è messa d'accordo (12), si mangiava (63), si possa fare (128) / 제룬디오 Avvicinandosi (6), Prendendo (21), Alzandosi (26, 107), Girando (36), tornando (40, 68), Abbassando… guardando (48), traducendo (59), Impallidendo (85), Chiudendo (111, 113), Scrivendo (112, 138), Mostrando (118), Leggendo (137, 139), Svegliandosi (147) / 간접화법 Dice di non aver mai fatto un bonifico (111), Dice che il suo datore di lavoro gli ha chiesto (113), Due hanno detto di aver donato (116) / 결합대명사 Me lo dica (57), Non me lo dia (76), te lo dico (98), Me l'ha detto (92), Non me lo ricordare (110) |

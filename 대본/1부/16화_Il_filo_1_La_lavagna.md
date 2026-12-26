@@ -120,7 +120,7 @@
 101. Elena: Quindi da giovedì sera hanno letto tutto. Tutto quello che Sara ha scritto e ricevuto su quel telefono.
 102. Sara: «Fa caldo.» «Si è alzato il vento.» I messaggi della «sorella»... «Sta arrivando la zia alta. Copriti.»
 103. Luca: Sapevano che eri sorvegliata. Sapevano che avevi una squadra fuori.
-104. Sara: E mi hanno lasciata lavorare lo stesso, come se non sapessero niente. Mi hanno portata dal dottore. Si sono fatti fotografare le mani.
+104. Sara: E mi hanno lasciata lavorare lo stesso, come se non sapessero niente. Mi hanno portata dal dottore. Mi ha guardato le mani, mi ha fatto una foto.
 105. Tommaso: Perché volevano capire chi c'era dietro di te. Non volevano Lisa. Volevano noi.
 106. Elena: (Lentamente) E gli abbiamo dato tutto. Gli orari, le parole in codice, il nome di Tommaso dietro «la sorella».
 107. Leo: (Piano) Il mio volo. Se leggevano i messaggi di Sara, sapevano anche...
@@ -151,7 +151,7 @@
 126. Tommaso: Rispondi, per favore.
 127. Rocco: Al terzo. Cella dodici. Da tre anni.
 128. Luca: (Piano) SV-3.
-129. Rocco: Ma è proprio per questo che ti volevo chiamare. Stanotte, durante il derby, il comandante ha fatto una perquisizione a sorpresa al terzo raggio. Senza avvisare nessuno. Neanche i turni.
+129. Rocco: Ma è proprio per questo che ti volevo chiamare. Ieri sera, durante il derby, il comandante ha fatto una perquisizione a sorpresa al terzo raggio. Senza avvisare nessuno. Neanche i turni.
 130. Tommaso: E Lenti? Quello con la macchina nuova?
 131. Rocco: Lenti era di turno. Quando ha visto arrivare la squadra di perquisizione, è diventato bianco come un muro.
 132. Elena: Cosa avete trovato?
@@ -208,11 +208,11 @@
 | 범주 | 예문 (턴) |
 |---|---|
 | 근과거·반과거 | abbiamo rischiato (4), Le ho scritto (11), ha condannato (51), ha fatto una perquisizione (129) / usciva (8), Stavo per chiamarti (123), Sapevano (103), leggevano (107), leggeva (138) |
-| 대과거 | ti eri inventata (82), L'avevo inventato (83), avevano solo l'Ornella (85, 반과거), quello che ti avevamo detto di fare (110) |
+| 대과거 | ti eri inventata (82), L'avevo inventato (83), quello che ti avevamo detto di fare (110) |
 | 원과거 | Arrivarono in Lombardia (50) |
 | 미래·전미래 | Ci vorrà (10), scriveremo (76), agiremo (147) |
 | 조건법 현재·과거 | lo smonterebbe (23), Ci vorrebbe (63) / non avrebbero letto niente (109) |
 | 접속법 4시제 | che qualcuno ci dia (63) / Penso che… sia un'eternità (93) / come se non sapessero niente (104) / Se non gliel'avessi dato (109) |
 | 가정문 | 3형: Se non gliel'avessi dato, non avrebbero letto niente (109) / 1형(반과거 조건): Se il telefono di Lisa mandava…, quel numero esiste (112–113) / In caso contrario, agiremo (147) |
 | 명령법 | tu: Prova (42), Dilla (67), Non accenderlo! Dammelo (91), Mettilo (64), Rispondi (126), Leggi (144) / voi: ditemi (40), Fatemi vedere (93), Fermi (74) / noi: Cominciamo (11), Mettiamolo, non lo dimentichiamo (77) |
-| 기타 | 수동태 è detenuto (124), Installata (97) / si 구문 Si comincia sempre dal morto (6), si vede un complotto (74), non si scrive. Si cerca (76), le carte si perdono (55) / 제룬디오 Disegnando (14, 59), Scrivendo (65, 78), Sbiancando (88) / 간접화법 Le ho scritto ieri sera: sta bene (11), Dice che… (생략) / 결합대명사 Me lo ricordo (50), Lo chiedo (58), Dammelo (91), ce lo teniamo (111) |
+| 기타 | 수동태 è detenuto (124), Installata (97) / si 구문 Si comincia sempre dal morto (6), si vede un complotto (74), non si scrive. Si cerca (76), le carte si perdono (55) / 제룬디오 Disegnando (14, 59), Scrivendo (65, 78), Sbiancando (88) / 간접화법 Le ho scritto ieri sera: sta bene (11) / 결합대명사 Me lo ricordo (50), Lo chiedo (58), Dammelo (91), ce lo teniamo (111) |

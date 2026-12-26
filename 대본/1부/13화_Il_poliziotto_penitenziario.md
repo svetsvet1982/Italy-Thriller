@@ -121,7 +121,7 @@
 94. Tommaso: Parla. Siamo solo noi.
 95. Rocco: Il collega curioso. Quello che mi aveva chiesto chi eravate voi due al bar. Si chiama Saverio Lenti.
 96. Luca: Cosa ha fatto?
-97. Rocco: Niente di illegale, per ora. Ma da un mese è arrivato al lavoro con una macchina nuova. Una tedesca, da cinquantamila euro. Con lo stipendio che prendiamo noi.
+97. Rocco: Niente di illegale, per ora. Ma da un mese viene al lavoro con una macchina nuova. Una tedesca, da cinquantamila euro. Con lo stipendio che prendiamo noi.
 98. Tommaso: E la moglie che fa? L'ereditiera?
 99. Rocco: La moglie fa la commessa in un supermercato. E stasera, che è la sera del derby, Lenti ha chiesto di cambiare turno. Per stare al terzo raggio.
 100. Luca: (Guardando gli altri) La notte del derby. Al terzo raggio.
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Hanno vietato… Volano più in alto (35), ha chiesto (99), ha firmato (145) / Era già firmata (133), Ero arrabbiatissima (139), mi aveva chiesto (95, 대과거) |
+| 근과거·반과거 | Hanno vietato (35), ha chiesto (99), L'ha firmata (145) / Era già firmata (133), Ero arrabbiatissima (139) |
 | 대과거 | il dottor Valli aveva promesso (61), Quello che mi aveva chiesto (95), Non avevo pensato (44), aveva detto a sua moglie (145) |
 | 원과거 | trovarono (19) |
 | 미래·전미래 | non l'avrà mai (1), Ornella mi crederà (3), non farai (5), Lo cercheremo (51), Lo farò (55), darà la colpa (67), Le farò avere (123), sarà una bella sorpresa se arriverà (127), Sarò breve (102) |
@@ -223,4 +223,4 @@
 | 접속법 4시제 | che ci siano complicità (38), siano persone oneste (39), che sia la stessa Aerolink (82), Chi ci dice che siano loro? (84), perché la ditta… sia la stessa (88), chi siano i soci (114), che io sia qui (101), che… sia stato trovato (118), Non creda che non lo sappia (131), che la nostra conversazione possa finire (123) / se fosse vero (121) |
 | 가정문 | 1형: Se insistono, te ne vai (7), Se il sistema… non funziona, i droni volano (87), se trovate qualcosa, scrivetelo (52), Se la risposta è no, mi dica di no (120) / 2형: se fosse vero, sarebbe una questione per la magistratura (121) |
 | 명령법 | tu: Porta Leo (10), Parla (94), Fammi capire (77), Vai. E torna (150), Dimmi (69) / Lei: Mi spieghi (34), mi dica (120), mi aiuti (132), Non creda (131) / voi: Accomodatevi (11), Registrate pure (15), Cercatelo… scrivetelo (52), non scrivete (54), Ascoltate (63) / noi: Partiamo (16) |
-| 기타 | 과거분사 절대구문 Fatta la legge (33) / 수동태 è ancora stato installato (106), è stato aggiudicato (72 의미), Era già firmata (133) / si 구문 si fa una legge (35), si guastano (37), si fa comprare (41), si fanno spegnere (91) / 제룬디오 sapendo che (54), Pesando le parole (37), Guidando (136) / 간접화법 ci rispondono che «la ditta… sta risolvendo» (48), Hanno annunciato che il sistema sarebbe stato installato (46) |
+| 기타 | 과거분사 절대구문 Fatta la legge (33) / 수동태 è ancora stato installato (106), doveva essere installato (106), Era già firmata (133) / si 구문 si fa una legge (35), si guastano (37), si fa comprare (41), si fanno spegnere (91) / 제룬디오 sapendo che (54), Pesando le parole (37), Guidando (136) / 간접화법 ci rispondono che «la ditta… sta risolvendo» (48), Hanno annunciato che il sistema sarebbe stato installato (46) |

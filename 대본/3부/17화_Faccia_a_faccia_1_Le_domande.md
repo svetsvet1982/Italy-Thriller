@@ -35,7 +35,7 @@
 20. Elena: (Guardando Luca, che annuisce lentamente) Accettiamo. Ma il luogo lo vogliamo sapere entro mercoledì. E se ci sono altre persone presenti, oltre al candidato e a lei, ce lo dite prima.
 21. Federica: Sarà fatto. (Chiude)
 22. Tommaso: (Dopo un silenzio) Non mi piace.
-23. Davide: Neanche a me. Tre giorni fa si nascondeva. Oggi ci chiama.
+23. Davide: Neanche a me. Sabato si nascondeva. Oggi ci chiama.
 24. Elena: Non è lui che ha cambiato idea. È qualcun altro che l'ha cambiata per lui. (Pausa) Pessina ha capito che le sedie vuote costano più delle risposte sbagliate. Adesso vuole una sedia piena. E una risposta preparata per ogni domanda che immagina.
 25. Luca: (Piano) Allora dobbiamo fare le domande che non immagina.
 26. Elena: No. Dobbiamo fare le domande che immagina. Ma nell'ordine che non si aspetta.
@@ -100,7 +100,7 @@
 73. Ricci: (Guardandolo da sopra gli occhiali) Un'abitudine si può raccontare. (Pausa) Ma se vi chiedono chi ve l'ha detta, la risposta è «un'osservazione pubblica». Perché lo è. Chiunque l'abbia visto in televisione per nove anni lo sa.
 74. Simone: (Sedendosi davanti a Luca) Carlo, quando non vuole rispondere, racconta una storia di suo padre. Sempre. «Mio padre faceva il muratore a Clusone, e mi diceva...» (Pausa) E la storia dura due minuti. È commovente. Ti fa dimenticare la domanda.
 75. Luca: Quante storie ha?
-76. Simone: Sette. Le ho scritte io, quasi tutte. (Pausa, con un sorriso triste) Il padre muratore. Il padre che si alzava alle quattro. Il padre che non accettò mai una raccomandazione. Il padre che portò il figlio a vedere il primo Giro d'Italia. Il padre e le mani rovinate dalla calce. Il padre e la Madonna di Clusone. (Pausa) E il padre che morì cadendo da un'impalcatura senza protezioni.
+76. Simone: Sette. Le ho scritte io, quasi tutte. (Pausa, con un sorriso triste) Il padre muratore. Il padre che si alzava alle quattro. Il padre che non accettò mai una raccomandazione. Il padre che portò il figlio a vedere il suo primo Giro d'Italia. Il padre e le mani rovinate dalla calce. Il padre e la Madonna di Clusone. (Pausa) E il padre che morì cadendo da un'impalcatura senza protezioni.
 77. Elena: (Piano) E quella è vera?
 78. Simone: Quella è vera. È l'unica che non gli ho scritto io. (Pausa) La usa solo quando ha veramente paura.
 79. Tommaso: Allora se la sentiamo, sappiamo di aver toccato il punto giusto.
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha scelto (2), ha risposto (6), ha titolato… abbiamo titolato (6), Ha cambiato idea (18), l'ha cambiata (24), ha capito (24), l'ho visto (37, 82), ha presentato (40), ha firmato (42), L'ha visitato. L'ha nominato… Ha detto (46), ha detto (57), l'ha scritto (65), Testori ti ha detto (71), Ho letto (72), Le ho scritte (76), gli ho scritto (78), mi ha chiesto (82), è mai avvenuta (83), sono… stato (84), Me l'hai regalata (104), Le hai preparate? — Le abbiamo preparate. Ne ho tenute (105–106), Non me l'hai mai detto. — Non me l'hai mai chiesto (108–109), Me l'ha detto mille volte (112), l'ha raccontato (117), L'ho presa… è sceso e ha detto… nessuno è caduto (127), Me l'ha detto Leo (135), avete cambiato (136), Avevano detto (137) / si nascondeva (23), Lo chiamavamo (37), Avevo ventisei anni. Pensavo (38), faceva… diceva (74), si alzava (76), Erano… bugie (82), non riusciva… mi faceva… guardava… cucivo… mi sgridava… sbagliavo (107), diceva (111, 113), volevi… Ti mettevi… facevi… Difendevi… Vincevi (115), si chiamava (117), pensavo (119), sapeva (123), avevo paura… era più lungo… Avevo il terrore (125), guidavo (127), faceva (129) |
+| 근과거·반과거 | ha scelto (2), ha risposto (6), ha titolato… abbiamo titolato (6), Ha cambiato idea (18), l'ha cambiata (24), ha capito (24), l'ho visto (37, 82), ha presentato (40), ha firmato (42), L'ha visitato. L'ha nominato… Ha detto (46), ha detto (57), l'ha scritto (65), Testori ti ha detto (71), Ho letto (72), Le ho scritte (76), gli ho scritto (78), mi ha chiesto (82), è mai avvenuta (83), sono… stato (84), Me l'hai regalata (104), Le hai preparate? — Le abbiamo preparate. Ne ho tenute (105–106), Non me l'hai mai detto. — Non me l'hai mai chiesto (108–109), Me l'ha detto mille volte (112), l'ha raccontato (117), L'ho presa… è sceso e ha detto… nessuno è caduto (127), Me l'ha detto Leo (135), avete cambiato (136) / si nascondeva (23), Lo chiamavamo (37), Avevo ventisei anni. Pensavo (38), faceva… diceva (74), si alzava (76), Erano… bugie (82), non riusciva… mi faceva… guardava… cucivo… mi sgridava… sbagliavo (107), diceva (111, 113), volevi… Ti mettevi… facevi… Difendevi… Vincevi (115), si chiamava (117), pensavo (119), sapeva (123), avevo paura… era più lungo… Avevo il terrore (125), guidavo (127), faceva (129) |
 | 대과거 | avevo perso (38), aveva rubato il pesce di Ugo (115), Quello che aveva detto arrabbiato (82), Avevano detto (137) |
 | 원과거 | feci… cominciai… Il ministro si alzò… se ne andò… mi spiegò (38), non accettò… portò (76), morì (76, 91), Glielo insegnò (111), Ti disse… Tornasti… dicesti… Lei pianse (119) |
 | 미래·전미래 | Sarà fatto (21), ci saranno i droni (46), farà l'intervista (72), lo saprai (131), si terrà… presenterà (140), assisterà (144) |

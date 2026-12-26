@@ -101,7 +101,7 @@
 ### 4장면 (71–105턴)
 *오전 11시, 산시로 경기장 주변. 경찰 테이프가 걷힌 주차장 옆, 30년째 같은 자리에서 장사하는 매점 트럭. 루카와 토마소가 현장을 취재하지만 모두 입을 다문다.*
 
-71. Gino: (Dietro il bancone del furgone) Ué, siete della polizia? Ho già detto tutto ieri.
+71. Gino: (Dietro il bancone del furgone) Ué, siete della polizia? Ho già detto tutto stamattina.
 72. Luca: No, siamo giornalisti. Io sono Luca Moretti, del Riflettore. Lui è Tommaso.
 73. Gino: Giornalisti! Peggio ancora. Volete un panino con la salamella? Almeno quello ve lo vendo.
 74. Tommaso: Due, grazie. Senza cipolla per me.

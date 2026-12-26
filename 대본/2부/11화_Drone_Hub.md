@@ -141,7 +141,7 @@
 ### 4장면 (111–135턴)
 *오후 3시, 편집국. 레오가 드론 영상을 큰 화면에 띄웠다. 다비데는 그 사이 시청 결정문 목록을 뒤졌다.*
 
-111. Elena: (Guardando le piazzole sullo schermo) Dodici piazzole. Sei container. Un'antenna. Su un terreno pubblico.
+111. Elena: (Guardando le piazzole sullo schermo) Dodici piazzole. Sei container. Un'antenna. Su un terreno pubblico. Senza permesso.
 112. Davide: Non proprio «senza permesso». (Mostrando un documento) Ho cercato nell'albo pretorio del Comune. Le determinazioni dirigenziali. Sette mesi fa, il Comune ha concesso a Falco Systems l'«uso temporaneo dell'area sud per finalità di sperimentazione di sistemi di consegna aerea». Durata: due anni.
 113. Luca: Concessione temporanea. A che prezzo?
 114. Davide: (Leggendo) «Canone simbolico di un euro all'anno, in considerazione dell'interesse pubblico della sperimentazione.»
@@ -149,7 +149,7 @@
 116. Leo: Io pago di più per parcheggiare la bici in stazione.
 117. Elena: Chi ha firmato?
 118. Davide: Il direttore dell'area urbanistica. Lo stesso che ha messo l'avviso sulla scrivania di Brambilla. (Pausa) E guardate la data. Sette mesi fa. Un mese prima che uscisse il bando dei quaranta milioni con il requisito della «sperimentazione già avviata».
-119. Luca: (Lentamente) Quindi prima gli danno il terreno per un euro. Poi scrivono un bando che chiede di avere già una sperimentazione. Poi Falco partecipa, unica ad avere una sperimentazione già avviata. E vince quaranta milioni pubblici. Per costruire su un terreno che la cordata ha comprato a metà prezzo e che poi le venderà.
+119. Luca: (Lentamente) Quindi prima gli danno il terreno per un euro. Poi scrivono un bando che chiede di avere già una sperimentazione. Poi Falco partecipa, unica ad avere una sperimentazione già avviata. E vince quaranta milioni pubblici. Per costruire su un terreno che la cordata sta comprando a metà prezzo e che poi le venderà.
 120. Elena: (Annuendo) Ogni pezzo, preso da solo, è legale. Una concessione temporanea. Un bando con dei requisiti. Una clausola nel contratto di vendita.
 121. Davide: Come la perizia di Stime Lombarde. Ogni numero si può difendere. Ma tutti vanno nella stessa direzione.
 122. Luca: La moneta che esce sempre testa.
@@ -179,7 +179,7 @@
 140. Luca: (Avvicinandosi allo schermo) Una berlina grigia.
 141. Davide: Una berlina grigia. Ingrandisco. (L'immagine si sgrana, poi si stabilizza) Sessanta metri sono tanti. Ma la telecamera di Leo è buona.
 142. Luca: (Piano) Si legge la targa?
-143. Davide: Non tutta. L'inizio. Le prime tre lettere e il primo numero.
+143. Davide: Non tutta. L'inizio. Le prime due lettere e il primo numero.
 144. Luca: (Già sapendo, ma non volendo dirlo) Leggi.
 145. Davide: (Lentamente) F. G. Sette.
 146. Luca: (Si siede, appoggiando la tazza sul tavolo senza bere) La sera del derby. La berlina grigia che ha caricato le casse lunghe dal furgone della curva.
@@ -202,12 +202,12 @@
 | ④ 배경 | 가난한 농부 마차로(Mazzarò)는 남작의 땅에서 일하다 근면과 인색함으로 땅을 하나씩 사 모은다. 결국 남작의 땅까지 손에 넣고, 시칠리아 평원의 올리브밭, 포도밭, 목장, 가축이 모두 '마차로의 재산'이 된다. 아내도 자식도 친구도 없이 오직 재산만 가진 그는 늙어서 죽음을 깨닫자 지팡이를 들고 마당을 돌며 오리와 칠면조를 때려죽이면서 이렇게 외친다. 무덤에 가져갈 수 없다면 아무의 것도 되어서는 안 된다는 것이다. 이탈리아어 *roba*는 '물건, 재산, 소유물'을 모두 뜻하는 일상어로, 이 단편 이후 탐욕스러운 소유욕을 가리키는 상징어가 되었다. |
 | ⑤ 이 화에서의 맥락 | **80–90턴, 경기장 남쪽 담장 앞.** |
 | | 누가, 어떻게: 2006년 이 땅을 국가 감정사로 측정하고 공공 비용으로 정화한 파뇬첼리가, 레오의 드론 화면에서 'FALCO. AREA TEST'라고 적힌 컨테이너 여섯 개와 착륙장 열두 개를 본 뒤 이 이야기를 꺼낸다. 아직 시가 매각을 끝내지도 않은 공공 부지다. |
-| | 비틀기: 파뇬첼리의 결론은 마차로보다 더 아프다. "마차로는 적어도 자기 재산을 피땀으로 샀다. 이 사람들은 남의 재산을, 사기도 전에 가져간다. 그리고 여기서 남의 재산이란 우리 것이다."(90턴) 시는 7개월 전 이 땅을 연 1유로에 Falco에 '임시 사용'하게 했다. 한 달 뒤 주정부 보조금 4천만 유로의 공모가 '이미 시작된 실험'을 요건으로 걸었다. 법적으로는 각 조각이 다 합법이지만, 7화의 동전처럼 모든 조각이 한 방향을 가리킨다. |
+| | 비틀기: 파뇬첼리의 결론은 마차로보다 더 아프다. "마차로는 적어도 자기 재산을 피땀으로 샀다. 이 사람들은 남의 재산을, 사기도 전에 가져간다. 그리고 여기서 남의 재산이란 우리 것이다."(90턴) 시는 7개월 전 이 땅을 연 1유로에 Falco에 '임시 사용'하게 했다. 한 달 뒤 주정부 보조금 4천만 유로의 공모가 '이미 시작된 실험'을 요건으로 걸었다. 조각 하나하나는 합법이지만, 7화의 동전처럼 모든 조각이 한 방향을 가리킨다. |
 | | 훅과의 연결: 화면의 마지막 3초에 컨테이너 뒤 주차장의 회색 세단, 번호판 **FG 7…**이 잡힌다. 1부 더비의 밤에 쿠르바 승합차에서 긴 상자를 옮겨 실은 '박사'의 차다. 1부(교도소 드론)와 2부(땅과 돈)가 처음으로 같은 장소에서 만난다. |
-| ⑥ 언어 포인트 | **vientene**: *venirsene*(떠나오다, 함께 가 버리다)의 명령형 2인칭 단수. *vieni* + *te* + *ne* → *vientene*. 같은 구조로 *vattene*(꺼져, 가 버려), *andatevene*(너희 가 버려), *statti zitto*. *-sene* 동사는 출발·이탈의 뉘앙스를 더한다. |
+| ⑥ 언어 포인트 | **vientene**: *venirsene*(떠나오다, 함께 가 버리다)의 명령형 2인칭 단수. *vieni* + *te* + *ne* → *vientene*. 같은 구조로 *vattene*(꺼져, 가 버려), *andatevene*(너희 가 버려). *-sene* 동사는 출발·이탈의 뉘앙스를 더한다. |
 | | **roba**: 일상어에서 아주 자주 쓴다. *Di chi è questa roba?*(이 물건 누구 거야?), *roba da matti*(미친 짓이다), *bella roba!*(잘했다, 반어). |
 | | 드론·행정 어휘: *autorizzazione al volo / spazio aereo controllato*(비행 허가 / 관제 공역, 17턴), *quota*(고도, 19턴), *decollo / atterraggio*(이륙 / 착륙, 42, 93턴), *piazzola d'atterraggio*(착륙장, 49턴), *albo pretorio*(관보 게시판, 112턴), *determinazione dirigenziale*(국장 결정, 112턴), *concessione temporanea / canone simbolico*(임시 사용 허가 / 상징적 사용료, 113–114턴), *emendamento*(수정안, 3턴), *bilancio di previsione*(예산안, 1턴), *giunto*(콘크리트 이음매, 76턴). |
-| | 문법 메모: 파뇬첼리의 교정 "*Ne manca una*, 단수 여성형이다"(107턴). *mancare*는 주어(*una*)에 일치하므로 *ne mancano una*는 틀린다. *Ne mancano due*(두 개 모자라다). |
+| | 문법 메모: 파뇬첼리의 교정 "*Ne manca una*, 단수 여성형이다"(107턴). *mancare*는 주어(*una*)에 일치하므로 *ne mancano una*는 틀린 말이다. *Ne mancano due*(두 개 모자라다). |
 
 ---
 

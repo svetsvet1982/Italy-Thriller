@@ -28,7 +28,7 @@
 ---
 
 ### 2장면 (11–60턴)
-*오전 10시, 산시로 근처 퀴아르토 카니노의 작은 바. 난도가 혼자 카푸치노를 마신다. 루카와 토마소가 맞은편에 앉는다.*
+*오전 10시, 산시로 근처 콰르토 카니노의 작은 바. 난도가 혼자 카푸치노를 마신다. 루카와 토마소가 맞은편에 앉는다.*
 
 11. Nando: (Alzandosi di scatto) Ancora voi? Vi ho già detto che non so niente.
 12. Luca: Si sieda, per favore. Non siamo qui per farle del male. Le offro la colazione.
@@ -179,9 +179,9 @@
 139. Luca: Ti ha detto perché?
 140. Nando: Non c'è bisogno che me lo dica. Qualcuno ha visto che parlavo con voi al bar.
 141. Luca: Mi dispiace, Nando. Davvero.
-142. Nando: Non le dispiaccia. Tanto quel lavoro mi faceva schifo.
+142. Nando: Non si dispiaccia. Tanto quel lavoro mi faceva schifo.
 143. Luca: Hai bisogno di qualcosa? Possiamo aiutarti a...
-144. Nando: Ho bisogno che li fermiate. (Una pausa) Senta, quando mi hanno dato la pettorina, il primo mese, mi hanno dato anche la lista dei turni. Io l'ho tenuta.
+144. Nando: Ho bisogno che li fermiate. (Una pausa) Senta, da quando mi hanno dato la pettorina, il primo mese, le liste dei turni io le ho tenute.
 145. Luca: La lista dei turni di sabato?
 146. Nando: Di sabato e di tutti gli ultimi sabati. Fabri le scriveva a mano e poi le buttava. Io le prendevo dal cestino. Non so neanche perché.
 147. Luca: Perché sapevi che un giorno sarebbero servite.
@@ -201,7 +201,7 @@
 | ② 출처 | 이탈리아 전역의 속담. 고대 로마의 라틴어 표현 *Manus manum lavat*(한 손이 다른 손을 씻는다)에서 왔다. 세네카와 페트로니우스의 글에도 나온다. |
 | ③ 번역 | 한 손이 다른 손을 씻는다(그리고 두 손이 함께 얼굴을 씻는다). |
 | ④ 배경 | 원래는 서로 돕는 협력의 미덕을 말하는 속담이다. 뒷부분 *e tutte e due lavano il viso*까지 말하면 '서로 도우면 모두에게 이익'이라는 긍정적 의미가 분명해진다. 하지만 오늘날 앞부분만 쓰면 대개 **'서로 봐주기', 담합, 부패의 공생 관계**를 비꼬는 뜻이 된다. 한국어의 '누이 좋고 매부 좋고', '짜고 치기'에 가깝다. |
-| ⑤ 이 화에서의 맥락 | **46–48턴, 퀴아르토 카니노의 바.** |
+| ⑤ 이 화에서의 맥락 | **46–48턴, 콰르토 카니노의 바.** |
 | | 누가, 왜: 주차요원 난도가 시스템을 설명하며 이 속담을 쓴다. "네가 눈 한쪽을 감으면 그들이 일을 준다." 앞부분만 쓴 부정적 의미다. |
 | | 받아치기: 토마소가 뒷부분 "그리고 두 손이 함께 얼굴을 씻는다고들 하지"를 덧붙이자, 난도는 "내 얼굴은 아무도 씻어 주지 않았다"고 답한다. |
 | | 의미: 속담의 두 얼굴, 곧 협력과 담합이 그대로 드러난다. 공생은 위에 있는 사람들끼리의 일이고, 맨 아래의 난도는 그 '손'에 끼지 못한다. |
@@ -221,7 +221,7 @@
 | 원과거 | Me lo insegnò, venne (47) |
 | 미래·전미래 | Non risponderemo (3), non comparirà (57), non diventeremo amici (129) |
 | 조건법 현재·과거 | lo distruggerebbero (82), sarebbe responsabilità (119), Gliene sarei grato (112), Ci mancherebbe (103) / sarebbe dovuto arrivare (110), ti avrebbe già detto (93), sarebbero servite (147) |
-| 접속법 4시제 | che non abbia paura (1), che la confermi (84), che siano in regola (117), che ricevano (118), che la nostra conversazione sia finita (123), che li fermiate (144), Non le dispiaccia (142, 명령 접속법) / Se ci fossero irregolarità (119), E se entrassimo (85) |
+| 접속법 4시제 | che non abbia paura (1), che la confermi (84), che siano in regola (117), che ricevano (118), che li fermiate (144), Non si dispiaccia (142, 명령 접속법) / che la nostra conversazione sia finita (123) / Se ci fossero irregolarità (119), E se entrassimo (85) |
 | 가정문 | 1형: Se c'è, vai allo stadio (20), Se ti lamenti, nessuno ti chiama (32), Se mi chiamano…, vuol dire (60) / 2형: Se ci fossero irregolarità, sarebbe (119) |
 | 명령법 | tu: Raccontaci (19) / Lei: Si sieda (12), Me lo prometta (58), si accomodi (101), le faccia a chi di dovere (123) / voi: Tenetevi forte (61), segnatevele (98), andate (10) |
 | 기타 | 수동태 è affidato (74), vengono pagati (118) / si 구문 Ci si incontra (127) / 제룬디오 Esitando (13), Abbassando (40) / 간접화법 Mi ha detto di non presentarmi più (138) / 결합대명사 se la riprende (34–35), dargliene (36), me l'ha lavata (48), glielo prometto (57), Te lo preparo (91), Gliene sarei grato (112), me lo dica (140) |

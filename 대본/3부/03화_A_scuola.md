@@ -76,9 +76,9 @@
 55. Elena: L'ho visto stamattina. Non l'ho aperto.
 56. Ghezzi: Nemmeno io. (Abbassando la voce) Ieri la rappresentante, la signora Pozzi, mi ha chiesto di girarlo anche nel gruppo dei ragazzi. Diceva: «È educazione civica, professoressa!» Io ho detto di no.
 57. Elena: Perché?
-58. Ghezzi: Perché a scuola, in campagna elettorale, non si fa propaganda. Nemmeno indiretta. È una regola. Ma soprattutto perché il sondaggio, per partecipare, chiedeva il numero di telefono. E la classe di appartenenza. (Pausa) Lei che fa il suo mestiere... le sembra normale che un sondaggio sulle elezioni voglia sapere in che classe vanno i figli?
+58. Ghezzi: Perché a scuola, in campagna elettorale, non si fa propaganda. Nemmeno indiretta. È una regola. Ma soprattutto perché, per partecipare, il sondaggio chiedeva il numero di telefono. E la classe di appartenenza. (Pausa) Lei che fa il suo mestiere... le sembra normale che un sondaggio sulle elezioni voglia sapere in che classe vanno i figli?
 59. Elena: (Molto lentamente) No. Non mi sembra normale.
-60. Ghezzi: Ecco. Io insegno storia da trent'anni, signora. Ho insegnato le elezioni del quarantotto, quando i partiti tappezzarono l'Italia di manifesti. Mia nonna votò per la prima volta due anni prima, nel quarantasei. Mi sono sempre chiesta se i ragazzi capissero cosa vuol dire «propaganda». Adesso non serve più spiegarlo. Arriva nel gruppo delle mamme, con un pollice in su.
+60. Ghezzi: Ecco. Io insegno storia da trent'anni, signora. Ho spiegato cento volte le elezioni del quarantotto, quando i partiti tappezzarono l'Italia di manifesti. Mia nonna votò per la prima volta due anni prima, nel quarantasei. Mi sono sempre chiesta se i ragazzi capissero cosa vuol dire «propaganda». Adesso non serve più spiegarlo. Arriva nel gruppo delle mamme, con un pollice in su.
 61. Elena: Posso chiederle di non cancellare il messaggio della signora Pozzi? Né il suo, né le risposte.
 62. Ghezzi: (Guardandola con attenzione) Lei sta lavorando, adesso.
 63. Elena: Un po'.
@@ -153,7 +153,7 @@
 120. Elena: (Si siede. Non dice niente per un lungo momento)
 121. Davide: Elena?
 122. Elena: Quante famiglie hanno risposto, secondo te?
-123. Davide: Il sito non lo dice. Ma la classifica delle classi, sì. È pubblica, per invogliare. (Scorre) Trecentoquaranta scuole della Lombardia. Più di diciottomila famiglie, se le classi sono di venti.
+123. Davide: Il sito non lo dice. Ma la classifica delle classi, sì. È pubblica, per invogliare. (Scorre) Novecento classi, in trecentoquaranta scuole della Lombardia. Più di diciottomila famiglie, se le classi sono di venti.
 124. Elena: Diciottomila numeri di telefono. Diciottomila nomi di bambini. Con la loro scuola e la loro classe. E con il voto dei genitori accanto.
 125. Davide: Una mappa. Chi vota chi, scuola per scuola, quartiere per quartiere.
 126. Elena: E con il numero di telefono per raggiungerli.
@@ -241,7 +241,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | L'hai prenotato (3), Ha anticipato (31), le ho chiesto (32), L'ha letto? (32), Me ne ha parlato (33), è cambiata… è saltata (40), hanno fatto saltare (41), L'ho letto (42), L'ho visto… Non l'ho aperto (55), mi ha chiesto… ho detto (56), Ho insegnato (60), Ho ricevuto (136), è arrivato (141), ha vibrato (141) / diceva (56), chiedeva (58), c'erano (85), preferivi (89), era (89), Volevo dire (103) |
+| 근과거·반과거 | L'hai prenotato (3), Ha anticipato (31), le ho chiesto (32), L'ha letto? (32), Me ne ha parlato (33), è cambiata… è saltata (40), hanno fatto saltare (41), L'ho letto (42), L'ho visto… Non l'ho aperto (55), mi ha chiesto… ho detto (56), Ho spiegato (60), Ho ricevuto (136), è arrivato (141), ha vibrato (141) / diceva (56), chiedeva (58), c'erano (85), preferivi (89), era (89), Volevo dire (103) |
 | 대과거 | A lei l'aveva girato una mamma (84), Qualcuno della classe aveva già messo i numeri (143) |
 | 원과거 | i partiti tappezzarono l'Italia di manifesti… Mia nonna votò (60) |
 | 미래·전미래 | Cosa mi dirà (6), lo vedremo (130), non ti arriverà niente (135), porteranno (138), lo scriverai? (100) |

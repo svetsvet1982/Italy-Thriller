@@ -67,7 +67,7 @@
 46. Tommaso: (Girandosi) Renato dice questo?
 47. Luca: Lo diceva dei passeggeri del sedici. «Un uomo stanco spinge. Un uomo riposato ti fa sedere.» (Pausa) Forse Giorgio è stanco da quarant'anni.
 48. Tommaso: (Dopo un momento) Tuo padre è più saggio di tutti noi. (Pausa) Ma io a quell'uomo stanco gli ho visto dare un caricabatterie a un ragazzo di ventiquattro anni. Sapendo cosa c'era dentro. (Pausa) La stanchezza non c'entra.
-49. Matteo: (Bussando al finestrino, con un sacchetto di carta, il cappuccio della felpa in testa) Panini. (Pausa) Prosciutto cotto. Due etti e mezzo. Ho lasciato.
+49. Matteo: (Bussando al finestrino, con un sacchetto di carta, il cappuccio della felpa in testa) Panini. (Pausa) Prosciutto cotto. Due etti e mezzo.
 50. Luca: (Aprendo la portiera di dietro) Sali. Svelto.
 51. Matteo: (Salendo, porgendo i panini) Elena mi ha detto di portarvi da mangiare. Che un appostamento senza panini è una tortura contro la Costituzione.
 52. Tommaso: (Prendendo un panino) Elena ha ragione. Articolo ventisette.
@@ -101,7 +101,7 @@
 74. Sara: Era un ubriaco di Catania. (Pausa) Ma sull'attesa aveva ragione.
 75. Tommaso: (Annuendo) Chi la dura la vince. (Pausa) Ma non perché resisti. Perché a un certo punto smetti di contare le ore. E guardi.
 76. Sara: (Dopo un silenzio) Tommaso. Ti darebbe fastidio una domanda indiscreta?
-77. Tommaso: Oggi sì. Dopo otto ore sono più morbido.
+77. Tommaso: Oggi no. Dopo otto ore sono più morbido.
 78. Sara: Ada. (Pausa) Ti manca?
 79. Tommaso: (Dopo un lungo silenzio, guardando le mani sul volante) Ogni giorno. (Pausa) Ma non come Giorgio dice «ogni giorno». Io lo dico per davvero.
 80. Sara: E lei lo sa?
@@ -129,7 +129,7 @@
 ---
 
 ### 4장면 (101–130턴)
-*오후 5시 40분. 해가 진다. 경마장 저녁 경주를 앞두고 조명탑이 하나씩 켜지기 시작한다. 볼보 안에는 토마소와 루카만 남았다. 레오는 다시 경마장 관제실에 있다. 저녁 경주 촬영용 드론은 법적으로 매일 뜬다.*
+*오후 5시 40분. 해가 진다. 경마장 저녁 경주를 앞두고 조명탑이 하나씩 켜지기 시작한다. 볼보 안에는 토마소와 루카만 남았다. 레오는 다시 경마장 관제실에 있다. 저녁 경주 촬영용 드론은 목요일마다 합법적으로 뜬다.*
 
 101. Leo: (Alla radio) Ettore dice che il drone decolla alle sei. Per le riprese della prima corsa della sera. Come tutti i giovedì. (Pausa) Autorizzato. Registrato. Sulla proprietà.
 102. Fabbri: (Alla radio) Bene. Pellegrini, lei guarda lo schermo. E basta.
@@ -146,7 +146,7 @@
 113. Tommaso: (Girandosi lentamente verso di lui, immobile)
 114. Luca: Non sapevo perché lo facevo ancora. (Pausa) Adesso lo so. (Pausa) Per dieci anni, tutti e due, il secondo sabato del mese, siamo andati da lui. (Pausa) Tu a Sondrio. Io al parco Nord.
 115. Tommaso: (Con la voce che non è sicura) Tutti e due.
-116. Luca: Tutti e due. Senza saperlo. (Pausa) Chi la dura la vince, Tommaso. (Pausa) Abbiamo durato.
+116. Luca: Tutti e due. Senza saperlo. (Pausa) Chi la dura la vince, Tommaso. (Pausa) L'abbiamo durata.
 117. Tommaso: (Guardando fuori dal finestrino, schiarendosi la voce) Stupido.
 118. Luca: Lo dicono tutte.
 119. Tommaso: (Ridendo, piano, con gli occhi lucidi) Lo dicono tutte.
@@ -199,11 +199,11 @@
 | ① 원문 | *Chi la dura la vince.* |
 | ② 출처 | 이탈리아 전역의 속담. 라틴어 *Perseverantia omnia vincit*(인내가 모든 것을 이긴다)와 같은 뜻이다. |
 | ③ 번역 | 버티는 사람이 이긴다. 끝까지 견디는 자가 승리한다. |
-| ④ 배경 | *la*는 막연한 대명사다(*durarla*, 끝까지 버티다; *vincerla*, 이겨 내다). 12화의 *Chi la fa l'aspetti*와 같은 구조다. 운동, 공부, 연애, 협상, 그리고 잠복과 기다림을 두고 쓴다. 이탈리아 아이들이 부모에게 가장 많이 듣는 격려 가운데 하나다. |
+| ④ 배경 | *la*는 막연한 대명사다(*durarla*, 끝까지 버티다; *vincerla*, 이겨 내다). 3부 12화의 *Chi la fa l'aspetti*와 같은 구조다. 운동, 공부, 연애, 협상, 그리고 잠복과 기다림을 두고 쓴다. 이탈리아 아이들이 부모에게 가장 많이 듣는 격려 가운데 하나다. |
 | ⑤ 이 화에서의 맥락 | **11–13턴, 토마소 아버지의 '안개 시계'** / **72–75턴, 사라의 '조각상'** / **99–100, 114–116턴** / **124턴, 네리** / **147턴, 토마소.** |
 | | ⚡ 하루 종일의 잠복: 새벽 6시 42분 네리가 미룬다. "안개가 너무 짙어 얼굴이 안 보인다. 하루 종일 가방을 들고 대기해." 아고스티니도 조르조에게 저녁까지 미룬다. 조르조는 집에 가지 않고 경마장에서 내기를 건다. 3경주 4번 말 '울티마 노티치아(마지막 뉴스)'에 20유로, 머리 하나 차로 2등, 마권을 찢어 버린다. 이어 세 경주를 더 지고 관중석 바에서 아마로를 마신다. "여기가 그의 집이다. 여기서 잃기 시작했으니까."(36턴) |
 | | 차 안의 대화들: ① 토마소: 네리는 미워하지 않지만 조르조는 미워한다. "진짜 우리 편이었고, 연기가 아니었다는 게 용서가 안 된다."(42턴) ② 루카의 아버지 레나토. "사람은 착하고 나쁜 게 아니라 지쳤거나 쉬었을 뿐이다." / "그래도 그 지친 사람은 안에 뭐가 들었는지 알면서 충전기를 건넸다."(45–48턴) ③ 마테오가 쌍안경으로 본 조르조. "할아버지 같다."(57턴) ④ 사라: 『베니스의 상인』에서 3분간 조각상 역을 했을 때 카타니아 출신 연출가가 말했다. "가만히 있는 게 비결이 아니다. 끝나길 기다리는 걸 멈추는 거다."(72턴) 토마소: "버티는 사람이 이기는 건 견뎌서가 아니라, 어느 순간 시간을 세지 않고 보게 되기 때문이다."(75턴) ⑤ 아다: "나에게 '안 돼'라고 하고, 남들에게는 내게 '돼'라고 해 달라고 한다."(81턴) ⑥ 루카의 고백: **10년 동안 둘째 토요일마다 루카도 새벽에 혼자 파르코 노르드를 달렸다. 시로니가 둘째 토요일마다 데리고 뛰던 날이다("기자는 숨이 차지 않아야 한다").** 토마소는 손드리오에, 루카는 공원에. "둘 다 몰랐지만 버텼다."(112–116턴) |
-| | 클라이맥스: 네리 "20시, 1부 마지막 경주 뒤 종이 울리면, 12번 마구간 뒤." "누가 같이 있으면 알게 된다." / "난 10년째 혼자다." / "나도."(126–128턴) 토마소: "유다도 외롭다. 루치페로의 입보다 먼저 받는 벌이다."(130턴) 19:30 네리(비아 노바라), 19:40 조르조에게 아고스티니의 문자 "12번, 8시", 19:45 아고스티니(비아 이포드로모, 서류 가방). 경마장 드론 열화상에 **다섯 번째 인물, 12번 마구간 옆에 30분째 서 있는 작고 마른 사람과 조종기, 등 없는 소형 드론 = 체루티**(140–143턴). 파브리가 멈추라고 명령하지만, 토마소는 무전기를 끄고 종소리 속으로 걸어간다. "버티는 사람이 이긴다."(147턴) |
+| | 클라이맥스: 네리 "20시, 1부 마지막 경주 뒤 종이 울리면, 12번 마구간 뒤." "누가 같이 있으면 알게 된다." / "난 10년째 혼자다." / "나도."(126–128턴) 토마소: "유다도 외롭다. 루치페로의 입보다 먼저 받는 벌이다."(130턴) 19:30 네리(비아 노바라), 19:40 조르조에게 아고스티니의 문자 "12번, 8시", 19:45 아고스티니(비아 이포드로모, 서류 가방). 경마장 드론 열화상에 **네 번째 인물, 12번 마구간 옆에 30분째 서 있는 작고 마른 사람과 조종기, 불빛 없는 소형 드론 = 체루티**(140–143턴). 파브리가 멈추라고 명령하지만, 토마소는 무전기를 끄고 종소리 속으로 걸어간다. "버티는 사람이 이긴다."(147턴) |
 | ⑥ 언어 포인트 | **durarla / vincerla**: 목적어 *la*가 특정한 것을 가리키지 않는 관용 동사. *farla franca*(처벌을 피하다), *smetterla*(그만두다 — *Smettila!*), *finirla*(끝내다), *spuntarla*(결국 이겨 내다), *passarla liscia*(무사히 넘어가다). |
 | | **l'ora blu**: 해 진 직후 하늘이 짙은 파랑이 되는 시간대(사진 용어). 프랑스어 *l'heure bleue*에서 왔다(93, 106–107턴). |
 | | 잠복·경마 어휘: *appostamento / appostarsi*(잠복 / 잠복하다), *thermos*(보온병, 38턴), *binocolo*(쌍안경, 56턴), *stalliere*(마구간지기, 5턴), *tribuna*(관중석), *botteghino*(매표소, 31턴), *arrivare secondo per una testa*(머리 하나 차로 2등, 63턴), *box*(마구간 칸, 124턴), *campana*(경주 시작·종료 종, 124, 150턴), *riflettori / torri faro*(조명 / 조명탑). |
@@ -214,7 +214,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ha chiesto (24), ho detto (28), Ha detto (30), Ha comprato (31), gli ha detto… ha sentito… è venuto (35), ha cominciato (36), Ne ho conosciuti (40), Ha davvero insegnato… Ha davvero difeso… Ha davvero pianto (42), gli ha prestato… l'ha venduto (44), ho lasciato (49), mi ha detto (51), Ha scommesso (54), Mi ha regalato (59), l'ho riletta… ho pensato. Ho ascoltato (59), Arrivato (63), Ha strappato (65), avrò fatto (67), aveva smesso… ero diventata (72), Lei mi ha chiamato… ha chiamato (81), ha sposato (83), È successo? Si è mosso (84), mi ha fatto (85), ha capito (88), ha scommesso… Ha perso (94), ha passato (96), siamo andati (114), Abbiamo durato (116), è entrato (131, 134), ha ricevuto… si è alzato (132), Si è fermato (134), l'avevamo visto (138), è lì (138) / Non si vede (1, 6), fotografava… Mi portava… Mi diceva (11), era (20), fingeva (42), voleva (43), diceva (47, 107, 109, 112), dovevo (70), mi prudeva… volevo (70), era (74), mi portava… Diceva (112), andavo… lo facevo (112, 114), Non sapevo (112, 114) |
+| 근과거·반과거 | Ha chiesto (24), ho detto (28), Ha detto (30), Ha comprato (31), gli ha detto… ha sentito… è venuto (35), ha cominciato (36), Ne ho conosciuti (40), Ha davvero insegnato… Ha davvero difeso… Ha davvero pianto (42), gli ha prestato… l'ha venduto (44), ho lasciato (49), mi ha detto (51), Ha scommesso (54), Mi ha regalato (59), l'ho riletta… ho pensato. Ho ascoltato (59), Arrivato (63), Ha strappato (65), avrò fatto (67), Lei mi ha chiamato… ha chiamato (81), ha sposato (83), È successo? Si è mosso (84), mi ha fatto (85), ha capito (88), ha scommesso… Ha perso (94), ha passato (96), siamo andati (114), L'abbiamo durata (116), è entrato (131, 134), ha ricevuto… si è alzato (132), Si è fermato (134) / fotografava… Mi portava… Mi diceva (11), era (20), fingeva (42), voleva (43), diceva (47, 107, 109, 112), dovevo (70), mi prudeva… volevo (70), era (74), mi portava… Diceva (112), andavo… lo facevo (112, 114), Non sapevo (112, 114) |
 | 대과거 | aveva smesso… ero diventata (72), Non l'avevamo visto (138), che aveva lasciato aperta (28) |
 | 원과거 | Il regista mi disse (72) |
 | 미래·전미래 | avrò fatto (67, 전미래 추측), lo saprò (126) |

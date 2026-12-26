@@ -76,7 +76,7 @@
 55. Voce: Sì, signora. Ha detto: «Dite a mia madre di non preoccuparsi.»
 56. Adriana: (Guardando Bianca, quasi ridendo) Ha detto proprio così? «Mia madre»?
 57. Voce: Proprio così.
-58. Adriana: Strano. Mia figlia, quando è nei guai, mi chiama sempre «mamma». Con tre emme. «Mammmma.» Da quando aveva tre anni.
+58. Adriana: Strano. Mia figlia, quando è nei guai, mi chiama sempre «mamma». Con tre emme. «Mammma.» Da quando aveva tre anni.
 59. Voce: (Silenzio, poi più rapido) Signora, era molto agitata. Il collaboratore sta per arrivare. Ha preparato la busta?
 60. Adriana: L'ho preparata, l'ho preparata. Ma, maresciallo, mi scusi, io sono vecchia e lenta. Lei ha detto ottomila. Io ne ho duemila e un po' di oro. Basta lo stesso?
 61. Voce: Basta, signora. Per stasera basta.
@@ -144,7 +144,7 @@
 111. Tommaso: (Versando il caffè) Signora Adriana, in trent'anni di polizia ho visto decine di persone cadere in questa truffa. Lei è la prima che ho visto prendere in giro il truffatore.
 112. Adriana: Ero quasi caduta anch'io, Tommaso. Le mani mi tremavano. Avevo già messo l'anello nella busta.
 113. Elena: Perché ti hanno chiamato proprio oggi, mamma. Proprio il giorno dopo la bomba. Con il telegiornale che ne parlava ogni mezz'ora.
-114. Tommaso: Lo fanno sempre. Usano le notizie. Un'alluvione, un incidente, un'epidemia. La paura che c'è già nell'aria. Loro ci mettono solo il nome di tua figlia.
+114. Tommaso: Lo fanno sempre. Usano le notizie. Un'alluvione, un incidente, un'epidemia. La paura che c'è già nell'aria. Loro ci mettono solo il nome di sua figlia.
 115. Bianca: Ma come sapevano il nome della mamma? E il numero della nonna?
 116. Elena: (Pensando, preoccupata) Il mio nome è sul sito del giornale. Il telefono fisso di mia madre è ancora intestato a mio padre. Sala. Come me. È sull'elenco telefonico. Lo hanno trovato in due minuti.
 117. Tommaso: Non pensare ad altro, Elena. Non credo che sia il Colonnello. È una banda di truffatori che legge i giornali. Ce ne sono centinaia.
@@ -154,14 +154,14 @@
 121. Adriana: Due. Se uno vi chiama e vi dice di non chiamare nessuno, chiamate subito tutti.
 122. Tommaso: Tre. Riattaccate e richiamate voi. Al centododici. O al numero del parente. Mai al numero che vi dà lui.
 123. Bianca: Quattro. Mettetevi d'accordo in famiglia su una parola segreta. Come una password. Chi chiama per un'emergenza deve dirla.
-124. Adriana: (A Elena) La nostra è «mammmma». Con tre emme.
+124. Adriana: (A Elena) La nostra è «mammma». Con tre emme.
 125. Elena: (Ridendo, finalmente) Va bene. Quella non la scrivo.
 126. Tommaso: Cinque. Nessun avvocato manda un ragazzo a casa vostra a prendere l'oro.
 127. Adriana: Sei. Non vergognatevi. Se vi è successo, denunciate. Mia madre diceva sempre: uomo avvisato, mezzo salvato.
 128. Bianca: Cosa vuol dire esattamente, nonna?
-129. Adriana: Che chi è stato avvisato di un pericolo è già salvo per metà. L'altra metà la deve fare da solo. (Pausa) Mia madre lo diceva per una cosa che successe a suo padre, il mio nonno. Nel cinquantadue, a Roma.
+129. Adriana: Che chi è stato avvisato di un pericolo è già salvo per metà. L'altra metà la deve fare da solo. (Pausa) Mia madre lo diceva per una cosa che successe a suo padre, mio nonno. Nel cinquantadue, a Roma.
 130. Bianca: Racconta.
-131. Adriana: Il mio nonno vendeva frutta al mercato di Testaccio. Un giorno arrivò un signore elegante e gli disse che aveva vinto un premio della lotteria. Un premio grosso. Ma per ritirarlo doveva pagare una «tassa» di cinquemila lire. Il nonno pagò. Il premio non arrivò mai.
+131. Adriana: Mio nonno vendeva frutta al mercato di Testaccio. Un giorno arrivò un signore elegante e gli disse che aveva vinto un premio della lotteria. Un premio grosso. Ma per ritirarlo doveva pagare una «tassa» di cinquemila lire. Il nonno pagò. Il premio non arrivò mai.
 132. Tommaso: La truffa del biglietto vincente. Esisteva già allora.
 133. Adriana: Esisteva già allora. Il nonno ci rimase così male che da quel giorno, a chiunque gli offrisse qualcosa, rispondeva: «Uomo avvisato, mezzo salvato.» E poi chiudeva la porta. (Sorride) Anche ai preti.
 134. Elena: (Scrivendo il titolo) «Uomo avvisato, mezzo salvato. Dieci regole contro la truffa del finto carabiniere.»
@@ -201,7 +201,7 @@
 | ③ 번역 | 경고를 받은 사람은 이미 절반은 구원받은 것이다. 미리 알면 절반은 막을 수 있다. |
 | ④ 배경 | 위험을 미리 알리는 말, 또는 "내가 분명히 경고했다"는 뜻으로 쓴다. 경고 기사, 공익 광고, 소비자 안내문의 제목으로 아주 흔하다. 상대에게 "나중에 모른다고 하지 마라"는 엄포로도 쓴다. 이탈리아에서는 노인을 노리는 '가짜 카라비니에리', '가짜 손주', '가짜 변호사' 전화 사기가 오래된 사회 문제이고, 카라비니에리와 경찰이 해마다 예방 캠페인을 벌인다. 이 사기는 언론에 난 사건(사고, 재난)을 이용해 피해자를 겁주고, 통화를 끊지 못하게 하며, 젊은 '수거책'을 보내 현금과 금을 받아 간다. |
 | ⑤ 이 화에서의 맥락 | **127–133턴, 아드리아나의 부엌** / **134턴, 경고 기사 제목** / **146–150턴, 전화.** |
-| | 누가, 어떻게: 루카의 차 폭발 뉴스가 하루 종일 나오던 날, '루소 원사'라는 남자가 엘레나가 사고를 내 구금되었다며 보석금 8천 유로를 요구한다. 아드리아나는 거의 속아 남편의 결혼 귀걸이와 어머니의 반지를 봉투에 넣는다. 학교가 일찍 끝난 손녀 비안카가 학교 금융교육에서 배운 대로 "카라비니에리는 절대 돈을 요구하지 않는다"고 휴대폰에 적어 보이고, 엄마에게 연락한다. 아드리아나는 진짜 카라비니에리가 올 때까지 통화를 끈다. "딸은 곤란할 때 나를 '어머니'라고 부르지 않는다. '엄마(mammmma)'라고 부른다." |
+| | 누가, 어떻게: 루카의 차 폭발 뉴스가 하루 종일 나오던 날, '루소 원사'라는 남자가 엘레나가 사고를 내 구금되었다며 보석금 8천 유로를 요구한다. 아드리아나는 거의 속아 결혼 귀걸이와 어머니의 반지를 봉투에 넣는다. 학교가 일찍 끝난 손녀 비안카가 학교 금융교육에서 배운 대로 "카라비니에리는 절대 돈을 요구하지 않는다"고 휴대폰에 적어 보이고, 엄마에게 연락한다. 아드리아나는 진짜 카라비니에리가 올 때까지 통화를 끌며 시간을 번다. "딸은 곤란할 때 나를 '어머니'라고 부르지 않는다. '엄마(mammma)'라고 부른다." |
 | | 속담의 이야기: 아드리아나의 할아버지는 1952년 로마 테스타초 시장에서 과일을 팔다 '당첨 복권 세금' 사기로 5천 리라를 잃었다. 그 뒤로 누가 무엇을 권하든 "Uomo avvisato, mezzo salvato"라고 말하고 문을 닫았다. 신부에게도. |
 | | 나머지 절반: 아드리아나의 풀이는 이렇다. "경고받은 사람은 절반은 구원받았다. 나머지 절반은 스스로 해야 한다."(129턴) 엘레나는 마지막 장면에서 이 말을 자기 일에 겹친다. 다비데가 주의회 보좌관 고용 명단에서 '그 의원'의 이름을 찾았다. 경고는 받았다. "나머지 절반은 우리가 해야 한다."(150턴) |
 | | 수거책 청년: 실제 수거책은 '제이'라고 불린 19살 잔루카다. 앱으로 모집되어 한 건당 200유로를 받았다. 아드리아나는 그를 꾸짖으면서도 묻는다. "네 어머니가 그 전화를 받았다면?" 사기의 얼굴이 되는 것은 늘 가장 아래의 젊은이라는 점을, 1부의 케빈과 2부의 경비원들처럼 다시 보여 준다. |
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Che è successo? (5), L'ho visto (5), ha avuto un incidente. Ha investito (6), mi ha dato… mi ha chiesto (10), Ho preso tutto (23), Ci hanno fatto uscire (31), è tornata (35), è andata (46), ha detto (55), L'ho preparata (60), Mi hanno scritto… Mi hanno detto (99), ho visto (111), L'hai ricevuto (136), ho continuato (139) / aveva un cugino (52), quando aveva tre anni (58), era molto agitata (59), erano soldi di avvocati… era tutto legale… lo sapevo che non era vero (99), Le mani mi tremavano (112), ne parlava (113), Ero quasi caduta (112, 대과거), vendeva (131), diceva (127, 133), Esisteva (132), rispondeva… chiudeva (133), Erano in un file (141) |
+| 근과거·반과거 | Che è successo? (5), L'ho visto (5), ha avuto un incidente. Ha investito (6), mi ha dato… mi ha chiesto (10), Ho preso tutto (23), Ci hanno fatto uscire (31), è tornata (35), è andata (46), ha detto (55), L'ho preparata (60), Mi hanno scritto… Mi hanno detto (99), ho visto (111), L'hai ricevuto (136), ho continuato (139) / aveva un cugino (52), quando aveva tre anni (58), era molto agitata (59), erano soldi di avvocati… era tutto legale… lo sapevo che non era vero (99), Le mani mi tremavano (112), ne parlava (113), vendeva (131), diceva (127, 129), Esisteva (132), rispondeva… chiudeva (133), Erano in un file (141) |
 | 대과거 | Ero quasi caduta… Avevo già messo l'anello (112), quello che mi avevi chiesto (139) |
 | 원과거 | successe (129), arrivò… gli disse… pagò… non arrivò mai (131), ci rimase così male (133) |
 | 미래·전미래 | manderà (14), Mi capirà (69), morirà (83) |

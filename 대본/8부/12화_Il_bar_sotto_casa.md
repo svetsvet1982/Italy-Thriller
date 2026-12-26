@@ -139,12 +139,12 @@
 101. Ricci: (Prendendo la cartella) La procura l'ha chiesta a lei?
 102. Pardo: (Annuendo) Il consulente è un mio ex studente. (Pausa) Mi ha telefonato. (Pausa) Ha detto: «Professoressa, ho bisogno di qualcuno che non abbia fretta.»
 103. Elena: (Piano) E cosa dice la perizia?
-104. Pardo: (Con la precisione di sempre) Dice tre cose. (Pausa) Le bocche non coincidono con il suono per diciassette fotogrammi. (Pausa) Gli occhiali vengono da un'altra foto. (Pausa) Quella di Marelli. (Pausa) Con la stessa luce del Pirellone. (Pausa) E la voce è sintetica. (Pausa) Costruita su interviste pubbliche di Moretti. (Pausa) Radio. (Pausa) Conferenze. (Pausa) Non dico come. (Pausa) Non lo scrivo. (Pausa) Ma è dimostrabile.
+104. Pardo: (Con la precisione di sempre) Dice tre cose. (Pausa) Il labiale non coincide con l'audio per diciassette fotogrammi. (Pausa) Gli occhiali vengono da un'altra foto. (Pausa) Quella di Marelli. (Pausa) Con la stessa luce del Pirellone. (Pausa) E la voce è sintetica. (Pausa) Costruita su interviste pubbliche di Moretti. (Pausa) Radio. (Pausa) Conferenze. (Pausa) Non dico come. (Pausa) Non lo scrivo. (Pausa) Ma è dimostrabile.
 105. Davide: (Lentamente) È dimostrabile.
 106. Ricci: (Leggendo la conclusione, poi alzando gli occhi) «Con ragionevole certezza tecnica, il contenuto è stato generato o alterato con sistemi di intelligenza artificiale.» (Pausa) Questa frase, dottoressa, vale più di tutti i talk show d'Italia.
 107. Pardo: (Con un piccolo sorriso) Non la leggerà nessuno.
 108. Ricci: (Mettendo la cartella nella sua borsa) La leggerà una persona. (Pausa) La giudice Benincasa. (Pausa) È sufficiente.
-109. Gigi: (Arrivando con un vassoio di aperitivi, posandolo senza chiedere) Spritz per tutti. (Pausa) Analcolico per il ragazzo che pilota. (Pausa) Deve guidare la bicicletta.
+109. Gigi: (Arrivando con un vassoio di aperitivi, posandolo senza chiedere) Spritz per tutti. (Pausa) Analcolico per il ragazzo che pilota. (Pausa) Deve andare in bicicletta.
 110. Leo: (Ridendo) Grazie, Gigi.
 111. Gigi: (Guardando la tavolata, i computer vecchi, la marmellata di Cesarina ancora sul tavolo, la lettera di Yasmin che spunta dal portafoglio di Matteo) Sapete cosa diceva mio padre? (Pausa) Faceva il ferroviere. (Pausa) Allo scalo Farini.
 112. Andrea: (Alzando la testa di scatto) Ferroviere?
@@ -153,7 +153,7 @@
 115. Elena: (Piano) Il nemico si fa vedere gentile.
 116. Gigi: (Alzando le spalle) Lui parlava dei capistazione. (Pausa) Ma vale per tutti.
 117. Andrea: (Guardando il suo spritz, senza berlo) Mio padre era macchinista. (Pausa) Pavia–Genova.
-118. Gigi: (Con un sorriso che si allarga) Ah! (Pausa) Allora siamo colleghi di figli. (Pausa) Mio padre ha manovrato i treni per Genova per vent'anni. (Pausa) Magari li ha manovrati anche per il suo.
+118. Gigi: (Con un sorriso che si allarga) Ah! (Pausa) Allora siamo figli di colleghi. (Pausa) Mio padre ha manovrato i treni per Genova per vent'anni. (Pausa) Magari li ha manovrati anche per il suo.
 119. Andrea: (Piano) Magari.
 120. Gigi: (Dandogli una pacca sulla spalla) Allora il prossimo è sospeso per lei. (Pausa) Da figlio di ferroviere a figlio di ferroviere.
 121. Andrea: (Dopo un momento, con la voce un po' stretta) Grazie, Gigi.

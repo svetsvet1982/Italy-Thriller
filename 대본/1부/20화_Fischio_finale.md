@@ -34,7 +34,7 @@
 19. Davide: (Scrivendo veloce) Undici.
 20. Fabbri: Per l'omicidio di Massimo Brivio sono state fermate due persone. Una la conoscete. Cristian, detto il Biondo. L'altra è un uomo della famiglia Barresi, arrivato in Lombardia da Locri due giorni prima dell'omicidio e ripartito la mattina dopo.
 21. Sara: (Chiudendo gli occhi) Il Biondo.
-22. Fabbri: Il capo della curva, Bonfanti, è accusato di estorsione aggravata. Il coordinatore Fabri e suo nipote, di minacce aggravate a un testimone. Carmine Barresi ha ricevuto in cella una nuova ordinanza. Stanotte stesso viene trasferito in un carcere di massima sicurezza in Sardegna.
+22. Fabbri: Il capo della curva, Bonfanti, è accusato di estorsione aggravata. Il coordinatore Fabri e suo nipote, di minacce aggravate a un testimone. Carmine Barresi ha ricevuto in cella una nuova ordinanza. Stanotte stessa viene trasferito in un carcere di massima sicurezza in Sardegna.
 23. Tommaso: (Piano) Il cortile di San Vittore resterà con la luce accesa.
 24. Fabbri: E un'altra cosa. Saverio Lenti si è presentato ieri pomeriggio nel mio ufficio, con un avvocato. Ha parlato per sei ore. È indagato e sta collaborando. Questo potete scriverlo. Il resto no.
 25. Luca: E l'uomo in giacca? Quello che chiamavano «il dottore»?
@@ -218,7 +218,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ho perso il conto (1), Ti ho visto (2), L'ha detto (11), hanno eseguito (18), sono state fermate (20), ha ricevuto (22), si è presentato… Ha parlato (24), Ho cercato (123) / chiamavano (25), ci davamo la mano (64), Una signora mi guardava (79), sembrava Capodanno… battevano (95), non arrivava (99), chiudevo le porte (136), come faceva quando guidava (150) |
+| 근과거·반과거 | Ho perso il conto (1), Ti ho visto (2), L'ha detto (11), hanno eseguito (18), sono state fermate (20), ha ricevuto (22), si è presentato… Ha parlato (24), Ho cercato (123) / chiamavano (25), ci davamo la mano (64), Una signora mi guardava (79), sembrava Capodanno… battevano (95), non arrivava (99), chiudevo le porte (136), come faceva quando guidava (149) |
 | 대과거 | Avevate detto «in alto» (77), l'aveva già stampato (84) |
 | 원과거 | lo aprì nel settantaquattro (91), l'Italia perse ai rigori (138), mi disse (143, 145), Lo disse… lo uccisero (146) |
 | 미래·전미래 | resterà (23), Nessuno saprà (35), qualcuno leggerà… dovrà essere (48), Sarete… arriveranno (61), costruiranno (141), quando il vecchio stadio sarà demolito (115, 미래 수동), non si fermerà (145), avrà una fine (146–147) |
@@ -226,4 +226,4 @@
 | 접속법 4시제 | (현재) Non credo che finisca… Bisogna che qualcuno continui (148) / (과거) Non so chi abbia parlato (97) / (반과거) che intendeste (77), come se fossi matta (79), prima che io mi svegliassi (84), che lo riaprissi (91), E se usassimo il nome? (49) / (대과거) Se il Mago avesse avuto (88) |
 | 가정문 | 1형: Se la Fabbri non chiama, pubblichiamo (3) / 2형(의문): E se usassimo il nome? (49) / 3형(혼합): Se il Mago avesse avuto qualcuno…, sarebbe ancora qui (88) |
 | 명령법 | voi: scrivete (16), Non fatemene pentire (28), Non ringraziatemi. Ringraziate (30), Cominciate (110), Ascoltate (89) / tu: Leggi (90), Vieni… porta (106), vieni a mangiare (91) / Lei: Non ci pensi più (80) |
-| 기타 | 수동태 sono state fermate (20), viene trasferito (22), sarà demolito (115) / si 구문 Si può pubblicare (59), si ricomincia (150–151) / 제룬디오 Sbadigliando (1), aspettando (9), Leggendo (73, 89), Entrando (59, 82), Girando (125) / 간접화법 Mi ha detto: «Non so chi abbia parlato…» (97) / 결합대명사 Non fatemene pentire (28), Gliel'ho letto (79), Ce l'ha restituito (121), Te la ricordi (144), Ce ne ricorderemo (105) |
+| 기타 | 수동태 sono state fermate (20), viene trasferito (22), sarà demolito (115) / si 구문 Si può pubblicare (59), si ricomincia (149–150) / 제룬디오 Sbadigliando (1), aspettando (9), Leggendo (73, 89), Entrando (59, 82), Girando (125) / 간접화법 Mi ha detto: «Non so chi abbia parlato…» (97) / 결합대명사 Non fatemene pentire (28), Gliel'ho letto (79), Ce l'ha restituito (121), Te la ricordi (144), Ce ne ricorderemo (105) |

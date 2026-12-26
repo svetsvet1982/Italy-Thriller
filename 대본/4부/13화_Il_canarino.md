@@ -4,7 +4,7 @@
 
 > 유형: 🕵 색출형 · 150턴
 > 등장인물:
-> - 엘레나(Elena), 루카(Luca), 토마소(Tommaso), 마테오(Matteo), 레오(Leo), 다비데(Davide), 리치 변호사(Ricci)
+> - 엘레나(Elena), 루카(Luca), 토마소(Tommaso), 마테오(Matteo), 레오(Leo), 다비데(Davide), 사라(Sara), 리치 변호사(Ricci)
 > - 파브리 검사(Fabbri), 조르조(Giorgio), 네리(Neri)
 > 인용: 단테 『신곡』 지옥편 27곡 74–75행 "l'opere mie / non furon leonine, ma di volpe"
 
@@ -23,7 +23,7 @@
 8. Tommaso: Il canarino.
 9. Elena: (Girandosi) Il canarino?
 10. Tommaso: Una tecnica vecchia. Dei servizi inglesi, credo. (Pausa) Dai a ogni sospetto una versione diversa della stessa notizia falsa. Un dettaglio cambiato. Un luogo, un'ora, un nome. (Pausa) Poi guardi quale versione arriva dall'altra parte. Come il canarino nella miniera. Quando canta la nota sbagliata, sai da dove è venuta l'aria.
-11. Fabbri: (Annuendo) Il canarino. (Pausa) E noi non abbiamo un solo sospetto. Ne abbiamo almeno due canali. (Contando sulle dita) Fantoni, a voce. E i dispositivi della redazione. Perché il programma spia è entrato una volta da un caricabatterie. Può entrare ancora.
+11. Fabbri: (Annuendo) Il canarino. (Pausa) E noi non abbiamo un solo sospetto. Abbiamo almeno due canali. (Contando sulle dita) Fantoni, a voce. E i dispositivi della redazione. Perché il programma spia è entrato una volta da un caricabatterie. Può entrare ancora.
 12. Elena: E Neri.
 13. Fabbri: (Dopo un momento) E Neri. (Pausa) Neri è in ferie. Ma ha chiesto a Bertoli informazioni. Con cinquemila euro. (Pausa) Bertoli può rispondergli.
 14. Tommaso: Posso rispondergli. Lui crede ancora che io sia suo.
@@ -58,7 +58,7 @@
 37. Fabbri: Allora. Le versioni. (Pausa) Cambia solo il luogo del deposito. Tutto il resto è uguale. Stessa ora. Stessa storia.
 38. Elena: Versione A. Per Giorgio. (Pausa) A voce. Domani a pranzo. Io e lui.
 39. Fabbri: Il luogo?
-40. Luca: (Pensandoci) Un posto che Giorgio possa credere. (Pausa) Lo scalo di Lambrate. Cancello tre. Vicino alla ferrovia, come Greco.
+40. Luca: (Pensandoci) Un posto a cui Giorgio possa credere. (Pausa) Lo scalo di Lambrate. Cancello tre. Vicino alla ferrovia, come Greco.
 41. Fabbri: (Scrivendo) A: Lambrate, cancello tre.
 42. Elena: Versione B. Per i dispositivi della redazione. (Pausa) Se c'è ancora qualcosa che ascolta in redazione, deve sentirlo lì. Scritto. Detto al telefono. Al computer.
 43. Ricci: Chi la dice?
@@ -101,7 +101,7 @@
 74. Elena: (Fingendo di prendere nota sul tovagliolo) A mano. Io. Non protocollare.
 75. Giorgio: (Sorridendo) Brava. (Pausa) E di' a Leo di stare attento. Lo scalo di Lambrate, di notte... ci sono i ladri di rame. Gente che non scherza.
 76. Elena: (Guardandolo) Glielo dico.
-77. Giorgio: (Mentre arrivano gli ossibuchi, prendendo la forchetta) Lambrate. (Pausa) Conoscevo un ferroviere di Lambrate. Negli anni ottanta. Ci portava di nascosto sui binari morti, io e Alberto. A fotografare i vagoni abbandonati. (Pausa) Alberto diceva che i vagoni abbandonati erano le chiese del Novecento.
+77. Giorgio: (Mentre arrivano gli ossibuchi, prendendo la forchetta) Lambrate. (Pausa) Conoscevo un ferroviere di Lambrate. Negli anni ottanta. Ci portava di nascosto sui binari morti, me e Alberto. A fotografare i vagoni abbandonati. (Pausa) Alberto diceva che i vagoni abbandonati erano le chiese del Novecento.
 78. Elena: (Con la gola stretta) Non me l'avevi mai detto.
 79. Giorgio: Non te l'avevo mai detto. (Pausa) Ci sono tante cose che non ti ho mai detto, Elena. (Pausa) Sono vecchio. Le cose non dette si accumulano. Come i vagoni abbandonati.
 80. Elena: (Posando la forchetta) Giorgio. (Pausa) Posso farti una domanda personale?
@@ -113,7 +113,7 @@
 86. Elena: (Con la voce che non è sicura) Ti credo.
 87. Giorgio: (Guardandola con una tenerezza strana) Lo so che mi credi. (Pausa) È per questo che mi dispiace.
 88. Elena: (Fermandosi) Ti dispiace di cosa?
-89. Giorgio: (Riprendendo a mangiare) Di averti fatto venire da qui per un consiglio così piccolo. (Pausa) Mangia. Si fredda.
+89. Giorgio: (Riprendendo a mangiare) Di averti fatto venire fin qui per un consiglio così piccolo. (Pausa) Mangia. Si fredda.
 90. Elena: (Dopo il pranzo, sul marciapiede, mentre lui si allontana verso il tram, componendo un numero) Fabbri. Versione A consegnata. (Pausa) Ha ascoltato. Ha dato un consiglio: non fidarmi del terzo piano. Portare tutto a mano. (Pausa) E ha pianto.
 91. Fabbri: (Al telefono) Pianto?
 92. Elena: Per Sironi. (Pausa) Davvero.
@@ -129,13 +129,13 @@
 ---
 
 ### 4장면 (101–130턴)
-*같은 날 오후 3시, 편집국. 마테오가 자기 책상에 앉아 있다. 엘레나가 모든 걸 설명했다. 마테오가 고개를 끄덕인다. 레오와 다비데는 멀리서 보는 척하지 않는다.*
+*같은 날 오후 3시, 편집국. 마테오가 자기 책상에 앉아 있다. 엘레나가 모든 걸 설명했다. 마테오가 고개를 끄덕인다. 레오와 다비데는 멀리서 안 보는 척한다.*
 
 101. Matteo: (A voce bassa, prima di cominciare) Quindi se la versione B arriva dall'altra parte... vuol dire che qualcosa ascolta qui. Alla mia scrivania.
 102. Elena: Vuol dire che qualcosa ascolta qui. Non vuol dire che sia stato tu.
 103. Matteo: (Annuendo, con un sorriso teso) Lo so. (Pausa) Ma se arriva la B, tutti penseranno a me. Di nuovo.
 104. Elena: Tutti sapranno che l'hai detta tu perché te l'ho chiesto io. (Pausa) Sei d'accordo?
-105. Matteo: (Dopo un momento) Usatemi. (Pausa) Meglio che usino me voi che loro.
+105. Matteo: (Dopo un momento) Usatemi. (Pausa) Meglio che mi usiate voi che loro.
 106. Elena: (Guardandolo con rispetto) Grazie.
 107. Matteo: (Prendendo il telefono nuovo, chiamando Leo, ad alta voce, con naturalezza) Leo. Sono io. (Pausa) Senti, per stanotte. Il deposito di Ottica Celeste. (Pausa) Sì, Pagnano. L'ex cotonificio. Quello di Valenti. (Pausa) Il capannone dietro la ciminiera. Alle ventitré. (Pausa) Va bene, ti mando la mappa.
 108. Leo: (Dall'altra parte della stanza, al telefono, recitando male) Va bene. Pagnano. Ventitré. (Pausa) Porto il drone piccolo.
@@ -214,12 +214,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | è entrato (11), ha chiesto (13, 32), L'ho scritta (20), è stato… Mi ha portato… Mi ha insegnato (22), è stato (27), Gliel'ho già detto (36), ha fatto (48), L'ho fotografato (52), abbiamo perso… avete mentito (57), mi inviti (61), ha trovato (66), Ha ascoltato. Ha dato (90), ha pianto (90, 99), ha detto (98, 131), mi ha chiesto (99, 133), ha appena venduto (94), Ha dato… Ha scoperto (95, 97), ho fatto (120), sono tornato (122), l'ha cambiata? (123), Ho pensato che fosse stata Sara (124), ha messo (129), Gli ho detto (131, 135), Ha bevuto… Mi ha dato… Ha detto (133), aveva fatto (133), Ho mentito… ho messo (135), Mi sono sentito (135), si è mosso (138), ha cantato (150) / era rimasto (21, 대과거), era (52), Era il ricevimento (52), Erano (54), Conoscevo… Ci portava (77), diceva… erano (77), stavo… dormivo… pensavano (130), era in un bar (131), ce n'era (122), crede (14) |
+| 근과거·반과거 | è entrato (11), ha chiesto (13, 32), L'ho scritta (20), è stato… Mi ha portato… Mi ha insegnato (22), è stato (27), Gliel'ho già detto (36), ha fatto (48), L'ho fotografato (52), abbiamo perso… avete mentito (57), ha trovato (66), Ha ascoltato. Ha dato (90), ha pianto (90, 99), ha detto (98, 131), mi ha chiesto (99, 133), ha appena venduto (94), Ha dato… Ha scoperto (95, 97), sono tornato (122), l'ha cambiata? (123), Ho pensato che fosse stata Sara (124), ha messo (129), Gli ho detto (131, 135), Ha bevuto… Mi ha dato… Ha detto (133), aveva fatto (133), Ho mentito… ho messo (135), Mi sono sentito (135), si è mosso (138), ha cantato (150) / Era il ricevimento (52), Erano (54), Conoscevo… Ci portava (77), diceva… erano (77), ero… dormivo… pensavano (130), era in un bar (131), ce n'era (122) |
 | 대과거 | Non me l'avevi mai detto. — Non te l'avevo mai detto (78–79), era rimasto in piedi (21), chi aveva fatto le foto (133) |
 | 원과거 | Il Papa gli promise… E lui ci credette (27), (원문) fui… diè… furon (25) |
 | 미래·전미래 | sapremo (57, 129), penseranno (103), sapranno (104), Saverio ci farà lo sconto (85) |
 | 조건법 현재·과거 | mi direbbe (1), Lo direi (2), commetterebbe (6), vorrei (117) / non avrebbe commesso (5) |
-| 접속법 4시제 | (현재) Mi serve una cosa che succeda (3), Lui crede… che io sia suo (14), Un posto che Giorgio possa credere (40), Speriamo che canti la A (60), Non la tocchi nessuno (127) / (과거) Non vuol dire che sia stato tu (102) / (반과거) Se fossi il suo avvocato (2), pensavano che fossi io (130) / (대과거) Ho pensato che fosse stata Sara (124) |
+| 접속법 4시제 | (현재) Mi serve una cosa che succeda (3), Lui crede… che io sia suo (14), Un posto a cui Giorgio possa credere (40), Speriamo che canti la A (60), Non la tocchi nessuno (127) / (과거) Non vuol dire che sia stato tu (102) / (반과거) Se fossi il suo avvocato (2), pensavano che fossi io (130) / (대과거) Ho pensato che fosse stata Sara (124) |
 | 가정문 | 1형: Se io spingo qualcuno…, sono un agente provocatore (5), Se lei dà a Neri…, lo fa (15), Se ci credono, devono spostare (34), E se non succede niente? — Se non succede niente, abbiamo perso (56–57), Se succede qualcosa, sapremo (57), Se canta la versione A, è Giorgio (59), Se portiamo le immagini…, finiscono (70), Se lui non la passa, è libero (95), se ci sei, il canarino non è più (118), Se la ciabatta ascolta…, la B arriva (128) / 2형: Se fossi il suo avvocato, lo direi (2) |
 | 명령법 | tu: Dimmelo (24), fai la volpe (29), Torna leone (29), non fidarti… Porta… dille (73), di' a Leo (75), Ordina (65), Fammela (81), Guarda (85), Mangia (89), Stampalo (112), Dimmi (121) / voi: Usatemi (105) / noi: Scriviamo (30), aspettiamo (119) |
-| 기타 | 수동태 è intestato… è scritto (3), è stato (22) / si 구문 si fredda (89), Si sente bene? (93), Si accumulano (79), le esche si mangiano (118) / 제룬디오 Guardando (1, 19, 32, 58, 71, 76, 84, 87, 94, 106, 120, 127, 129, 149), Correggendola (5), Girandosi (9), Annuendo (11, 103), Contando (11), Tirando… firmandolo (16), Prendendo… piegandolo, mettendolo (17), Prendendo (23, 30, 77, 107, 113, 150), Leggendo (25, 138, 140, 143, 145, 147), Chiudendo (29, 60, 98, 111, 146), Scrivendo (34, 41, 49, 55), Pensandoci (40), Ridendo (53, 63, 85), Versando (61), Allargando (65), Posando (69, 80, 137), abbassando (73), Fingendo (74), Sorridendo (75), Masticando (81), Smettendo (83), Asciugandosi (85), Riprendendo (89), componendo (90), Aprendo (100, 150), chiamando (107), recitando (108), Coprendo (110), Stampando… lasciandolo (113), Avvicinandosi (117), Indicando (122), Fermandosi (88, 123), Alzando (125), Togliendosi… sedendosi (131), Sporgendosi (139) / 간접화법 «Sono in ferie al lago», ha detto (131), Gli ho detto: «…» (131, 135), mi ha chiesto chi aveva fatto le foto (133) / 결합대명사 me lo riferisce (16), Gliel'ho già detto (36), Gliela do (50), Glielo dico (76), Non me l'avevi mai detto (78), Fammela (81), te l'ho chiesto (104), Stampalo (112) |
+| 기타 | 수동태 è intestato… è scritto (3) / si 구문 si fredda (89), Si sente bene? (93), Si accumulano (79), le esche si mangiano (118) / 제룬디오 Guardando (1, 19, 58, 71, 76, 84, 87, 94, 106, 120, 127, 129, 149), Correggendola (5), Girandosi (9), Annuendo (11, 103), Contando (11), Tirando… firmandolo (16), Prendendo… piegandolo, mettendolo (17), Prendendo (23, 30, 77, 107, 113, 150), Leggendo (25, 138, 140, 143, 145, 147), Chiudendo (29, 60, 98, 111, 146), Scrivendo (34, 41, 49, 55), Pensandoci (40), Ridendo (53, 63, 85), Versando (61), Allargando (65), Posando (69, 80, 137), abbassando (73), Fingendo (74), Sorridendo (75), Masticando (81), Smettendo (83), Asciugandosi (85), Riprendendo (89), componendo (90), Aprendo (100, 150), chiamando (107), recitando (108), Coprendo (110), Stampando… lasciandolo (113), Avvicinandosi (117), Indicando (122), Fermandosi (88, 123), Alzando (125), Togliendosi… sedendosi (131), Sporgendosi (139) / 간접화법 «Sono in ferie al lago», ha detto (131), Gli ho detto: «…» (131, 135), mi ha chiesto chi aveva fatto le foto (133) / 결합대명사 me lo riferisce (16), Gliel'ho già detto (36), Gliela do (50), Glielo dico (76), Non me l'avevi mai detto (78), Fammela (81), te l'ho chiesto (104), Stampalo (112) |

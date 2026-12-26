@@ -47,7 +47,7 @@
 ---
 
 ### 2장면 (31–65턴)
-*정오. 루카가 편집국 기록 상자를 연다. 2009년 11월 「일 조르노」 지역판 복사본 묶음이다. 그 위에 2009년 11월 21일 자 기사가 놓여 있다. 루카 모레티의 이름이 적힌 그의 첫 대형 기사다. 리치가 안경을 쓰고 기사를 읽는다.*
+*정오. 루카가 편집국 기록 상자를 연다. 2009년 11월 「일 조르노」 복사본 묶음이다. 그 위에 2009년 11월 21일 자 기사가 놓여 있다. 루카 모레티의 이름이 적힌 그의 첫 대형 기사다. 리치가 안경을 쓰고 기사를 읽는다.*
 
 31. Ricci: (Leggendo il titolo) «L'amico di ghiaccio. A Valdorsa il socio della vittima non versa una lacrima. E i conti della farmacia non tornano.» (Pausa) Firmato: Luca Moretti. (Pausa) Ventun anni.
 32. Luca: (In piedi, vicino alla finestra) Ventuno. (Pausa) Era il mio primo pezzo in pagina. Non in cronaca locale. In pagina nazionale.
@@ -88,7 +88,7 @@
 ---
 
 ### 3장면 (66–100턴)
-*오후 4시, 산시로 서민 아파트 4층, 레나토의 부엌. 식탁 위에 2009년 11월 21일 자 「일 조르노」 원본이 비닐 파일에 담겨 있다. 레나토가 15년 동안 보관해 온 것이다.*
+*오후 4시, 산시로 서민 아파트 4층, 레나토의 부엌. 식탁 위에 2009년 11월 21일 자 「일 조르노」 원본이 비닐 파일에 담겨 있다. 레나토가 17년 동안 보관해 온 것이다.*
 
 66. Renato: (Tirando fuori il giornale dalla busta di plastica, con cura, come una reliquia) Eccolo. (Pausa) Lo tengo nel cassetto delle cose importanti. Con il libretto della pensione. E la foto del matrimonio.
 67. Luca: (Guardando la pagina ingiallita, il suo nome stampato) Papà. Lo hai tenuto tutto questo tempo?
@@ -103,7 +103,7 @@
 76. Renato: Tua madre capiva le persone. Era sarta. (Pausa) Diceva che le persone sono come le stoffe. Quelle che non si stropicciano mai, di solito, sono quelle che si strappano tutte in una volta.
 77. Luca: (Abbassando la testa sulla pagina) Perché non me l'ha mai detto?
 78. Renato: (Dopo un lungo silenzio) Perché eri felice. Avevi ventun anni. Era il tuo primo articolo importante. (Pausa) E perché pensava che la vita te l'avrebbe insegnato da sola. (Pausa) Come insegna tutto.
-79. Luca: (Piano) La vita me lo insegna adesso. Quindici anni dopo. (Pausa) Con una lettera da Bollate.
+79. Luca: (Piano) La vita me lo insegna adesso. Diciassette anni dopo. (Pausa) Con una lettera da Bollate.
 80. Renato: (Prendendogli la mano sopra il giornale) Luca. Cosa ti scrive, quel ragazzo?
 81. Luca: (Dopo un momento) Che l'ho condannato prima del giudice. (Pausa) E che al funerale non piangeva perché la madre gli aveva dato i calmanti. Aveva vomitato tre volte.
 82. Renato: (Chiudendo gli occhi) I calmanti.
@@ -124,7 +124,7 @@
 97. Luca: (Abbracciandolo) Papà.
 98. Renato: (Dandogli una pacca sulla schiena) Vai. Hai una lettera da scrivere. (Pausa) E Luca...
 99. Luca: Sì?
-100. Renato: Scrivila a mano. (Pausa) Lui ti ha scritto a mano. In carcere non hanno i computer. (Pausa) Una lettera a mano si risponde a mano. È educazione. Come timbrare il biglietto.
+100. Renato: Scrivila a mano. (Pausa) Lui ti ha scritto a mano. In carcere non hanno i computer. (Pausa) A una lettera a mano si risponde a mano. È educazione. Come timbrare il biglietto.
 
 ---
 
@@ -139,7 +139,7 @@
 106. Luca: (Alzando gli occhi) V. Come Valdorsa.
 107. Tommaso: Lo penso da stamattina. (Pausa) Sabato vado da Marta. È il primo sabato del mese. Fuori calendario. (Pausa) Le chiedo la trentadue.
 108. Luca: (Guardando il foglio bianco) Tommaso. Tu nel duemilanove eri alla mobile.
-109. Tommaso: (Annuendo lentamente) Ero alla mobile. (Pausa) Valdorsa non era nostra. Era della procura di Pavia. Ma Neri fu mandato giù da Milano per coordinare la polizia giudiziaria. Dicevano che c'era un collegamento con un'indagine sui furti di medicinali. (Pausa) Me lo ricordo perché ero geloso. Era un caso grosso. Lo mandarono lui, non me.
+109. Tommaso: (Annuendo lentamente) Ero alla mobile. (Pausa) Valdorsa non era nostra. Era della procura di Pavia. Ma Neri fu mandato giù da Milano per coordinare la polizia giudiziaria. Dicevano che c'era un collegamento con un'indagine sui furti di medicinali. (Pausa) Me lo ricordo perché ero geloso. Era un caso grosso. Mandarono lui, non me.
 110. Luca: Furti di medicinali?
 111. Tommaso: Così dicevano. (Pausa) Poi non se ne seppe più niente. (Pausa) L'indagine sui medicinali finì in un cassetto. E Mantegazza in carcere.
 112. Luca: (Lentamente) Una farmacia. Dei debiti. Un magazzino davanti alla cascina. (Pausa) E un'indagine sui medicinali che sparisce.
@@ -160,7 +160,7 @@
 127. Tommaso: (Con un mezzo sorriso) Allora tuo padre è un vecchio sbirro anche lui. (Pausa) Buonanotte.
 128. Luca: (Da solo, scrivendo lentamente, con una calligrafia che non usa da anni) «Milano, giovedì tre dicembre duemilaventisei.»
 129. Luca: (Fermandosi. Ricominciando) «Signor Mantegazza.»
-130. Luca: (Scrivendo, a voce bassa, mentre scrive) «Ho ricevuto la sua lettera stamattina. L'ho letta tre volte. La prima da solo. La seconda con la mia direttrice. La terza con mio padre, che conserva il mio articolo del duemilanove in un cassetto, insieme alla foto del suo matrimonio.»
+130. Luca: (A voce bassa, mentre scrive) «Ho ricevuto la sua lettera stamattina. L'ho letta tre volte. La prima da solo. La seconda con la mia direttrice. La terza con mio padre, che conserva il mio articolo del duemilanove in un cassetto, insieme alla foto del matrimonio con mia madre.»
 
 ---
 
@@ -199,7 +199,7 @@
 | ① 원문 | *Il venerdì 13 ottobre 1820 fui arrestato a Milano, e condotto a Santa Margherita.* |
 | ② 출처 | 실비오 펠리코(Silvio Pellico, 1789–1854), 『나의 감옥』(*Le mie prigioni*, 1832) 제1장 첫 문장. |
 | ③ 번역 | 1820년 10월 13일 금요일, 나는 밀라노에서 체포되어 산타 마르게리타로 끌려갔다. |
-| ④ 배경 | 펠리코는 밀라노의 자유주의 잡지 「일 콘칠리아토레」(*Il Conciliatore*)의 편집자로, 카르보나리 비밀결사 혐의를 받아 오스트리아 당국에 체포됐다. 사형을 선고받았다가 감형되어 모라비아의 슈필베르크 요새에서 약 10년을 복역했다. 『나의 감옥』은 수감 생활을 원한이나 정치적 고발 없이 담담하게, 신앙과 인간애로 기록한 회고록이다. 그래서 오히려 오스트리아 제국에는 "전투에서 진 것보다 더 큰 타격"이었다는 말이 있다. 리소르지멘토 시대의 대표적인 책으로 지금도 학교에서 읽는다. 첫 문장의 날짜, 장소, 사건만 적는 건조한 문체가 유명하다. |
+| ④ 배경 | 펠리코는 밀라노의 자유주의 잡지 「일 콘칠리아토레」(*Il Conciliatore*)의 편집자로, 카르보나리 비밀결사 혐의를 받아 오스트리아 당국에 체포됐다. 사형을 선고받았다가 감형되어 모라비아의 슈필베르크 요새에서 약 8년을 복역했다(체포부터 석방까지는 약 10년). 『나의 감옥』은 수감 생활을 원한이나 정치적 고발 없이 담담하게, 신앙과 인간애로 기록한 회고록이다. 그래서 오히려 오스트리아 제국에는 "전투에서 진 것보다 더 큰 타격"이었다는 말이 있다. 리소르지멘토 시대의 대표적인 책으로 지금도 학교에서 읽는다. 첫 문장의 날짜, 장소, 사건만 적는 건조한 문체가 유명하다. |
 | ⑤ 이 화에서의 맥락 | **20턴, 파올로의 편지** / **116–120턴, 루카와 토마소** / **123–128턴, 루카의 답장.** |
 | | 파올로 만테가차(44, 볼라테 15년째)의 편지 첫 문장: "모레티 씨, 당신은 판사보다 먼저 나를 단죄했소." 2009년 11월 21일 「얼음의 친구」를 어머니 집에서 읽었을 때 그는 아직 피의자도 아니었다. 다음 날 광장 바에서 아무도 인사하지 않았고, 1주 뒤 TV, 3개월 뒤 피의자, 1년 반 뒤 감옥이었다. 장례식에서 울지 않은 이유는 어머니가 아침에 준 진정제 때문이었다(세 번 토했다). "'얼음의 친구'는 '진정제를 먹은 친구'보다 더 좋은 제목이었다."(18턴) 그는 펠리코를 읽으며 15년째 아무도 미워하지 않으려 하지만 아직 못 했다. 요구는 하나다. "2009년에 하지 않은 그것, 직접 와서 질문 하나를 해 달라."(22턴) 추신: **시로니가 2014년 볼라테로 그를 찾아와 "14일 밤 정말 어디 있었나"라고 물었다. 두려워서 답하지 않았다. 지금이라면 답하겠다.** |
 | | 루카가 답장을 쓰는 방식이 펠리코의 첫 문장이다. 토마소의 조언: "날짜, 장소, 무슨 일이 있었는지. 나머지는 따라온다."(123턴) 리치의 원칙: "약속하지 마라, 질문 하나만. 사실 전의 사과는 또 하나의 제목이다."(62–64턴) 레나토의 원칙: "손으로 온 편지에는 손으로 답한다."(100턴) 답장은 "밀라노, 2026년 12월 3일 목요일"로 시작한다(128턴). |
@@ -215,12 +215,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ci ha messo (6), ho letto (14, 20), lei ha scritto… Io l'ho letto (14), ero… mi aspettava (16), Non dico che lei mi ha messo (16), è arrivato (16), Ho letto (20), Non ci sono ancora riuscito (20), mi ha creduto (22), non ha fatto (22), Non gliel'ha mai detto? (24), Non me l'ha mai detto (27), L'ho scritto… L'ho visto (34), l'ha passato (38), aveva fatto… aveva chiamato (42), ho fatto condannare… avevo letto… Ha fatto… l'hanno assolto (49), sono andato… Gli ho chiesto… mi ha detto (51), hai contribuito (57), Ho parlato (58), Lo hai tenuto (67), Me l'ha detto (92), Elena mi ha detto (103), Mi ha chiamato (105), non me l'ha mai fatta aprire (105), Me l'ha citato (116), Ho ricevuto… L'ho letta (130), l'hai imparato (134), Sei tornata? — Sono tornata (135–136), l'ha mai aperto (138–139), Ha scritto (142), l'hai pensato (148), Ho visto… ho già scritto (149) / Avevo… Non ero (14), nessuno mi salutava (16), ero già colpevole (16), Era vero (18, 34–35), ero sotto i calmanti (18), Era il mio primo pezzo (32), restava (33), non piangeva (35), c'era (37), era a Roma (38), era in ferie (38), voleva (44, 47), parlavano (42), Ero lì (34, 83), era in cucina. Leggeva (70), capiva… Era sarta… Diceva (76), eri felice. Avevi… Era (78), pensava (78), mi faceva sembrare (83), Avevi ventun anni (88), mi diceva (84), ero alla mobile (108–109), non era nostra (109), Dicevano… c'era (109), ero geloso. Era (109), voleva (118), non usa (128) |
-| 대과거 | Mia madre me li aveva dati… Avevo vomitato (18), Sironi era andato a trovarlo (26), c'era arrivato (28), lo avevo verificato… aveva debiti… aveva firmato… Avevano litigato (44), l'aveva capito (75), Aveva vomitato (81) |
-| 원과거 | Lei scrisse… Non piansi… non scrisse… non me lo chiese (18), fui arrestato (20, 116, 원문), venne… Mi chiese (24), Non gli risposi (24), tornò, lo lesse… Mi chiamò… Mi disse… chiuse (38–40), pensai (42), Cosa ti disse? (37), comprò… Le diede (68), si fermò… Mi disse (70–72), non pianse… non uscì (74), lo disse… richiuse… disse… lo mise (74), Mi disse (86), fu mandato (109), Lo mandarono (109), non se ne seppe… finì (111), fu arrestato (118), scrisse (120) |
-| 미래·전미래 | L'avrà letto (5, 추측), Ci vogliono (58), Verrò… Le farò… ascolterò (131), sapremo (140), quando avrai sistemato (96, 전미래), vado (107, 현재로 미래) |
+| 근과거·반과거 | Ci ha messo (6), ho letto (14, 20), lei ha scritto… Io l'ho letto (14), ero… mi aspettava (16), Non dico che lei mi ha messo (16), è arrivato (16), Ho letto (20), Non ci sono ancora riuscito (20), mi ha creduto (22), non ha fatto (22), Non gliel'ha mai detto? (24), Non me l'ha mai detto (27), L'ho scritto… L'ho visto (34), l'ha passato (38), ho fatto condannare… avevo letto… Ha fatto… l'hanno assolto (49), sono andato… Gli ho chiesto… mi ha detto (51), hai contribuito (57), Ho parlato (58), Lo hai tenuto (67), Me l'ha detto (92), Elena mi ha detto (103), Mi ha chiamato (105), non me l'ha mai fatta aprire (105), Me l'ha citato (116), Ho ricevuto… L'ho letta (130), l'hai imparato (134), Sei tornata? — Sono tornata (135–136), l'ha mai aperto (138–139), Ha scritto (142), l'hai pensato (148), Ho visto… ho già scritto (149) / Avevo… Non ero (14), nessuno mi salutava (16), ero già colpevole (16), Era vero (18, 34–35), ero sotto i calmanti (18), Era il mio primo pezzo (32), restava (33), non piangeva (35), c'era (37), era a Roma (38), era in ferie (38), aveva debiti (44), voleva (44, 47), parlavano (42), Ero lì (34, 83), era in cucina. Leggeva (70), capiva… Era sarta… Diceva (76), eri felice. Avevi… Era (78), pensava (78), mi faceva sembrare (83), Avevi ventun anni (88), mi diceva (84), ero alla mobile (108–109), non era nostra (109), Dicevano… c'era (109), ero geloso. Era (109), voleva (118) |
+| 대과거 | Mia madre me li aveva dati… Avevo vomitato (18), Sironi era andato a trovarlo (26), c'era arrivato (28), lo avevo verificato… aveva firmato… Avevano litigato (44), aveva fatto… aveva chiamato (42), l'aveva capito (75), Aveva vomitato (81) |
+| 원과거 | Lei scrisse… Non piansi… non scrisse… non me lo chiese (18), fui arrestato (20, 116, 원문), venne… Mi chiese (24), Non gli risposi (24), tornò, lo lesse… Mi chiamò… Mi disse… chiuse (38–40), pensai (42), Cosa ti disse? (37), comprò… Le diede (68), si fermò… Mi disse (70–72), non pianse… non uscì (74), lo disse… richiuse… disse… lo mise (74), Mi disse (86), fu mandato (109), Mandarono (109), non se ne seppe… finì (111), fu arrestato (118), scrisse (120) |
+| 미래·전미래 | L'avrà letto (5, 추측), Verrò… Le farò… ascolterò (131), sapremo (140), quando avrai sistemato (96, 전미래), vado (107, 현재로 미래) |
 | 조건법 현재·과거 | risponderei (24), Neanch'io ci riuscirei (121) / Te l'avrei cerchiato (35), te l'avrebbe insegnato (78) |
 | 접속법 4시제 | (현재) Voglio che tu gli prometta (62) / (과거) Non credo che tu l'abbia fatto (47) / (반과거) come se fosse ieri (70) / (대과거) anche se lui avesse ucciso (55) |
 | 가정문 | 1형: Se Paolo è innocente, nessuna scusa gli ridà (53), E se è colpevole? — Se è colpevole, il tuo titolo era sbagliato (54–55), Se sono rotte, non ha i soldi. Se sono nuove, è un furbo (86), Se la bolla 0047 è lì, sapremo (140) / 혼합: «Uomo di ghiaccio» era sbagliato anche se lui avesse ucciso (55) |
 | 명령법 | tu: Resta (8), Continua (17), Non promettergli (62), Non scrivergli (64), Vai (90, 98), guardagli (92, 125), Scrivila (100), Entra (102), Comincia (123), Dimmi (137), Non concludere (113) / Lei: Mi faccia… scriva (22) |
-| 기타 | 수동태 fui arrestato… condotto (20), fu mandato (109), è finito (138) / si 구문 non si stropicciano… si strappano (76), si guardano (88), si risponde (100), non se ne seppe (111), si chiede (58), non si conclude (113) / 제룬디오 Posando (1, 20, 25), Guardando (2, 29, 61, 67, 108, 149), Prendendo (6, 20, 24, 124), girandola (6), Sedendosi (9, 46, 70, 103), Aprendo (10), tirando (10), leggendo (10, 31, 138, 144), fermandosi (10, 71), Continuando (14, 16, 22, 33, 140), Chiudendo (19, 82, 135), Leggendo (18, 43), Avvicinandosi (44), indicando (44), Alzando (50, 89, 106), Entrando (58, 103), Alzandosi (62, 123, 137), rimettendosi (62), Tirando (66), Abbassando (77), Prendendogli (80), Scuotendo (86, 105), Piegando… rimettendolo (93), Abbracciandolo (97), Dandogli (98), Annuendo (109), Indicando (115), mettendogli (123), Fermandosi (126, 143), scrivendo (128, 130), Ricominciando (129), Rileggendo (131), Mostrandogli (136), Respirando (147), Spegnendo… lasciando (150) / 간접화법 Dicevano che c'era un collegamento (109), Fabbri dice che è la sigla (146), Paolo dice che ci prova (120), Mi disse: «…» (72, 86) / 결합대명사 me li aveva dati (18), me lo chiese (18), gliel'ha mai detto (24), me l'ha mai detto (27), Te l'avrei cerchiato (35), le dice (51), te l'avrebbe insegnato (78), me lo insegna (79), Me l'ha detto (92), me l'ha mai fatta aprire (105), Me l'ha citato (116), ci riuscirei (121) |
+| 기타 | 수동태 fui arrestato… condotto (20), fu mandato (109) / si 구문 non si stropicciano… si strappano (76), si guardano (88), si risponde (100), non se ne seppe (111), si chiede (58), non si conclude (113) / 제룬디오 Posando (1, 20, 25), Guardando (2, 29, 61, 67, 108, 149), Prendendo (6, 20, 24, 124), girandola (6), Sedendosi (9, 46, 70, 103), Aprendo (10), tirando (10), leggendo (10, 31, 138, 144), fermandosi (10, 71), Continuando (14, 16, 22, 33, 140), Chiudendo (19, 82, 135), Leggendo (18, 43), Avvicinandosi (44), indicando (44), Alzando (50, 89, 106), Entrando (58, 103), Alzandosi (62, 123, 137), rimettendosi (62), Tirando (66), Abbassando (77), Prendendogli (80), Scuotendo (86, 105), Piegando… rimettendolo (93), Abbracciandolo (97), Dandogli (98), Annuendo (109), Indicando (115), mettendogli (123), Fermandosi (126, 143), scrivendo (128, 130), Ricominciando (129), Rileggendo (131), Mostrandogli (136), Respirando (147), Spegnendo… lasciando (150) / 간접화법 Dicevano che c'era un collegamento (109), Fabbri dice che è la sigla (146), Paolo dice che ci prova (120), Mi disse: «…» (72, 86) / 결합대명사 me li aveva dati (18), me lo chiese (18), gliel'ha mai detto (24), me l'ha mai detto (27), Te l'avrei cerchiato (35), te l'avrebbe insegnato (78), me lo insegna (79), Me l'ha detto (92), me l'ha mai fatta aprire (105), Me l'ha citato (116) |

@@ -48,7 +48,7 @@
 27. Elena: E la pubblicazione?
 28. Testori: Il pubblico ministero non si oppone. Ha detto testualmente: «Il documento è stato acquisito. La sua diffusione non pregiudica le indagini.» (Pausa) E Alessia vuole che la vediate. Ve la mando adesso. Con una sua dichiarazione firmata. Con il suo nome.
 29. Luca: Con il suo nome?
-30. Testori: Ha detto: «Ieri un uomo ha detto in televisione che sono fragile. Oggi voglio che si sappia come mi chiamo.»
+30. Testori: Ha detto: «Ieri un uomo ha detto davanti a una telecamera che sono fragile. Oggi voglio che si sappia come mi chiamo.»
 31. Davide: (Guardando lo schermo, dove arriva la mail) Arrivata. (Apre la foto. Tutti si avvicinano. L'immagine è un po' mossa, ma leggibile: un tavolo di cucina, fogli bianchi, una penna, l'angolo di un piatto)
 32. Leo: Si legge?
 33. Davide: (Ingrandendo) Si legge. Intestazione: «Studio Fiduciario Brera S.r.l. — Mandato fiduciario di amministrazione.» Sotto: «Il fiduciante conferisce alla società fiduciaria l'incarico di intestare a proprio nome, ma per conto del fiduciante, i seguenti beni.»
@@ -106,7 +106,7 @@
 79. Luca: L'ha consegnato alla procura la sua assistente. Alessia. Con il suo nome. La ragazza che ieri, davanti a una telecamera, lei ha chiamato «fragile».
 80. Lanzani: (La voce che si incrina) Alessia... (Si ferma. Guarda il suo portavoce, che gli fa segno di smettere)
 81. Giornalista 3: Consigliere, conferma o smentisce di essere il fiduciante?
-82. Giornalista: Consigliere, ha mai dichiarato quelle quote nella sua dichiarazione patrimoniale?
+82. Giornalista: Consigliere, ha mai indicato quelle quote nella sua dichiarazione patrimoniale?
 83. Giornalista 2: Si dimetterà dalla presidenza della commissione?
 84. Lanzani: (Raccogliendo i fogli, con le mani che tremano) Non rispondo. I miei legali... La conferenza è finita. (Scende dal palco, circondato dai collaboratori)
 85. Giornalista 3: (Inseguendolo) Consigliere! Consigliere!
@@ -114,10 +114,10 @@
 87. Tommaso: (Arrivandogli accanto, piano) Non lo segui?
 88. Luca: No. Tre domande e via. L'ha detto Elena.
 89. Leo: (Spegnendo la telecamera, con gli occhi lucidi) Ho tutto. Dall'inizio alla fine.
-90. Collega: (La giornalista d'agenzia del giorno prima, avvicinandosi a Luca) Moretti. Il documento. Ce lo mandate?
+90. Collega: (Il giornalista d'agenzia del giorno prima, avvicinandosi a Luca) Moretti. Il documento. Ce lo mandate?
 91. Luca: Fra mezz'ora è sul nostro sito. Con la foto, il bilancio di Falco e la dichiarazione firmata di Alessia. Potete citarci.
 92. Collega: (Con un mezzo sorriso) Siete un giornale piccolo.
-93. Luca: Undicimila abbonati, un mese fa. Quattordicimila oggi.
+93. Luca: Undicimila abbonati, un mese fa. Oggi più di quindicimila.
 94. Collega: Piccolo, ma rumoroso.
 95. Tommaso: (Prendendo Luca per un braccio, guidandolo verso l'uscita) Andiamo. Prima che qualcuno si ricordi che hai una scorta e io ho sessant'anni.
 96. Luca: Cinquantasei.
@@ -190,7 +190,7 @@
 
 ---
 
-> **2부 MATTONI 끝.** 다음은 3부 IL PIRELLONE(주청사): D-60, 주지사 선거. 미래 산업 '롬바르디아 드론 밸리' 공약은 누구의 표가 되는가.
+> **2부 MATTONI 끝.** 다음은 3부 IL PIRELLONE(주의회 건물): D-60, 주지사 선거. 미래 산업 '롬바르디아 드론 밸리' 공약은 누구의 표가 되는가.
 
 ---
 

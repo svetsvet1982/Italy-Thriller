@@ -104,12 +104,12 @@
 74. Andrea: (Guardando la madre) È vero, mamma?
 75. Livia: (Gli occhi sul tablet, la voce sintetica) «V-E-R-O. (Pausa) M-E-N-O D-O-L-O-R-E.»
 76. Andrea: (Con un sorriso stanco) Meno dolore.
-77. Livia: (Dopo un momento, gli occhi che si fermano sul cappotto grigio appeso alla sedia, poi tornano al tablet) «D-O-V-E-'-I-L B-L-U?»
+77. Livia: (Dopo un momento, gli occhi che si fermano sul cappotto grigio appeso alla sedia, poi tornano al tablet) «D-O-V-'-È I-L B-L-U?»
 78. Andrea: (Sorpreso, poi con una mezza risata) Il blu. (Pausa) Te ne accorgi sempre. (Pausa) È in tintoria. (Pausa) Si è macchiato.
 79. Livia: (Fissandolo, senza muovere gli occhi per un lungo momento. Poi) «D-I C-O-S-A?»
 80. Andrea: (Dopo un silenzio, guardando il lago) Di una cosa che non va via facilmente.
 81. Teodora: (Dalla finestra, senza girarsi) In Romania la mia nonna diceva: (Pausa) il vino si toglie con il sale. (Pausa) Il sangue con l'acqua fredda. (Pausa) Le bugie con niente. (Pausa) Restano.
-82. Andrea: (Girandosi verso di lei, con una specie di sorriso) La sua nonna era molto saggia, Teodora.
+82. Andrea: (Girandosi verso di lei, con una specie di sorriso) Sua nonna era molto saggia, Teodora.
 83. Teodora: (Piegando un asciugamano) Era molto povera. (Pausa) I poveri sono saggi per forza. (Pausa) Non hanno i soldi per la tintoria.
 84. Brioschi: (Bussando ed entrando, con una cartellina in mano, il solito sorriso professionale) Signor Visconti. (Pausa) Che fortuna trovarla. (Pausa) Le devo dire una cosa. (Pausa) Una formalità.
 85. Andrea: (Alzandosi) Mi dica.
@@ -128,7 +128,7 @@
 98. Livia: (Lettera per lettera) «A-N-C-H-E S-E C-O-S-T-A-V-A.»
 99. Andrea: (Alzando la testa, piano) Gli è costato il cuore, mamma.
 100. Livia: (Dopo un lungo momento, con gli occhi che sorridono) «N-O. (Pausa) I-L C-U-O-R-E G-L-I S-I È F-E-R-M-A-T-O. (Pausa) L-U-I N-O. (Pausa) L-U-I H-A F-R-E-N-A-T-O.»
-101. Teodora: (Dalla finestra, girata verso il lago, piano, quasi a se stessa) La sua mamma è più forte di tutti noi, signor Andrea.
+101. Teodora: (Dalla finestra, girata verso il lago, piano, quasi a se stessa) Sua mamma è più forte di tutti noi, signor Andrea.
 102. Andrea: (Rimettendosi in piedi, prendendo il cappotto grigio, sentendo il peso della busta nella tasca) Lo è sempre stata.
 103. Livia: (Mentre lui si avvia alla porta, gli occhi sul tablet un'ultima volta) «A-N-D-R-E-A.»
 104. Andrea: (Girandosi sulla porta) Sì?
@@ -224,7 +224,7 @@
 | 근과거·반과거 | Mi è piaciuto (6), Mi hai chiesto… Te l'ho detto (7), Avete usato (9), Ti abbiamo chiesto (10), non l'ha ancora visto (13), ha chiuso (17), Non me l'hai mai detto… Non ci hai mai pensato (23), l'ho messo (30), l'ha visto… Ti ha salvato (33), Me l'ha insegnato (36), Hanno costruito… ha cominciato… ha venduto (39), ha fatto in modo (45), Hai imparato (53), Ti ho detto (57), l'ha mai detto… l'ha mai scritto… gli hanno messo (60, 62), ha scritto (63), ti abbiamo scelto (67), Ha detto (73), Si è macchiato (78), ha chiesto (86), è uscita (89), H-O V-I-S-T-O (94), H-A F-E-R-M-A-T-O (96), Gli è costato (99), S-I È F-E-R-M-A-T-O… H-A F-R-E-N-A-T-O (100), L'ha pagata… l'ho messa (107), ho imparato (113), ho volato… mi ha visto (115), ha aperto (119), Le ho fatto leggere… Le è piaciuto… Ha detto (126), L'ho collegato (130), me l'ha data (140), Ho fermato (148) / diceva (8, 81), andavo (7), Pensavo che (7), eri sorpreso (33), facevi… dava (20), spiegava… erano così (23–24), descriveva… consigliava (66), avevano ragione (67), era molto povera (83), C-O-S-T-A-V-A (98), assumeva (126), era (113, 115) |
 | 대과거 | Me l'aveva comprato la mamma (18), Mi avevi detto… Non avevi detto (50) |
 | 원과거 | la scrisse un gesuita tedesco (66) |
-| 미래·전미래 | Lo vedrà (13), Gli insegnerò… potrà (117), Me lo dirai quando sarò bravo (122), non te lo dirò (123), ci saranno (88), Saluta (71) / 전미래 l'avrà fatto qualcun altro… avrai perso (71) |
+| 미래·전미래 | Lo vedrà (13), Gli insegnerò… potrà (117), Me lo dirai quando sarò bravo (122), non te lo dirò (123), ci saranno (88) / 전미래 l'avrà fatto qualcun altro… avrai perso (71) |
 | 조건법 현재·과거 | Ti romperei (122) / l'avrebbe detto (33), l'avrebbe assunto (126), non mi avrebbe dato (140) |
 | 접속법 4시제 | (현재) sembri girato (45), ogni borsa sia (86), Perché resti il mio nome (140) / (과거) Possibile che nessuno gliel'abbia detto? (140) / (반과거) Pensavo che fosse (7), come se parlasse (43), Prima che lo dicesse (35), Se qualcuno dicesse (115), Se lo sapesse (140), S-E M-I V-O-L-E-S-S-E-R-O (94) / (대과거) se te l'avessimo detto (33) |
 | 가정문 | 1형: Se la metto nella valigetta, Leo può dimostrare (138), se uso la chiavetta, il mio nome resta (138), se ti serve un drone… lo prendi (119) / 2형: Se qualcuno dicesse… io devo poter dire (115, 구어), Se lo sapesse, non mi avrebbe dato (140, 혼합) / 3형: se te l'avessimo detto, la tua faccia l'avrebbe detto (33) |

@@ -51,7 +51,7 @@
 
 31. Fabbri: (Leggendo il biglietto attraverso la plastica) «Per il disturbo di ieri e di domani. Tu sei lì dentro. S.» (Pausa, alzando gli occhi) La conosco, questa S. La vedo sui verbali da dieci anni.
 32. Tommaso: Trenta, io.
-33. Fabbri: (Posando il sacchetto) Bertoli. Lei sa cosa mi ha appena raccontato. (Pausa) Ha presentato un confidente a un ufficiale di polizia giudiziaria. Quel confidente ha servito a intercettare illegalmente un giornalista. Lei potrebbe essere indagato.
+33. Fabbri: (Posando il sacchetto) Bertoli. Lei sa cosa mi ha appena raccontato. (Pausa) Ha presentato un confidente a un ufficiale di polizia giudiziaria. Quel confidente è servito a intercettare illegalmente un giornalista. Lei potrebbe essere indagato.
 34. Tommaso: Lo so, dottoressa.
 35. Ricci: Il mio cliente si presenta spontaneamente. Prima di qualunque indagine su di lui. Con le prove contro chi l'ha usato. (Pausa) E con dieci anni di lavoro su un incidente che questa procura ha archiviato in tre settimane.
 36. Fabbri: (Guardando Ricci, poi Tommaso) Avvocato. Lo so cosa vuol dire «spontaneamente». (Pausa) Bertoli, per adesso lei è una persona informata sui fatti. Non un indagato. (Pausa) Se cambierà qualcosa, glielo dirò io. Prima di chiunque.
@@ -76,7 +76,7 @@
 55. Ricci: E lei gli crede?
 56. Fabbri: Credo che sappia meno di quello che vorrebbe. E più di quello che dice. (Pausa) Come tutti quelli che vogliono uno sconto di pena.
 57. Tommaso: (Alzandosi, riprendendo il cappello) Dottoressa. Neri sa che sono qui?
-58. Fabbri: (Guardando la porta chiusa) Neri, da stamattina, è in ferie. (Pausa) Due settimane. Le ha chieste venerdì sera. Alle venti e trenta.
+58. Fabbri: (Guardando la porta chiusa) Neri, da stamattina, è in ferie. (Pausa) Due settimane. Le ha chieste venerdì sera. Alle venti e dieci.
 59. Tommaso: Un'ora e mezza dopo il bar.
 60. Fabbri: (Senza espressione) Un'ora e mezza dopo il bar.
 
@@ -142,7 +142,7 @@
 109. Elena: E Falco in testa. (Pausa) Perché Falco non ha spiato una cassiera. Ha spiato un giornalista che indagava sui suoi contratti militari. Poi il giornalista è morto. (Pausa) E dieci anni dopo ha spiato il giornale che ha ripreso il suo lavoro. E gli ufficiali che comprano i suoi droni.
 110. Tommaso: (Piano) Comincia da Alberto.
 111. Elena: Comincia da Alberto. (Pausa) Senza dire che Falco l'abbia ucciso. Perché non lo sappiamo. (Pausa) Diciamo quello che c'è scritto: quarantottomila euro, duemilaquindici, fascicolo zero-due-zero-tre. E diciamo quando è morto.
-112. Ricci: (Annuendo) Il lettore farà da solo la distanza fra le due date.
+112. Ricci: (Annuendo) Il lettore misurerà da solo la distanza fra le due date.
 113. Davide: (Il telefono della redazione squilla. Guardando il numero) È un numero di Falco. Centralino.
 114. Elena: (Prendendo il telefono, vivavoce) Sala.
 115. Castelli: (Al telefono, voce fredda, precisa, senza saluti) Ingegner Bruno Castelli. Amministratore delegato di Falco Systems. (Pausa) So che avete l'ordinanza. So che c'è il nostro nome. (Pausa) Vi chiamo prima che mi chiamiate voi. Per risparmiarvi la telefonata.
@@ -165,7 +165,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*밤 10시, 리치의 사무실. 리치 혼자 판결 첨부 C를 넘기고 있다. '공급자 지급 내역'이다. 그가 엘레나에게 전화한다.*
+*밤 10시, 리치의 사무실. 리치 혼자 결정문 부록 C를 넘기고 있다. '공급자 지급 내역'이다. 그가 엘레나에게 전화한다.*
 
 131. Ricci: (Al telefono, con la voce tesa) Elena. Sei sola?
 132. Elena: (Al telefono) Sì. Bianca dorme.
@@ -207,7 +207,7 @@
 | | 부록 C(공급자 지급 내역): '서기관'은 스위스 암호 계좌, '유다'는 리구리아 작은 은행 카모글리 지점의 일반 계좌. 2015년 10월부터 2016년 3월까지, 마지막은 2016년 3월 1일 8만 유로(장례식 나흘 전). 9년 공백 뒤 올해 5월부터 다시 월 3천 유로. "그는 진짜로 울었다."(147턴) |
 | ⑥ 언어 포인트 | **loggia**: 원래 '회랑, 주랑'(건축, *la Loggia dei Lanzi*)이었는데 프리메이슨 '지부'라는 뜻이 됐다. *loggia massonica*. |
 | | **lista / elenco**: 둘 다 '명단'이다. *elenco*는 공식적·체계적인 목록(*elenco telefonico*, 전화번호부; *elenco dei committenti*, 의뢰인 목록), *lista*는 더 일상적이다(*lista della spesa*, *lista nera*). |
-| | 사법 어휘: *ordinanza di custodia cautelare*(구속 결정문, 50턴), *depositare alle difese / alle parti*(변호인·당사자에게 공개하다), *persona offesa / parte lesa*(피해자, 50·117턴), *a verbale*(조서에, 52턴), *sconto di pena*(감형, 56턴), *collaborare*(수사 협조하다), *a nostra insaputa*(우리도 모르게, 117턴), *due diligence*(실사), *autorizzata dalla prefettura*(도청 허가를 받은 — 사설탐정 허가 기관, 117턴), *conto cifrato*(번호 계좌, 135턴). |
+| | 사법 어휘: *ordinanza di custodia cautelare*(구속 결정문, 50턴), *depositare alle difese / alle parti*(변호인·당사자에게 공개하다), *persona offesa / parte lesa*(피해자, 50·117턴), *a verbale*(조서에, 52턴), *sconto di pena*(감형, 56턴), *collaborare*(수사 협조하다), *a nostra insaputa*(우리도 모르게, 117턴), *due diligence*(실사), *autorizzata dalla prefettura*(도청(道廳) 허가를 받은 — 사설탐정 허가 기관, 117턴), *conto cifrato*(번호 계좌, 135턴). |
 
 ---
 
@@ -215,12 +215,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | è morto… ho continuato (1), ho fatto… gli ho fatto… Ho presentato (3), ha dato (3), è passato (3), L'ho portato (6), Me l'ha detto (8), gli ha fatto… ci ha lasciati (8), gli hai detto? (9), gli ho chiesto… Mi ha raccontato (10), sei andato (12), ha fatto (12, 28), ha mandato (19), non l'ho scattata (20), Ti ha chiesto (23), ha appena raccontato (33), Ha presentato… ha servito (33), ha archiviato (35), È stata scattata (38), L'ha mandata (38), ha mandato (40), abbiamo arrestato (44), ha chiesto… Ha deciso (46), Ha confermato. Abbiamo trovato (48), è stata depositata (50), ha detto (52), Le ha chieste (58), ha pagato (65, 80, 82), Avete trovato (74), mi ha detto (76), ha spiato (109), ha ripreso (109), ha utilizzato (117), abbiamo mai chiesto… l'ha fatto (117), ha scritto… l'ha programmato (121–122), Ci ha appena detto (124–125), abbiamo letto (133), ha cominciato… ha regalato (143), è morto (111) / lavoravo (1), scriveva… russava… mangiava (10), sapevo… esistesse (12), eri (21), mi chiedeva (23), lo faceva (23), Faceva… Portava (52), lo chiamavano (52), Li pagava… riceveva (54), Spiavano… faceva (64), erano (65), voleva… usciva (67), faceva volare (73), lavorava (81), pagava… scriveva (86), Facevo il liceo… Ricordo (98), conosceva… Era (98), erano… aveva firmato… voleva… era stata iscritta (100), era giusto (102), davano (102), c'era (119, 125), Disegnavo (119), Ero (119), riceveva (135), Piangeva (147), aveva ragione (147) |
+| 근과거·반과거 | è morto… ho continuato (1), ho fatto… gli ho fatto… Ho presentato (3), ha dato (3), è passato (3), L'ho portato (6), Me l'ha detto (8), gli ha fatto… ci ha lasciati (8), gli hai detto? (9), gli ho chiesto… Mi ha raccontato (10), sei andato (12), ha fatto (12, 28), ha mandato (19), non l'ho scattata (20), Ti ha chiesto (23), ha appena raccontato (33), Ha presentato… è servito (33), ha archiviato (35), È stata scattata (38), L'ha mandata (38), ha mandato (40), abbiamo arrestato (44), ha chiesto… Ha deciso (46), Ha confermato. Abbiamo trovato (48), è stata depositata (50), ha detto (52), Le ha chieste (58), ha pagato (65, 80, 82), Avete trovato (74), mi ha detto (76), ha spiato (109), ha ripreso (109), ha utilizzato (117), abbiamo mai chiesto… l'ha fatto (117), ha scritto… l'ha programmato (121–122), Ci ha appena detto (124–125), abbiamo letto (133), ha cominciato… ha regalato (143), è morto (111) / lavoravo (1), scriveva… russava… mangiava (10), sapevo… esistesse (12), eri (21), mi chiedeva (23), lo faceva (23), Faceva… Portava (52), lo chiamavano (52), Li pagava… riceveva (54), Spiavano… faceva (64), erano (65), voleva… usciva (67), faceva volare (73), lavorava (81), pagava… scriveva (86), Facevo il liceo (98), conosceva… Era (98), erano… aveva firmato… voleva… era stata iscritta (100), era giusto (102), davano (102), c'era (119, 125), Disegnavo (119), Ero (119), riceveva (135), Piangeva (147), aveva ragione (147) |
 | 대과거 | gli aveva detto (10), l'aveva fotocopiata (48), aveva firmato… era stata iscritta (100), chi l'aveva scritta (103) |
 | 원과거 | fu lui a chiudere (3), lesse (98), cosa successe? (99), Il governo cadde. Ci fu (100), pubblicarono (101–102), fu una condanna… perse… si tolse… ebbero (102) |
-| 미래·전미래 | Se cambierà… glielo dirò (36), Ne terrò conto (44), Li giudicherà (105), farà (112), arriveranno… Saranno (123), lo saprà (145), gli dirò (150), scriveremo (92) |
+| 미래·전미래 | Se cambierà… glielo dirò (36), Ne terrò conto (44), Li giudicherà (105), misurerà (112), arriveranno… Saranno (123), lo saprà (145), gli dirò (150), scriveremo (92) |
 | 조건법 현재·과거 | Io ti dovrei odiare (12), potrebbe essere indagato (33), non si farebbe fotografare (40), vorrebbe (56) / Neri le avrebbe dato (40), sarebbe stata un'altra (104) |
-| 접속법 4시제 | (현재) Credo che sappia (56), la cosa più difficile che abbia mai fatto (150) / (과거) Senza dire che Falco l'abbia ucciso (111) / (반과거) Come se fosse di un trafficante (3), sapessi… esistesse (12), che io pensassi che lei fosse il Cancelliere (38), chi ha mandato… sapesse che (40), prima che Bertoli parlasse (42), di non sapere chi fossero (54), comprasse (139) / (대과거) Se allora avessero guardato (104) |
+| 접속법 4시제 | (현재) Credo che sappia (56), la cosa più difficile che abbia mai fatto (150) / (과거) Senza dire che Falco l'abbia ucciso (111) / (반과거) Come se fosse di un trafficante (3), esistesse (12), che io pensassi che lei fosse il Cancelliere (38), chi ha mandato… sapesse che (40), prima che Bertoli parlasse (42), di non sapere chi fossero (54), comprasse (139) / (대과거) Se allora avessero guardato (104) |
 | 가정문 | 1형: se non lo saluti, lui capisce. E se lui capisce, chi c'è dietro capisce (28), Se cambierà qualcosa, glielo dirò (36), Se domani pubblicate…, l'Italia legge (104), Se l'agenzia l'ha fatto, l'ha fatto a nostra insaputa (117) / 3형: Se allora avessero guardato chi l'aveva scritta, la storia sarebbe stata un'altra (104) / 구어 반과거: se tu non lo facevi, lo faceva lui (23) |
 | 명령법 | voi: Esercitatevi (30) / Lei: le faccia (119), Non chieda… Chieda (121) / noi: leggiamo (63), facciamo (105) |
-| 기타 | 수동태 È stata scattata (38), è stata depositata (50), era stata iscritta (100), Forniti (117), Pagate (84) / si 구문 come si fa (14), si dimentica (104), Si sente (128) / 제룬디오 Guardando (7, 11, 17, 36, 43, 58, 89, 94, 107, 113, 124, 128, 130, 150), Alzandosi (12, 20, 51, 57), andando (12), Abbracciandolo (14), dandogli (15), Asciugandosi… girandosi (16), Entrando (17, 130), Staccandosi… ricomponendosi (18), sedendosi (22), Annuendo (24, 37, 112), Prendendo (30, 38, 114), chiudendosi (30), Leggendo (31, 64, 65, 73, 77), alzando (31, 52), Posando (33), Aprendo (38, 61), Avvicinando (62), Scorrendo (67, 84), Fermandosi (69), Scendendo (71), Rientrando… togliendosi… avvicinandosi (74), Girando (77), Continuando (79), Chiudendo (95, 129), coprendolo (129), Svegliandosi (134), Piangendo (147), riprendendo (57) / 간접화법 Mi ha raccontato che russava. Che mangiava (10), Dice che Tommaso è il Cancelliere (19), Ballarin ha detto… Che i fornitori interni erano due (52), Ballarin dice di non sapere chi fossero (54) / 결합대명사 ne parliamo (1), Me l'ha detto (8), glielo dirò (36), L'ha mandata (38), Ne terrò conto (44), l'aveva fotocopiata (48), Ce l'abbiamo (62), dircelo (92), Le ha chieste (58) |
+| 기타 | 수동태 È stata scattata (38), è stata depositata (50), era stata iscritta (100), Forniti (117), Pagate (84) / si 구문 come si fa (14), si dimentica (104), Si sente (128) / 제룬디오 Guardando (7, 11, 17, 36, 43, 58, 89, 94, 107, 113, 128, 130, 150), Alzandosi (12, 20, 51, 57), andando (12), Abbracciandolo (14), dandogli (15), Asciugandosi… girandosi (16), Entrando (17, 130), Staccandosi… ricomponendosi (18), sedendosi (22), Annuendo (24, 37, 112), Prendendo (30, 38, 114), chiudendosi (30), Leggendo (31, 64, 65, 73, 77), alzando (31, 52), Posando (33), Aprendo (38, 61), Avvicinando (62), Scorrendo (67, 84), Fermandosi (69), Scendendo (71), Rientrando… togliendosi… avvicinandosi (74), Girando (77), Continuando (79), Chiudendo (95, 129), coprendolo (129), Svegliandosi (134), Piangendo (147), riprendendo (57) / 간접화법 Mi ha raccontato che russava. Che mangiava (10), Dice che Tommaso è il Cancelliere (19), Ballarin ha detto… Che i fornitori interni erano due (52), Ballarin dice di non sapere chi fossero (54) / 결합대명사 ne parliamo (1), Me l'ha detto (8), glielo dirò (36), L'ha mandata (38), Ne terrò conto (44), l'aveva fotocopiata (48), Ce l'abbiamo (62), dircelo (92), Le ha chieste (58) |

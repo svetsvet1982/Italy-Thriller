@@ -15,7 +15,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*7월 12일 월요일 오전 8시 30분. 편집국. 다비데가 국방부의 회신 메일을 띄워 놓았다. 칠판 '하늘' 칸에 바사나 날짜가 넷이다. 레오는 지도 앱으로 바사나 주변을 본다. 기지 둘레에 빨간 비행 금지 구역 표시가 둥글게 그려져 있다.*
+*7월 12일 월요일 오전 8시 30분. 편집국. 다비데가 국방부의 회신 메일을 띄워 놓았다. 칠판 '하늘' 칸에 바사나 날짜가 셋이다. 레오는 지도 앱으로 바사나 주변을 본다. 기지 둘레에 빨간 비행 금지 구역 표시가 둥글게 그려져 있다.*
 
 1. Davide: (Leggendo) «Gentile redazione. (Pausa) In merito alle Sue domande, si comunica che eventuali avvistamenti in prossimità di installazioni militari vengono segnalati alle autorità competenti e gestiti secondo le procedure previste. (Pausa) Per ragioni di sicurezza non è possibile fornire ulteriori dettagli. (Pausa) Cordiali saluti.»
 2. Elena: (Annuendo) Come previsto.
@@ -59,7 +59,7 @@
 34. Luca: (Con un sorriso) Va benissimo.
 35. Ernesta: (Girando le pagine) E a giugno ho cominciato a scrivere un'altra cosa. (Pausa) Guardate. (Pausa) Dieci giugno. (Pausa) Ore ventidue e cinque. (Pausa) «Quattro luci. (Pausa) Sopra la base. (Pausa) Non sono uccelli.»
 36. Leo: (Chinandosi sul quaderno, piano) «Non sono uccelli.»
-37. Ernesta: (Continuando) Diciassette giugno. (Pausa) Ventidue e due. (Pausa) «Quattro luci. Di nuovo.» (Pausa) Ventiquattro giugno. (Pausa) Ventidue e zero. (Pausa) «Quattro luci. Si spostano insieme.» (Pausa) Ventinove giugno. (Pausa) Martedì. (Pausa) Ventidue e dieci. (Pausa) «Quattro luci. Un'ora. Ho fatto il video.»
+37. Ernesta: (Continuando) Diciassette giugno. (Pausa) Ventidue e due. (Pausa) «Quattro luci. Di nuovo.» (Pausa) Ventiquattro giugno. (Pausa) Ventidue in punto. (Pausa) «Quattro luci. Si spostano insieme.» (Pausa) Ventinove giugno. (Pausa) Martedì. (Pausa) Ventidue e dieci. (Pausa) «Quattro luci. Un'ora. Ho fatto il video.»
 38. Tommaso: (Piano) Giovedì, giovedì, giovedì. (Pausa) Poi un martedì.
 39. Ernesta: (Annuendo) Il martedì mi ha sorpreso. (Pausa) Il giovedì ero pronta. (Pausa) Mi sedevo qui alle dieci meno un quarto. (Pausa) Con la coperta sulle gambe.
 40. Elena: (Piano) Da quale parte arrivavano?
@@ -80,8 +80,8 @@
 55. Elena: (Toccando il quaderno) Signora. (Pausa) Possiamo fotografare queste pagine?
 56. Ernesta: (Pensandoci) Le pagine delle luci sì. (Pausa) Quelle degli uccelli no. (Pausa) Quelle sono di mio marito.
 57. Tommaso: (Prendendo la macchina, fotografando solo le pagine di giugno, con cura) Solo le luci.
-58. Ernesta: (Guardando la base, lontana, nel sole di mezzogiorno) Sapete cosa mi fa paura? (Pausa) Non le luci. (Pausa) Le luci sono belle. (Pausa) Mi fa paura che quelli là dentro le hanno viste. (Pausa) Per forza. (Pausa) E non hanno detto niente a nessuno.
-59. Leo: (Piano) Forse le hanno dette a chi dovevano dirle. (Pausa) Spero che le abbiano dette a qualcuno.
+58. Ernesta: (Guardando la base, lontana, nel sole di mezzogiorno) Sapete cosa mi fa paura? (Pausa) Non le luci. (Pausa) Le luci sono belle. (Pausa) Mi fa paura che quelli là dentro le abbiano viste. (Pausa) Per forza. (Pausa) E non hanno detto niente a nessuno.
+59. Leo: (Piano) Forse l'hanno detto a chi dovevano dirlo. (Pausa) Spero che l'abbiano detto a qualcuno.
 60. Ernesta: (Con un sorriso amaro) A chi dovevano. (Pausa) Mio marito ha fatto il militare qui. (Pausa) Nel sessantasei. (Pausa) Diceva che dentro la base c'era un cartello. (Pausa) In latino. (Pausa) «Si vis pacem, para bellum.» (Pausa) Se vuoi la pace, prepara la guerra.
 61. Luca: (Piano) C'è ancora?
 62. Ernesta: Non lo so. (Pausa) Io dentro non ci sono mai entrata. (Pausa) Ma mio marito diceva sempre: «Ernesta, quelli preparano la guerra. (Pausa) La pace la prepariamo noi. (Pausa) Con le galline.»
@@ -94,7 +94,7 @@
 ### 3장면 (66–100턴)
 *낮 12시 40분. 기지 서쪽 철망을 따라 이어진 마리사 본판티(52)의 옥수수 농장. 2m 넘게 자란 옥수수, 관개 수로, 오래된 헛간. 마리사는 작업복과 고무장화 차림으로 트랙터 옆에 서 있다. 개 두 마리. 헛간 그늘에 작업대가 있다.*
 
-66. Marisa: (Pulendosi le mani sui pantaloni) Siete quelli che hanno scritto a Facebook. (Pausa) Marisa B. sono io. (Pausa) B come Bonfanti. (Pausa) Siamo qui dal milleottocentonovanta.
+66. Marisa: (Pulendosi le mani sui pantaloni) Siete quelli che mi hanno scritto su Facebook. (Pausa) Marisa B. sono io. (Pausa) B come Bonfanti. (Pausa) Siamo qui dal milleottocentonovanta.
 67. Elena: (Stringendole la mano) Elena Sala. (Pausa) Il Riflettore.
 68. Marisa: (Guardando i quattro) Quattro giornalisti per quattro lucine. (Pausa) Allora è una cosa seria.
 69. Luca: (Piano) Lei ha scritto che le ha viste ogni giovedì.
@@ -148,7 +148,7 @@
 111. Luca: Colonnello. (Pausa) I droni che sono stati visti erano dell'Aeronautica?
 112. Braga: (Senza esitare) No.
 113. Luca: (Sorpreso dalla rapidità) No?
-114. Braga: (Con calma) No. (Pausa) Questa è una cosa che posso dire. (Pausa) Se fossero stati nostri, non vi avrei ricevuti. (Pausa) Vi avrei fatto una lezione sulle nostre esercitazioni. (Pausa) E vi avrei mandati a casa.
+114. Braga: (Con calma) No. (Pausa) Questa è una cosa che posso dire. (Pausa) Se fossero stati nostri, non vi avrei ricevuti. (Pausa) Vi avrei tenuto una lezione sulle nostre esercitazioni. (Pausa) E vi avrei mandati a casa.
 115. Elena: (Annuendo) Seconda domanda. (Pausa) Avete un'idea di chi li faccia volare?
 116. Braga: (Dopo un momento) Su questo c'è un'indagine. (Pausa) Non nostra. (Pausa) Della magistratura. (Pausa) Non posso dire niente. (Pausa) Neanche se volessi.
 117. Elena: Terza domanda. (Pausa) Quello che è successo a Malpensa il due luglio ha a che fare con Bassana?
@@ -181,7 +181,7 @@
 138. Ruffi: (Guardandolo, poi il reperto, poi di nuovo lui) Lei era in polizia.
 139. Tommaso: (Con un mezzo sorriso) Si vede?
 140. Ruffi: (Annuendo) Ha messo i guanti prima di toccarlo. (Pausa) Gli altri non lo fanno mai.
-141. Sara: (In macchina, in vivavoce, con il rumore del treno dietro) Luca. (Pausa) Ho ricevuto la foto. (Pausa) «PO-118» a pennarello. (Pausa) Su un motore.
+141. Sara: (Al telefono dal treno, in vivavoce in macchina, con il rumore dei binari dietro) Luca. (Pausa) Ho ricevuto la foto. (Pausa) «PO-118» a pennarello. (Pausa) Su un motore.
 142. Luca: (Al volante, piano) Dimmi che non è lo stesso.
 143. Sara: (Dopo un momento) È lo stesso. (Pausa) L'ho fatta vedere a Wang. (Pausa) Senza dirgli dove l'avevamo trovata. (Pausa) Ha guardato la scrittura. (Pausa) Ha detto: «Questa è la mano di Xiaodong.» (Pausa) Il suo modo di fare l'otto. (Pausa) Con il giro in alto più piccolo.
 144. Elena: (Dal sedile accanto, chiudendo gli occhi) Xiaodong.
@@ -221,12 +221,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | hanno risposto (3), Non hanno scritto (5–6), Ha imparato (10), Ha accettato (12–13), Le hai mandate (19), ho lavorato (31), è morto… ho continuato (33), ho cominciato (35), Ho fatto il video (37), mi ha sorpreso (39), non ho scritto… Mi hanno già dato (43), è passata… L'ho vista (45), Avete già visto (52), Ho letto… Mi è piaciuto (54), le hanno viste… non hanno detto (58), ha fatto (60), non ci sono mai entrata (62), hanno scritto (66), ha scritto (69), è caduto (72, 128), L'ho trovato (77), L'ho capito (80), non l'ha portato (81), ve l'ho detto (84), ho fatto (87), è stato trovato (85), abbiamo già visto (99), ha scritto (107, 122), L'ho visto (109), sono stati visti (111), ho risposto (118), abbiamo visto (119), non abbiamo mandato (125–126), Avete fatto bene (131), Ha messo (140), Ho ricevuto (141), L'ho fatta vedere… Ha guardato… Ha detto (143), è caduto (146) / ci mette (3), era (4, 77), volavano (9), guardava… Scriveva (33), Il giovedì ero pronta. Mi sedevo (39), arrivavano (40), se ne andavano (41), la luna era piena (45), diceva (47, 60, 62, 64, 133), Avevamo… davamo (64), Aveva ragione (65), passavano… salivano… andavano (70), Partivano (71), partivano (72), Era piantato (77), Non lo sapevo (129), Volevamo (130), era pilota (133), Lei era in polizia (138), faceva… Non sapeva (146), L'avevamo dimenticato (150) |
+| 근과거·반과거 | hanno risposto (3), Non hanno scritto (5–6), Ha imparato (10), Ha accettato (12–13), Le hai mandate (19), ho lavorato (31), è morto… ho continuato (33), ho cominciato (35), Ho fatto il video (37), mi ha sorpreso (39), non ho scritto… Mi hanno già dato (43), è passata… L'ho vista (45), Avete già visto (52), Ho letto… Mi è piaciuto (54), non hanno detto (58), ha fatto (60), non ci sono mai entrata (62), hanno scritto (66), ha scritto (69), è caduto (72, 128), L'ho trovato (77), L'ho capito (80), non l'ha portato (81), ve l'ho detto (84), ho fatto (87), è stato trovato (85), abbiamo già visto (99), ha scritto (107, 122), L'ho visto (109), sono stati visti (111), ho risposto (118), abbiamo visto (119), non abbiamo mandato (125–126), Avete fatto bene (131), Ha messo (140), Ho ricevuto (141), L'ho fatta vedere… Ha guardato… Ha detto (143), è caduto (146) / ci mette (3), era (4, 77), volavano (9), guardava… Scriveva (33), Il giovedì ero pronta. Mi sedevo (39), arrivavano (40), se ne andavano (41), la luna era piena (45), diceva (47, 60, 62, 64, 133), Avevamo… davamo (64), Aveva ragione (65), passavano… salivano… andavano (70), Partivano (71), partivano (72), Era piantato (77), Non lo sapevo (129), Volevamo (130), era pilota (133), Lei era in polizia (138), faceva… Non sapeva (146) |
 | 대과거 | dove l'avevamo trovata (143), L'avevamo dimenticato (150) |
 | 원과거 | la scrisse… non lo ascoltò (122) |
 | 미래·전미래 | Lo saprai… sarà il momento (24), sarà «non posso dirlo» (22), Mi scuserete (103), potrà dire (105) / 전미래 Quando avrete finito…, ci chiamerete? (137) |
-| 조건법 현재·과거 | non avrei bisogno (82), le direi… le darei (109) / avrebbero scritto (6), non vi avrei ricevuti… Vi avrei fatto… vi avrei mandati (114), avrei dovuto… avremmo perso (131) |
-| 접속법 4시제 | (현재) prima che me lo chieda (7), Qualsiasi cosa che non sia (30), chi li faccia volare (115), chi prepara la guerra debba sapere (124) / (과거) Spero che le abbiano dette (59) / (반과거) Se avessi un'azienda (82), Se le dicessi (109), Neanche se volessi (116), Volevamo che lo sapesse… Prima che lo leggesse (130) / (대과거) Se non ci fosse stato niente (6), Se fossero stati nostri (114), Se l'aveste portato a me (131) |
+| 조건법 현재·과거 | non avrei bisogno (82), le direi… le darei (109) / avrebbero scritto (6), non vi avrei ricevuti… Vi avrei tenuto… vi avrei mandati (114), avrei dovuto… avremmo perso (131) |
+| 접속법 4시제 | (현재) prima che me lo chieda (7), Qualsiasi cosa che non sia (30), chi li faccia volare (115), chi prepara la guerra debba sapere (124) / (과거) le abbiano viste (58), Spero che l'abbiano detto (59) / (반과거) Se avessi un'azienda (82), Se le dicessi (109), Neanche se volessi (116), Volevamo che lo sapesse… Prima che lo leggesse (130) / (대과거) Se non ci fosse stato niente (6), Se fossero stati nostri (114), Se l'aveste portato a me (131) |
 | 가정문 | 1형: se un giorno qualcuno dice…, c'è scritto (9), Se lo porto ai carabinieri, vengono qui (82), Se è quello che penso (75) / 2형: se avessi un'azienda grande, non avrei bisogno (82), Se le dicessi…, le direi… le darei (109) / 3형: Se non ci fosse stato niente, avrebbero scritto (6), Se fossero stati nostri, non vi avrei ricevuti (114), Se l'aveste portato a me, avrei dovuto… avremmo perso (131) |
 | 명령법 | tu: Aspetta (91), Non toccare. Guarda (93), Dimmi (142) / Lei: Ce la dica (44), Prego (105), Dica (127), Firmi (136) / voi: Guardate (35), scrivete (54), Venite (74), Fate voi (84), Portatelo (88), Portatemi (28) / noi: Andiamo (27) |
-| 기타 | 수동태 vengono segnalati… gestiti (1, 107), è stato trovato (85), sono stati visti (111) / si 구문 si comunica (1), si timbra… si consegna (31), si vedono (70), si fa (85), Si vede (119, 139) / 제룬디오 Leggendo (1, 95), Annuendo (2, 5, 6, 10, 13, 37, 47, 51, 70, 76, 90, 105, 115, 122, 140), Girando (7, 35), Andando (11, 74), Guardandolo (15, 84), Prendendo (19, 24, 32, 57), Ridendo (25, 63), Fermandosi (26, 92), Chiudendo (27, 54, 125, 144), Versando (31), Sedendosi, aprendo (33), Chinandosi (36, 91, 94), Continuando (37), Indicando (41, 70), Guardando (42, 50, 58, 68, 71, 88, 100, 120, 124, 129, 133, 138, 147, 150), Abbassando (45, 65), Toccando (55), Pensandoci (56), fotografando (57), Pulendosi (66), Stringendole (67), facendo (74), camminando (75), togliendo (77), Avvicinandosi (78), mettendosi (90), puntando (94), Tendendo (101), Stringendogliela (102), Mostrando (104), Aprendo (106, 149), Scrivendo (110, 136), Girandosi (120), Tornando, rimettendosi (135), rileggendo (136), Firmando (137) / 간접화법 Diceva che dentro la base c'era (60), lui diceva che la pace comincia (64), Ha detto: «…» (143) / 결합대명사 me lo chieda (7), te lo chiede (8), Ce la dica (44), ce ne sono (47), ve l'ho detto (84), me lo garantisce (86), me la fanno (118), ce lo diciate (137), Stringendogliela (102) |
+| 기타 | 수동태 vengono segnalati… gestiti (1, 107), è stato trovato (85), sono stati visti (111) / si 구문 si comunica (1), si timbra… si consegna (31), si vedono (70), si fa (85), Si vede (119, 139) / 제룬디오 Leggendo (1, 95), Annuendo (2, 5, 6, 10, 13, 39, 47, 51, 70, 76, 90, 105, 115, 122, 140), Girando (7, 35), Andando (11, 74), Guardandolo (15, 84), Prendendo (19, 24, 32, 57), Ridendo (25, 63), Fermandosi (26, 92), Chiudendo (27, 54, 125, 144), Versando (31), Sedendosi, aprendo (33), Chinandosi (36, 91, 94), Continuando (37), Indicando (41, 70), Guardando (42, 50, 58, 68, 71, 88, 100, 120, 124, 129, 133, 138, 147, 150), Abbassando (45, 65), Toccando (55), Pensandoci (56), fotografando (57), Pulendosi (66), Stringendole (67), facendo (74), camminando (75), togliendo (77), Avvicinandosi (78), mettendosi (90), puntando (94), Tendendo (101), Stringendogliela (102), Mostrando (104), Aprendo (106, 149), Scrivendo (110, 136), Girandosi (120), Tornando, rimettendosi (135), rileggendo (136), Firmando (137) / 간접화법 Diceva che dentro la base c'era (60), lui diceva che la pace comincia (64), Ha detto: «…» (143) / 결합대명사 me lo chieda (7), te lo chiede (8), Ce la dica (44), ce ne sono (47), ve l'ho detto (84), me lo garantisce (86), me la fanno (118), ce lo diciate (137), Stringendogliela (102) |

@@ -46,7 +46,7 @@
 
 26. Pagnoncelli: (Aprendo la porta) Lei è il signor Rizzi? Più giovane di quanto pensassi. E lei è Moretti. Entrate, entrate. Attenti al gatto, si chiama Catasto.
 27. Luca: (Scavalcando un gatto grigio) Catasto?
-28. Pagnoncelli: Ho dato a lui il nome dell'unica istituzione italiana che non mi ha mai deluso. (Indicando il tavolo coperto di carte) Ho stampato la perizia. Centoquaranta pagine. L'ho letta tre volte, con la matita rossa.
+28. Pagnoncelli: Gli ho dato il nome dell'unica istituzione italiana che non mi ha mai deluso. (Indicando il tavolo coperto di carte) Ho stampato la perizia. Centoquaranta pagine. L'ho letta tre volte, con la matita rossa.
 29. Davide: (Guardando i fogli pieni di segni rossi) Vedo.
 30. Pagnoncelli: Sedetevi. Vi spiego come si stima un terreno. Poi vi spiego come si stima un terreno quando qualcuno vuole un certo prezzo.
 31. Luca: C'è differenza?
@@ -115,7 +115,7 @@
 88. Luca: Me l'avevi già raccontato cento volte, papà.
 89. Renato: E te lo racconto la centunesima. La sera della prima partita della Germania, il tram era così pieno che un tifoso tedesco viaggiò sul gradino, attaccato alla porta, cantando. Io lo lasciai fare. Era una festa. (Pausa) Quello stadio lo abbiamo pagato noi. Con le tasse. Era nostro.
 90. Gianni: E adesso è di una «cordata». Neanche sappiamo chi è.
-91. Davide: Noi lo stiamo cercando di sapere.
+91. Davide: Noi stiamo cercando di saperlo.
 92. Ermes: E quando l'avrete scoperto, cosa cambia? Lo stadio è venduto.
 93. Luca: Forse niente. O forse, se il prezzo era sbagliato, qualcuno deve risponderne.
 94. Renato: (Al figlio) Sai cosa mi fa più rabbia? Non lo stadio. Lo stadio è vecchio, un giorno dovevano buttarlo giù. Mi fa rabbia che nessuno qui si sia arrabbiato.
@@ -159,7 +159,7 @@
 126. Luca: Tre persone diverse. Tre ruoli diversi. Lo stesso cliente.
 127. Leo: È come una partita in cui l'arbitro, il guardalinee e il VAR sono pagati dalla stessa squadra.
 128. Elena: (Ridendo, nonostante tutto) Leo, il calcio come metafora è vietato in questa redazione. Ma questa volta te la lascio.
-129. Luca: Tuo padre ha detto una cosa, oggi. Il mio, intendo. Che nessuno si è arrabbiato. Che se gli avessero tolto cento euro dalla pensione, sarebbero scesi in piazza.
+129. Luca: Mio padre ha detto una cosa, oggi. Che nessuno si è arrabbiato. Che se gli avessero tolto cento euro dalla pensione, sarebbero scesi in piazza.
 130. Elena: (Dopo un momento) Machiavelli lo scrisse nel Principe. Capitolo diciassette. «Li uomini sdimenticano più presto la morte del padre che la perdita del patrimonio.»
 131. Leo: Che vuol dire?
 132. Elena: Che la gente dimentica prima la morte del proprio padre che la perdita dei propri soldi. Machiavelli lo diceva per consigliare il principe: non toccare mai la roba dei tuoi sudditi, perché non te lo perdoneranno mai.

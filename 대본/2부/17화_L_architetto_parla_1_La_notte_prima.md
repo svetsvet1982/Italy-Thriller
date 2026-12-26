@@ -72,13 +72,13 @@
 51. Cristina: Io non sono Enea, io non sono Paolo.
 52. Sormani: Enea, nell'Eneide, scese vivo agli inferi per parlare con suo padre. San Paolo fu portato in cielo, ancora vivo. Erano due eroi, due scelti da Dio. E Dante dice: perché io? Chi me lo concede? Io non sono un eroe. Sono solo un uomo.
 53. Cristina: E Virgilio cosa gli risponde?
-54. Sormani: Gli risponde che ha paura per viltà. E che in cielo tre donne si sono preoccupate per lui. La Madonna, Santa Lucia, Beatrice. Che l'hanno mandato a prenderlo. Che qualcuno, lassù, ha bisogno che lui faccia quel viaggio.
+54. Sormani: Gli risponde che ha paura per viltà. E che in cielo tre donne si sono preoccupate per lui. La Madonna, Santa Lucia, Beatrice. Che hanno mandato Virgilio a prenderlo. Che qualcuno, lassù, ha bisogno che lui faccia quel viaggio.
 55. Cristina: (Con un sorriso amaro) E chi sono le tue tre donne, Giovanni?
 56. Sormani: (Pensando) Una signora di ottantun anni con le lenzuola. Una giornalista che mi ha detto di andare prima dal magistrato e poi da lei. (Pausa) E una bambina di dodici anni che stasera ha detto «ah».
 57. Cristina: (Girandosi verso la finestra, le spalle che tremano) Non è giusto.
 58. Sormani: No. Non è giusto. (Si avvicina, ma non la tocca) Cristina. Io non sono Enea. Io non sono Paolo. Sono un architetto che ha detto sì troppe volte. Ma se domani non parlo, a Margherita cosa dico, fra dieci anni? Che suo padre ha disegnato una torre e ha chiuso gli occhi?
 59. Cristina: (Senza girarsi) Le dici che ha pagato il mutuo.
-60. Sormani: Lo so che lo pensi. Ma non credo che tu l'abbia mai pensato davvero.
+60. Sormani: Lo so che lo dici. Ma non credo che tu l'abbia mai pensato davvero.
 61. Cristina: (Girandosi, con le lacrime) Non sai cosa penso. Penso a quella macchina. Quella del giornalista. Saltata in aria. L'ho vista al telegiornale. E ho pensato: e se fosse la nostra?
 62. Sormani: (Prendendole le mani) Il magistrato mi ha detto che sono un testimone. Che, se succede qualcosa, possono proteggerci.
 63. Cristina: «Possono.» Non «devono».

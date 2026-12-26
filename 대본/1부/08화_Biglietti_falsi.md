@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 · 제보 (1–20턴)
-*수요일 아침, 편집국. 레오가 지난밤 주파수 스캐너로 들은 내용을 보고한다. 이어 엘레나가 독자 제보 메일 한 통을 읽는다.*
+*목요일 아침, 편집국. 레오가 지난밤 주파수 스캐너로 들은 내용을 보고한다. 이어 엘레나가 독자 제보 메일 한 통을 읽는다.*
 
 1. Leo: (Con le occhiaie) Allora. Ieri notte ho registrato tre voli. Alle undici e dieci, a mezzanotte e mezza e all'una e cinquanta.
 2. Luca: Tutti verso San Vittore?
@@ -30,10 +30,10 @@
 14. Davide: E il drone grande?
 15. Elena: Il drone grande vola anche senza di te per un giorno. Questa è una storia piccola che si chiude in una settimana. Ci fa bene chiuderne una, ogni tanto.
 16. Tommaso: Ha ragione. Le inchieste lunghe ti mangiano vivo, se non ne chiudi una piccola ogni tanto.
-17. Luca: Io resto sul parcheggio con Tommaso. E domani...
-18. Elena: Domani Sara comincia al chiosco, lo so. Il piano di sicurezza di Tommaso l'ho firmato stamattina.
-19. Sara: (Sorridendo) Allora oggi faccio la giornalista gentile, e domani la barista che non capisce niente di calcio.
-20. Elena: Esatto. Due ruoli in due giorni. Il teatro ti sarà servito a qualcosa.
+17. Luca: Io resto sul parcheggio con Tommaso. E sabato...
+18. Elena: Sabato Sara comincia al chiosco, lo so. Il piano di sicurezza di Tommaso l'ho firmato stamattina.
+19. Sara: (Sorridendo) Allora oggi faccio la giornalista gentile, e sabato la barista che non capisce niente di calcio.
+20. Elena: Esatto. Due ruoli in tre giorni. Il teatro ti sarà servito a qualcosa.
 
 ---
 
@@ -226,7 +226,7 @@
 | 원과거 | venne (29), Partimmo (31), Entrai, ci rimasi, andai (33), lo vidi, segnò, mi abbracciarono (35) |
 | 미래·전미래 | non li rivedrò (11), Lo farò (120) / Quelli che… saranno il doppio (87, 추측), i miei quattrocento euro saranno stati spesi bene (78, 134) |
 | 조건법 현재·과거 | consiglierebbe (107), potrebbe essere già stato venduto (104) / avrebbe fatto (57) |
-| 접속법 4시제 | che non succeda (11), che usiamo (75), che tu vada di fretta (117) / Non pensavo che un giornale rispondesse (23), più di quanto si creda (74) / Anche se il biglietto fosse autentico (104) |
+| 접속법 4시제 | che non succeda (11), che usiamo (75), che tu vada di fretta (117), più di quanto si creda (74) / Non pensavo che un giornale rispondesse (23), Anche se il biglietto fosse autentico (104) |
 | 가정문 | 1형: Se la denuncia arriva entro poche ore, possiamo chiedere (115), Se un altro nonno legge e si ferma…, i miei quattrocento euro saranno stati spesi bene (78) / 양보: Anche se il biglietto fosse autentico, potrebbe… (104) |
 | 명령법 | tu: Scrivi (7), Fammi vedere (121), Taglia (127), Lascia così, Non toccare (135), Chiamalo (137) / Lei: Non si preoccupi (22), scriva (119), Dica (150) / voi: entrate, Scusate (21), Sedetevi (29), comprate, diffidate, non fate, denunciate, non vergognatevi (130) |
-| 기타 | 수동태 è stato respinto (105), saranno stati spesi (78) / si 구문 si guadagnano (89), si lamentano (85) / 간접화법 Mi ha detto che c'erano altre tre persone… e che dovevo decidere (49) / 결합대명사 Ve lo mando (71), ne sono quasi sicuro (5), Lo dice per gentilezza (67) |
+| 기타 | 수동태 è stato respinto (105), saranno stati spesi (78) / si 구문 si guadagnano (89), si lamentano (85) / 간접화법 Mi ha detto che c'erano altre tre persone… e che dovevo decidere (49) / 결합대명사 Ve lo mando (71) / 대명사 ne: ne sono quasi sicuro (5) |

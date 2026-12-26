@@ -15,7 +15,7 @@
 
 1. Ricci: (Posando le buste una per una) Moretti. Sala. Bertoli. Rizzi. Ventura. Pellegrini. Galli. (Pausa) Ognuno legge la sua. Da solo. Poi, se vuole, ne parla. Se non vuole, no.
 2. Giorgio: (Dal suo angolo, con il caffè) E io niente. Specula non mi ama.
-3. Ricci: (Senza guardarlo) Lei non era fra le persone interrogate, Fantoni. Quindi non ha diritto a un estratto. (Pausa) Si consoli. È una buona notizia.
+3. Ricci: (Senza guardarlo) Lei non era fra le persone schedate, Fantoni. Quindi non ha diritto a un estratto. (Pausa) Si consoli. È una buona notizia.
 4. Sara: (Aprendo la busta, scorrendo) Sei pagine. (Pausa) Il mio indirizzo. Il nome di mia madre. La compagnia teatrale in cui ho lavorato. (Fermandosi) E il mio cachet del duemiladiciotto. Quattrocento euro a replica. (Pausa) Lo sapevano meglio di me.
 5. Davide: (Leggendo la sua, pallido) Il mio mutuo. La rata. Il prestito che ho chiesto per l'università di mia sorella. (Pausa) E una riga: «Soggetto con esposizione debitoria. Potenzialmente avvicinabile.»
 6. Elena: (Alzando gli occhi) Avvicinabile.
@@ -97,7 +97,7 @@
 
 71. Davide: (Indicando il grafico) Ogni punto è un'interrogazione. Colore per persona. (Pausa) Guardate gli orari.
 72. Sara: Sera. Quasi tutte.
-73. Davide: Novantuno per cento fra le ventuno e le ventitré. Come diceva la signora. (Pausa) E guardate le date. (Ingrandendo) Su Luca: picchi a marzo, quando lavoravamo sui bonifici. A maggio, il giorno dopo l'articolo sull'auto bomba. A settembre, il giorno dopo il pezzo su Dubai.
+73. Davide: Novantuno per cento fra le ventuno e le ventitré. Come diceva la signora. (Pausa) E guardate le date. (Ingrandendo) Su Luca: picchi a marzo, quando lavoravamo sui bonifici. A maggio, il giorno dopo l'articolo sull'autobomba. A settembre, il giorno dopo il pezzo su Dubai.
 74. Luca: Mi controllavano dopo ogni articolo.
 75. Davide: Il giorno dopo. Sempre il giorno dopo. (Pausa) Come se qualcuno leggesse il giornale la mattina e la sera andasse a vedere chi l'aveva scritto.
 76. Elena: E su di me?
@@ -113,7 +113,7 @@
 86. Davide: Rimane la riunione del mattino. (Pausa) O un telefono in tasca durante la riunione.
 87. Leo: (Dal suo computer, senza alzare la testa) Quattro telefoni su cinque sono puliti. Li ho guardati tutti. Niente programmi strani. Niente consumo di batteria anomalo. Niente traffico notturno.
 88. Elena: Quattro?
-89. Leo: Il quinto è quello di Luca. (Pausa) Ha qualcosa che non capisco. Un processo che si sveglia alle tre di notte e manda dati per due minuti. Pochi. Cifrati. (Pausa) Potrebbe essere niente. Un aggiornamento. O potrebbe essere molto. Mi servono altri giorni e un amico che conosco a Torino.
+89. Leo: Il quinto è quello di Luca. (Pausa) Ha qualcosa che non capisco. Un processo che si sveglia alle tre di notte e manda dati per due minuti. Pochi. Cifrati. (Pausa) Potrebbe essere niente. Un aggiornamento. O potrebbe essere molto. Mi servono altri giorni e un amico a Torino.
 90. Luca: (Immobile) Il mio telefono.
 91. Leo: Forse. (Pausa) Non lo usare per niente di importante. Da adesso.
 92. Luca: (Spegnendolo, posandolo sul tavolo come se scottasse) Da adesso.
@@ -141,7 +141,7 @@
 108. Ricci: (Annuendo) Bene.
 109. Elena: Pubblichiamo il listino. Il sistema. Le banche dati dello Stato vendute a trecento euro. Gli ottocento nomi, senza nomi. La società di Lugano. Il terminale PG-07. (Pausa) E la domanda: chi è il Cancelliere?
 110. Ricci: E le vostre vite?
-111. Elena: Le nostre vite restano nostre. (Pausa) Se scrivessi che conoscevano le ricette di pressione del padre di Luca, ogni lettore penserebbe: povero Luca. E si dimenticherebbe dell'infermiera di Monza che hanno spiato perché aveva denunciato un primario. (Pausa) Non siamo noi la notizia. Noi siamo un caso fra ottocento.
+111. Elena: Le nostre vite restano nostre. (Pausa) Se scrivessi che conoscevano le ricette per la pressione del padre di Luca, ogni lettore penserebbe: povero Luca. E si dimenticherebbe dell'infermiera di Monza che hanno spiato perché aveva denunciato un primario. (Pausa) Non siamo noi la notizia. Noi siamo un caso fra ottocento.
 112. Ricci: (Con un mezzo sorriso) Anni fa non l'avresti detto.
 113. Elena: Anni fa avrei messo la mia foto in prima pagina. (Pausa) Con il premio.
 114. Ricci: (Guardando fuori dalla finestra) Sai cosa mi ricorda tutto questo?
@@ -186,7 +186,7 @@
 147. Leo: (Guardando l'orologio del telefono spento come un riflesso, poi l'orologio da polso) Venti, venticinque minuti di batteria. Poi deve tornare. (Pausa) E quando torna... torna da qualche parte. Vicino.
 148. Luca: Specula è chiusa. Ma qualcuno continua a guardare.
 149. Leo: (Mentre il ronzio si allontana verso nord-est, verso i binari) Va via. Verso la ferrovia. (Pausa) Domani notte lo aspetto. Con il mio drone. Su un tetto dove ho il permesso di stare.
-150. Luca: (Guardando il punto buio dove era la luce) Specula vede. (Pausa) Adesso vediamo noi.
+150. Luca: (Guardando il punto buio dove c'era il drone) Specula vede. (Pausa) Adesso vediamo noi.
 
 ---
 
@@ -199,13 +199,13 @@
 | ① 원문 | (보도 제목) *Complotto al Quirinale* — 「레스프레소」(*L'Espresso*) 1967년 5월 보도. 이른바 '피아노 솔로'(*Piano Solo*) 의혹을 다룬 기사들의 핵심 표현. |
 | ② 출처 | 역사적 사건. 1960년대 이탈리아 군 정보기관 SIFAR(*Servizio Informazioni Forze Armate*)가 정치인, 노조원, 성직자, 언론인 등 약 15만 7천 명에 대한 비공식 신상 파일을 만들었다는 사실이 1966~67년 드러났다. 조반니 데 로렌초 장군이 SIFAR 국장(1955–62)과 카라비니에리 사령관을 지냈다. |
 | ③ 번역 | 「퀴리날레(대통령궁)의 음모」 |
-| ④ 배경 | 「레스프레소」의 에우제니오 스칼파리와 리노 얀누치가 1964년 여름 '피아노 솔로'라는 비상 계획이 있었다고 보도했다. 정치 위기 때 카라비니에리만으로 주요 인사를 체포·연행한다는 계획이었다. 데 로렌초는 명예훼손으로 고소해 1심에서 이겼지만, 이후 의회 조사위원회가 사찰 파일의 실체를 상당 부분 확인했다. 의회는 파일 폐기를 결정했고, 1974년 피우미치노 소각로에서 태웠다고 알려진다. 그러나 사본이 사적인 손으로 흘러갔다는 의혹이 오랫동안 남았다. 이 사건은 이탈리아에서 *dossieraggio*(사찰 파일 작성)라는 말의 원형이다. |
+| ④ 배경 | 「레스프레소」의 에우제니오 스칼파리와 리노 얀누치가 1967년, 1964년 여름에 '피아노 솔로'라는 비상 계획이 있었다고 보도했다. 정치 위기 때 카라비니에리만으로 주요 인사를 체포·연행한다는 계획이었다. 데 로렌초는 명예훼손으로 고소해 1심에서 이겼지만, 이후 의회 조사위원회가 사찰 파일의 실체를 상당 부분 확인했다. 의회는 파일 폐기를 결정했고, 1974년 피우미치노 소각로에서 태웠다고 알려진다. 그러나 사본이 사적인 손으로 흘러갔다는 의혹이 오랫동안 남았다. 이 사건은 이탈리아에서 *dossieraggio*(사찰 파일 작성)라는 말의 원형이다. |
 | ⑤ 이 화에서의 맥락 | **116–122턴, 리치의 회상.** |
-| | 리치는 여섯 살 때 아버지가 부엌에서 「레스프레소」를 소리 내 읽으며 식탁을 내리치던 기억을 꺼낸다. 아버지는 그 제목을 오려 냉장고에 붙였다. 그리고 이렇게 말하곤 했다. "파일은 절대 완전히 타지 않는다. 서랍만 바뀔 뿐이다."(120턴) 리치의 비교: 그때는 국가가 시민을 엿보고 누군가 그 사본을 팔았다. 지금은 민간이 국가 단말기에서 300유로에 산다. "더 싸고, 더 민주적이다. 누구나 누구의 삶이든 살 수 있다."(122턴) |
-| | 이 화의 사실들: Specula의 '메뉴판'(신원 조회 300, 경찰 전과 500, 소득·재산 700, 은행 거래 1,200, 통화 내역 3개월 2,000, 공중 관찰 주당 1,500유로). 조회는 저녁 9~11시 '정의궁 단말기 PG-07'에서 왔고, 내부자 별명은 '서기관'(*il Cancelliere*)이다. 2019년 루가노 회사가 인수한 뒤 전직 재무경찰 이보 발라린이 운영했다. 위장 송장 "기업 보안 컨설팅", 새 이름의 드론 회사, 폴더 목록의 '리플레토', 로마의 'Sguardo Aperto'. 엘레나의 결정: 우리 파일은 공개하지 않는다. "우리는 뉴스가 아니다. 800명 중 한 사례다."(111턴) |
+| | 리치는 당시 세 살이라 기억은 없지만, 어머니가 수없이 들려준 이야기를 꺼낸다. 아버지가 부엌에서 「레스프레소」를 소리 내 읽으며 식탁을 내리쳤다는 것이다. 아버지는 그 제목을 오려 냉장고에 붙였다. 그리고 이렇게 말하곤 했다. "파일은 절대 완전히 타지 않는다. 서랍만 바뀔 뿐이다."(120턴) 리치의 비교: 그때는 국가가 시민을 엿보고 누군가 그 사본을 팔았다. 지금은 민간이 국가 단말기에서 300유로에 산다. "더 싸고, 더 민주적이다. 누구나 누구의 삶이든 살 수 있다."(122턴) |
+| | 이 화의 사실들: Specula의 '메뉴판'(신원 조회 300, 경찰 전과 500, 소득·재산 700, 은행 거래 1,200, 통화 내역 3개월 2,000, 공중 관찰 주당 1,500유로). 조회는 저녁 9~11시 '정의궁 단말기 PG-07'에서 왔고, 내부자 별명은 '서기관'(*il Cancelliere*)이다. 2019년 루가노 회사가 인수한 뒤 전직 재무경찰 이보 발라린이 운영했다. 위장 송장 "기업 보안 컨설팅", 맹금류 이름의 드론 회사, 폴더 목록의 '리플레토', 로마의 'Sguardo Aperto'. 엘레나의 결정: 우리 파일은 공개하지 않는다. "우리는 뉴스가 아니다. 800명 중 한 사례다."(111턴) |
 | ⑥ 언어 포인트 | **schedare / schedatura / dossieraggio**: *scheda*(카드)에서 온 '신상 카드를 만들다 / 신상 파일 작성 / 사찰 파일 작성'. *Essere schedato*(파일에 올라 있다). |
-| | **Cambiano solo cassetto**: 관사 없이 *cambiare* + 명사 = 무언가를 다른 것으로 바꾸다. *cambiare casa*(이사하다), *cambiare strada*(진로를 바꾸다, 17화), *cambiare idea*(마음을 바꾸다). |
-| | 데이터·수사 어휘: *visura*(등기·신원 조회서), *precedenti di polizia*(전과·경찰 기록), *situazione reddituale e patrimoniale*(소득·재산 상황), *tabulati telefonici*(통화 내역), *esposizione debitoria*(채무 상태, 5턴), *avvicinabile*(접근 가능한 = 매수 가능한, 5–7턴), *fatture false*(위장 송장, 54–56턴), *cassaforte*(금고, 54턴), *posta elettronica criptata*(암호화된 메일, 48턴), *luci di posizione*(항법등, 143턴), *quadricottero*(쿼드콥터, 143턴). |
+| | **Cambiano solo cassetto**: 관사 없이 *cambiare* + 명사 = 무언가를 다른 것으로 바꾸다. *cambiare casa*(이사하다), *cambiare strada*(진로를 바꾸다, 4화), *cambiare idea*(마음을 바꾸다). |
+| | 데이터·수사 어휘: *visura*(등기·신원 조회서), *precedenti di polizia*(전과·경찰 기록), *situazione reddituale e patrimoniale*(소득·재산 상황), *tabulati telefonici*(통화 내역), *esposizione debitoria*(채무 상태, 5턴), *avvicinabile*(접근 가능한 = 매수 가능한, 5–7턴), *fatture finte*(위장 송장, 54–56턴), *cassaforte*(금고, 54턴), *posta elettronica criptata*(암호화된 메일, 48턴), *luci di posizione*(항법등, 143턴), *quadricottero*(쿼드콥터, 143턴). |
 
 ---
 
@@ -213,7 +213,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ho lavorato (4), ho chiesto (5), Hanno scritto (7), ho preso (9), gliel'ha data… l'hanno trovata (16), L'ho scritto (17), Abbiamo letto (19), Ho visto… Non ho mai letto (20), Ve l'ho detto (22), Mi hanno detto (31), se n'è andata (32), Non me ne sono andata. Mi hanno mandata via (33), l'ho portato via (39), ho fatto finta (44), Non ho mai visto (48), ha mandato… gli ho chiesto (50), hanno detto… ho pensato… ho messo (66), vi ho detto (66), Li ho guardati (87), è uscito (96), ho messo (98), Hai fatto (105), mi ha chiamata (125), te l'ho detto (134) / funzionava (31–32), facevo (31, 54), Faceva… Pedinava… Scriveva (35), diceva (37, 44, 50, 120), Era appeso… Lo vedevano (39), dirigeva… non decideva… Decideva (46), arrivavano… le stampava… le mettevo… parlava… la chiamava (48), pensavo (52), teneva… entrava (54), ricevevo… sapevo… pagava (54), vedevo (62), mi aveva colpito (62), era (62), Mi controllavano (74), lavoravamo (73), stavamo per pubblicare (79), erano (81), chiedevamo (84), leggeva… Si arrabbiava e batteva (116), avevo tre anni… mi ha raccontato (116), Dicevano… servivano (118), spiava… vendeva (122), Vado ogni domenica (132) |
+| 근과거·반과거 | ho lavorato (4), ho chiesto (5), Hanno scritto (7), ho preso (9), gliel'ha data… l'hanno trovata (16), L'ho scritto (17), Abbiamo letto (19), Ho visto… Non ho mai letto (20), Ve l'ho detto (22), Mi hanno detto (31), se n'è andata (32), Non me ne sono andata. Mi hanno mandata via (33), l'ho portato via (39), ho fatto finta (44), Non ho mai visto (48), ha mandato… gli ho chiesto (50), hanno detto… ho pensato… ho messo (66), vi ho detto (66), Li ho guardati (87), è uscito (96), ho messo (98), Hai fatto (105), mi ha chiamata (125), te l'ho detto (134) / funzionava (31–32), facevo (31, 54), Faceva… Pedinava… Scriveva (35), diceva (37, 44, 50, 120), Era appeso… Lo vedevano (39), dirigeva… non decideva… Decideva (46), arrivavano… le stampava… le mettevo… parlava… la chiamava (48), pensavo (52), teneva… entrava (54), ricevevo… sapevo… pagava (54), vedevo (62), era (62), Mi controllavano (74), lavoravamo (73), stavamo per pubblicare (79), erano (81), chiedevamo (84), leggeva… Si arrabbiava e batteva (116), avevo tre anni… mi ha raccontato (116), Dicevano… servivano (118), spiava… vendeva (122) |
 | 대과거 | avevo visto troppo (33), Cosa aveva visto? (34), mi aveva colpito (62), chi l'aveva scritto (75), Me le aveva date (98), aveva denunciato (111), avevamo ricevuto (125), aveva schedato (116) |
 | 원과거 | entrai… morì… arrivarono… cambiò… Arrivarono… Arrivò (35–37), ci fu… Ivo disse (50), uscì… ritagliò e attaccò (118), ordinò… Li bruciarono (120) |
 | 미래·전미래 | Sarà un ufficio (29, 추측 미래), ce la dirà (103), Gli dirò (128), se vorrà (103) |
@@ -221,4 +221,4 @@
 | 접속법 4시제 | (현재) prima che lo leggiate (22) / (과거) che alcune copie siano finite (120) / (반과거) Io pensavo che fosse un modo di dire (52), Come se qualcuno leggesse… e… andasse (75), Se scrivessi (111) / (대과거) Se l'avessi detto quattro anni fa (66), prima ne avessero fatto delle copie (120) |
 | 가정문 | 1형: se vuole, ne parla. Se non vuole, no (1), Se chiedi in giro, … lo sa prima di noi (30), se un magistrato glielo chiede… / Se un magistrato me lo chiede, gli faccio il tè (69–70), Se vorrà dircela, ce la dirà (103) / 2형: Se scrivessi…, ogni lettore penserebbe (111) / 3형: Se l'avessi detto quattro anni fa, forse sarebbero state quattrocento (66) |
 | 명령법 | Lei: Si consoli (3) / voi: Guardate (22, 71, 73), non scrivetelo (60), non scrivete (68) / tu: Non chiedere (30), Non lo usare (91), Spegni (141), Chiudi… Chiudilo (101–103), Non scusarti… fai… Dimenticalo (105), Dimmi (115), Senti (138) |
-| 기타 | 수동태 Era appeso (39), fu schedato → aveva schedato (116), sono sequestrati… è indagato (140) / si 구문 non si possono vendere (43) / 제룬디오 Posando (1), Aprendo (4, 15, 39), scorrendo (4, 15), Fermandosi (4, 15, 57, 78, 136), Leggendo (5, 8, 9, 40, 62), Alzando (6, 8, 82, 136), voltando (10), Guardandolo (13, 133), Chiudendo (17, 104), Infilando (20), Girando (23), Posando (27), scuotendo (29, 54), Fermandolo (30), Versando (31), Sedendosi (35), Alzandosi (39, 70, 93, 130, 141), tirando (39), Prendendo (40, 49, 62, 93), Fischiando (41), Guardando (44, 59, 66, 83, 114, 131, 143, 147, 150), Indicando (71), Ingrandendo (73), esitando (98), Abbassando (100), Annuendo (108, 135), Svegliandosi (137), ascoltando (139), avvicinandosi… scostare (141), Spegnendo (92, 142) / 간접화법 Mi hanno detto che volete sapere (31), hanno detto che Specula aveva interrogato (66), Dicevano che i fascicoli servivano (118) / 결합대명사 gliel'ha data (16), Ve l'ho detto (22), me ne sono andata (33), ce l'ha (44), me lo chiede (70), glielo chiede (69), ne sono sicura (60), Me le aveva date (98), ce la dirà (103), avermelo detto (133), te l'ho detto (134) |
+| 기타 | 수동태 Era appeso (39), sono sequestrati… è indagato (140) / si 구문 non si possono vendere (43) / 제룬디오 Posando (1), Aprendo (4, 15, 39), scorrendo (4, 15), Fermandosi (4, 15, 57, 78, 136), Leggendo (5, 8, 9, 40, 62), Alzando (6, 8, 82, 136), voltando (10), Guardandolo (13, 133), Chiudendo (17, 104), Infilando (20), Girando (23), Posando (27), scuotendo (29, 54), Fermandolo (30), Versando (31), Sedendosi (35), Alzandosi (39, 70, 93, 130, 141), tirando (39), Prendendo (40, 49, 62, 93), Fischiando (41), Guardando (44, 59, 66, 83, 114, 131, 143, 147, 150), Indicando (71), Ingrandendo (73), esitando (98), Abbassando (100), Annuendo (108, 135), Svegliandosi (137), ascoltando (139), avvicinandosi… scostare (141), Spegnendo (92, 142) / 간접화법 Mi hanno detto che volete sapere (31), hanno detto che Specula aveva interrogato (66), Dicevano che i fascicoli servivano (118) / 결합대명사 gliel'ha data (16), Ve l'ho detto (22), me ne sono andata (33), ce l'ha (44), me lo chiede (70), glielo chiede (69), ne sono sicura (60), Me le aveva date (98), ce la dirà (103), avermelo detto (133), te l'ho detto (134) |

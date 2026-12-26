@@ -40,7 +40,7 @@
 21. Silenzio: (La telefonata che si chiude. Le luci gialle del raccordo dell'aeroporto. Le cinque meno venti)
 22. Cusani: (Piano) Capitana. (Pausa) Se ha un passaporto svizzero, (Pausa) e un nome diverso, (Pausa) e ha già passato il controllo, (Pausa) al gate possiamo prenderlo?
 23. Fanto: (Con calma) Il gate è territorio italiano, Cusani. (Pausa) Finché non sale sull'aereo. (Pausa) Finché le ruote non si staccano. (Pausa) Il passaporto svizzero dice chi è per la Svizzera. (Pausa) Il mandato italiano dice chi è per noi. (Pausa) E la sua faccia è la stessa per tutti e due.
-24. Cusani: (Dopo un momento) Mia figlia mi ha scritto stanotte. (Pausa) Alle due. (Pausa) «Papà, domani esce il giornale. (Pausa) Lo leggo prima di scuola.» (Pausa) Domani è festa. (Pausa) Non c'è scuola.
+24. Cusani: (Dopo un momento) Mia figlia mi ha scritto stanotte. (Pausa) Alle due. (Pausa) «Papà, domani esce il giornale. (Pausa) Lo leggo prima di scuola.» (Pausa) Oggi è festa. (Pausa) Non c'è scuola.
 25. Fanto: (Con un'ombra di sorriso) Allora lo legge lo stesso.
 26. Cusani: (Annuendo) Lo legge lo stesso. (Pausa) Le ho risposto: «Leggi anche la riga sotto il titolo.»
 27. Silenzio: (Il terminal che appare, enorme, illuminato nel buio. I primi taxi. Un pullman di turisti)
@@ -60,7 +60,7 @@
 35. Davide: (Con la voce che si stringe appena) Elena. (Pausa) Se c'è un errore. (Pausa) Uno solo.
 36. Elena: (Con un mezzo sorriso) Se c'è un errore, domani lo correggiamo. (Pausa) In prima pagina. (Pausa) Come ha fatto Luca nel duemila... (Pausa) Come ha fatto Luca. (Pausa) Il giornalismo non è non sbagliare mai. (Pausa) È correggere sempre.
 37. Matteo: (Dal suo schermo) Elena. (Pausa) Lione conferma. (Pausa) Barcellona conferma. (Pausa) Amburgo conferma. (Pausa) Lisbona conferma. (Pausa) Vesna conferma. (Pausa) Ha scritto: «Pronti. (Pausa) Con il nome di Weil. (Pausa) E con quello di Samuele Rota. (Pausa) Indagato.»
-38. Sara: (Leggendo da un altro schermo) Quindici su quindici. (Pausa) Tutti alle sei. (Pausa) Ora di Milano. (Pausa) A Lisbona sono le cinque. (Pausa) A Atene le sette. (Pausa) Escono tutti nello stesso secondo.
+38. Sara: (Leggendo da un altro schermo) Quindici su quindici. (Pausa) Tutti alle sei. (Pausa) Ora di Milano. (Pausa) A Lisbona sono le cinque. (Pausa) Ad Atene le sette. (Pausa) Escono tutti nello stesso secondo.
 39. Ricci: (Dalla finestra, senza girarsi) Signora Sala. (Pausa) Una domanda da avvocato. (Pausa) L'ultima.
 40. Elena: (Con calma) Dica.
 41. Ricci: (Girandosi) C'è qualcosa, in quei quindici pezzi, (Pausa) che lei non sarebbe disposta a difendere davanti a un giudice? (Pausa) Parola per parola?

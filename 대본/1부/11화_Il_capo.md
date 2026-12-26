@@ -21,7 +21,7 @@
 6. Elena: Grazie. Finalmente uno con un po' di sale in zucca.
 7. Tommaso: Non ho finito. Non mi piace, ma se lei non va, la cercano. Meglio una porta che conosciamo che una strada buia dove non sappiamo cosa aspettarci.
 8. Elena: (Sospirando) Condizioni.
-9. Tommaso: Un'ora al massimo. Io sono al bar di sopra, al bancone, con una birra. Luca in macchina, all'angolo. Ogni quindici minuti un messaggio. «Pioggia» e salgo giù, chiunque ci sia.
+9. Tommaso: Un'ora al massimo. Io sono al bar di sopra, al bancone, con una birra. Luca in macchina, all'angolo. Ogni quindici minuti un messaggio. «Pioggia» e scendo, chiunque ci sia.
 10. Sara: Va bene.
 11. Tommaso: E niente domande tue. Rispondi, sorridi, ascolta. È lui che deve parlare. Tu sei una barista di Bergamo che non sa niente.
 12. Sara: Una barista che non sa niente e che ha bisogno di soldi.
@@ -218,6 +218,6 @@
 | 미래·전미래 | Lo vedrai (35), lo sapremo (86), Ti presenterò (96) |
 | 조건법 | sarebbe meglio (78), non dovrebbe restare (13) |
 | 접속법 4시제 | Una che sappia tenere (64), qualcuno che… metta… e li porti (66), quanto prenda (70), la merce più preziosa che esista (72), quando si abbia a mancare (76), prima che cambi idea (109), lascia che i droni partano (147) |
-| 가정문 | 1형: se non vado, Lisa sparisce (2), se Lisa sparisce…, capiscono (2), se lei non va, la cercano (7), Se gli piaci, il lavoro è tuo (98), se non gli piaccio? (99) / 1형 결과 명령: «Pioggia» e salgo giù (9) |
+| 가정문 | 1형: se non vado, Lisa sparisce (2), se Lisa sparisce…, capiscono (2), se lei non va, la cercano (7), Se gli piaci, il lavoro è tuo (98), se non gli piaccio? (99) / 조건 대용 구문(명사 + e): «Pioggia» e scendo (9) |
 | 명령법 | tu: Rispondi, sorridi, ascolta (11), torna (20), Scendi, non toccare (29), Usa (31), lasciala, vieni (36), Siediti (38), Non ti dispiacere (48), Parla pure (84), accompagnala, ridalle (102), Vai (109), Respira (111), ascoltami (135) / voi 없음 / noi: studiamo (117) |
 | 기타 | 제룬디오 Scorrendo (27), Dipingendo (30), Versandole (40), Ridendo (58) / si 구문 si alzano insieme (33) / 간접화법 Ornella dice che sei brava (40), Ha detto che l'aveva visto chiudere (114) / 결합대명사 Te lo ridò (25), Porgendoglielo (26), Me l'ha insegnato (63), non me ne separo (74), ridalle (102), Ridandole (107) |

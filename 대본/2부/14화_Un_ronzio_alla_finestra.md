@@ -15,7 +15,7 @@
 
 1. Leo: (Togliendosi le cuffie) Microfoni no. Telecamere no. Le prese sono pulite. I telefoni... ve li controllo dopo, uno per uno.
 2. Elena: Allora come faceva a sapere che avevamo trovato l'atto? In venti minuti?
-3. Leo: (Guardando lo schermo del portatile) Aspetta. Ho lasciato acceso l'analizzatore del traffico della rete tutta la notte. (Scorre) Tutti i dispositivi parlano con i loro server. I telefoni, i computer, la macchina del caffè...
+3. Leo: (Guardando lo schermo del portatile) Aspetta. Ho lasciato acceso l'analizzatore del traffico di rete tutta la notte. (Scorre) Tutti i dispositivi parlano con i loro server. I telefoni, i computer, la macchina del caffè...
 4. Davide: La macchina del caffè parla?
 5. Leo: Manda gli aggiornamenti. È moderna. (Si ferma) Ma questo no. Questo non è normale.
 6. Elena: Cosa?
@@ -39,7 +39,7 @@
 24. Leo: La spengo?
 25. Elena: No. Non toccarla. Staccala dalla rete, mettila in una scatola, e nessuno la apre più. È una prova. (A Luca) Chiama la Fabbri. Adesso.
 26. Luca: (Già con il telefono in mano) E Ricci.
-27. Davide: (Con la voce rotta) Elena. È colpa mia. Era la mia stampante. Me l'aveva detto che era strana, e io...
+27. Davide: (Con la voce rotta) Elena. È colpa mia. Era la mia stampante. Lo sapevo che era strana, e io...
 28. Elena: (Interrompendolo con fermezza) Davide. Tu sei l'unico che in tre anni si è accorto che c'era qualcosa di strano. Noi ridevamo di te. La colpa non è di chi se ne accorge. È di chi entra in casa d'altri con un toner e un sorriso.
 29. Davide: (Asciugandosi gli occhi sotto gli occhiali) Va bene.
 30. Leo: (Staccando il cavo) Fatto. Adesso la stampante è sorda e muta.
@@ -58,7 +58,7 @@
 37. Luca: (Leggendo una PEC appena arrivata) Ecco Ferraguti. Diffida per l'articolo «Un euro all'anno». A nome di Falco Systems. Chiede una rettifica entro quarantotto ore. Sostiene che la concessione era «perfettamente legittima» e che l'articolo «insinua un collegamento inesistente» con il bando regionale.
 38. Ricci: (Al telefono, in vivavoce) La rettifica la pubblicate. È un loro diritto. Integrale, con lo stesso rilievo. Ma non dovete correggere niente, perché non avete scritto niente di falso. Pubblicate la loro versione, e sotto: «Il Riflettore conferma quanto pubblicato. Tutti i documenti sono consultabili.» E il link ai documenti.
 39. Elena: Grazie, avvocato.
-40. Ricci: E Sala... la banca. Non andateci da soli. Ci vengo io.
+40. Ricci: E, Sala... la banca. Non andateci da soli. Ci vengo io.
 41. Elena: Non serve.
 42. Ricci: Serve. Una banca che parla con un giornalista è una banca che parla. Una banca che parla con un avvocato è una banca che ascolta. (Chiude)
 43. Leo: (Piano) Pubblicità ritirate, banca, diffide, stampante spia. Tutto in una settimana. È una coincidenza?
@@ -110,7 +110,7 @@
 83. Tommaso: (Scattando, il rumore dell'otturatore quasi muto) Ce l'ho. Tre foto. È davanti alla tua finestra, Luca. Fermo.
 84. Luca: (Al telefono, molto piano) Lo vedo. Dietro la tenda. La luce rossa. È... mi sta guardando.
 85. Leo: Ti sta filmando. La telecamera è puntata sulla tua camera da letto. (Con rabbia) È illegale. Volare di notte in città senza autorizzazione, senza Remote ID, riprendere dentro una casa privata. Sono tre violazioni insieme.
-86. Tommaso: Chiamo il centodiciassette?
+86. Tommaso: Chiamo il centododici?
 87. Leo: Prima che arrivino, se ne è già andato. Questi stanno in aria dieci minuti. Ma... (Si ferma, guardando il segnale sul telefono) Aspetta. Il segnale radio. Lo posso usare per capire la direzione del pilota. Non esattamente. Ma più o meno.
 88. Tommaso: E?
 89. Leo: (Girando il telefono, che mostra una freccia) Il pilota è da quella parte. Nord-ovest. A duecento, trecento metri. Probabilmente in macchina. Questi droni si pilotano con un visore, li puoi guidare da dentro un'auto.
@@ -128,7 +128,7 @@
 101. Leo: (Dal fondo del sedile, guardando il telefono) Sta tornando verso il furgone.
 102. Tommaso: (Vedendo il furgone che accende il motore) E il furgone parte. (Lo segue con lo sguardo, senza muoversi) Via. Verso la circonvallazione.
 103. Leo: Non lo seguiamo?
-104. Tommaso: No. Due uomini, di notte, in un furgone senza targa, che sanno di essere visti. Non si seguono. Si fotografano e si consegnano alla polizia. (Mette la retromarcia) Il ragazzo di ventisei anni l'ho perso perché quella notte abbiamo seguito un furgone.
+104. Tommaso: No. Due uomini, di notte, in un furgone con la targa illeggibile, che sanno di essere visti. Non si seguono. Si fotografano e si consegnano alla polizia. (Mette la retromarcia) Il ragazzo di ventisei anni l'ho perso perché quella notte abbiamo seguito un furgone.
 105. Leo: (Rialzandosi, piano) Va bene.
 
 ---
@@ -161,7 +161,7 @@
 128. Tommaso: Tre notti di seguito. Per imparare le tue abitudini.
 129. Sirene: (In lontananza, che si avvicinano)
 130. Luca: (Seduto sul gradino del portone, guardando le sue mani) Nel novantatré... ti ricordi, Tommaso? Via Palestro.
-131. Tommaso: (Sedendosi accanto a lui) Mi ricordo. Ero di servizio quella notte. La bomba davanti al padiglione d'arte contemporanea. Cinque morti. Un vigile urbano, tre pompieri, un ragazzo che dormiva su una panchina.
+131. Tommaso: (Sedendosi accanto a lui) Mi ricordo. Ero di servizio quella notte. La bomba davanti al padiglione d'arte contemporanea. Cinque morti. Un vigile urbano, tre pompieri, un uomo che dormiva su una panchina.
 132. Luca: Io avevo cinque anni. Mio padre mi svegliò per il botto. Si sentì fino a San Siro.
 133. Tommaso: Quella era la mafia che faceva la guerra allo Stato. Con le bombe vere. Per uccidere. (Indicando la Panda) Questa no. Questa è fatta per spaventare. Una macchina vuota, all'alba. Se volevano ucciderti, aspettavano che salissi.
 134. Luca: (Con un sorriso storto) Grazie. Mi sento molto meglio.
@@ -216,11 +216,11 @@
 | 범주 | 예문 (턴) |
 |---|---|
 | 근과거·반과거 | Ho lasciato acceso (3), è stato aggiornato (12), È venuto il tecnico… ha cambiato… ha detto (13), È arrivato lui (15), abbiamo stampato (19), L'ho stampato (20), si è accorto (28), ho sentito… ho aperto… ho visto (69), L'ho detto (71), si è alzato (100), l'ho perso… abbiamo seguito (104), L'abbiamo trovato (145) / come faceva a sapere (2), Lo dicevo (8), faceva (13), parlavamo… Io ridevo. Pensavo (22), Noi ridevamo (28), Ci andavo (116), Ero di servizio (131), Io avevo cinque anni (132), faceva la guerra (133), aspettavano che salissi (133), sapeva (141) |
-| 대과거 | Chi l'aveva chiamato? (14), Me l'aveva detto (27), L'aveva comprata (140) |
+| 대과거 | Chi l'aveva chiamato? (14), L'aveva comprata (140) |
 | 원과거 | Mio nonno vide chiudere… lo chiusero… Nessuno lo chiuse (54), Mio padre mi svegliò… Si sentì (132) |
 | 미래·전미래 | ogni volta che qualcuno vorrà fermarci, saprà come fare (52), lei avrà una scorta… Arriveranno fra un'ora (143) |
 | 조건법 현재·과거 | il giornale non chiuderebbe. Sarebbe peggio. Diventerebbe (52), Dovresti (135) |
 | 접속법 4시제 | (현재) Se vuoi che ci fermiamo (49), non voglio che il giornale chiuda (51) / (반과거) Pensavo fosse un modo di dire (22), Se ci fermassimo adesso (52), aspettavano che salissi (133) / (대과거) Se tu fossi uscito cinque minuti prima (124) |
 | 가정문 | 1형: Se arriva un drone, lo vedo (73), E se non trasmette? — Allora è illegale (74–75), se la banca non ci chiude il prestito (46), E se lo chiude? — Allora tre (47–48) / 2형: Se ci fermassimo adesso, il giornale non chiuderebbe (52) / 3형(중단): Se tu fossi uscito cinque minuti prima... (124) / 비현실 과거(반과거 대용): Se volevano ucciderti, aspettavano che salissi (133) |
 | 명령법 | tu: Lascialo parlare (9), Non toccarla. Staccala… mettila (25), Chiama (25), Ripetilo (50), Porta i panini (64), Non aprire… Non accendere… Stai (81), Tieni il segnale (92), Abbassati (96), Non scendere! Resta (111), Guardami (117), Non dirlo (125), Giù! Resta giù! (107) / Lei: Non la discuta (143) / voi: La rettifica la pubblicate… Pubblicate (38), non andateci (40) / noi: andiamo a vedere (90) |
-| 기타 | 수동태 è stato aggiornato (12), sono consultabili (38), Fatto da qualcuno (141, 분사) / si 구문 Non si capisce (10), Si vede chi è il pilota (73), si pilotano (89), Non si seguono. Si fotografano e si consegnano (104), Si sentì (132) / 제룬디오 Togliendosi (1), Guardando (3, 73, 82, 116), Girandosi (7, 50), Impallidendo (13), Prendendosi (20), Interrompendolo (28), Asciugandosi (29), Staccando (30), Scattando (83), Mettendo in moto (90), Fermandosi (94), Sobbalzando (106), Correndo (109), Spingendo (136) / 간접화법 ha detto che faceva un «aggiornamento di sicurezza» (13), Ha detto che era la visita programmata (15), Sostiene che la concessione era «perfettamente legittima» (37) / 결합대명사 ve li controllo (1), Me lo ricordo (13), Me l'aveva detto (27), se ne accorge (28), se ne è già andato (87), Ce l'ho (83) |
+| 기타 | 수동태 è stato aggiornato (12), sono consultabili (38), Fatto da qualcuno (141, 분사) / si 구문 Non si capisce (10), Si vede chi è il pilota (73), si pilotano (89), Non si seguono. Si fotografano e si consegnano (104), Si sentì (132) / 제룬디오 Togliendosi (1), Guardando (3, 73, 82, 116), Girandosi (7, 50), Impallidendo (13), Prendendosi (20), Interrompendolo (28), Asciugandosi (29), Staccando (30), Scattando (83), Mettendo in moto (90), Fermandosi (94), Sobbalzando (106), Correndo (109), Spingendo (136) / 간접화법 ha detto che faceva un «aggiornamento di sicurezza» (13), Ha detto che era la visita programmata (15), Sostiene che la concessione era «perfettamente legittima» (37) / 결합대명사 ve li controllo (1), Me lo ricordo (13), se ne accorge (28), se ne è già andato (87), Ce l'ho (83) |

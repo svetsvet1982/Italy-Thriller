@@ -14,7 +14,7 @@
 ---
 
 ### 1장면 (1–28턴)
-*3월 18일 토요일 오전 9시. 파비아 폴리클리니코 완화의료 병동 4층. 티치노강 쪽으로 난 창문. 리비아(66)가 창가 의자에 앉아 강을 본다. 무릎에 글자판이 있다. 테오도라가 커튼을 반쯤 걷는다. 안드레아는 빨간 『칸초니에레』와 초록 『약혼자들』을 들고 들어온다. 문 옆 복도 끝에 사복 카라비니에리 하나가 신문을 읽고 있다. 눈에 띄지 않는 보호다.*
+*3월 18일 토요일 오전 9시. 파비아 폴리클리니코 완화의료 병동 4층. 티치노강 쪽으로 난 창문. 리비아(66)가 창가 의자에 앉아 강을 본다. 무릎에 글자판이 있다. 테오도라가 커튼을 반쯤 걷는다. 안드레아는 빨간 『칸초니에레』와 초록 『약혼자들』을 들고 들어온다. 문 옆 복도 끝에 사복 카라비니에리 한 명이 신문을 읽고 있다. 눈에 띄지 않는 보호다.*
 
 1. Andrea: (Baciando la madre sulla fronte, sedendosi sul bordo del letto) Buongiorno, mamma. (Pausa) Oggi il fiume è alto.
 2. Livia: (Con l'indice sulla tavoletta, lentamente) A-L-T-O. (Pausa) P-I-O-V-E. (Pausa) I-N. (Pausa) M-O-N-T-A-G-N-A.
@@ -69,7 +69,7 @@
 45. Fanto: (Con calma) La verità è la copertura migliore. (Pausa) L'ho insegnato a trenta allievi. (Pausa) Venticinque l'hanno dimenticato.
 46. Ricci: (Dopo un momento, guardando Andrea) C'è un proverbio. (Pausa) Lo diceva mia nonna quando giocavamo vicino al camino. (Pausa) «Chi gioca col fuoco si brucia.»
 47. Andrea: (Con un sorriso strano) Me l'ha detto mia madre stamattina. (Pausa) Con la tavoletta. (Pausa) Lettera per lettera.
-48. Ricci: (Sorpreso, poi annuendo lentamente) Allora te lo dico in un altro modo. (Pausa) Il proverbio non dice di non giocare col fuoco. (Pausa) Gli uomini hanno sempre giocato col fuoco. (Pausa) Prometeo lo rubò agli dei. (Pausa) E fu incatenato a una roccia per questo. (Pausa) Senza fuoco non c'è il pane. (Pausa) Non c'è il ferro. (Pausa) Non ci sono i treni di tuo padre. (Pausa) Il proverbio dice solo che chi ci gioca, si brucia. (Pausa) Prima o poi. (Pausa) Un po'. (Pausa) Non dice quanto.
+48. Ricci: (Sorpreso, poi annuendo lentamente) Allora te lo dico in un altro modo. (Pausa) Il proverbio non dice di non giocare col fuoco. (Pausa) Gli uomini hanno sempre giocato col fuoco. (Pausa) Prometeo lo rubò agli dei. (Pausa) E fu incatenato a una roccia per questo. (Pausa) Senza fuoco non c'è il pane. (Pausa) Non c'è il ferro. (Pausa) Non ci sono i treni di tuo padre. (Pausa) Il proverbio dice solo che chi ci gioca si brucia. (Pausa) Prima o poi. (Pausa) Un po'. (Pausa) Non dice quanto.
 49. Andrea: (Piano) Mia madre ha detto un'altra cosa. (Pausa) Mio nonno faceva il fochista. (Pausa) Spalava carbone per otto ore. (Pausa) Non si è mai bruciato.
 50. Elena: (Piano) Come faceva?
 51. Andrea: (Con calma) Guanti e rispetto.
@@ -162,7 +162,7 @@
 126. Sciarra: (Dal telefono, con una specie di sospiro) Capitana. (Pausa) Ha la mia autorizzazione. (Pausa) Scritta. (Pausa) Gliela mando stanotte. (Pausa) E signor Bertoli. (Pausa) Quando sarà arrivato a Roma, venga a prendere un caffè da me. (Pausa) Un caffè vero. (Pausa) Ne avrà bisogno.
 127. Andrea: (Guardando avanti, il cemento del parcheggio, piano) Chi gioca col fuoco si brucia.
 128. Tommaso: (Piano) Chi gioca col fuoco si brucia. (Pausa) Ma chi non ci gioca mai, (Pausa) muore di freddo. (Pausa) Lo diceva mia nonna. (Pausa) In montagna.
-129. Fanto: (Mettendo in moto) La sua nonna aveva ragione. (Pausa) La mia diceva un'altra cosa.
+129. Fanto: (Mettendo in moto) Sua nonna aveva ragione. (Pausa) La mia diceva un'altra cosa.
 130. Tommaso: (Curioso) Cosa?
 131. Fanto: (Uscendo dal parcheggio, con la voce asciutta) «Il fuoco non si guarda. (Pausa) Si sorveglia.»
 132. Andrea: (Con un mezzo riso rotto) Guanti e rispetto.
@@ -178,7 +178,7 @@
 136. Silenzio: (Il fischio. Le porte che si chiudono. Il treno che parte. Sul vetro della carrozza otto, per un secondo, la tesa di un cappello verde)
 137. Luca: (Piano) Partito. (Pausa) Sei e cinquantacinque. (Pausa) Nessuno è salito di corsa. (Pausa) Nessuno l'ha seguito. (Pausa) Almeno, nessuno che io abbia visto.
 138. Andrea: (Piano) Lo dici come Tommaso.
-139. Silenzio: (Due ore e cinquantasette minuti. Il telefono di Andrea sul tavolo della cucina. La caffettiera spenta. Il libro rosso e il libro verde accanto)
+139. Silenzio: (Due ore e cinquantacinque minuti. Il telefono di Andrea sul tavolo della cucina. La caffettiera spenta. Il libro rosso e il libro verde accanto)
 140. Il telefono di Andrea: (Che vibra. Un messaggio. Da Roma. Sciarra) «Il testimone è entrato alle 8:40. (Pausa) Ha detto il suo nome. (Pausa) Sta parlando.»
 141. Andrea: (Coprendosi il viso con le mani, respirando per la prima volta da due giorni)
 142. Il telefono di Andrea: (Che vibra di nuovo. Due minuti dopo. Fanto) «Termini. 9:52. Il vecchio è sceso. Si è tolto il cappello. Ha comprato un cornetto. Alla crema. Nessuno lo ha seguito. Il test è superato.»
@@ -221,7 +221,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Lo hai visto (6), Gli ho portato… Mi ha detto (8), Me l'hai raccontato (23), Non si è mai bruciato (49), ho fatto… Sono rimasto… Non ho chiesto… Non ho mandato (36), Me l'avete tenuto (42), ha bevuto… Me l'ha detto (42), L'ho insegnato… l'hanno dimenticato (45), Me l'ha detto (47), hanno sempre giocato (48), ha detto (49), me l'ha chiesta (60), Ti è mancato?… Mi è mancato… Ho pensato (63–64), ho capito (67), ha fatto (67), l'ha fatto (69), ha detto (71), sono arrivato… Mi hanno messo (72), l'ha pagato (98), Mi hai offerto… mi hai dato (102–104), È arrivata… L'ho letta… è passata (105), hanno mai visto (113), Ha detto… Ha letto… Non ha visto (113), hai messo… l'hai fatta (121), Nessuno è salito… Nessuno l'ha seguito (137), è entrato… Ha detto (140), è sceso. Si è tolto… Ha comprato… lo ha seguito (142), L'ho visto… Me l'ha girato (148) / diceva (21, 46, 128–129), faceva (22, 25, 49–50), giocavamo (46), Spalava (23, 49), baciava (15), legge (8, 현재), ero (72), erano (70), potevate (70), sapevo… sparisce (81), Credevo… faceva (81), credeva (82) |
+| 근과거·반과거 | Lo hai visto (6), Gli ho portato… Mi ha detto (8), Me l'hai raccontato (23), Non si è mai bruciato (49), ho fatto… Sono rimasto… Non ho chiesto… Non ho mandato (36), Me l'avete tenuto (42), ha bevuto… Me l'ha detto (42), L'ho insegnato… l'hanno dimenticato (45), Me l'ha detto (47), hanno sempre giocato (48), ha detto (49), me l'ha chiesta (60), Ti è mancato?… Mi è mancato… Ho pensato (63–64), ho capito (67), ha fatto (67), l'ha fatto (69), ha detto (71), sono arrivato… Mi hanno messo (72), l'ha pagato (98), Mi hai offerto… mi hai dato (102–104), È arrivata… L'ho letta… è passata (105), hanno mai visto (113), Ha detto… Ha letto… Non ha visto (113), hai messo… l'hai fatta (121), Nessuno è salito… Nessuno l'ha seguito (137), è entrato… Ha detto (140), è sceso. Si è tolto… Ha comprato… lo ha seguito (142), L'ho visto… Me l'ha girato (148) / diceva (21, 46, 128–129), faceva (22, 25, 49–50), giocavamo (46), Spalava (23, 49), baciava (15), ero (72), erano (70), potevate (70), sapevo… sparisce (81), Credevo… faceva (81), credeva (82) |
 | 대과거 | Te l'avevo promesso (9), credeva di aver mandato (82) |
 | 원과거 | Prometeo lo rubò… E fu incatenato (48) |
 | 미래·전미래 | Lo troverò (107), non ci sarà… Saprete (100), chiederanno (39), Non dovrò (44), avrà bisogno (126) / 전미래 sarai stato sfortunato (96), Quando sarà arrivato a Roma (126) |

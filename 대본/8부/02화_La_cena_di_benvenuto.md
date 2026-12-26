@@ -49,7 +49,7 @@
 ---
 
 ### 2장면 (31–65턴)
-*저녁 8시. 손님들이 하나둘 도착한다. 부엌이 좁아 다들 복도와 거실에 선다. 사라는 포도주 두 병, 엘레나는 코모 호숫가 치즈, 리치는 파네토네, 마테오는 꽃(제노바식으로 짝수가 아니라 홀수 송이), 다비데는 맥주 여섯 병, 토마소는 아무것도. 안드레아는 마지막으로 와서 작은 상자 하나를 내민다.*
+*저녁 8시. 손님들이 하나둘 도착한다. 부엌이 좁아 다들 복도와 거실에 선다. 사라는 포도주 두 병, 엘레나는 코모 호숫가 치즈, 리치는 파네토네, 마테오는 꽃(제노바식으로 짝수가 아니라 홀수 송이), 다비데는 맥주 여섯 병, 토마소는 아무것도. 안드레아는 작은 상자 하나를 내민다. 맨 마지막은 토마소다.*
 
 31. Andrea: (Entrando, togliendosi il cappotto, porgendo a Franco una scatola) Buonasera, signor Pellegrini. (Pausa) Grazie dell'invito. (Pausa) Questo è per lei.
 32. Franco: (Aprendo la scatola: una chiave a brugola, nuova, di buona marca) Una chiave a brugola.
@@ -90,7 +90,7 @@
 ---
 
 ### 3장면 (66–100턴)
-*저녁 8시 40분. 부엌. 아홉 명이 좁은 부엌에 다 들어와 사프란색 '벽돌' 같은 냄비를 둘러싸고 있다. 프랑코가 나무 숟가락으로 한 덩어리를 떠 올린다. 덩어리째 들린다.*
+*저녁 8시 40분. 부엌. 모두가 좁은 부엌에 들어와 사프란색 '벽돌' 같은 냄비를 둘러싸고 있다. 프랑코가 나무 숟가락으로 한 덩어리를 떠 올린다. 덩어리째 들린다.*
 
 66. Franco: (Sollevando il cucchiaio, con il blocco di riso attaccato, guardandolo) Questo non è un risotto. (Pausa) È un mattone.
 67. Matteo: (Piano) Un mattone allo zafferano.
@@ -115,7 +115,7 @@
 86. Franco: (Prendendo la padella grande) Uno e tre. (Pausa) Io friggo. (Pausa) Tommaso, tu chiami la pizzeria. (Pausa) Sei l'unico che ha il numero.
 87. Tommaso: (Prendendo il telefono) Ho tutti i numeri.
 88. Andrea: (Avvicinandosi a Franco, togliendosi la giacca, rimboccandosi le maniche) Signor Pellegrini. (Pausa) Posso aiutarla a friggere? (Pausa) Mio padre faceva il riso al salto. (Pausa) La domenica sera. (Pausa) Con il risotto avanzato del pranzo.
-89. Franco: (Guardandolo, dopo un momento, porgendogli una spatola) Il tuo padre ferroviere?
+89. Franco: (Guardandolo, dopo un momento, porgendogli una spatola) Suo padre ferroviere?
 90. Andrea: (Sorpreso) Leo gliel'ha detto?
 91. Franco: (Con un mezzo sorriso) Leo mi dice tutto. (Pausa) Da quando ha dodici anni. (Pausa) È per questo che non riesce a mentire. (Pausa) A nessuno.
 92. Andrea: (Dopo un momento, prendendo la spatola, piano) È una bella cosa. (Pausa) Non riuscire a mentire.
@@ -152,7 +152,7 @@
 117. Andrea: (Ridendo anche lui, ma guardando Franco negli occhi) Sono qui da cinque giorni.
 118. Franco: (Annuendo, serio) Appunto. (Pausa) Da domani non è più un ospite. (Pausa) È uno di casa. (Pausa) Quelli di casa non puzzano. (Pausa) Sono puzzolenti lo stesso, ma è un'altra cosa.
 119. Davide: (Ridendo) Sono puzzolenti lo stesso!
-120. Elena: (Piano, a Andrea, con un sorriso) È il modo di Franco di dirti benvenuto.
+120. Elena: (Piano, ad Andrea, con un sorriso) È il modo di Franco di dirti benvenuto.
 121. Andrea: (Dopo un momento, con una voce che gli si stringe appena) Lo so. (Pausa) Grazie, signor Pellegrini.
 122. Franco: (Versandogli ancora vino) Franco. (Pausa) Se sei di casa, mi chiami Franco.
 123. Andrea: (Piano) Franco.
@@ -184,10 +184,10 @@
 143. Andrea: (Con un mezzo sorriso) Almeno è onesto.
 144. Tommaso: (Piano) Io non mi fido di nessuno per i primi sei mesi. (Pausa) Non è personale. (Pausa) Di Sara non mi sono fidato per un anno. (Pausa) Di Leo per otto mesi. (Pausa) Di Luca... (Pausa) Di Luca mi fido da quando è stato in una gabbia.
 145. Andrea: (Dopo un momento) Spero di non dover finire in una gabbia per farmi credere.
-146. Tommaso: (Smettendo di nuovo, guardandolo, con la voce bassa) Spero anch'io. (Pausa) Ma ti dico una cosa. (Pausa) Non da poliziotto. (Pausa) Da vecchio. (Pausa) Martedì sera, sotto la redazione. (Pausa) Nella tua Panda. (Pausa) Quaranta minuti al telefono. (Pausa) Sotto la pioggia.
-147. Andrea: (Immobile, con lo strofinaccio in mano. Poi, lentamente, piano) Mia madre. (Pausa) La clinica. (Pausa) Quella sera aveva una crisi respiratoria. (Pausa) L'infermiera mi teneva il telefono vicino all'orecchio di lei. (Pausa) Perché sentisse la mia voce. (Pausa) Quaranta minuti. (Pausa) Finché non si è calmata.
+146. Tommaso: (Smettendo di nuovo, guardandolo, con la voce bassa) Spero anch'io. (Pausa) Ma ti dico una cosa. (Pausa) Non da poliziotto. (Pausa) Da vecchio. (Pausa) Mercoledì sera, sotto la redazione. (Pausa) Nella tua Panda. (Pausa) Quaranta minuti al telefono. (Pausa) Sotto la pioggia.
+147. Andrea: (Immobile, con lo strofinaccio in mano. Poi, lentamente, piano) Mia madre. (Pausa) La clinica. (Pausa) Quella sera aveva una crisi respiratoria. (Pausa) L'infermiera le teneva il telefono vicino all'orecchio. (Pausa) Perché sentisse la mia voce. (Pausa) Quaranta minuti. (Pausa) Finché non si è calmata.
 148. Tommaso: (Dopo un lunghissimo silenzio, guardandolo, poi abbassando gli occhi sull'acqua, per la prima volta) Scusa.
-149. Andrea: (Riprendendo a asciugare, con un mezzo sorriso stanco) Non scusarti. (Pausa) Hai fatto bene a chiedere. (Pausa) È il tuo lavoro. (Pausa) Mio padre diceva: il macchinista che non guarda il segnale non è prudente. (Pausa) È morto.
+149. Andrea: (Riprendendo ad asciugare, con un mezzo sorriso stanco) Non scusarti. (Pausa) Hai fatto bene a chiedere. (Pausa) È il tuo lavoro. (Pausa) Mio padre diceva: il macchinista che non guarda il segnale non è prudente. (Pausa) È morto.
 150. Tommaso: (Tornando a lavare, piano, guardando un altro treno che passa nel buio, illuminato, vuoto) L'ospite è come il pesce, Andrea. (Pausa) Dopo tre giorni puzza. (Pausa) Ma tu sei qui da cinque. (Pausa) E non puzzi ancora. (Pausa) È questo che mi preoccupa.
 
 ---
@@ -231,7 +231,7 @@
 | | **20:00 손님들**: **안드레아의 선물 — 새 육각 렌치. "화요일 작업대에 걸린 게 닳았더라"** → "**당신은 사물을 본다**" / "**내 일이다, 당신 일도**"(31–35턴). **"튜브 치수를 몰랐지" → "몰랐다. 레오가 늘 말하는 가게를 보고 싶었다, 빈손으로 들어가기 부끄러웠다" → "다음엔 그냥 들어와라. 여긴 안 사도 들어올 수 있다, 몬테나폴레오네가 아니다"** / 사라 "**거긴 사도 안 들여보낸다**"(36–39턴, 6부). **엘레나의 발사시나 탈레조(88세 이모가 아직 만든다), 리치의 파네토네("12월 3일, 합법 — 11월이면 경범죄"), 마테오의 카네이션 일곱 송이(리구리아에선 홀수, 짝수는 장례식), 다비데의 맥주, 토마소는 "나 자신 — 조금 먹지만 오래 간다"**(40–49턴). **"글보다 재치 있군" / "난 안 쓴다, 찍는다" / "그럼 사진보다 재치 있군" → 토마소의 첫 반쪽 미소 "괜찮군"** / 엘레나 "**토마소를 웃겼다**" / 루카 "**반쪽 미소다**" / "**토마소에게 반쪽 미소는 승리다**"(50–56턴). **"쌀이 냄비에 눌어붙어야 하나?" — 육수를 잊었다, 한 시간째 혼자 끓다 반쯤 졸았다 → "한 국자씩, 저으면서, 18분" / "쌀·사프란 넣고 육수 없이 10분 저었다"**(57–65턴). |
 | | **20:40 '벽돌'**: **"리소토가 아니라 벽돌이다" / 마테오 "사프란 벽돌" / 다비데 "사이트에 '리플레토레의 부엌' 연재" / 리치 "게재 전 당사자 동의 — 벽돌이 서명 안 했다"**(66–71턴). **레오 "할머니 리소토였다! 안드레아 앞에서 잘 보이고 싶었다!" → 안드레아가 손으로 맛보고 "맛있다. 사프란도 버터도 좋다, 식감이… 독창적"** / 토마소 "**외교라는 거다**" / "**배고픔이라는 거다**"(73–78턴). **프랑코의 세 가지 — ① 썰어서 부친다(리소 알 살토) ② 이웃 개 ③ 아래층 피자집** → 투표 "1 그리고 3"(79–86턴). **안드레아가 소매를 걷고 "아버지가 일요일 저녁 점심에 남은 리소토로 리소 알 살토를 했다" → "철도 기관사 아버지?" "레오가 말했나?" → "레오는 열두 살부터 다 말한다. 그래서 누구에게도 거짓말을 못 한다" / "좋은 거다" / "좋은 거고, 위험한 거다 — 곁에서 거짓말하는 사람에게"** → 안드레아 1초 정지 "**명심하겠다**"(88–94턴). **"얇게 썰고, 뜨거운 버터, 건드리지 말고 기다리고, 밑이 노래지면 한 번만 뒤집는다 — 토마소처럼 한 번만"**(95–97턴). 토마소: 마르게리타 넷 + 안초비 하나(프랑코용), "**비아 롬본, 자전거 가게 위층**"(99–100턴). |
 | | **21:30 식탁**: "**아빠가 부쳐서 맛있다**" / "**나는 한 번 뒤집었을 뿐**" / 프랑코 "**공은 벽돌에게. 벽돌 없으면 리소 알 살토도 없다**" → "**벽돌을 위하여!**"(101–107턴). **리치: "오늘 아침 첫 기사, 5만 회, 소송 없음 — 아직은" / 마테오: "국방부가 5시에 답했다 — 외부 자문 규정을 '재검토'" → 안드레아 "'검토하겠다'는 국방부 말로 '잊어 주길 기다린다'"**(108–112턴). 속담(113–123턴). **"다음 리소토는 안드레아가" / "커피와 표밖에 못 만든다"** / 토마소 "**표는 식은 요리다**" / "**식혀서 내는 요리가 또 있죠 — 복수, 라더군요. 맛본 적은 없지만**" / "**그러길 바란다**" / 사라 "**한 닭장의 수탉 둘이냐!**"(124–132턴). |
-| | **23:15 설거지(토마소가 씻고 안드레아가 닦는다)**: **"브레시아행 23:12 지역 열차" — 아버지가 잠들기 전 동화 대신 시간표를 외우게 했다**(133–135턴). **"2022년 심장, 근무 중 기차에서. 죽기 전에 기차를 세웠다. 승객은 아무도 안 다쳤다. 동료들 말로는 손이 아직 브레이크 위에 있었다"** → 토마소가 닷새 만에 두 번째로 그를 본다(137–139턴). **"날 안 믿죠" / "안 믿는다" / "적어도 정직하군" / "누구든 처음 6개월은 안 믿는다. 개인적인 게 아니다. 사라는 1년, 레오는 8개월, 루카는 — 철망에 갇힌 뒤로 믿는다" / "믿게 하려고 철망에 갇히긴 싫은데" / "나도 그러길 바란다"**(141–146턴). **"경찰이 아니라 노인으로서 — 화요일 밤 편집국 아래 판다에서 빗속 40분 통화" → "어머니. 그날 밤 호흡 위기. 간호사가 전화기를 어머니 귀에 대 줬다, 내 목소리를 듣게. 진정될 때까지 40분"** → 토마소가 처음으로 물속으로 눈을 내린다 "**미안하다**"(146–148턴). **"사과하지 마라. 묻는 게 당신 일이다. 아버지 왈: 신호를 안 보는 기관사는 신중한 게 아니라 죽은 것"**(149턴). 토마소의 반전(150턴, → 3화). |
+| | **23:15 설거지(토마소가 씻고 안드레아가 닦는다)**: **"브레시아행 23:12 지역 열차" — 아버지가 잠들기 전 동화 대신 시간표를 외우게 했다**(133–135턴). **"2022년 심장, 근무 중 기차에서. 죽기 전에 기차를 세웠다. 승객은 아무도 안 다쳤다. 동료들 말로는 손이 아직 브레이크 위에 있었다"** → 토마소가 닷새 만에 두 번째로 그를 본다(137–139턴). **"날 안 믿죠" / "안 믿는다" / "적어도 정직하군" / "누구든 처음 6개월은 안 믿는다. 개인적인 게 아니다. 사라는 1년, 레오는 8개월, 루카는 — 철망에 갇힌 뒤로 믿는다" / "믿게 하려고 철망에 갇히긴 싫은데" / "나도 그러길 바란다"**(141–146턴). **"경찰이 아니라 노인으로서 — 수요일 밤 편집국 아래 판다에서 빗속 40분 통화" → "어머니. 그날 밤 호흡 위기. 간호사가 전화기를 어머니 귀에 대 줬다, 내 목소리를 듣게. 진정될 때까지 40분"** → 토마소가 처음으로 물속으로 눈을 내린다 "**미안하다**"(146–148턴). **"사과하지 마라. 묻는 게 당신 일이다. 아버지 왈: 신호를 안 보는 기관사는 신중한 게 아니라 죽은 것"**(149턴). 토마소의 반전(150턴, → 3화). |
 | ⑥ 언어 포인트 | **puzzare / puzzolente**: '악취가 나다 / 냄새나는'. 프랑코의 말장난(118턴): *Quelli di casa non puzzano. Sono puzzolenti lo stesso, ma è un'altra cosa.* |
 | | **fare bella figura / fare brutta figura**: '좋은 인상을 주다 / 체면을 구기다'(73턴). 이탈리아 문화의 핵심 개념. 손님 앞 요리는 대표적인 *bella figura* 상황이다. |
 | | **La vendetta è un piatto che va servito freddo**: '복수는 식혀서 내는 요리다'(127–129턴). 안드레아가 이 속담을 슬쩍 꺼내고, 토마소는 '그러길 바란다'고 받는다. |
@@ -251,4 +251,4 @@
 | 접속법 4시제 | (현재) aspettiamo che vi dimentichiate (111) / (과거) Spero che non abbia sofferto (140) / (반과거) che le servisse (33), Perché sentisse (147), Se cucinassi (125) / (대과거) Se l'avessi aggiunto (63) |
 | 가정문 | 1형: Se sei di casa, mi chiami Franco (122) / 2형: Se cucinassi io, chiamereste i pompieri (125) / 3형: Se l'avessi aggiunto, sarebbe venuto bene (63) / 혼합: Senza il mattone non c'era (105) |
 | 명령법 | tu: Scaldalo (8), fallo (16), Mescola (30), Rifai (20), Non scusarti (149), Ordina (99) / Lei: entri (38) / noi: Mettiamo (3), brindiamo (106), Votiamo (84) |
-| 기타 | si 구문 si sente ma non si vede (12), si può entrare (38), si porta (44), si fa così… Non si tocca. Si aspetta. Si gira (95), si chiama (77–78), si servono (127), si mangia (49) / 제룬디오 Leggendo (1), Facendo (3), Versando (5, 105, 122), Prendendo (7, 9, 12, 21, 45, 86–87, 92), Indicando (8), Aprendo (9, 32, 42), mettendola (9), Avvicinandosi (10, 88), guardando (10, 17, 61–63, 66, 113, 117, 133, 138, 146, 148, 150), tritando (12, 23), Riprendendo (13, 149), Tornando (14, 130, 140, 150), Mettendo (15, 93), mescolando (15, 17, 61), togliendo (19), Gettando (21), Insistendo (25), Girandosi (27, 78, 98, 127, 138), Entrando (31, 47), togliendosi (31, 47, 88), porgendo (31, 44, 89), Annuendo (35, 38, 52, 64, 97, 118, 137), Ridendo (37, 39, 48, 50, 71–72, 74, 85, 112, 117, 119, 125, 132), Posando (40–41, 79, 114, 141), Correndo (58), Andando (60), Sollevando (66), Fotografandolo (68), appoggiandosi (71), cercando (72), assaggiandolo (74), Masticando (76), rimboccandosi (88), Tagliando, posandole (95), Scuotendo (104), Alzando (106–109, 128, 131), Interrompendo (131), mangiando (126), Asciugando (133, 139), Lavando (134), Smettendo (138, 146), abbassando (148) / 간접화법 Tua nonna diceva: … (12), Tu hai detto: «…» (16), Hanno detto che rivedranno (110), Hanno detto che «valuteranno» (111), I colleghi dicono che aveva la mano (139), Mio padre diceva: … (149) / 결합대명사 Me l'hai insegnato… Te l'ho insegnato (5–6), ce l'ha (27), gliel'ha detto (90), ne ho mai assaggiata (129), Lo traduciamo (112) |
+| 기타 | si 구문 si sente ma non si vede (12), si può entrare (38), si porta (44), si fa così… Non si tocca. Si aspetta. Si gira (95), si chiama (77–78), si servono (127), si mangia (49) / 제룬디오 Leggendo (1), Facendo (3), Versando (5, 105, 122), Prendendo (7, 9, 12, 21, 45, 86–87, 92), Indicando (8), Aprendo (9, 32, 42), mettendola (9), Avvicinandosi (10, 88), guardando (10, 17, 61–63, 66, 113, 117, 133, 138, 146, 148, 150), tritando (12, 23), Riprendendo (13, 149), Tornando (14, 130, 140, 150), Mettendo (15, 93), mescolando (15, 17, 61), togliendo (19), Gettando (21), Insistendo (25), Girandosi (27, 78, 98, 127, 138), Entrando (31, 47), togliendosi (31, 47, 88), porgendo (31, 44, 89), Annuendo (35, 38, 52, 64, 97, 118, 137), Ridendo (37, 39, 48, 50, 71–72, 74, 85, 112, 117, 119, 125, 132), Posando (40–41, 79, 114, 141), Correndo (58), Andando (60), Sollevando (66), Fotografandolo (68), appoggiandosi (71), cercando (72), assaggiandolo (74), Masticando (76), rimboccandosi (88), Tagliando, posandole (95), Scuotendo (104), Alzando (106–109, 128, 131), Interrompendo (131), mangiando (126), Asciugando (133, 139), Lavando (134), Smettendo (138, 146), abbassando (148) / 간접화법 Tua nonna diceva: … (12), Tu hai detto: «…» (16), Hanno detto che rivedranno (110), Hanno detto che «valuteranno» (111), I colleghi dicono che aveva la mano (139), Mio padre diceva: … (149) / 결합대명사 Me l'hai insegnato… Te l'ho insegnato (5–6), ce l'ha (27), gliel'ha detto (90) |

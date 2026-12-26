@@ -52,7 +52,7 @@
 31. Ricci: E la causa per riservatezza è proprio quello che la legge sul whistleblowing vieta. Una ritorsione contro chi ha segnalato alla procura. La perderanno. Ma intanto lui dovrà difendersi. (Prendendo nota) Lo dico all'avvocata di Sormani.
 32. Elena: La risposta di Orobica la pubblichiamo integralmente. Accanto all'intervista. Con il titolo: «La replica di Orobica.» Senza commenti.
 33. Leo: Senza commenti? Ma «prassi diffusa» è una bugia!
-34. Elena: È la loro versione. I lettori hanno appena letto cinquantadue minuti di Sormani e la mail con l'intestazione. Sanno giudicare da soli. Se la commentiamo, sembra che abbiamo paura che non capiscano.
+34. Elena: È la loro versione. I lettori avranno appena visto cinquantadue minuti di Sormani e la mail con l'intestazione. Sanno giudicare da soli. Se la commentiamo, sembra che abbiamo paura che non capiscano.
 35. Davide: Secondo. Il fondo. Spinelli. Mezza pagina. «Porta Ovest Opportunità opera in piena conformità con la normativa di settore. Non commentiamo la composizione del capitale dei soci delle società partecipate. Il prezzo di acquisto dell'area è stato determinato da una perizia indipendente.»
 36. Luca: «Indipendente.»
 37. Davide: E sul fondo per i pensionati, «Futuro Italia»: «Il fondo è distribuito nel rispetto delle regole sulla valutazione di adeguatezza.» Fine.
@@ -161,7 +161,7 @@
 128. Elena: Cosa?
 129. Testori: Tre anni fa, la sera in cui ha firmato quei fogli nella cucina di Lanzani, lui è uscito dalla stanza per rispondere al telefono. Due minuti. Lei era sola, con i fogli sul tavolo. E non ha capito bene perché... forse perché le sembrava strano firmare in una cucina... ha fatto una foto con il suo telefono personale. Ai fogli. Tutti. Se lui non fosse uscito, non l'avrebbe mai fatta.
 130. Davide: (Alzandosi di scatto) Una foto?
-131. Testori: Una foto. Che non ha mai guardato. Che ha dimenticato in una cartella del telefono vecchio, in un cassetto. Stasera, dopo il video, è andata a cercarlo. Il telefono si accende ancora.
+131. Testori: Una foto. Che non ha mai guardato. Che ha dimenticato in una cartella del telefono vecchio, in un cassetto. Poco fa, dopo il video, è andata a cercarlo. Il telefono si accende ancora.
 132. Luca: E nella foto?
 133. Testori: Io non l'ho ancora vista bene. È piccola, un po' mossa. Ma c'è un'intestazione che si legge: «Studio Fiduciario Brera. Mandato fiduciario.» E in fondo, una riga con un nome e una firma. Non è quella di Alessia.
 134. Elena: (Molto piano) Avvocata. Quella foto deve andare in procura. Prima di tutto.
@@ -201,9 +201,9 @@
 | ③ 번역 | 침묵하는 사람은 동의하는 것이다. 라틴어 원형은 "침묵하는 자는 동의하는 것으로 보인다." |
 | ④ 배경 | 일상에서는 "반대하지 않으면 찬성한 걸로 친다"는 뜻으로 아주 흔히 쓴다. 그러나 라틴어 원형은 *videtur*(~처럼 보인다)라고 조심스럽게 말한다. 현대 이탈리아 법에서는 원칙적으로 침묵이 동의가 아니다(법률이 정한 몇몇 '침묵 승인(silenzio-assenso)' 행정 절차는 예외). 보니파시오 8세는 성직 매매로 악명이 높았고, 단테는 『신곡』 지옥편 19곡에서 그가 아직 살아 있을 때 성직 매매자(simoniaci)의 지옥에 그의 자리가 예약되어 있다고 썼다. |
 | ⑤ 이 화에서의 맥락 | **23–24턴, 55–68턴, 편집국** / **106–108턴, 피렐로네 앞** / **150턴.** |
-| | 누가, 어떻게: 반론 마감일, 여섯 대상 가운데 주의원 란차니만 아무 답이 없다. 토마소가 "침묵은 동의"라고 하자 엘레나가 단호히 막는다. 속담의 기원(보니파시오 8세, *videtur*)과 현대 법의 원칙을 설명하고 결론짓는다. "그의 침묵은 웅변이 아니다. 그냥 침묵이다. 우리는 침묵에 말을 시킬 수 없다." 기사에는 "서면과 전화로 연락했으나 답하지 않았다"고만 쓴다. "'부인하지 않았다'고도, '침묵이 많은 것을 말해 준다'고도 쓰지 않는다."(64턴) |
+| | 누가, 어떻게: 반론 마감일, 주의원 란차니는 서면에도 전화에도 아무 답이 없다. 토마소가 "침묵은 동의"라고 하자 엘레나가 단호히 막는다. 속담의 기원(보니파시오 8세, *videtur*)과 현대 법의 원칙을 설명하고 결론짓는다. "그의 침묵은 웅변이 아니다. 그냥 침묵이다. 우리는 침묵에 말을 시킬 수 없다." 기사에는 "서면과 전화로 연락했으나 답하지 않았다"고만 쓴다. "'부인하지 않았다'고도, '침묵이 많은 것을 말해 준다'고도 쓰지 않는다."(64턴) |
 | | 반론권의 실제: 이 화는 반론권이 어떻게 작동하는지 보여 준다. 오로비카의 "업계의 널리 퍼진 관행", 펀드의 "주주 구성은 언급하지 않는다", Falco의 "Lombarda Security와 아무 관계 없다"는 답변을 모두 그대로 싣는다. 해설은 붙이지 않는다. 다만 Falco의 답변 바로 아래에, Falco가 주정부 공모에 직접 낸 보안 계획서 12쪽("Lombarda Security에 경비 위탁, 3월 3일 계약, 카스텔리 서명")을 나란히 놓는다. 리치 변호사의 말대로 "서면 답변을 반박하는 공개 문서는 모든 기자의 꿈"이다(45턴). |
-| | 침묵과 말: 피렐로네 앞에서 란차니는 세 질문에 모두 '답'했지만 아무것도 말하지 않았다. 셋째 질문(지분을 가졌나)에는 "아니다"가 아니라 "답하지 않겠다"였다(106턴). 그리고 묻지도 않았는데 보좌관 알레시아가 "연약하고 개인적 문제가 있다"고 말한다. 루카는 그것을 '미리 땅을 다지는 말'로 읽는다. 그 영상을 본 알레시아는 3년 전 부엌에서 몰래 찍어 둔 사진을 떠올린다. "더는 누구의 연약한 여자애가 되고 싶지 않다."(135턴) |
+| | 침묵과 말: 피렐로네 앞에서 란차니는 세 질문에 모두 '답'했지만 아무것도 말하지 않았다. 셋째 질문(지분을 가졌나)에는 "아니다"가 아니라 "답하지 않겠다"였다(106턴). 그리고 묻지도 않았는데 보좌관 알레시아를 두고 "연약하고 개인적 문제가 있다"고 말한다. 루카는 그것을 '미리 땅을 다지는 말'로 읽는다. 그 영상을 본 알레시아는 3년 전 부엌에서 몰래 찍어 둔 사진을 떠올린다. "더는 누구의 연약한 여자애가 되고 싶지 않다."(135턴) |
 | | 마지막 문장: 엘레나가 속담을 바꿔 말한다. "침묵하는 자는 동의하지 않는다. 하지만 언젠가는 서명한 사람이 말한다."(150턴) 사진 속 신탁 위임장의 서명이 말할 차례다. |
 | ⑥ 언어 포인트 | **tacere / acconsentire**: *tacere*(침묵하다)는 불규칙 동사(*taccio, taci, tace, tacciamo, tacete, tacciono*; 과거분사 *taciuto*). *acconsentire a*(~에 동의하다), 명사 *consenso*. *dare il consenso*(동의하다), *consenso informato*(사전 동의). |
 | | **videtur**: 라틴어 '~로 보인다'. 이탈리아어 *sembra*. 법학 라틴어는 지금도 법정과 신문에서 쓴다: *in dubio pro reo*(의심스러울 때는 피고인에게 유리하게), *ne bis in idem*(일사부재리). |
@@ -215,8 +215,8 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | si sono avvalsi (3), ho ricevuto (5), Mi ha mandato (9), Ne sono arrivate… Le ho lette (16), non ha risposto (22, 52, 54), Ho detto (25), Abbiamo mandato (26), L'hanno licenziato (30), ha avviato (29), è stato sospeso (47), ha scelto (49–50), ho visto (43), ha allegato (44), Ha avuto dei problemi (88), ha detto (102, 127), L'ho mostrato (125), ha firmato… è uscito… ha fatto una foto (129), è andata a cercarlo (131) / erano documentazione (27), aveva la divisa… apriva (43), vendevano (60), il silenzio sembrava un sì. Non lo era (61), Lei era sola (129), le sembrava strano (129), era una ragazza (87) |
-| 대과거 | non mi aveva detto (127), L'avevo detto (102), Lo sapevamo (146, 반과거) |
+| 근과거·반과거 | si sono avvalsi (3), ho ricevuto (5), Mi ha mandato (9), Ne sono arrivate… Le ho lette (16), non ha risposto (22, 52, 54), Ho detto (25), Abbiamo mandato (26), L'hanno licenziato (30), ha avviato (29), è stato sospeso (47), ha scelto (49–50), ho visto (43), ha allegato (44), Ha avuto dei problemi (88), ha detto (102, 127), L'ho mostrato (125), ha firmato… è uscito… ha fatto una foto (129), è andata a cercarlo (131) / erano documentazione (27), aveva la divisa… apriva (43), vendevano (60), il silenzio sembrava un sì. Non lo era (61), Lei era sola (129), le sembrava strano (129), Lo sapevamo (146) |
+| 대과거 | non mi aveva detto (127), L'avevo detto (102) |
 | 원과거 | Lo scrisse (58), Gli preparò un posto (60), scrisse la regola (60) |
 | 미래·전미래 | La perderanno… dovrà difendersi (31), capiranno (65–66), Le leggerò (80), Lo leggerai (96), dirà (102), lo potrà ripetere (102), sarà ancora vero (119), suonerà (146), quando guarderete (149), sapremo (150) |
 | 조건법 현재·과거 | Le chiederei (88), potrebbe essere smentito… perderebbe (119), La mettereste… rovinereste (115) / non l'avrebbe mai fatta (129) |

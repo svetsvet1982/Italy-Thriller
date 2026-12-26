@@ -16,7 +16,7 @@
 1. Davide: Riga duecentoventitré. Il contratto dell'assistente. Assunta sei anni fa. Gruppo consiliare... e consigliere di riferimento. (Gira lo schermo)
 2. Luca: (Leggendo) Federico Lanzani.
 3. Elena: (Piano) Lanzani.
-4. Davide: Consigliere regionale da dieci anni. Presidente della commissione Attività produttive e Innovazione. Quella che ha presentato l'emendamento notturno da quaranta milioni.
+4. Davide: Consigliere regionale da dieci anni. Presidente della commissione Attività produttive e Innovazione. Quella da cui è partito l'emendamento notturno da quaranta milioni.
 5. Luca: «Emendamento della commissione Bilancio», diceva il verbale.
 6. Davide: Ho ricontrollato. L'emendamento è stato presentato alla commissione Bilancio, ma è arrivato da un «parere» della sua commissione. Firmato da lui, come presidente. È a pagina trecentoquaranta del fascicolo degli allegati.
 7. Elena: (Si siede) Lanzani. L'ho visto in televisione la settimana scorsa. Prima fila, accanto a Castelli. Applaudiva più forte di tutti.
@@ -25,7 +25,7 @@
 10. Davide: Il tavolo sei. Orsenigo di Orobica. Castelli. Un banchiere. E qui, di profilo, che parla con una signora dai capelli grigi corti...
 11. Elena: Lanzani. E la signora è Montanari.
 12. Luca: «Lasci stare San Siro. È già assegnato.»
-13. Elena: (Alzando la mano) Fermiamoci. Ricapitoliamo cosa sappiamo e cosa crediamo. Sappiamo: la ragazza che ha venduto il sei per cento alla fiduciaria lavora per Lanzani. Sappiamo: Lanzani ha firmato il parere per l'emendamento dei quaranta milioni. Sappiamo: era alla cena dove Montanari ha sentito «è già assegnato». Crediamo: che sia lui il socio occulto dietro la fiduciaria. Crediamo: che sia lui il «consiglio non di amministrazione» del Corvo.
+13. Elena: (Alzando la mano) Fermiamoci. Ricapitoliamo cosa sappiamo e cosa crediamo. Sappiamo: la ragazza socia della società che ha venduto il sei per cento alla fiduciaria lavora per Lanzani. Sappiamo: Lanzani ha firmato il parere per l'emendamento dei quaranta milioni. Sappiamo: era alla cena dove Montanari ha sentito «è già assegnato». Crediamo: che sia lui il socio occulto dietro la fiduciaria. Crediamo: che sia lui il «consiglio non di amministrazione» del Corvo.
 14. Davide: È tanto.
 15. Elena: È tanto. Ma non è una prova. Non abbiamo un documento che dice «Lanzani possiede il sei per cento». Abbiamo una ragazza, una cena e una firma.
 16. Luca: Allora andiamo a chiederglielo.
@@ -94,7 +94,7 @@
 73. Luca: Una quota. Attraverso una fiduciaria.
 74. Giussani: (Molto lentamente, impallidendo appena) No. Questo non me l'ha mai detto. (Guarda Oscar, poi di nuovo Luca) Se fosse vero... sarebbe molto grave. Per lui. E per chi gli ha creduto. Se l'avessi saputo, non avrei firmato niente.
 75. Elena: Per chi gli ha creduto?
-76. Giussani: (Riprendendosi, ma con meno sicurezza) Assessora che ha seguito le indicazioni della Regione in buona fede. Questo potete scriverlo. Con il mio nome. «Ho agito in buona fede, seguendo le indicazioni e i tempi fissati dalla Regione per il bando dell'innovazione.»
+76. Giussani: (Riprendendosi, ma con meno sicurezza) Un'assessora che ha seguito le indicazioni della Regione in buona fede. Questo potete scriverlo. Con il mio nome. «Ho agito in buona fede, seguendo le indicazioni e i tempi fissati dalla Regione per il bando dell'innovazione.»
 77. Luca: (Scrivendo) «In buona fede, seguendo le indicazioni e i tempi fissati dalla Regione.»
 78. Giussani: E aggiunga: «Ho chiesto agli uffici una verifica immediata sul protocollo della procedura dello stadio.»
 79. Elena: Lo aggiungiamo.
@@ -164,7 +164,7 @@
 131. Sara: La seconda: «Da una settimana c'è una macchina grigia sotto casa mia. Ogni sera. Ho paura.»
 132. Elena: (Piano) Una macchina grigia.
 133. Sara: E poi ha scritto questo, mentre parlavamo. Non voleva dirlo ad alta voce. Nemmeno in bagno.
-134. Luca: (Prendendo il tovagliolo, leggendo) «Lunedì vado da un avvocato. Voglio parlare con un magistrato. Ma prima voglio che sappiate una cosa. I fogli che ho firmato me li ha portati lui. Di persona. A casa sua. Sul tavolo della sua cucina.»
+134. Luca: (Prendendo il tovagliolo, leggendo) «Lunedì vado da un avvocato. Voglio parlare con un magistrato. Ma prima voglio che sappiate una cosa. I fogli che ho firmato me li ha dati lui. Di persona. A casa sua. Sul tavolo della sua cucina.»
 135. Elena: Lui chi?
 136. Sara: (Indicando l'ultima riga del tovagliolo)
 137. Luca: (Leggendo, piano) «Il consigliere. Federico.»
@@ -217,9 +217,9 @@
 | 근과거·반과거 | è stato presentato… è arrivato (6), L'ho visto (7), ha venduto (13), ha firmato (13), Mi ha risposto (21), Ha accettato (21), Ho saputo (26), è arrivato (29), ha firmato (35), è stata pubblicata (38), mi ha telefonato (70), ha seguito (76), Ho chiesto (78), mi ha fatto pensare (80), è impallidita (97), ci ha detto (99), Ci ha seguito… Ha visto… ha capito (127), Le ho dato… le ho detto (140) / diceva il verbale (5), Applaudiva (7), passava… scendeva (19), Lei lo sapeva? (29), Ero d'accordo (36), credeva che Lanzani fosse (89), Non voleva dirlo (133), sapevo (129) |
 | 대과거 | Il testo era stato scritto (31), lo aveva scritto il costruttore (33), Spinelli l'aveva detto (100) |
 | 원과거 | Lo conobbi… Mi strinse la mano e non mi guardò mai (52) |
-| 미래·전미래 | quando avremo tutto (17, 전미래), Ci riceverà? (20), Vi dirò (66) |
+| 미래·전미래 | quando avremo tutto (17), Ci riceverà? (20), Vi dirò (66) |
 | 조건법 현재·과거 | dovreste chiederlo (34), sarebbe molto grave (74), Sarebbe un peccato (68), dovrebbe uscire (89) / sarebbe rimasto vuoto (36), non avrei voluto stringere (66) |
 | 접속법 4시제 | (현재) che sia lui (13), Che dietro ogni errore ci sia (48), perché l'occasione non si perda (68), che lo leghi (107), voglio che sappiate (134) / (과거) chi crede che abbia stabilito (60) / (반과거) Se fosse vero (74), se Milano perdesse (68), credeva che Lanzani fosse (89), se un giorno fosse lei (111) / (대과거) Se l'avessi saputo (74) |
 | 가정문 | 1형: Se andiamo da lui adesso, chiude ogni porta (17), Se la variante non arriva in tempo, i quaranta milioni scadono (58), Se un costruttore manda…, la inoltra (32) / 2형: Se fosse vero… sarebbe molto grave (74), Sarebbe un peccato se Milano perdesse (68), se un giorno fosse lei a cercare noi... (111) / 3형: Se l'avessi saputo, non avrei firmato niente (74) |
 | 명령법 | Lei: se ne occupi (44), Ce lo spieghi (57), aggiunga (78), stia attento (82) / voi: Accomodatevi (26), Pensate male (54), Non scrivete (85), Non muovetevi (116), Fate in fretta (143) / tu: Lascia fare a me (117), Leggila (147) / noi: Fermiamoci. Ricapitoliamo (13), andiamo (16–17) |
-| 기타 | 수동태 è stato presentato (6), È stata pubblicata (38), deve essere approvata (59) / si 구문 si pensa sempre male (48), se un terreno pubblico si dà (37), lo si dica (37), ci si indovina (51, 81), si va in bagno (119), si mettono a correre (68) / 제룬디오 Leggendo (2, 134, 141), Alzando (13), Alzandosi… tendendo (26, 80), seguendo le indicazioni (76), Scrivendo (45, 77), Guardandola (54, 64), impallidendo (74), Accompagnandoli (85), Scendendo (92), Seguendola (120), Posando (129), Indicando (136) / 간접화법 Mi hanno detto che era una formalità (129), Ha detto due cose (129), dice: «…» (68) / 결합대명사 Ce lo spieghi (57), non ve l'ho detto (64), non me l'ha mai detto (74), ve l'ha detto (85), Io questo non l'ho detto (91), me li ha portati (134), glielo (16) |
+| 기타 | 수동태 è stato presentato (6), È stata pubblicata (38), deve essere approvata (59) / si 구문 si pensa sempre male (48), se un terreno pubblico si dà (37), lo si dica (37), ci si indovina (51, 81), si va in bagno (119), si mettono a correre (68) / 제룬디오 Leggendo (2, 134, 141), Alzando (13), Alzandosi… tendendo (26, 80), seguendo le indicazioni (76), Scrivendo (45, 77), Guardandola (54, 64), impallidendo (74), Accompagnandoli (85), Scendendo (92), Seguendola (120), Posando (129), Indicando (136) / 간접화법 Mi hanno detto che era una formalità (129), Ha detto due cose (129), dice: «…» (68) / 결합대명사 Ce lo spieghi (57), non ve l'ho detto (64), non me l'ha mai detto (74), ve l'ha detto (85), Io questo non l'ho detto (91), me li ha dati (134), glielo (16) |

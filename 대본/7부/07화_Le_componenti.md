@@ -83,7 +83,7 @@
 59. Ricci: (Con calma) Dottoressa. (Pausa) Le foto le abbiamo consegnate ai carabinieri. (Pausa) Con un verbale. (Pausa) Le nostre copie le teniamo. (Pausa) Ma abbiamo promesso di non pubblicarle prima che la procura ce lo permetta.
 60. Halvorsen: (Annuendo) Non le chiedo di pubblicarle.
 61. Ricci: (Dopo un momento) Darle a lei è una forma di pubblicazione. (Pausa) Le chiedo scusa. (Pausa) Se la procura gliele dà, attraverso i canali ufficiali, nessun problema. (Pausa) Noi non possiamo scavalcare la procura. (Pausa) Neanche per le Nazioni Unite.
-62. Halvorsen: (Dopo un lungo momento, sorridendo) Sa una cosa, avvocato? (Pausa) Mi aspettavo questa risposta. (Pausa) E speravo di sentirla. (Pausa) Se me l'aveste data subito, mi sarei preoccupata. (Pausa) Avrei pensato che la dareste a chiunque.
+62. Halvorsen: (Dopo un lungo momento, sorridendo) Sa una cosa, avvocato? (Pausa) Mi aspettavo questa risposta. (Pausa) E speravo di sentirla. (Pausa) Se me l'aveste data subito, mi sarei preoccupata. (Pausa) Avrei pensato che l'avreste data a chiunque.
 63. Elena: (Con un sorriso) Era un test?
 64. Halvorsen: (Ridendo) Un piccolo test. (Pausa) Nel mio lavoro, le persone che danno tutto subito sono quelle di cui non mi fido. (Pausa) Chiederò alla procura. (Pausa) Con la rogatoria. (Pausa) Ci vorranno mesi.
 65. Davide: (Sottovoce) Mesi.
@@ -109,7 +109,7 @@
 79. Leo: (Piano) Stormwing.
 80. Luca: (Dopo un momento) Una società che fa i viaggi dei pezzi. (Pausa) E una che fa gli investimenti. (Pausa) Nella stessa stanza.
 81. Matteo: (Cercando) Stormwing Holdings. (Pausa) Sito internet. (Pausa) Bello. (Pausa) Foto di deserto. (Pausa) Foto di grattacieli. (Pausa) «Il futuro del volo.» (Pausa) Amministratore delegato: (Pausa) Rashid Al Mansouri. (Pausa) Laurea a Londra. (Pausa) Ex consulente finanziario.
-82. Elena: (Piano) Chi ci sono dietro?
+82. Elena: (Piano) Chi c'è dietro?
 83. Davide: (Scuotendo la testa) Il sito non lo dice. (Pausa) Il registro non lo dice. (Pausa) Gli azionisti sono altre società. (Pausa) In altre zone franche. (Pausa) Scatole dentro scatole.
 84. Luca: (Piano) Come le cooperative di Tony. (Pausa) Ma più grandi.
 85. Matteo: (Con un'esclamazione) Aspettate. (Pausa) Fotografie. (Pausa) Fiera internazionale dei droni. (Pausa) Abu Dhabi. (Pausa) Febbraio di quest'anno. (Pausa) Galleria fotografica ufficiale. (Pausa) Guardate.
@@ -220,11 +220,11 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | lo ha confrontato (3), è stato prelevato (5), Ho chiesto… Mi hanno risposto (7), Mi ha chiesto… Le ho dato (11), Ha chiesto (12), Ha letto… Ha detto (13), L'hanno scritto (23), Gliel'ho già detto. Gli ho fatto vedere… non gli ho detto (27), L'ho imparato (31), c'è stata… sono state usate… li ha fatti… li ha venduti… li ha comprati… ha violato (37), È stato fatto (39), L'avete trovata (41), abbiamo trovato (41), non siamo riusciti (43), l'ha nascosta… non sono stata (45), abbiamo scritto… sono stati trovati… Non abbiamo scritto (46), Ci ha chiesto (56), mi ha detto (57), le abbiamo consegnate… abbiamo promesso (59), Nessuno l'ha mai letta (66), ha venduto (68, 93), Siamo venuti (111), mi ha insegnato (114), ha seminato (121), ha saputo (127), ho montato (134), ha dichiarato (136), ha già detto… ha usato (100) / c'è ancora (37), Io montavo… diceva… ci credevo. Volevo (112), scrivevo… Era (114), avevo (114), montava… lo pagavano… pagavano (121), Io non sapevo… mi pagava sapeva… pagava lui sapeva (127), facevate… facevate (107), Credevamo (99), avevo (52), voleva (98), Mi aspettavo (62), speravo (62), diceva (104) |
+| 근과거·반과거 | lo ha confrontato (3), è stato prelevato (5), Ho chiesto… Mi hanno risposto (7), Mi ha chiesto… Le ho dato (11), Ha chiesto (12), Ha letto… Ha detto (13), L'hanno scritto (23), Gliel'ho già detto. Gli ho fatto vedere… non gli ho detto (27), L'ho imparato (31), c'è stata… sono state usate… li ha fatti… li ha venduti… li ha comprati… ha violato (37), È stato fatto (39), L'avete trovata (41), abbiamo trovato (41), non siamo riusciti (43), l'ha nascosta… non sono stata (45), abbiamo scritto… sono stati trovati… Non abbiamo scritto (46), Ci ha chiesto (56), mi ha detto (57), le abbiamo consegnate… abbiamo promesso (59), Nessuno l'ha mai letta (66), ha venduto (68, 93), Siamo venuti (111), mi ha insegnato (114), ha seminato (121), ha saputo (127), ho montato (134), ha dichiarato (136), ha già detto… ha usato (100) / Io montavo… diceva… ci credevo. Volevo (112), scrivevo… Era (114), avevo (114), montava… lo pagavano… pagavano (121), Io non sapevo… mi pagava sapeva… pagava lui sapeva (127), facevate… facevate (107), Credevamo (99), avevo (52), voleva (98), Mi aspettavo (62), speravo (62), diceva (104) |
 | 대과거 | dove si era addormentato (98) |
 | 원과거 | mi disse (31) |
 | 미래·전미래 | Vi chiamerà (11), aspetteremo (7), andremo d'accordo (35), Lo farò… Ci vorranno (47, 64), Chiederò (64), lo scopriremo (135), sarà finita (148) / 전미래 Quando avrò confrontato…, lo saprete (47) |
-| 조건법 현재·과거 | vorrei (57), sapremmo (97) / mi sarei preoccupata… Avrei pensato (62), non li avrei montati… Avrei detto (116) |
+| 조건법 현재·과거 | vorrei (57), sapremmo (97) / mi sarei preoccupata… Avrei pensato… l'avreste data (62), non li avrei montati… Avrei detto (116) |
 | 접속법 4시제 | (현재) prima che la procura ce lo permetta (59), non è detto che sia (105) / (과거) temo che qualcuno abbia fatto (97) / (반과거) Credevamo che dormisse (99), far credere che fosse Falco (98), Se lo sapessimo (97) / (대과거) Se me l'aveste data (62), Se avessi saputo (116) |
 | 가정문 | 1형: se trovate qualcosa…, me lo dite (9), Se scrivete…, avete (21), Se la procura gliele dà, nessun problema (61) / 2형: Se lo sapessimo, sapremmo (97) / 3형: Se me l'aveste data subito, mi sarei preoccupata (62), Se avessi saputo dove andavano, non li avrei montati (116) |
 | 명령법 | tu: Mangia (130), Dimmi (126) / Lei: Non la finisca (54), Prego (51) / voi: Usatela (9), Leggetelo (41), Cercatelo (68), salutatemi (70), Fermi tutti (140), Aspettate (85), Guardate (85) / noi: Ascoltiamo (2), Fermiamoci (91), Citiamo (24) |

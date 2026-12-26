@@ -11,7 +11,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*화요일 아침 9시, 편집국. 엘레나가 마테오 책상에 봉투를 놓는다. 일레니아의 기사 「Il telefono di un giornalista」가 어제 나가고 반응이 끝없이 들어오는 중이다. 창가 콘센트에는 아무것도 꽂혀 있지 않다. 어제 리치가 장갑을 끼고 흰 케이블을 뽑아 갔다.*
+*화요일 아침 9시, 편집국. 엘레나가 마테오 책상에 봉투를 놓는다. 일레니아의 보고서를 바탕으로 쓴 기사 「Il telefono di un giornalista」가 어제 나가고 반응이 끝없이 들어오는 중이다. 창가 콘센트에는 아무것도 꽂혀 있지 않다. 어제 리치가 장갑을 끼고 흰 케이블을 뽑아 갔다.*
 
 1. Elena: (Posando una busta bianca sulla scrivania di Matteo) Galli. Questo è per te.
 2. Matteo: (Guardando la busta, poi lei) Cos'è? Un altro fascicolo?
@@ -88,7 +88,7 @@
 67. Leo: (Ridendo) Tre padelle?
 68. Ines: Tre padelle e un set di coltelli. (Pausa) Ventisette e quaranta. Bancomat o contanti?
 69. Matteo: (Tirando fuori la carta, con orgoglio) Bancomat. (Pausa) È il primo pagamento con il primo stipendio.
-70. Ines: (Guardandolo da sopra gli occhiali, con tenerezza) Allora auguri, ragazzo. Ventisette e quaranta di primo stipendio. Ricordatevelo. (Pausa) Il mio primo stipendio, nel settantadue, l'ho dato tutto a mia madre. Lei mi ha restituito mille lire per il cinema.
+70. Ines: (Guardandolo da sopra gli occhiali, con tenerezza) Allora auguri, ragazzo. Ventisette e quaranta di primo stipendio. Ricordatelo. (Pausa) Il mio primo stipendio, nel settantadue, l'ho dato tutto a mia madre. Lei mi ha restituito mille lire per il cinema.
 
 ---
 
@@ -190,7 +190,7 @@
 
 ---
 
-## 생활 어휘표 — 슈퍼마켓(supermercato)
+## ☕ 생활 어휘표 — 슈퍼마켓(supermercato)
 
 | 이탈리아어 | 뜻 | 예문 (턴) |
 |---|---|---|
@@ -231,7 +231,7 @@
 | | 반전과 위험: 같은 밤 일레니아가 첫 충전기를 열어 보니 3월 것과 같은 변조 모델이었다. 페시나가 'focaccia'를 안 것은 마테오가 말해서가 아니라 마테오의 폰이 들었기 때문이다(143턴). "넌 그걸 주머니에 넣고 다녔을 뿐, 네가 한 게 아니다."(145턴) 마테오는 오늘 밤 두 번째 충전기를 1시간 꽂았다. 레오가 말한다. "이름은 말하지 마."(149턴) 선물을 준 사람의 이름은 아직 대사에 나오지 않는다. 하지만 시청자와 마테오는 안다. |
 | | 조르조의 두 얼굴: 위장 취재 이야기(1986년 주사기 판매원), 적이 보낸 와인 상자, "적의 존경은 증오보다 위험하다, 경계를 늦추게 하니까"(116턴). 첫 월급으로 산 전축으로 들은 데 안드레의 「한 사무원의 이야기」(1973), 폭탄범이 되었다가 모든 걸 잘못했음을 깨닫는 사무원의 노래. "그땐 다른 사람 이야기인 줄 알았다… 내 나이가 되면 모든 노래가 네 이야기다."(132–134턴) |
 | ⑥ 언어 포인트 | **non si guarda**: 비인칭 *si* + 3인칭 단수 = 일반적 규범('…하지 않는 법이다'). *Non si fa!*(그러면 안 돼!), *Qui non si fuma*(여기선 금연). |
-| | **Comprati / Ricordatevelo / Prendiamola**: 명령형에 대명사가 붙는다. 재귀(*comprarsi*): *Comprati una cosa*(너 자신에게 하나 사). 결합: *Ricordatevelo*(*ricordarsi* + *lo*, 너희 그거 기억해). 1인칭 복수: *Prendiamola*(그거 사자). |
+| | **Comprati / Ricordatelo / Prendiamola**: 명령형에 대명사가 붙는다. 재귀(*comprarsi*): *Comprati una cosa*(너 자신에게 하나 사). 결합: *Ricordatelo*(*ricordarsi* + *lo*, 너 그거 기억해). 1인칭 복수: *Prendiamola*(그거 사자). |
 | | 생활 표현: *fare il tirchio*(구두쇠 짓 하다, 36턴), *una via di mezzo*(중간쯤, 78턴), *c'è un casino*(엉망이다, 구어, 71턴), *farsi la piega*(머리를 하다, 94턴), *volerci bene*(서로 아끼다, 108턴), *abbassare la guardia*(경계를 늦추다, 116턴). |
 
 ---
@@ -240,12 +240,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Te lo sei guadagnato (9), non hai mai detto (9), Ho taciuto (10), Lo hai scritto (11), mi ha sistemato (15), Non l'ho mai indossato (16), Ha detto (24), Ti ha insegnato (30), Ho premuto (45), ha scritto (46), Ho guardato… non l'ho ancora aperto. L'ho mandato (58), ne ho già tre (66), l'ho dato… mi ha restituito (70), È arrivato (72), Ho appena fatto… Ho comprato (80), Ti ho fatto (82), È già partito (84), Me l'hai detto (84), Te l'ho detto (85), Ti hanno pagato? (90–91), mi ha fotografato (92), Non è più tornato (93), ti sei comprato (96), mi ha detto (99), Mi ha insegnato… mi ha regalato… ho prestato (101), hai comprato (106), ho portato (107), hai mai avuto (111), l'ho lasciato (119), Me l'hanno regalato. Non l'ho mai aperto (120), Me ne hai già regalato (121), ha aperto (139), hai distrutto (141), Non l'hai detto. L'ha sentito (143), non sono stato (144–145), me ne ha regalato… L'ho attaccato (148) / prendevo (6), diceva (77), sognavo… chiedesse… non l'avevo (112), commerciava (122), ascoltavi… ascoltavo… Pensavo (131–132), Prima era in carica (138), era infetto (141), sapeva (143) |
+| 근과거·반과거 | Te lo sei guadagnato (9), non hai mai detto (9), Ho taciuto (10), Lo hai scritto (11), mi ha sistemato (15), Non l'ho mai indossato (16), Ha detto (24), Ti ha insegnato (30), Ho premuto (45), ha scritto (46), Ho guardato… non l'ho ancora aperto. L'ho mandato (58), l'ho dato… mi ha restituito (70), È arrivato (72), Ho appena fatto… Ho comprato (80), Ti ho fatto (82), È già partito (84), Me l'hai detto (84), Te l'ho detto (85), Ti hanno pagato? (90–91), mi ha fotografato (92), Non è più tornato (93), ti sei comprato (96), mi ha detto (99), Mi ha insegnato… mi ha regalato… ho prestato (101), hai comprato (106), ho portato (107), hai mai avuto (111), l'ho lasciato (119), Me l'hanno regalato. Non l'ho mai aperto (120), Me ne hai già regalato (121), ha aperto (139), hai distrutto (141), Non l'hai detto. L'ha sentito (143), non sono stato (144–145), me ne ha regalato… L'ho attaccato (148) / prendevo (6), diceva (77), sognavo… chiedesse… non l'avevo (112), commerciava (122), ascoltavi… ascoltavo… Pensavo (131–132), Prima era in carica (138), era infetto (141), sapeva (143) |
 | 대과거 | Mi ero fatta la piega (94), Era venuta a portarmi (87), quello che mi avevi regalato (119), l'avevo scoperto (132) |
 | 원과거 | Il mio fu… Li spesi (12), comprai (15), Lo spettacolo saltò (16), pagai (17), comprai… Pesava… La portai (19), feci… Mi finsi (112), ti scoprirono? (113), uscì… mi mandò… la bevvi (114) |
 | 미래·전미래 | Ilenia controllerà (60), Arriverà domani (82), Fra venti minuti sarò (149) |
 | 조건법 현재·과거 | non dovrei (121) / sarebbe stato fiero (77), mi sarei lamentata (85) |
 | 접속법 4시제 | (현재) Voglio che ti compri (98) / (과거) Non credo che tu l'abbia detto (143) / (반과거) Non perché tu pagassi (85), che qualcuno mi chiedesse (112), che ti scoprissero (111), Pensavo che parlasse (132) / (대과거) Se avessi saputo (85) |
 | 가정문 | 1형: Se è vecchio, vale poco (124), se è un regalo, guardare i denti è un'offesa (124), Se qualcuno ti regala un cavallo, non gli apri la bocca (122) / 3형: Se avessi saputo che ascoltavi così bene, mi sarei lamentata di meno (85) |
-| 명령법 | tu: Vai… Paga… Manda (11), Scegli (14), Prendi (35), Non ringraziarmi. Ringrazia (30), Aspetta (55, 71, 87), Ascoltami (96), comprati (102), Mangia (103), Tieni (120), Chiedi (110, 130), vai (126, 134), Stacca… Spegni… Non dire (149) / voi: Fatela (66), Ricordatevelo (70) / Lei: Lasci pure (41) / noi: Prendiamola (51) |
-| 기타 | 수동태 Tagliato (39) / si 구문 Si festeggia (11), non si dimentica (12), Si fanno i punti (66), Si vede il mare (71–72), non si guarda (122), si contano (123), non si festeggia (126) / 제룬디오 Posando (1, 107), Guardando (2, 20, 25, 35, 49, 62, 118, 127, 132, 146, 150), Sorridendo (3, 86, 123), Applaudendo (4), Aprendo (6, 125), Dandogli (7), Abbassando (10), alzando (12, 106), Arrivando (15), Ridendo (18, 38, 67, 78, 95, 108, 122), Fermandolo (27), Infilando (29), Leggendo (31), Prendendo (34, 44, 61, 123), Mettendole (36), Esitando (41, 121), Pesando… premendo (45), Togliendo… premendo (46), Fermandosi (48, 55, 56), Mettendo (52, 63, 129), annuendo (61), Passando (66), Tirando (69), Portandosi (75), Asciugandosi (77), Girando (87), Comparendo (88), Riprendendo (103), Sedendosi (109, 140), cercando (109), togliendosi (112), Pensandoci (117), Rimettendosi (118), Mostrando (119), aprendo… tirando (120), porgendoglielo (122), collegando (125), Tornando (126), staccando (129, 150), Voltandosi (134), sussurrando (150) / 간접화법 Mia nonna dice che una casa… è un albergo (33), Me l'hai detto tu che era alta (84) / 결합대명사 Te lo sei guadagnato (9), Ce l'ho ancora (14), Me lo segno (38), te ne danno (41), Ce l'hai (57), Te li rimando (83), Me l'hai detto… Te l'ho detto (84–85), Ricordatevelo (70), glielo regalo (114), ce l'ha (119), Me l'hanno regalato (120), Me ne hai già regalato (121), porgendoglielo (122), Me lo diceva (122), te lo dà (124), me ne ha regalato (148) |
+| 명령법 | tu: Vai… Paga… Manda (11), Scegli (14), Prendi (35), Non ringraziarmi. Ringrazia (30), Aspetta (55, 71, 87), Ascoltami (96), comprati (102), Mangia (103), Tieni (120), Chiedi (110, 130), vai (126, 134), Stacca… Spegni… Non dire (149), Ricordatelo (70) / voi: Fatela (66) / Lei: Lasci pure (41) / noi: Prendiamola (51) |
+| 기타 | 수동태 Tagliato (39) / si 구문 Si festeggia (11), non si dimentica (12), Si fanno i punti (66), Si vede il mare (71–72), non si guarda (122), si contano (123), non si festeggia (126) / 제룬디오 Posando (1, 107), Guardando (2, 20, 25, 35, 49, 62, 118, 127, 132, 146, 150), Sorridendo (3, 86, 123), Applaudendo (4), Aprendo (6, 125), Dandogli (7), Abbassando (10), alzando (12, 106), Arrivando (15), Ridendo (18, 38, 67, 78, 95, 108, 122), Fermandolo (27), Infilando (29), Leggendo (31), Prendendo (34, 44, 61, 123), Mettendole (36), Esitando (41, 121), Pesando… premendo (45), Togliendo… premendo (46), Fermandosi (48, 55, 56), Mettendo (52, 63, 129), annuendo (61), Passando (66), Tirando (69), Portandosi (75), Asciugandosi (77), Girando (87), Comparendo (88), Riprendendo (103), Sedendosi (109, 140), cercando (109), togliendosi (112), Pensandoci (117), Rimettendosi (118), Mostrando (119), aprendo… tirando (120), porgendoglielo (122), collegando (125), Tornando (126), staccando (129, 150), Voltandosi (134), sussurrando (150) / 간접화법 Mia nonna dice che una casa… è un albergo (33), Me l'hai detto tu che era alta (84) / 결합대명사 Te lo sei guadagnato (9), Ce l'ho ancora (14), Me lo segno (38), te ne danno (41), Ce l'hai (57), Te li rimando (83), Me l'hai detto… Te l'ho detto (84–85), Ricordatelo (70), glielo regalo (114), ce l'ha (119), Me l'hanno regalato (120), Me ne hai già regalato (121), porgendoglielo (122), Me lo diceva (122), te lo dà (124), me ne ha regalato (148) |

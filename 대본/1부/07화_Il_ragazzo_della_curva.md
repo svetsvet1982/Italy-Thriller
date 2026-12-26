@@ -46,7 +46,7 @@
 30. Luca: Dove posso trovarlo, senza che sembri una trappola?
 31. Sergio: Il pomeriggio va al campetto dell'oratorio, qui dietro. Ci vanno tutti i ragazzi del quartiere. Gioca a pallone, o fa finta.
 32. Luca: Allora ci andrò con due colleghi più giovani di me. Uno di loro fa le gare di droni.
-33. Sergio: Droni? Lei vuole portargli uno che fa volare i droni?
+33. Sergio: Droni? Vuoi portargli uno che fa volare i droni?
 34. Luca: Se Kevin lavora con i droni, un pilota vero lo incuriosirà più di un giornalista di trentotto anni.
 35. Renato: Su questo ha ragione. Tu sei vecchio, Luca.
 36. Luca: Grazie, papà.
@@ -106,7 +106,7 @@
 84. Kevin: L'uomo elegante ha detto al Biondo: «Risolvi.» Solo questo. «Risolvi.» Poi è risalito in macchina.
 85. Leo: E poi?
 86. Kevin: Poi il Biondo mi ha detto di andare a casa. Subito. Mi ha dato duecento euro invece di trecento. «Stasera hai lavorato meno», ha detto.
-87. Sara: (Piano) Kevin, il giorno dopo hai saputo che il Mago era morto.
+87. Sara: (Piano) Kevin, poi hai saputo che il Mago era morto.
 88. Kevin: (Con gli occhi lucidi) Io non ho fatto niente. Io caricavo solo le batterie.
 89. Sara: Lo sappiamo. Nessuno pensa che tu abbia fatto qualcosa di male.
 90. Kevin: (Alzandosi di scatto) Devo andare. Se il Biondo sa che ho parlato con voi...
@@ -155,7 +155,7 @@
 ---
 
 ### 4장면 (126–150턴)
-*밤 9시 반, 세르조의 집 현관. 루카와 사라가 나가려는데 케빈의 휴대폰이 울린다.*
+*밤 9시 반, 세르조의 집 현관. 루카와 사라가 나가려는데 케빈의 휴대폰이 울린다. 레오는 계단참에서 두 사람을 기다리고 있었다.*
 
 126. Kevin: (Guardando il telefono, sbiancando) È lui. Il Biondo.
 127. Luca: Cosa scrive?
@@ -196,7 +196,7 @@
 | ③ 번역 | 네가 누구와 어울리는지 말해 주면, 네가 어떤 사람인지 말해 주겠다. |
 | ④ 배경 | 사람은 사귀는 친구를 닮아 간다는 생활의 지혜다. 부모가 자식에게, 할머니가 손주에게 '나쁜 친구'를 경계하라며 쓰는 대표적인 말이다. 비슷한 속담 *"Chi va con lo zoppo impara a zoppicare"*(절름발이와 다니면 절뚝거리는 법을 배운다)는 4부에서 쓰인다. |
 | ⑤ 이 화에서의 맥락 | **98–99턴, 세르조의 아파트.** |
-| | 누가, 왜: 아버지 세르조가 비온도와 다니며 '중요한 사람'이 된 기분에 취한 아들 케빈에게, 돌아가신 어머니에게서 들은 이 속담을 꺼낸다. "사람들이 너를 쳐다보는 건 네가 그와 함께 있어서지, 너라서가 아니다." |
+| | 누가, 왜: 아버지 세르조가 비온도와 다니며 '중요한 사람'이 된 기분에 취한 아들 케빈에게, 어머니에게서 들은 이 속담을 꺼낸다. "사람들이 너를 쳐다보는 건 네가 그와 함께 있어서지, 너라서가 아니다." |
 | | 반격: 케빈은 "할머니 속담!"이라고 비웃으며 같은 논리로 되받는다. "그럼 아빠는 누구랑 다니는데? 하루 열두 시간 창고랑." |
 | | 의미: 속담이 아버지와 아들 모두를 찌르는 칼이 된다. 이 장면 뒤에 사라의 말(103–105턴)과 '마법사'(브리비오)의 마지막 말 "넌 아직 빠져나올 시간이 있어. 난 아니야"(108턴)가 이어지며 케빈이 무너진다. |
 | | 주제: 1부의 질문 '왜 사람들은 조직으로 들어가는가'의 답을 보여 준다. 돈만이 아니라 **'선택받았다는 느낌'**이다(70턴 "그가 고르면 내가 중요한 사람이 된 것 같아"). |

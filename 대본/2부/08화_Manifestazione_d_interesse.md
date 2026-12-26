@@ -86,7 +86,7 @@
 65. Luca: (Prendendo la cartellina) Grazie.
 66. Montanari: Non mi ringraziate. Mi state facendo un favore. Da due anni porto questa cartellina in un cassetto come una pietra. (A Sara) Lei ha la faccia di una che sa portare le pietre.
 67. Sara: (Sorride appena) Qualcuna.
-68. Montanari: E un'ultima cosa. Quando ho chiesto chiarimenti, al Comune c'era un funzionario, il responsabile del procedimento. Si chiamava Brambilla. Al telefono era gentile, ma si sentiva che aveva paura. Mi disse una frase strana.
+68. Montanari: E un'ultima cosa. Quando ho chiesto chiarimenti, al Comune c'era un funzionario, il responsabile del procedimento. Si chiama Brambilla. Al telefono era gentile, ma si sentiva che aveva paura. Mi disse una frase strana.
 69. Luca: Quale?
 70. Montanari: Gli avevo chiesto: «Ma perché ventun giorni ad agosto? Chi ha deciso così?» E lui mi rispose citando Dante. A memoria. Il canto di Caronte.
 71. Sara: «Vuolsi così colà dove si puote ciò che si vuole...»
@@ -129,7 +129,7 @@
 102. Luca: (Scuotendo la testa, ma sorridendo) Ne parleremo con Elena.
 103. Sara: Quando avremo trovato il fondo giusto, ne parleremo con Elena. Non prima.
 104. Luca: (Guardandola) Ti è tornata la voglia.
-105. Sara: Mi è tornata la voglia. (Guardando la cartellina sul tavolino) Questa donna ha portato una pietra per due anni. Valsecchi si è dimesso alle undici di notte. Sormani ha sognato suo padre. Tutti hanno paura, Luca. Ma tutti, alla fine, aprono il cassetto.
+105. Sara: Mi è tornata la voglia. (Guardando la cartellina sul tavolino) Questa donna ha portato una pietra per due anni. Valsecchi ha chiamato a mezzanotte per dire che si dimetteva. Sormani ha sognato suo padre. Tutti hanno paura, Luca. Ma tutti, alla fine, aprono il cassetto.
 106. Luca: Perché c'è qualcuno che glielo chiede.
 107. Sara: Perché c'è qualcuno che glielo chiede. Io voglio essere quella che lo chiede da dentro.
 108. Voce dell'altoparlante: Prossima fermata: Milano Centrale.
@@ -174,7 +174,7 @@
 
 136. Davide: Aspettate. Montanari ci ha dato anche la ricevuta del protocollo della sua domanda. Con il numero.
 137. Elena: E?
-138. Davide: Il protocollo del Comune è progressivo. Ogni documento ha un numero, in ordine. La domanda di Ardesia è del venticinque agosto, ultimo giorno. Numero centoventimila e qualcosa.
+138. Davide: Il protocollo del Comune è progressivo. Ogni documento ha un numero, in ordine. La domanda di Ardesia è del venticinque agosto, ultimo giorno. Numero centoventunomila e qualcosa.
 139. Luca: Quindi?
 140. Davide: Quindi, se ho il numero di una domanda e l'ora, e ho il numero dell'avviso, che sta nella delibera... (Scrive veloce) posso capire più o meno quanti documenti sono entrati fra l'uno e l'altro.
 141. Sara: E la domanda di Porta Ovest? Ha il numero?
@@ -204,7 +204,7 @@
 | | 누가, 어떻게: 시청 공무원 브람빌라는 '8월에 21일짜리 공고'의 이유를 묻는 경쟁사 대표 몬타나리에게 전화로 이 구절을 외웠다. 2년 뒤 회랑에서 그는 그 문장이 원래 자기 말이 아니었다고 털어놓는다. 미리 써서 내려온 공고와 '사진 같은 요건(requisito fotografia)'에 항의하자, 국장이 "단테 좋아하죠? 베르길리우스가 카론에게 뭐라고 했는지 알죠?"라며 이 구절로 입을 막았다. |
 | | 의미: 단테에서 '저 위(colà)'는 하늘이다. 이 화에서 '저 위'는 국장 위의 시 위원, 그 위의 누군가다. 브람빌라는 "나는 내려오는 서류만 본다"(125턴)고 말한다. 5화의 발세키("결정은 다른 방에서"), 6화의 소르마니("의견서가 미리 써져 왔다")와 같은 구조다. 신의 뜻을 말하던 구절이 권력의 뜻을 감추는 말이 되었다. |
 | | 사라와 단테: 연극배우였던 사라는 『지옥편』 순회공연에서 3곡의 저주받은 영혼을 연기했다("대사 세 마디, 비명 하나, 연기 많이"). 몬타나리를 웃게 한 그 한마디가 서류철을 받아 내는 열쇠가 된다. |
-| | 뒤집기: 마지막 대사에서 루카가 구절을 뒤집는다. "더는 묻지 마라. 이제는 오히려 묻자(Adesso invece domandiamo)." 문서 등록 번호가 증거다. 공고는 98,413번, Porta Ovest의 신청서는 **98,412번**이다. 공고보다 신청서가 1분 먼저 접수되었다. |
+| | 뒤집기: 마지막 대사에서 루카가 구절을 뒤집는다. "더는 묻지 마라. 이제는 오히려 묻자(Adesso invece domandiamo)." 문서 등록 번호가 증거다. 공고는 98,413번, Porta Ovest의 신청서는 **98,412번**이다. 신청서가 공고보다 번호 하나, 어쩌면 1분 먼저 접수되었다. |
 | ⑥ 언어 포인트 | **vuolsi / si puote / dimandare**: 옛 형태. *vuolsi = si vuole*(동사 뒤에 붙은 비인칭 si), *puote = può*, *dimandare = domandare*. 현대어로 옮기면 *Si vuole così là dove si può ciò che si vuole, e non domandare altro.* |
 | | 행정·입찰 어휘: *avviso pubblico di manifestazione di interesse*(관심 표명 공모 공고, 8턴), *bando / gara*(입찰 공고 / 경쟁 입찰, 32턴), *requisiti*(자격 요건, 14턴), *richiesta di chiarimento*(질의, 36턴), *scadenza*(마감, 12턴), *escluso per mancanza dei requisiti*(요건 미달로 탈락, 23턴), *opposizione*(이의 제기, 44턴), *RUP — responsabile unico del procedimento*(절차 단독 책임자, 115턴), *protocollo*(공문서 접수 번호·대장, 131턴), *requisito fotografia*(특정 업체 하나만 맞는 맞춤 요건, 119턴, 업계 은어), *alienazione*(공유재산 매각, 8턴). |
 | | 함께 배우는 표현: *su misura*(맞춤의, 17턴), *lasciare stare*(내버려 두다, 손대지 않다, 52턴), *già che ci siete*(온 김에, 62턴), *farsi nemici*(적을 만들다, 44턴), *valerne la pena*(그럴 가치가 있다, 44턴). |
@@ -223,4 +223,4 @@
 | 접속법 4시제 | (현재) che possa farla riconoscere (128), aspetta che qualcuno gli faccia le domande (74) / (과거) Non credo che sia stata solo paura mia (48) / (반과거) Volevo che restasse… potesse vedere (42), Prima che il Comune decidesse (53), Come se fosse una cosa intelligente (123) / (대과거) Se mi avessero chiesto (89) |
 | 가정문 | 1형: Se faccio il suo nome, lui mi querela, e vince (58), Se non parla adesso, … non parlerà mai più (113), se ho il numero…, posso capire (140) / 3형(혼합): Se mi avessero chiesto…, avrei detto mai più. Adesso… direi (89) |
 | 명령법 | voi: Sedetevi (26), non ditelo (26), Non mi ringraziate (66), guardate (62), Trovatelo (74), Andate a guardare… chiedete (135), Aspettate (136) / tu: Pensaci (95), Leggi (143) / Lei: Faccia le sue fabbriche… Lasci stare (52) / noi: Rispettiamolo (3), domandiamo (150) |
-| 기타 | 수동태 siamo stati esclusi (28), è stata comprata (40), sarebbe stata esclusa (42), Una è stata esclusa (23), è stato protocollato (133), era organizzata (60) / si 구문 si vendeva (16), Come si fa (32), si sentiva (68), come si cammina, come si guarda, come si ordina (99) / 제룬디오 pagandoli (34), sapendo (42), sorridendo (52), citando Dante (70), Accompagnandoli (74), fingendo (95), Scuotendo (102, 125), Abbassando (135) / 간접화법 Mi ha detto: «…» (113), Gli ho detto: «…» (119), mi chiama al mare (32) / 결합대명사 Non me l'hanno detto (40), me l'ha fatta venire (48), Non ve lo dico (56, 60), ve lo offro (64), Me ne vergogno (123), glielo chiede (106–107) |
+| 기타 | 수동태 siamo stati esclusi (28), è stata comprata (40), sarebbe stata esclusa (42), Una è stata esclusa (23), è stato protocollato (133), era organizzata (60) / si 구문 si vendeva (16), Come si fa (32), si sentiva (68), come si cammina, come si guarda, come si ordina (99) / 제룬디오 pagandoli (34), sapendo (42), sorridendo (52), citando Dante (70), Accompagnandoli (74), fingendo (95), Scuotendo (102, 125), Abbassando (135) / 간접화법 Mi ha detto: «…» (113), Gli ho detto: «…» (119) / 결합대명사 Non me l'hanno detto (40), me l'ha fatta venire (48), Non ve lo dico (56, 60), ve lo offro (64), Me ne vergogno (123), glielo chiede (106–107) |

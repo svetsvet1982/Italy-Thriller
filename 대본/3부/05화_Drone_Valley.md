@@ -51,7 +51,7 @@
 30. Morandini: Voglio cominciare con una storia. Nel millenovecentonove, a Brescia, si tenne il primo circuito aereo d'Italia. Gli aeroplani erano fatti di legno e tela. Volavano a dieci metri da terra. E fra il pubblico, sapete chi c'era? Un giovane impiegato di Praga. Si chiamava Franz Kafka. Venne apposta per vederli. E scrisse un articolo per un giornale.
 31. Leo: (Sottovoce, sorpreso) Kafka a Brescia?
 32. Luca: È vero. Lo lessi all'università.
-33. Morandini: Centoventi anni dopo, quasi, la Lombardia torna a essere la terra dove si vola. Ma questa volta non con il legno e la tela. Con l'intelligenza artificiale, le batterie, i sensori. E questa volta, non a Brescia sola. In tutta la regione.
+33. Morandini: Centoventi anni dopo, quasi, la Lombardia torna a essere la terra dove si vola. Ma questa volta non con il legno e la tela. Con l'intelligenza artificiale, le batterie, i sensori. E questa volta non solo a Brescia. In tutta la regione.
 34. Morandini: (Indicando lo schermo, dove appaiono tre puntini rossi) La Lombardia Drone Valley avrà tre poli. Il primo: Milano Ovest, a sud del vecchio stadio, dove già oggi si sperimentano le consegne. Il secondo: Agrate, in Brianza, accanto ai grandi centri logistici. Il terzo: la Valle Olona, nell'ex cotonificio di Fagnano, dove un tempo si filava il cotone e domani si costruiranno droni.
 35. Sala: (Applausi)
 36. Morandini: Cinquecento milioni di fondi europei. Diecimila posti di lavoro. Cinquanta aziende. E corridoi aerei dedicati, sicuri, controllati, per far volare i droni fra un polo e l'altro senza rischi per nessuno.
@@ -105,7 +105,7 @@
 ### 3장면 (81–110턴)
 *저녁 7시, 편집국. 다비데와 마테오가 오후 내내 지적도, 상업등기, 환경영향평가 신청서를 뒤졌다. 화이트보드에 지도 세 장이 붙어 있다.*
 
-81. Davide: Allora. I tre poli. Primo: Milano Ovest. La sappiamo. L'area sud dello stadio. Data a Falco per un euro, venduta alla cordata, ceduta a Falco. Niente di nuovo.
+81. Davide: Allora. I tre poli. Primo: Milano Ovest. Questa la conosciamo. L'area sud dello stadio. Data a Falco per un euro, venduta alla cordata, ceduta a Falco. Niente di nuovo.
 82. Matteo: Secondo: Agrate. Un'area di centoventimila metri quadri accanto al magazzino di Orobica. (Indica la mappa) Proprietario: Orobica. Comprata due anni fa da un'azienda chimica fallita.
 83. Luca: Orobica. Sempre Orobica.
 84. Davide: Terzo: la Valle Olona. L'ex cotonificio di Fagnano. Chiuso nel duemiladue. Ottantamila metri quadri. Proprietario fino a sei mesi fa: il Comune, che l'aveva ricevuto in eredità da una fondazione.
@@ -155,7 +155,7 @@
 122. Leo: Un secondo.
 123. Franco: Anch'io, con la Breda, ci pensai un mese. Poi tua nonna mi disse: «Franco, tra il dire e il fare c'è di mezzo il mare.» E io: «Cosa c'entra, mamma?» E lei: «C'entra. Quelli ti dicono che sarai un dirigente. Ma fra quello che ti dicono e quello che faranno di te, c'è il mare. E nel mare si annega.»
 124. Leo: E avevi ragione a non andare?
-125. Franco: La Breda chiuse dieci anni dopo. Se fossi andato là, a quarant'anni sarei rimasto senza niente. Io sono ancora qui. (Indicando il negozio) Non mi ha fatto ricco. Ma nessuno mi ha mai detto cosa pensare.
+125. Franco: La Breda chiuse dieci anni dopo. Se fossi andato là, a trentadue anni sarei rimasto senza niente. Io sono ancora qui. (Indicando il negozio) Non mi ha fatto ricco. Ma nessuno mi ha mai detto cosa pensare.
 126. Leo: (Piano) Oggi, sul palco, il candidato ha promesso diecimila posti di lavoro. E stasera abbiamo scoperto che i posti dove li vuole fare li aveva già scelti un'azienda. E che li ha studiati suo fratello.
 127. Franco: (Ridendo amaramente) Diecimila. Allora il mare è un oceano.
 128. Leo: (Guardando le biciclette appese) Papà. La mamma... quando se ne andò. Ti aveva promesso qualcosa?
@@ -215,12 +215,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Li ho contati. Mi ha offerto… Mi ha chiesto (2), ha guardato e ha detto (2), Ho detto… ha sorriso (4), Ha riso (6), Mi ha stretto… mi ha mandato (10), ha appena detto (49), Ho visto (72), Mi ha offerto (75), ho pensato (77), l'ha venduto (86), ha presentato (93), ha firmato (103), abbiamo scoperto (126), Ha chiesto (143), ha scritto (147) / venivo… avevo studiato (2), aveva il suo ritratto (4), Erano sette minuti (2), erano fatti… Volavano (30), c'era (30), andavano (68), avevo la stessa faccia (113), Era una che diceva… pensava (131) |
+| 근과거·반과거 | Li ho contati. Mi ha offerto… Mi ha chiesto (2), ha guardato e ha detto (2), Ho detto… ha sorriso (4), Ha riso (6), Mi ha stretto… mi ha mandato (10), ha appena detto (49), Ho visto (72), Mi ha offerto (75), ho pensato (77), l'ha venduto (86), ha presentato (93), ha firmato (103), abbiamo scoperto (126), Ha chiesto (143), ha scritto (147) / venivo (2), aveva il suo ritratto (4), Erano sette minuti (2), erano fatti… Volavano (30), c'era (30), andavano (68), avevo la stessa faccia (113), Era una che diceva… pensava (131) |
 | 대과거 | avevo studiato (2), Non l'avevo mai visto (26), l'aveva ricevuto in eredità (84), li aveva già scelti (126), Tua madre mi aveva promesso (129), Ti aveva promesso (128) |
 | 원과거 | si tenne… Venne… scrisse (30), Lo lessi (32), mi offrì… scelsi (113), ci pensai… mi disse (123), La Breda chiuse (125), quando se ne andò (128) |
 | 미래·전미래 | dirà… nasceranno (21), avrà tre poli (34), si costruiranno (34), potremo cominciare (43), sarà aperta… sarà (45), Faremo… avrà… vincerà (50), deciderà (51), decideranno (110), sarai… faranno (123), troveremo (147), volerà (136) |
 | 조건법 현재·과거 | sarebbe peggio (11), vorrebbe dire (13), dovrebbero passare (53), mi pagherebbero (77) / sarebbe tornata (129, 과거 속 미래), sarei rimasto senza niente (125) |
 | 접속법 4시제 | (현재) prima che lo sappiamo tutti (150) / (과거) Spero che non li abbia letti tutti (54) / (반과거) Se lo sapesse e ti lasciasse… che se ti cacciasse (11), Se un giorno si stancasse (72), Prima che il presidente… si dimettesse. Prima che Morandini fosse candidato (94), Prima che esistesse (95), come se fossero già fatte (131) / (대과거) Se fossi andato là (125) |
-| 가정문 | 1형: Se ti fanno vedere una cosa, la cerchiamo (16), Se non la troviamo, non esiste (16), Se Falco è più veloce, è merito di Falco (50), Se la Lombardia vorrà, potremo (43), E se dice di no? — Allora scriviamo (109–110) / 2형: Se lo sapesse e ti lasciasse dentro, sarebbe peggio (11), Se un giorno si stancasse…, c'è sempre un posto (72, 혼합) / 3형: Se fossi andato là, a quarant'anni sarei rimasto senza niente (125) |
+| 가정문 | 1형: Se ti fanno vedere una cosa, la cerchiamo (16), Se non la troviamo, non esiste (16), Se Falco è più veloce, è merito di Falco (50), Se la Lombardia vorrà, potremo (43), E se dice di no? — Allora scriviamo (109–110) / 2형: Se lo sapesse e ti lasciasse dentro, sarebbe peggio (11), Se un giorno si stancasse…, c'è sempre un posto (72, 혼합) / 3형: Se fossi andato là, a trentadue anni sarei rimasto senza niente (125) |
 | 명령법 | tu: Racconta (1), Guarda (26), Vieni (58), Mostrala (90), Dilla (98), Chiama… non toccare (150) / noi: Andiamo (80), Voltiamo pagina (56), Indovinate (86, voi) |
 | 기타 | 수동태 sono individuati… sono in corso (43), sarà aperta (45), sono firmate (99) / si 구문 si tenne (30), si sperimentano (34), si filava… si costruiranno (34), si può guardare (66), si annega (123), Si è trovato da solo (25) / 제룬디오 Alzandosi (19), Fotografando (26, 69), Salendo (29, 41), Indicando (34, 125), smettendo (37), stringendo (41), Riprendendo (46), Ridendo (56, 127), prendendo (58), Portandolo (60), Avvicinandosi (63), Passando (70), girandosi (71), Mettendogli (78), girando (91), Aprendo (102), Stringendo (115), Rimettendosi (119), Guardando (128, 150), Pensandoci (136), Fermandosi (146) / 간접화법 Mi ha chiesto da dove venivo. Cosa avevo studiato (2), Ha detto che anche suo nonno aveva (4), Ha detto che da loro c'è sempre un posto (116), Dice che il dottor Pessina ha bisogno (143) / 결합대명사 Me l'hai raccontato… te lo racconto (114–115), Me lo ricordo (69) |

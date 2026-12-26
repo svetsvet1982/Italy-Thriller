@@ -126,7 +126,7 @@
 95. Lenti: L'ho presa a rate. Non sono affari vostri.
 96. Tommaso: Cinquantamila euro a rate, con lo stipendio di un assistente della penitenziaria. Devono essere rate molto lunghe.
 97. Lenti: Andatevene o chiamo i carabinieri.
-98. Luca: Li chiami pure. Hanno appena ricevuto un telefono trovato nella cella di Carmine Barresi. Sabato notte. Durante il suo turno.
+98. Luca: Li chiami pure. Hanno appena ricevuto un telefono trovato nella cella di Carmine Barresi. Sabato sera. Durante il suo turno.
 99. Lenti: (Lasciando cadere la spugna) Io non c'entro niente con quel telefono.
 100. Tommaso: Lo so. Quel telefono l'hanno trovato perché tu non sapevi della perquisizione. Gli altri, quelli che non hanno trovato, invece...
 101. Lenti: (Guardandosi intorno, verso le finestre dei vicini) Abbassate la voce. Per favore.
@@ -153,7 +153,7 @@
 ---
 
 ### 3장면 · 반전 (121–140턴)
-*같은 차고. 렌티가 처음으로 끝까지 말한다. 한 달 동안 아무에게도 하지 못한 이야기다.*
+*같은 차고. 렌티가 처음으로 끝까지 말한다. 3주 동안 아무에게도 하지 못한 이야기다.*
 
 121. Lenti: (Dopo un lungo silenzio) Tre settimane fa è venuto da me Massimo Brivio.
 122. Luca: (Gelato) Brivio è venuto da te?
@@ -220,11 +220,11 @@
 | 범주 | 예문 (턴) |
 |---|---|
 | 근과거·반과거 | è stato sequestrato (13), l'hanno tenuto (18), ha appena ricevuto (98), me l'hanno regalata (117), ho avuto paura (127) / arrivavano (13), riceveva (5), usavo (14), stava (76), Diceva (77), Pensava (125) |
-| 대과거 | avevo dei debiti, Avevano minacciato (107), come avevano minacciato me (127), Brivio era andato (141), Brivio era venuto a cercarmi (127) |
+| 대과거 | Avevano minacciato (107), come avevano minacciato me (127), Brivio era andato (141), Brivio era venuto a cercarmi (127) |
 | 원과거 | usarono, spense, entrarono (114, 토마소가 30년 전 오페라 교도소 사건을 회상) |
 | 미래·전미래 | non vi risponderà, ascolterà, direte (7), Le farò avere (27), Pubblicheremo quando avremo verificato (39, 미래+전미래), ti arrestano (134, 현재로 미래), Ti dirà (138) |
 | 조건법 현재·과거 | Mi servirebbe (23), Un avvocato direbbe (83) / gli avrebbero fatto paura, l'avrebbero minacciato (127, 과거 속 미래) |
 | 접속법 4시제 | (현재) che li abbia commessi (17), debbano rispondere (38), il massimo che… possa dire (60), perché tutti la vedano (85), Che cosa vuoi che racconti (136) / (반과거) che lo aiutassi (125), Pensava che io fossi (125) / (대과거) Se io non avessi parlato (129) / Se il vostro articolo facesse scappare (42), E se il silenzio gli permettesse (43) |
 | 가정문 | 3형: Se io non avessi parlato, sarebbe ancora vivo (129, 혼합형) / 2형(의문): E se il vostro articolo facesse scappare…? (42), E se il silenzio gli permettesse…? (43) / 1형: Se non volete dire una cosa, dite (9), se c'è un arresto da fare, lo faccio prima (46), Se vado da lei, mi arrestano (133), Se non ci vai, ti arrestano (134) |
-| 명령법 | tu: Dimmelo (70), non chiedermelo (64), Siediti (62), vieni (86), non dire (140) / Lei: Accomodatevi (11, voi), Provi (51), Li chiami pure (98) / voi: ascoltatemi (3), guardate me (7), dite (9), Ringraziate… andate (60), Andatevene (93, 97), Abbassate (101), Venite (103), Datemi (137), Mangiatevi (88) / noi: Andiamo (10), andiamo a chiedere (84) |
+| 명령법 | tu: Dimmelo (70), non chiedermelo (64), Siediti (62), vieni (86), non dire (140) / Lei: Provi (51), Li chiami pure (98) / voi: Accomodatevi (11), ascoltatemi (3), guardate me (7), dite (9), Ringraziate… andate (60), Andatevene (93, 97), Abbassate (101), Venite (103), Datemi (137), Mangiatevi (88) / noi: Andiamo (10), andiamo a chiedere (84) |
 | 기타 | 수동태 è stato trovato (5), è stato sequestrato (13) / si 구문 non si trovavano (72), si sente la voce (135) / 제룬디오 Scrivendo (21), Smettendo (33), Piangendo (129), Scuotendo (119) / 간접화법 Mi ha detto che voleva smettere. Che nei pacchi non c'erano più solo telefoni (123) / 결합대명사 chiederglielo (6), gliel'ha chiesto (19), Me ne sono accorto (45), Dimmelo (70), non chiedermelo (64), Me lo immaginavo (61), me l'hanno regalata (117), te l'ha regalata (118) |

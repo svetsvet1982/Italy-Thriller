@@ -32,7 +32,7 @@
 16. Elena: «Depistaggio.» (Pausa) La parola. (Pausa) Quando l'ha sentita per la prima volta?
 17. Tommaso: (Dopo un lungo silenzio, guidando) Nel sessantanove. (Pausa) Avevo... no. Non ero ancora nato. (Pausa) L'ho sentita da mio padre. (Pausa) Mio padre era agente alla Questura di Milano. Di turno il dodici dicembre millenovecentosessantanove.
 18. Luca: (Alzando gli occhi) Piazza Fontana.
-19. Tommaso: Piazza Fontana. (Pausa) Le quattro e trentasette del pomeriggio. Una bomba nella Banca Nazionale dell'Agricoltura. Diciassette morti. (Pausa) Era il venerdì prima di Natale. La banca era piena di contadini venuti per il mercato del bestiame.
+19. Tommaso: Piazza Fontana. (Pausa) Le quattro e trentasette del pomeriggio. Una bomba nella Banca Nazionale dell'Agricoltura. Diciassette morti. (Pausa) Era un venerdì, due settimane prima di Natale. La banca era piena di contadini venuti per il mercato del bestiame.
 20. Ricci: (Piano) E quella sera la polizia sapeva già da che parte guardare.
 21. Tommaso: (Annuendo) Quella sera stessa. (Pausa) Gli anarchici. (Pausa) Ne fermarono decine. Uno, Giuseppe Pinelli, ferroviere, tre giorni dopo cadde dal quarto piano della Questura durante un interrogatorio. (Pausa) Un altro, Pietro Valpreda, un ballerino, lo misero in carcere e ci restò tre anni. Poi fu assolto.
 22. Elena: E invece?
@@ -57,7 +57,7 @@
 35. Ricci: Lo sappiamo, collega. (Pausa) Neanche noi siamo qui ai fini processuali.
 36. Neri: (A Luca, ignorando gli avvocati) Come sta Bertoli? (Pausa) È in macchina, vero? (Pausa) Fuori, nel parcheggio. Con il motore acceso per il riscaldamento. (Pausa) Lui odia il freddo.
 37. Luca: (Senza rispondere)
-38. Neri: (Annuendo, divertito) Non rispondi. (Pausa) Bravo. Te l'ha insegnato lui. (Pausa) Gli dica... no. Non gli dica niente.
+38. Neri: (Annuendo, divertito) Non rispondi. (Pausa) Bravo. Te l'ha insegnato lui. (Pausa) Digli... no. Non dirgli niente.
 39. Elena: (Calma) Lei ha chiesto di parlare con Moretti. (Pausa) Siamo qui. Ha ottantotto minuti.
 40. Neri: (Guardandola a lungo) La direttrice. (Pausa) Romana. (Pausa) Ha la faccia di una che conta i minuti anche al ristorante.
 41. Elena: Anche al ristorante.
@@ -97,7 +97,7 @@
 69. Elena: (Piano) Paolo.
 70. Neri: Paolo Mantegazza scende. (Pausa) Entra nel magazzino dal cancello piccolo. (Pausa) Per cinquanta minuti, sulla cassetta, vedi Paolo che porta scatole. Dalla baia di carico al camion. Con Tano e altri due. (Pausa) Scatole bianche. (Pausa) Si toglie la giacca dopo dieci minuti, perché suda. (Pausa) Poi se la rimette. (Pausa) Alle ventitré e quarantacinque Tano gli fa spostare la macchina dentro il cortile. Dietro il camion. Da fuori non si vede più.
 71. Luca: (Piano, fra sé) La polvere bianca.
-72. Neri: (Annuendo) Ventiquattro e trenta. (Pausa) Paolo smette. Parla con Tano. (Pausa) Tano gli mette una mano sulla spalla. (Pausa) Escono tutti e due dall'inquadratura. Verso il retro. (Pausa) Verso la porta posteriore.
+72. Neri: (Annuendo) Mezzanotte e mezza. (Pausa) Paolo smette. Parla con Tano. (Pausa) Tano gli mette una mano sulla spalla. (Pausa) Escono tutti e due dall'inquadratura. Verso il retro. (Pausa) Verso la porta posteriore.
 73. Ricci: Verso il sentiero.
 74. Neri: Verso il sentiero. (Pausa) Che la telecamera non vede. (Pausa) Dodici minuti dopo, Paolo ritorna. Da solo. Nell'inquadratura. (Pausa) Va alla sua macchina. Prende qualcosa dal cruscotto. Non si vede cosa. Ritorna dentro. (Pausa) Verso il retro.
 75. Elena: E Tano?
@@ -105,7 +105,7 @@
 77. Luca: (Lentamente) «Vai a dormire, nonno.»
 78. Neri: (Guardandolo) Non c'è l'audio sulle cassette, Moretti. (Pausa) Ma sì. Probabilmente.
 79. Elena: E Paolo?
-80. Neri: Paolo ricompare all'una e venti. (Pausa) Dal retro. A piedi. Lentamente. (Pausa) Si siede in macchina. (Pausa) E resta lì. Ferma. Al buio. (Pausa) Fino alle cinque e mezza.
+80. Neri: Paolo ricompare all'una e venti. (Pausa) Dal retro. A piedi. Lentamente. (Pausa) Si siede in macchina. (Pausa) E resta lì. Fermo. Al buio. (Pausa) Fino alle cinque e mezza.
 81. Ricci: (Senza voce) Cinque ore. In macchina.
 82. Neri: Cinque ore. (Pausa) Poi parte. Verso il paese. (Pausa) Verso il bar della stazione, immagino. Che apre alle cinque e quarantacinque per i cacciatori.
 83. Luca: (Chiudendo gli occhi) La grappa nel caffè.
@@ -200,7 +200,7 @@
 | ① 원문(역사 사실) | *12 dicembre 1969, ore 16:37. Una bomba esplode nella sede della Banca Nazionale dell'Agricoltura in piazza Fontana, a Milano: 17 morti e 88 feriti. Le indagini si indirizzano subito verso gli ambienti anarchici.* |
 | ② 출처 | 이탈리아 현대사. '폰타나 광장 학살'(*la strage di piazza Fontana*). 이른바 '긴장 전략'(*strategia della tensione*)과 '납의 시대'(*anni di piombo*)의 시작으로 여겨진다. |
 | ③ 번역 | 1969년 12월 12일 16시 37분. 밀라노 폰타나 광장의 국립농업은행 본점에서 폭탄이 터진다. 17명이 죽고 88명이 다친다. 수사는 곧바로 아나키스트 쪽으로 향한다. |
-| ④ 배경 | 성탄 직전 금요일, 은행은 가축 시장에 온 농민들로 붐볐다. 경찰은 그날 밤 아나키스트 수십 명을 연행했다. 철도원 **주세페 피넬리**는 사흘 뒤 경찰청 4층에서 조사 중 추락해 숨졌다. 무용수 **피에트로 발프레다**는 3년 넘게 수감된 뒤 무죄를 받았다. 이후 수십 년의 재판으로 베네토 지역 신파시스트 조직 쪽이 밝혀졌다. 정보기관 일부의 수사 방해도 드러났다. 그러나 최종 판결(2005년 대법원)은 책임을 인정하면서도 이미 무죄 확정된 사람들을 다시 처벌할 수 없다고 했다. 결국 아무도 그 폭탄의 값을 치르지 않았다. 이 사건 이후 이탈리아어에서 **depistaggio**(수사를 엉뚱한 곳으로 돌리기)는 국가 권력의 증거 은폐·조작을 가리키는 무거운 단어가 되었다. 2018년에는 '사법 절차 방해(*frode in processo e depistaggio*)'라는 이름의 범죄가 형법에 정식으로 들어갔다. |
+| ④ 배경 | 성탄을 2주 앞둔 금요일, 은행은 가축 시장에 온 농민들로 붐볐다. 경찰은 그날 밤 아나키스트 수십 명을 연행했다. 철도원 **주세페 피넬리**는 사흘 뒤 경찰청 4층에서 조사 중 추락해 숨졌다. 무용수 **피에트로 발프레다**는 3년 넘게 수감된 뒤 무죄를 받았다. 이후 수십 년의 재판으로 베네토 지역 신파시스트 조직 쪽이 밝혀졌다. 정보기관 일부의 수사 방해도 드러났다. 그러나 최종 판결(2005년 대법원)은 책임을 인정하면서도 이미 무죄 확정된 사람들을 다시 처벌할 수 없다고 했다. 결국 아무도 그 폭탄의 값을 치르지 않았다. 이 사건 이후 이탈리아어에서 **depistaggio**(수사를 엉뚱한 곳으로 돌리기)는 국가 권력의 증거 은폐·조작을 가리키는 무거운 단어가 되었다. 2018년에는 '사법 절차 방해(*frode in processo e depistaggio*)'라는 이름의 범죄가 형법에 정식으로 들어갔다. |
 | ⑤ 이 화에서의 맥락 | **16–29턴, 토마소의 아버지** / **141턴, '편리한 죽은 자'** / 화 전체. |
 | | 토마소의 아버지는 그날 밀라노 경찰청 당직 경관이었다. 새벽 4시까지 연행된 아나키스트들의 조서를 타자로 쳤다. 2006년 임종 전 남긴 말: "**수사 방해는 한 사람이 하는 게 아니다. 시키는 대로 타자를 치는 백 명이 한다, 왜냐고 묻지 않고**"(27턴). 루카: 스투키, 경비원, 란프랑키 / 토마소: "**나도 그랬다. 6년 동안 네리 옆에서 타자를 쳤다**"(28–29턴). 토마소의 규칙: "네리는 전기 계량기 읽듯 사람을 재고 청구한다", "**딸 이야기를 꺼내면 뭔가 요구하려는 것**"(6–11턴). 그는 1992~98년 기동수사대에서 네리와 한 팀이었고 네리 딸의 세례식 증인이었다. |
 | | **네리의 고백(오페라 교도소, 90분, 판사 허가 녹음)**: "너와 나는 2009년에 같은 일을 했다. 너는 하나를 더했고, 나는 하나를 뺐다… **알고 침묵한 자와 모르고 소리친 자 중 누가 더 큰 해를 끼쳤나?**"(44–46턴). "**나는 살인자를 덮은 게 아니라 화물을 덮었다**"(50–52턴): 나폴리 병원에서 폐기·파손·도난으로 빠진 의약품 → **9번 통로에서 라벨·운송장·로트 교체** → 롬바르디아 약국. 2007년부터 '의약품 절도 수사' 자체가 그였다. **월 2,000유로, 매달 첫 월요일 역 앞 바에서 콜나기가 카운터에 둔 신문 속 봉투**(58턴) → 루카 "그래서 팁을 안 남겼군요"(59–62턴). |
@@ -218,12 +218,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | l'ha conosciuto (7), ho fatto da testimone (8), non mi hanno autorizzato (13), l'ha sentita (16), L'ho sentita (17), ha battuto (25), mi ha detto (25), Sei arrivato (31), Te l'ha insegnato (38), ha chiesto (39, 132), Ti ho chiesto (42), abbiamo fatto (44), Abbiamo guardato… abbiamo deciso (44), hai aggiunto… ne ho tolta (44), hai scritto (46), ho taciuto (46), ha fatto (46), mi hanno detto (48), ho coperto (50, 107), ha coperto? (51), l'ho presa… l'ho guardata (64), ha visto? (65), ha fatta sparire (91), ha dato (95), ho tolto… l'hai dato… ti ho solo lasciato (96), ha ordinato (98), l'ha scoperto (103), Ha fatto (103), ha imparato (109), l'ho mandata (113), l'ho copiata (115), è sempre stato (126), è morto (128, 142), ha detto (131, 147), ha nominato (133), vi ha chiesto (135), vi ha dato? (137) / Mangiavamo (8), Aveva (10), Avevo… Non ero (17), era agente (17), Era il venerdì… era piena (19), sapeva (20), Diceva… sapeva… faceva… dicevano (25), battevo (29), Ti aspettavo (31), sapevo (45, 46), c'era (45, 49, 122), sapevi (46), uscivano… entravano (54), lo sapeva (55, 103), ero… indagava… faceva (56), portava… lasciava (58), sapeva… prendevo (58), tenevo (64), mostrava (92), depositavo… entrava (92), trovava (92, 93), importava (94), dovevo (94), era (94), arrivavano (101), guardavo… guidavo (126), stava simpatico (128), chiamava (141) |
+| 근과거·반과거 | l'ha conosciuto (7), ho fatto da testimone (8), non mi hanno autorizzato (13), l'ha sentita (16), L'ho sentita (17), ha battuto (25), mi ha detto (25), Sei arrivato (31), Te l'ha insegnato (38), ha chiesto (39, 132), Ti ho chiesto (42), abbiamo fatto (44), Abbiamo guardato… abbiamo deciso (44), hai aggiunto… ne ho tolta (44), hai scritto (46), ho taciuto (46), ha fatto (46), mi hanno detto (48), ho coperto (50), ha nascosto (107), ha coperto? (51), l'ho presa… l'ho guardata (64), ha visto? (65), ha fatta sparire (91), ha dato (95), ho tolto… l'hai dato… ti ho solo lasciato (96), ha ordinato (98), l'ha scoperto (103), Ha fatto (103), ha imparato (109), l'ho mandata (113), l'ho copiata (115), è sempre stato (126), è morto (128, 142), ha detto (131, 147), ha nominato (133), vi ha chiesto (135), vi ha dato? (137) / Mangiavamo (8), Aveva (10), Avevo… Non ero (17), era agente (17), Era il venerdì… era piena (19), sapeva (20), Diceva… sapeva… faceva… dicevano (25), battevo (29), Ti aspettavo (31), sapevo (45, 46), c'era (45, 49, 122), sapevi (46), uscivano… entravano (54), lo sapeva (55, 103), ero… indagava… faceva (56), portava… lasciava (58), sapeva… prendevo (58), tenevo (64), mostrava (92), depositavo… entrava (92), trovava (92, 93), importava (94), dovevo (94), era (94), arrivavano (101), guardavo… guidavo (126), stava simpatico (128), chiamava (141) |
 | 대과거 | aveva già capito tutto (103) |
 | 원과거 | fermarono… cadde (21), lo misero… ci restò… fu assolto (21), disse (124) |
 | 미래·전미래 | risponderà (34, 100), riterrà (34), Verificheremo (129) / 전미래 Colnaghi l'avrà distrutta (113) |
 | 조건법 현재·과거 | direi (141), Paolo sarebbe un farmacista (92) / sarei finito in galera (92) |
 | 접속법 4시제 | (현재) Voglio che tu capisca (50), voglio che capiate (105), Voglio che tu scriva (107), vuole che lo crediamo (147), teme che lo troviamo (147), che qualcun altro lo trovi (148) / (과거) Chiunque sia andato (90) / (반과거) faceva in modo che l'indagine non arrivasse (56), Se fossi lui (141) / (대과거) Se l'avessi depositata (92) |
 | 가정문 | 1형: Se Neri vuole trattare, tratta (3), E se ci chiede…? — Gli diciamo (4–5), Se mi vede, recita (13), Se la nomina, vuol dire (10), Se esiste ancora, lo so solo io (117), Se lei lo trattiene, commette (118), Se ha detto…, vuol dire (147), Se è vivo, è l'unico (149) / 2형: è quello che direi io. Se fossi lui (141) / 3형(구어 반과거): Se la depositavo, il giorno dopo la procura entrava (92) / 3형(혼합): Se l'avessi depositata, oggi Paolo sarebbe… e io sarei finito in galera (92) |
-| 명령법 | voi: Non guardatelo (6), Non cercate (128), Verificate (130), Non scrivete (149) / Lei: Gli dica… Non gli dica (38), Vada avanti (85), Prego (121) |
+| 명령법 | voi: Non guardatelo (6), Non cercate (128), Verificate (130), Non scrivete (149) / tu: Digli… Non dirgli (38) / Lei: Vada avanti (85), Prego (121) |
 | 기타 | 수동태 fu assolto (21), è autorizzato (1), Va consegnato (118), me ne sono contestati (119) / si 구문 come si legge (6), Non si vede (74), Si chiama (115), si toglie… se la rimette (70), si siede (80) / 제룬디오 rileggendolo (1), Guardando (4, 12, 33, 40, 102, 137), Voltandosi (9, 130), Annotando (11), guidando (17), Alzando (18), Annuendo (21, 38, 72, 132), Fermandosi… guardando (27), Ripartendo (29), Sedendosi (31, 34), Accendendo, posandolo (32), ignorando (36, 107), Ridendo (42), Interrompendo (47), Appoggiandosi (50), Riportando (52), Tornando… posando (64), Chiudendo (66, 83, 135), Aprendo (68, 89), scandendo (88), Sorridendo (99), Toccando (100), ricordando (102), Leggendo (103), Alzandosi (125, 128), alzando… guardando (126), Prendendo, tenendolo (131), Battendo (146), Salendo (150) / 간접화법 Diceva che non sapeva niente. Che faceva quello che gli dicevano (25), Neri dice che è morto (142) / 결합대명사 Te l'ha insegnato (38), ne ho tolta una (44), Me la portava (58), Me l'ha detto (61), Glielo dico (94), ce lo dice? (104), se la rimette (70), me ne sono contestati (119) |

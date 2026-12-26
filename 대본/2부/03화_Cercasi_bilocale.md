@@ -88,7 +88,7 @@
 ---
 
 ### 3장면 (66–110턴)
-*정오, 밀라노 서쪽 바조 방향 동네. 1960년대 6층짜리 건물들 사이로 공터와 오래된 창고가 보인다. 멀리 경기장 조명탑이 보인다. 부동산 중개인 탈리아부에가 반짝이는 신발에 선글라스를 끼고 기다린다.*
+*정오, 밀라노 서쪽 바조 방향 동네. 1960년대 6층짜리 건물들 사이로 공터와 오래된 창고가 있고, 멀리 경기장 조명탑이 보인다. 부동산 중개인 탈리아부에가 반짝이는 신발에 선글라스를 끼고 기다린다.*
 
 66. Tagliabue: Il signor Rizzi? Ivo Tagliabue, Agenzia Casa Ovest. Piacere! (Stringe la mano a tutti, anche a Leo, con troppa energia) Venite, venite. Vi faccio vedere un gioiello.
 67. Davide: Settecentocinquanta, nell'annuncio.
@@ -148,7 +148,7 @@
 115. Davide: Quella la ricorderò per sempre. (Il telefono vibra. Sospira) Mia madre.
 116. Sara: Rispondi. Le mamme sentono quando cerchi casa.
 117. Davide: (Rispondendo) Ciao, mamma. Sì. No. Sì, sto mangiando. (Pausa) Sì, ho visto due case. (Pausa) No, mamma, non torno a Sesto.
-118. Rossana: (Al telefono, abbastanza forte che si sente) Ma perché? La tua cameretta è ancora lì! Con i poster e tutto!
+118. Rossana: (Al telefono, così forte che si sente) Ma perché? La tua cameretta è ancora lì! Con i poster e tutto!
 119. Davide: Mamma, ho ventinove anni. Non posso tornare nella cameretta con il poster di Zanetti.
 120. Rossana: Zanetti era un gentiluomo. Mica come quelli di adesso.
 121. Leo: (Sottovoce, a Sara) Ha ragione sua madre.

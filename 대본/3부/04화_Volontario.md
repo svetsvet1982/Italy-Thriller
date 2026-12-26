@@ -52,7 +52,7 @@
 29. Ilaria: Tranquillo. C'è il copione. (Gli porge un foglio plastificato) Leggi qui. Chiami, segui il copione, segni la risposta sul tablet. In un'ora fai trenta telefonate.
 30. Matteo: (Leggendo il foglio, mentre il cuore gli batte forte) «Buonasera. Parlo con la mamma, o il papà, di...» E qui c'è uno spazio vuoto.
 31. Ilaria: Il nome lo trovi sul tablet. È la parte più bella. Così la gente capisce che non sei un call center. Che sai chi sono.
-32. Matteo: (Continuando a leggere, piano) «...di [nome del figlio], che frequenta la classe [classe] della scuola [scuola]? Le chiamo da parte di Carlo Morandini, perché so che lei ha a cuore il futuro dei suoi figli...»
+32. Matteo: (Continuando a leggere, piano) «...di [nome del figlio], che frequenta la classe [classe] della scuola [scuola]? La chiamo da parte di Carlo Morandini, perché so che lei ha a cuore il futuro dei suoi figli...»
 33. Ilaria: Bello, vero? È personalizzato. Lo ha scritto l'agenzia.
 34. Matteo: (Con la voce più neutra possibile) Quale agenzia?
 35. Ilaria: Quella che gestisce i dati della campagna. Hanno fatto un sondaggio nelle scuole. Le famiglie hanno dato il consenso. Così noi possiamo chiamarle per nome. (Con orgoglio) È la politica del futuro. Personale. Vicina alle persone.
@@ -182,7 +182,7 @@
 139. Matteo: (Scrivendo, con le dita che tremano un poco) «E cosa gli hai detto?»
 140. Matteo: (Leggendo) «Che sei genovese, che ti sei appena laureato a Pavia, che conosci Mazzini a memoria. Gli è piaciuto molto. Ha detto: "Un ragazzo che pensa. Ne abbiamo bisogno."»
 141. Matteo: (Respirando di nuovo) «Gentile.»
-142. Matteo: (Leggendo l'ultimo messaggio. Il viso cambia) «Poi però ha chiesto una cosa strana. Mi ha chiesto se per caso eri uno stagista. Gli ho detto che non lo so. Tu lo sei?»
+142. Matteo: (Leggendo l'ultimo messaggio. Il viso cambia) «Poi però ha chiesto una cosa strana. Mi ha chiesto se per caso eri uno stagista. Gli ho detto che non lo sapevo. Tu lo sei?»
 143. Matteo: (Fissando lo schermo, immobile)
 144. Matteo: (Scrivendo, cancellando, scrivendo di nuovo. Alla fine) «Ci vediamo domani alle tre.»
 145. Matteo: (Prendendo il telefono e chiamando) Tommaso. Scusa. Lo so che è tardi.
@@ -222,7 +222,7 @@
 | 대과거 | Non avevo mai fatto neanche volantinaggio (28), non aveva mai fatto nessun sondaggio. Che il numero gliel'aveva messo (68), gli avevano cambiato la vita (57) |
 | 원과거 | Venne nella mia scuola (25), fondò… passò (59) |
 | 미래·전미래 | Che cosa saprà (128), Lo pubblicheremo quando avremo sentito la campagna (130, 미래+전미래) / 과거 속 미래: mi avrebbe denunciata (68) |
-| 조건법 현재·과거 | Io ci avrei messo (3), Tu continueresti? (88), smetterei… vorrei sentirlo (91), smetterebbe… vorrebbe (119), avresti già perso (9) |
+| 조건법 현재·과거 | Tu continueresti? (88), smetterei… vorrei sentirlo (91), smetterebbe… vorrebbe (119) / Io ci avrei messo (3), avresti già perso (9) |
 | 접속법 4시제 | (현재) bisogna che tu dica (6), Prima che inizi il silenzio (41), vuole che tutti… facciano (87), è importante che ognuno senta (87), Mi dispiace che sia (121) / (과거) l'unico politico che mi abbia mai fatto venire voglia (25), come abbiano avuto (66), chiunque abbia accesso (149) / (반과거) Se ti dicessero (88), Se le dicessero (119) / (대과거) Se ti avessero chiesto… e avessi mentito (9) |
 | 가정문 | 1형: Se mi chiedono…? (7), Se ti chiedono…, non menti. Te ne vai (8), Se ti fanno telefonare…, non telefoni (12), Se scrivi «focaccia»…, vuol dire (17), Se va, va con il suo nome (135) / 2형: Se ti dicessero…, Tu continueresti? (88), Se le dicessero…, smetterebbe (119) / 3형: Se ti avessero chiesto…, avresti già perso (9) |
 | 명령법 | tu: Vai (20), Leggi (29), Vieni (45), porta un documento (99), Ascoltami (122), Dimmi (137, 146) |

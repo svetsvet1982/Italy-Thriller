@@ -44,14 +44,14 @@
 23. Antonella: Io penso che mia sorella abbia ragione. E penso che non m'importi. (Si siede) Avete scoperto qualcosa?
 24. Luca: Abbiamo scoperto perché Massimo è morto. Non ancora chi l'ha ucciso.
 25. Antonella: (Stringendo la tazza) Ditemelo.
-26. Luca: Tre settimane prima di morire, Massimo era andato da una guardia del carcere. Voleva smettere. Voleva raccontare tutto al comandante.
+26. Luca: Una settimana prima di morire, Massimo era andato da una guardia del carcere. Voleva smettere. Voleva raccontare tutto al comandante.
 27. Antonella: (Lentamente) Voleva smettere.
 28. Luca: Sì. Aveva capito che il drone nuovo non serviva per il carcere. E non voleva più farlo.
 29. Antonella: (Gli occhi lucidi) Lo sapevo. Lo sapevo che non era un uomo cattivo. Era debole. Era un uomo che diceva sì a tutti. Ma alla fine aveva detto no.
 30. Sara: E quel no l'ha pagato.
 31. Antonella: (Dopo un silenzio) Che cosa volete da me?
 32. Luca: Che lei racconti chi era Massimo. Con il suo nome. I soldi in contanti, le notti fuori, la paura delle ultime settimane. E quello che le disse quella sera.
-33. Antonella: «Se mi succede qualcosa, non è stato un incidente.»
+33. Antonella: «Se mi succede qualcosa, non parlare con nessuno.»
 34. Luca: Esatto.
 35. Antonella: (Alzandosi e andando alla finestra) Dottor Moretti, io ho insegnato l'italiano per trent'anni. Sa qual era il libro che i ragazzi odiavano di più?
 36. Luca: I promessi sposi.
@@ -59,7 +59,7 @@
 38. Sara: Lucia?
 39. Antonella: (Sorridendo appena) No. Don Abbondio. Il prete vigliacco. Quello che non vuole sposare Renzo e Lucia perché due bravi gli hanno detto: «Questo matrimonio non s'ha da fare.»
 40. Luca: Perché lo difendeva?
-41. Antonella: Perché i ragazzi ridevano di lui. Ed è facile ridere di un vigliacco, quando hai quattordici anni e nessuno ti ha mai minacciato. Alla fine del libro il cardinale lo rimprovera, e don Abbondio risponde con una frase che io scrivevo sempre alla lavagna.
+41. Antonella: Perché i ragazzi ridevano di lui. Ed è facile ridere di un vigliacco, quando hai quattordici anni e nessuno ti ha mai minacciato. Più avanti nel libro il cardinale lo rimprovera, e don Abbondio risponde con una frase che io scrivevo sempre alla lavagna.
 42. Sara: Quale?
 43. Antonella: «Il coraggio, uno non se lo può dare.» (Si gira verso di loro) Il coraggio non si compra al mercato. O ce l'hai o non ce l'hai.
 44. Luca: Ma il cardinale gli risponde.
@@ -221,6 +221,6 @@
 | 미래·전미래 | Non uscirà (14), Nessuno saprà (66), Loro capiranno (69), sarà difficile… ti giudicherà (76), sarò… mi vergognerò (83), Quando scriverete (91), Lo rispetterò (125) |
 | 조건법 현재·과거 | non dovrei (21), lo riconoscerebbero (14), scriveremmo… potrebbe (48), leggerebbero (50), cosa farebbe (57), avrei paura (72), Potremmo pubblicare (100) / Ieri sera avrebbe detto sì (18), se lo avrebbero condannato (117), saremmo dovuti tornare (121, 과거 속 미래) |
 | 접속법 4시제 | (현재) penso che mia sorella abbia ragione… che non m'importi (23), Che lei racconti (32), Voglio che tu scelga (76) / (반과거) voleva che io leggessi (46), Se lei decidesse (48), se parlassi (49), Se io fossi in te (72) / (대과거) se io non avessi scritto (117) / (과거) di quanto tu sia stato (126) |
-| 가정문 | 1형: Se mi succede qualcosa, non è stato un incidente (33), Se scegli di parlare, devi sapere (76), Se parla lei, parlo anch'io (81), Se dicono di no, rispetta (124) / 2형: Se lei decidesse…, noi scriveremmo (48), E se parlassi? — leggerebbero (49–50), Se io fossi in te, avrei paura (72) / 3형: se lo avrebbero condannato lo stesso, se io non avessi scritto (117) |
+| 가정문 | 1형: Se mi succede qualcosa, non parlare con nessuno (33), Se scegli di parlare, devi sapere (76), Se parla lei, parlo anch'io (81), Se dicono di no, rispetta (124) / 2형: Se lei decidesse…, noi scriveremmo (48), E se parlassi? — leggerebbero (49–50), Se io fossi in te, avrei paura (72) / 3형: se lo avrebbero condannato lo stesso, se io non avessi scritto (117) |
 | 명령법 | tu: vieni (20), Spiega (65), Non promettere… Fallo (95), rispetta (124), non chiedere (126), Rispondi (130), Ascoltami (124) / Lei: dica (136) / voi: Fatelo… non andate (9), Ditemelo (25), Lasciatemi (55), trovatemi (85), non chiamatelo… mettetelo (91, 93), Scrivete (134), Scendete… guardate (140) / noi: Facciamo così (81) |
-| 기타 | 수동태 è stato condannato (109, 116) / si 구문 Il coraggio non si compra (43), non s'ha da fare (39) / 제룬디오 Versando (21), Stringendo (24), Alzandosi (35), Prendendo (92, 145), Guardando (129, 150) / 간접화법 il cardinale dice… il coraggio, se non ce l'hai, lo trovi (46), mi chiese: «Quante…» (113), Scrivono che… chiedono di poter pubblicare (144) / 결합대명사 Ditemelo (25), se lo può dare (43), me lo diceste (47), Me lo state per chiedere (63), te l'abbiamo (62), me l'avete fatto perdere (85), Glielo prometto (135), gliel'ha detto (149) |
+| 기타 | 수동태 è stato condannato (109, 116) / si 구문 Il coraggio non si compra (43), non s'ha da fare (39) / 제룬디오 Versando (21), Stringendo (25), Alzandosi (35), Prendendo (92, 145), Guardando (129, 150) / 간접화법 il cardinale dice… il coraggio, se non ce l'hai, lo trovi (46), mi chiese: «Quante…» (113), Scrivono che… chiedono di poter pubblicare (144) / 결합대명사 Ditemelo (25), se lo può dare (43), me lo diceste (47), Me lo state per chiedere (63), te l'abbiamo (62), me l'avete fatto perdere (85), Glielo prometto (135), gliel'ha detto (149) |

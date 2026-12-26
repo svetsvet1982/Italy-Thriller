@@ -55,7 +55,7 @@
 34. Sara: (Sorridendo) Una regola teatrale. Prima di salutare il primo attore, saluti il macchinista.
 35. Giorgio: (Ridendo) Esatto. (Fermandosi davanti a una porta, salutando una donna con un fascicolo) Signora Lina, buongiorno! (A Sara) Cancelleria della sezione penale. Trent'anni che mi dà le copie delle sentenze prima degli altri.
 36. Sara: Prima degli altri?
-37. Giorgio: (Con un mezzo sorriso) Il palazzo è fatto di favori, Sara. Piccoli. Un caffè. Un auguri per il compleanno. Una copia mezz'ora prima. (Pausa) Non è corruzione. È amicizia. (Pausa) Almeno, all'inizio.
+37. Giorgio: (Con un mezzo sorriso) Il palazzo è fatto di favori, Sara. Piccoli. Un caffè. Gli auguri per il compleanno. Una copia mezz'ora prima. (Pausa) Non è corruzione. È amicizia. (Pausa) Almeno, all'inizio.
 38. Sara: (Guardandolo) E poi?
 39. Giorgio: (Continuando a camminare) E poi, a volte, l'amicizia diventa un'altra cosa. E non te ne accorgi. (Pausa) Mi diceva sempre un amico: «Dagli amici mi guardi Dio, che dai nemici mi guardo io.»
 40. Sara: Chi te lo diceva?
@@ -114,7 +114,7 @@
 87. Ricci: «Ne sono sicura» non vale in un'aula, Ventura.
 88. Sara: Lo so, avvocato. (Pausa) Ma in teatro vale tutto. E per adesso siamo ancora in teatro.
 89. Elena: (Dopo un lungo silenzio, guardando fuori dalla finestra) Sironi e Giorgio. Migliori amici. (Pausa) E il primo fascicolo con il codice Giuda è quello di Sironi. Duemilaquindici.
-90. Davide: E Giorgio lascia il giornale nel febbraio del sedici. Il mese in cui Sironi muore. E sei mesi dopo compra una casa a Camogli. In contanti.
+90. Davide: E Giorgio lascia il giornale nel febbraio del sedici. Il mese in cui Sironi muore. E sei mesi dopo compra una casa a Camogli. Senza mutuo.
 91. Ricci: (Piano) Dagli amici mi guardi Dio.
 92. Sara: (Girandosi) Cosa?
 93. Ricci: Il proverbio. Te l'ha detto lui, no? Che glielo diceva Sironi. (Pausa) «Dagli amici mi guardi Dio, che dai nemici mi guardo io.» (Pausa) Se Sironi lo diceva a Giorgio... forse sapeva già da chi guardarsi.
@@ -140,7 +140,7 @@
 107. Luca: (Senza alzare gli occhi dal libro) Ancora qui. (Pausa) Leggevo.
 108. Giorgio: (Avvicinandosi, guardando il libro aperto) Il trentaquattro. (Pausa) Sempre il trentaquattro.
 109. Luca: Me l'ha lasciato aperto qui. Il giorno prima.
-110. Giorgio: (Sedendosi di fronte a lui, lentamente) Lo so. Me l'hai detto martedì. (Pausa) Luca. Posso dirti una cosa che avrei dovuto dirti cinque mesi fa?
+110. Giorgio: (Sedendosi di fronte a lui, lentamente) Lo so. Me l'hai detto il primo giorno. (Pausa) Luca. Posso dirti una cosa che avrei dovuto dirti cinque mesi fa?
 111. Luca: (Alzando gli occhi) Dimmi.
 112. Giorgio: Alberto era il mio migliore amico. (Pausa) Dal millenovecentoottantatré. Abbiamo diviso una stanza in via Lecco per tre anni. Lui russava come un camion. Io gli rubavo il formaggio dal frigo. (Pausa) Quando è morto, ho lasciato il giornale. Non riuscivo più a entrare in quella redazione senza di lui.
 113. Luca: (Immobile) Perché non me l'hai detto?
@@ -156,7 +156,7 @@
 123. Luca: (Con un filo di voce) Per scherzo?
 124. Giorgio: Quell'anno lui aveva scritto un pezzo su un collega che vendeva notizie a un partito. E io gli dissi: «Alberto, ti regalo Dante, così impari dove finiscono i traditori.» (Pausa) Lui rise. Disse che il segnalibro l'avrebbe lasciato lì per sempre. «Così mi ricordo che anche gli amici possono finire in quella bocca.»
 125. Luca: (Fissando il segnalibro) Vent'anni. Lì.
-126. Giorgio: Vent'anni. Al trentaquattro. (Pausa) Non era un messaggio per te, Luca. Era un nostro scherzo vecchio. (Pausa) Mi dispiace. Volevo dirtelo martedì, quando l'hai letto davanti a tutti. Ma non ci sono riuscito.
+126. Giorgio: Vent'anni. Al trentaquattro. (Pausa) Non era un messaggio per te, Luca. Era un nostro scherzo vecchio. (Pausa) Mi dispiace. Volevo dirtelo quel martedì, quando l'hai letto davanti a tutti. Ma non ci sono riuscito.
 127. Luca: (Dopo un lungo silenzio, chiudendo il libro con cura) Quindi non mi ha avvertito.
 128. Giorgio: Non lo so, Luca. (Pausa) Forse quel giorno ha lasciato il libro sulla tua scrivania per un altro motivo. Forse voleva che lo leggessi. Forse l'ha dimenticato. (Pausa) Ma il segnalibro non l'ha messo lui. L'ho messo io.
 129. Luca: (Guardandolo negli occhi) Perché me lo dici adesso?
@@ -166,7 +166,7 @@
 133. Luca: (Dopo un momento) E se fossi stato io a pensarlo?
 134. Giorgio: (Con un sorriso triste) Allora te lo direi anch'io in faccia: dagli amici mi guardi Dio. (Pausa) Ma da te, ragazzo, non devo guardarmi. Tu sei ancora quello che trema.
 135. Luca: (Piano) E tu quello che offre il caffè.
-136. Giorgio: (Dopo un lungo silenzio, ridendo piano, senza allegria) Touché. (Pausa) Buonanotte, Luca. (Pausa) Il ventuno marzo ero a Milano. Ho mentito per pigrizia, martedì. Volevo un alibi semplice. (Pausa) Ero qui. Al palazzo. Fino a tardi. (Esce)
+136. Giorgio: (Dopo un lungo silenzio, ridendo piano, senza allegria) Touché. (Pausa) Buonanotte, Luca. (Pausa) Il ventuno marzo ero a Milano. Ho mentito per pigrizia, sabato. Volevo un alibi semplice. (Pausa) Ero qui. Al palazzo. Fino a tardi. (Esce)
 137. Luca: (Solo, guardando la porta che si chiude)
 138. Luca: (Prendendo il telefono a tasti, componendo un numero) Elena.
 139. Elena: (Al telefono) Dimmi.
@@ -201,7 +201,7 @@
 | ③ 번역 | 친구들로부터는 신이 나를 지켜 주소서, 적들로부터는 내가 스스로 지키겠나이다. 등잔 밑이 어둡다, 믿는 도끼에 발등 찍힌다. |
 | ④ 배경 | 적은 경계하니 스스로 막을 수 있지만, 친구는 믿으니 막을 수 없다. 그래서 신의 보호가 필요하다는 기도 형식의 속담이다. *guardare da*는 '…로부터 지키다'(*guardarsi da*, …을 조심하다), *mi guardi*는 기원의 접속법이다. 1화의 단테 '은인 배신자'(주데카)와 곧장 이어진다. |
 | ⑤ 이 화에서의 맥락 | **39–41턴, 조르조가 사라에게** / **91–94턴, 리치와 엘레나** / **132–134턴, 조르조와 루카.** |
-| | '용의자 2, 조르조'. 공개 자료에서 모순 두 가지가 나온다. 2016년 2월(시로니가 죽은 달) 51세 조기퇴직과 반년 뒤 카모글리 바닷가 집 현금 구입. 그리고 "3월 21일 루가노 손자 생일"이라던 알리바이와 달리, 딸의 게시물에 19:02 "밀라노에서 할아버지가 안아 준다"는 댓글이 있다. 사라는 연기자의 눈으로 그를 관찰한다. 거짓말 없이, 그저 본다. 작은 덫(손자 이름 '토비아', 7월 옥상에 자기는 없었다)에 조르조가 "이 나이엔 옥상이 헷갈린다"고 둘러대자, 사라가 묻는다. "도시도요?" 조르조가 답한다. "도시도."(64–67턴) |
+| | '용의자 2, 조르조'. 공개 자료에서 모순 두 가지가 나온다. 2016년 2월(시로니가 죽은 달) 51세 조기퇴직과 반년 뒤 대출 없이 사들인 카모글리 바닷가 집. 그리고 "3월 21일 루가노 손자 생일"이라던 알리바이와 달리, 딸의 게시물에 19:02 "밀라노에서 할아버지가 안아 준다"는 댓글이 있다. 사라는 연기자의 눈으로 그를 관찰한다. 거짓말 없이, 그저 본다. 작은 덫(손자 이름 '토비아', 7월 옥상에 자기는 없었다)에 조르조가 "이 나이엔 옥상이 헷갈린다"고 둘러대자, 사라가 묻는다. "도시도요?" 조르조가 답한다. "도시도."(64–67턴) |
 | | 친구 시로니: 1983년 「Il Giorno」에서 함께 시작해 비아 레코에서 3년 방을 나눈 단짝이었다. 시로니가 늘 이 속담을 말했다고 한다. 리치의 해석: "시로니가 이 말을 조르조에게 했다면, 누구를 조심해야 할지 이미 알았던 걸지도 모른다."(93턴) |
 | | 반전: 조르조가 먼저 루카에게 털어놓는다. 1994년 크리스마스 헌사가 적힌 『신곡』은 그가 시로니에게 준 선물이고, 34곡 책갈피도 그가 농담으로 꽂은 것이다. 그날 시로니는 웃으며 말했다. "그래야 친구도 그 입에 들어갈 수 있다는 걸 기억하지."(124턴) 1화에서 루카가 '경고'로 읽은 단서가 '오래된 농담'으로 바뀐다. 그러고 나서 조르조는 묻지도 않았는데 3월 21일 알리바이를 스스로 고친다. "밀라노, 정의궁에 늦게까지 있었다."(136턴) 엘레나가 예측한 대로다. "그가 그런 사람이라면, 자기 방식으로 먼저 말할 것이다."(105턴) 루카와 조르조의 대결 대사: "넌 아직 떠는 쪽이다." / "당신은 커피를 건네는 쪽이고요."(134–135턴) |
 | | 마지막: 루포의 '선물받은' 정보원은 선불폰을 썼고, 늘 정의궁과 비아 프레구글리아를 덮는 기지국 하나에만 잡혔다. 비아 프레구글리아는 조르조가 판다를 대는 곳이다. 그리고 루포가 파브리에게만 말한 '선배 동료'는 "기자가 아니다". 엘레나가 정리한다. "그럼 둘이다."(150턴) |
@@ -224,4 +224,4 @@
 | 접속법 4시제 | (현재) Elena vuole che io guardi (8), mi guardi Dio (39, 기원), Se pensate che sia io (132) / (과거) Credo che abbia capito subito (86) / (반과거) come se fossi in quella bocca (130), voleva che lo leggessi (128), Prima che glielo chiedessi (140) / (대과거) se ti avessi raccontato (114), E se fossi stato io a pensarlo? (133) |
 | 가정문 | 1형: Se Sironi lo diceva a Giorgio…, forse sapeva (93), Se domani scriviamo…, e sbagliamo, abbiamo distrutto (95), se non sbagliamo, ma lo scriviamo adesso, lui sparisce (97), Se Giorgio è quello che pensiamo, glielo dirà (105), Se pensate che sia io, ditemelo (132) / 3형: se ti avessi raccontato l'altro Alberto, ti avrei tolto qualcosa (114) / 혼합: E se fossi stato io a pensarlo? — Allora te lo direi anch'io (133–134) |
 | 명령법 | tu: Dimmi (18, 80, 111, 139), Siediti (55, 63), ascolta (67), Guarda (120), Ascoltami (95) / voi: ditemelo (132) / noi: Andiamo (55) |
-| 기타 | 수동태 è fatto di favori (37) / si 구문 Guardare si può. Fingere no (9), si può leggere (79), si dicono (94), le terrazze si confondono (65) / 제룬디오 Sedendosi (1, 71, 110, 64), togliendosi (1, 71), Abbassando (3), Girando (8), Guardandola (9, 49, 59), Esitando (15), Fermandosi (20, 44, 57, 131), Mostrando (23), Leggendo (25, 121), Alzandosi (30, 99, 130), Salutando (31, 35), Sorridendo (34, 51, 54, 61), Ridendo (35, 47, 136), Continuando (39), Guardando (45, 65, 66, 68, 70, 89, 108, 114, 117, 125, 129, 137), Indicando (48), Rilassandosi (51), Entrando (56, 63), Girandosi (92), Aprendo (96), Annuendo (102), Appendendo (106), Avvicinandosi (108), Trattenendo (119), Allungando… voltando (120), Toccando (122), Fissando (125), chiudendo (127, 150), riprendendo (130), voltandosi (132), Prendendo… componendo (138), tenendosi (69) / 간접화법 Ha detto: «…» (3), Mi ha chiesto se volevo (12), Lui ha detto che me l'aveva detto lui (75), Disse che il segnalibro l'avrebbe lasciato (124), mi ha detto… Che il ventuno marzo era a Milano (140) / 결합대명사 Me l'ha fatto vedere (6), Me l'ha detto (12), te ne accorgi (39), te lo diceva (40), glielo dico (47), Me l'hai detto (50, 60), me l'ha mai dato (53), Te l'ho detto (61, 65), Me l'ha insegnato (69), me l'aveva detto (75), Ne sono sicura (86), Se ne accorgerà (100), glielo dirà (105), Me l'hai detto (110), gliel'ho regalato (122), dirtelo (126), me lo dici (129), ditemelo (132), te lo direi (134), glielo chiedessi (140), dirglielo (149) |
+| 기타 | 수동태 è fatto di favori (37) / si 구문 Guardare si può. Fingere no (9), si può leggere (79), si dicono (94), le terrazze si confondono (65) / 제룬디오 Sedendosi (1, 71, 110, 64), togliendosi (1, 71), Abbassando (3), Girando (8), Guardandola (9, 49, 59), Esitando (15), Fermandosi (20, 44, 57, 131), Mostrando (23), Leggendo (25, 121), Alzandosi (30, 99, 130), Salutando (31, 35), Sorridendo (34, 51, 54, 61), Ridendo (35, 47, 136), Continuando (39), Guardando (45, 65, 66, 68, 70, 89, 108, 114, 117, 129, 137), Indicando (48), Rilassandosi (51), Entrando (56, 63), Girandosi (92), Aprendo (96), Annuendo (102), Appendendo (106), Avvicinandosi (108), Trattenendo (119), Allungando… voltando (120), Toccando (122), Fissando (125), chiudendo (127, 150), riprendendo (130), voltandosi (132), Prendendo… componendo (138), tenendosi (69) / 간접화법 Ha detto: «…» (3), Mi ha chiesto se volevo (12), Lui ha detto che me l'aveva detto lui (75), Disse che il segnalibro l'avrebbe lasciato (124), mi ha detto… Che il ventuno marzo era a Milano (140) / 결합대명사 Me l'ha fatto vedere (6), Me l'ha detto (12), te ne accorgi (39), te lo diceva (40), glielo dico (47), Me l'hai detto (50, 60), me l'ha mai dato (53), Te l'ho detto (61, 65), Me l'ha insegnato (69), me l'aveva detto (75), Ne sono sicura (86), Se ne accorgerà (100), glielo dirà (105), Me l'hai detto (110), gliel'ho regalato (122), dirtelo (126), me lo dici (129), ditemelo (132), te lo direi (134), glielo chiedessi (140), dirglielo (149) |

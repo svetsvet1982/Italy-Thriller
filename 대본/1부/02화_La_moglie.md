@@ -24,7 +24,7 @@
 9. Davide: Potrebbe essere. O come «servizio volo», o come le iniziali di qualcuno. Non voglio correre.
 10. Elena: Bravo. Almeno uno qui che non corre.
 11. Luca: (Senza staccare gli occhi dal telefono) Io non sto correndo. Sto aspettando.
-12. Elena: Aspetti una telefonata che forse non arriverà mai. Quella donna ha perso il marito ieri, Luca.
+12. Elena: Aspetti una telefonata che forse non arriverà mai. Quella donna ha appena perso il marito, Luca.
 13. Luca: Lo so. Ma mi ha detto «domani». E oggi è domani.
 14. Sara: Se chiama, posso venire con te? A volte con una donna sola, dopo un lutto, è meglio non presentarsi in due uomini con la macchina fotografica.
 15. Luca: Hai ragione. Tommaso oggi è in tribunale per un altro servizio, comunque.
@@ -196,10 +196,10 @@
 | | 현대 이탈리아어 풀이: *Non c'è dolore più grande che ricordare il tempo felice quando si è nella sofferenza.* |
 | ④ 배경 | 지옥의 둘째 고리는 애욕의 죄인들이 거센 바람에 끝없이 휩쓸리는 곳이다. 단테가 리미니의 **프란체스카**에게 사연을 묻자, 그녀는 이 말로 이야기를 시작한다. 그녀는 시동생 파올로와 사랑에 빠졌다가 남편에게 함께 죽임을 당했다. 원문에서 이어지는 "e ciò sa 'l tuo dottore"(너의 스승도 그것을 안다)의 '스승'은 단테의 길잡이 베르길리우스로 읽는 것이 일반적이다. 같은 생각은 보에티우스의 『철학의 위안』에도 나온다. |
 | ⑤ 이 화에서의 맥락 | **80–86턴, 몬타넬리 공원 벤치.** |
-| | 누가, 어떻게: 20년 동안 초등학교 교사였던 안토넬라가, 교과 과정에 없어도 고학년 아이들에게 몰래 읽어 주던 구절을 스스로 꺼낸다. |
+| | 누가, 어떻게: 20년 동안 초등학교 교사였던 안토넬라가, 교과 과정에 없는데도 고학년 아이들에게 읽어 주던 구절을 스스로 꺼낸다. |
 | | 의미: 비에 젖어 망가진 결혼사진, 그 빗속에서 웃던 기억이 지금 가장 큰 고통이 되었다. 그녀가 바로 이 구절의 화자인 셈이다. "행복했어요. 그런데 그땐 몰랐어요"(86턴)가 그 고백이다. |
 | | 연결: 루카가 "5곡이죠"라고 알아보고, 스승 시로니가 이 구절을 가장 진실한 시구라 했다고 말한다. 1화의 『신곡』 1곡에 이어 루카와 시로니를 잇는 실이 하나 더 생긴다. |
-| | 이 화의 역할: 범죄자 남편의 아내가 아니라 **한 사람의 슬픔**으로 그녀를 보게 만든다. 91턴 "그를 두 번 죽이지 마세요"로 이어진다. |
+| | 이 화의 역할: 범죄자 남편의 아내가 아니라 **한 사람의 슬픔**으로 그녀를 보게 만든다. 91턴 "그러면 그를 두 번 죽이는 셈이에요"로 이어진다. |
 | ⑥ 언어 포인트 | **maggior**: maggiore의 어미가 떨어진 형태(troncamento). |
 | | **Nessun… che…**: 'Nessun dolore (è) maggiore che…'에서 동사 è가 생략된 비교 구문. 오늘날이라면 *più grande di*를 쓴다. |
 | | **ricordarsi**: 재귀동사 원형이 문장의 주어 역할을 한다. 원형의 명사적 용법은 오늘날에도 흔하다. 예: *Ricordare fa male*(기억하는 건 아프다). |
@@ -232,8 +232,8 @@
 | 대과거 | gli aveva chiesto (54), Mi ero promessa (76), le era sembrato (65), Non ci avevo mai pensato (103) |
 | 원과거 | spararono, Lo aspettarono, si aggrappò (31–32) |
 | 미래·전미래 | sarà una testimone (16), Verrò (27), lo scopriremo (115) / Saranno stati dei ragazzini (72), lo avranno ucciso due volte (91) |
-| 조건법 | Potrebbe essere (9), potremmo prenderla (118) / avremmo il suo coraggio (33) |
+| 조건법 | Potrebbe essere (9), potremmo prenderla (118), avremmo il suo stesso coraggio (33) |
 | 접속법 4시제 | che la rendano (16), che voglia (41), Vuole che si sappia (89), che io cambi idea (95), Dicono che sia (137), che si fermino (144) / che Dante abbia scritto (83) / chi fossero (6), come se avessi otto anni (42), che mi vedesse (64), che lo vedessimo (70), Pensavo fossero (107) / se l'avessi saputo (86) |
 | 가정문 | 3형: Se l'avessi saputo, me lo sarei goduto di più (86) / 1형: Se chiama, posso venire (14), se nota qualcosa, chiami (126) / 미래형: Se scriverete…, lo avranno ucciso (91) / 접속법 미래 뉘앙스: Anche se la verità dovesse essere scomoda (89) |
-| 명령법 | tu: Contattalo (138) / Lei: Prenda (75), vada da lei, chiami (126), voi: Ascoltatemi, Ricordatevi (16, 30), Sedetevi (40), Venite (93), Fotografate… non portate via (105), Prendetela (119) / noi: cambiamo strada (150) |
+| 명령법 | tu: Contattalo (138) / Lei: Prenda (75), vada da lei, chiami (126) / voi: Ascoltatemi, Ricordatevi (16, 30), Sedetevi (40), Venite (93), Fotografate… non portate via (105), Prendetela (119) / noi: cambiamo strada (150) |
 | 기타 | 제룬디오 Indicando, Guardando (지문), Asciugandosi (76) / 수동 의미 si: si vede (2, 7) / 간접화법 Mi ha detto che un amico gli aveva chiesto… (54) / 결합대명사 Me lo dicono (38), Me ne ha già fatte (88), Gliela riporteremo, glielo prometto (118) / 원형의 명사적 용법 ricordarsi (80) |

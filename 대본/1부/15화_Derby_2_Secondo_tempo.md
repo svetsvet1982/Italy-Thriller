@@ -89,7 +89,7 @@
 ---
 
 ### 4장면 (61–80턴)
-*북쪽 주차장. 그 순간 경기장 안에서 골이 터져 6만 명의 함성이 폭발한다. 혼란 속에 토마소와 사라가 루카의 파란 차로 달린다.*
+*북쪽 주차장. 그 순간 경기장 안에서 골이 터져 6만 명의 함성이 폭발한다. 혼란 속에 토마소와 사라가 루카가 시동을 걸어 둔 파란 차로 달린다.*
 
 61. Luca: (Al volante, motore acceso) Salite! Salite!
 62. Tommaso: (Aprendo la portiera posteriore per Sara) Dentro. Giù la testa.
@@ -131,7 +131,7 @@
 92. Sara: Sto bene. Ho solo... corso un po'.
 93. Agente: Allo stadio? Durante il derby? (Sorride) Avete perso o avete vinto?
 94. Luca: Non lo sappiamo. Non abbiamo visto la partita.
-95. Agente: Uno a zero per l'Inter, ottantesimo minuto. Il mio collega è un milanista e sta piangendo in ufficio.
+95. Agente: Uno a zero per l'Inter, per ora. Il mio collega è un milanista e sta piangendo in ufficio.
 96. Leo: (Al telefono) Ragazzi... il drone. Si allontana. Torna verso lo stadio. Batteria finita, come pensavo.
 97. Davide: E sullo scanner... il segnale forte di nord-est. Quello del secondo drone grande. È sparito anche lui.
 98. Tommaso: Tutto quello che vola, prima o poi deve atterrare.
@@ -177,7 +177,7 @@
 ---
 
 ### 7장면 (131–150턴)
-*밤 10시, 엘레나의 아파트. 사라는 엘레나의 딸 비안카의 방 소파에 누워 있다. 루카는 편집국으로 돌아가는 택시 안이다. 휴대폰 두 대가 차례로 진동한다.*
+*밤 10시, 엘레나의 아파트. 사라는 거실 소파에 누워 있다. 루카는 편집국으로 돌아가는 택시 안이다. 휴대폰 두 대가 차례로 진동한다.*
 
 131. Elena: (Portando una tazza di camomilla) Bevi. E dormi. Domani parliamo di tutto.
 132. Sara: Grazie, Elena. Davvero.
@@ -233,7 +233,7 @@
 | 원과거 | persi (115), mi sedetti, pensai (117), mi mise, mi disse (119) — 30년 전 회상 |
 | 미래·전미래 | Ornella pagherà (44), lo scriveremo… lo pagherà (111), Me lo ricorderò (128), mi ricorderò di te (143), Cosa le faranno (106) |
 | 조건법 과거 | ti saresti ricordata (17, 과거 속 미래) |
-| 접속법 4시제 | prima che cambi idea (19), Che ci seguano pure (73), che ne brucino un altro (113), finché non vi dico io (75, 직설법) / La scelta più coraggiosa che abbia fatto (109) / dove sia la telecamera (58) / Mi sento come se avessi perso tutto (114) |
+| 접속법 4시제 | prima che cambi idea (19), Che ci seguano pure (73), che ne brucino un altro (113) / La scelta più coraggiosa che abbia fatto (109) / dove sia la telecamera (58) / Mi sento come se avessi perso tutto (114) |
 | 가정문 | 1형: Se scappi, è lei che paga (44), se la prendono chiami (39), Se il corridoio è dritto, è alla dodicesima porta (37), Se è partito…, deve tornare (69), Ne chiamo uno, e tu passi (54, 병렬 조건) / 의문형: E se le bruciano il chiosco? (110) |
 | 명령법 | tu: guardami (1, 3), Vai (17, 19, 28), Vieni (18), Accendi (28), Non fermarti, Conta (35), Non ascoltarlo, Corri (46), Girala (49), Lasciala (52, 56), Sorridi (57), Gira (71), Non accelerare, Guida (79), Mettiti (79), Ascoltami (115), Bevi, dormi (131), Torna a letto (135), Ringrazia (133) / Lei: venga (150) / voi: Ascoltatemi (25), Salite (61), Andate, restateci, Non tornate, Non andate (75), Venite (89) / noi: Andiamo (60) |
 | 기타 | 제룬디오 Correndo (21), Infilando (48), Allacciandosi (80) / 수동태 Siamo stati seguiti (82) / si 구문 si sente bene? (91) / 간접화법 Mi hanno detto di non riaprirlo più (143), Elena mi ha detto di non venire (127) / 결합대명사 Non me l'avevi mai detto (116), Me lo ricorderò (128) |

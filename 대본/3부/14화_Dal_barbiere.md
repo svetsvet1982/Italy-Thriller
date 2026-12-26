@@ -44,7 +44,7 @@
 23. Gino: Si vede. (Ad Ambrogio) Ambrogio, guarda. Due milanesi. Uno con la giacca, uno con le scarpe da ginnastica. Sono o agenti immobiliari o giornalisti.
 24. Ambrogio: (Con la schiuma sul viso, senza muoversi) Gli agenti immobiliari sono già passati tutti. Questi sono giornalisti.
 25. Leo: (Ridendo, sedendosi) Siamo così riconoscibili?
-26. Gino: Ragazzo, faccio questo mestiere da cinquantaquattro anni. Mio padre aprì questa bottega nel cinquantotto. Io ci entrai a quattordici anni per spazzare i capelli. (Passando il rasoio) Tutto il paese è passato su questa sedia. Il sindaco, il parroco, i ladri, i carabinieri. Dicono tutti la verità, qui. Perché non possono scappare. Hanno il mio rasoio sotto il mento.
+26. Gino: Ragazzo, faccio questo mestiere da cinquantotto anni. Mio padre aprì questa bottega nel cinquantotto. Io ci entrai a quattordici anni per spazzare i capelli. (Passando il rasoio) Tutto il paese è passato su questa sedia. Il sindaco, il parroco, i ladri, i carabinieri. Dicono tutti la verità, qui. Perché non possono scappare. Hanno il mio rasoio sotto il mento.
 27. Ambrogio: (Ridendo piano, senza muovere la mascella) È vero.
 28. Gino: Ambrogio, stai fermo, che ti taglio. (A Luca) Cosa vi faccio?
 29. Luca: A me una spuntatina. Non troppo corti.
@@ -52,7 +52,7 @@
 31. Leo: Sfumatura bassa. E... la barba. Mi hanno detto che il barbiere parla di più quando fa la barba.
 32. Gino: (Ridendo forte, togliendo il rasoio dal viso di Ambrogio per sicurezza) Chi te l'ha detto?
 33. Leo: Mio padre. Ha un negozio di biciclette a Lambrate.
-34. Gino: Tuo padre è un uomo saggio. (Pulendo il rasoio) Ah, Lambrate. Ci andavo a ballare, nel sessantasei. Alla balera vicino alla ferrovia. (Pausa) Non c'è più, vero?
+34. Gino: Tuo padre è un uomo saggio. (Pulendo il rasoio) Ah, Lambrate. Ci andavo a ballare, nel settanta. Alla balera vicino alla ferrovia. (Pausa) Non c'è più, vero?
 35. Leo: Adesso è un supermercato.
 36. Gino: Tutto diventa un supermercato. O un capannone. O... (Pausa) Adesso, qui, dicono, un aeroporto per i droni.
 37. Ambrogio: (Aprendo un occhio) Valle dei Droni.
@@ -114,7 +114,7 @@
 87. Manuel: (Guardandolo, il sorriso che si raffredda) Lei chi è, scusi?
 88. Luca: (Togliendosi la mantellina, a metà taglio) Luca Moretti. Il Riflettore. (Pausa) Lei ha accompagnato i compratori dalle famiglie l'anno scorso. Per conto di Valle Olona Terreni. A ottobre. Un anno prima che la Drone Valley venisse annunciata.
 89. Manuel: (In piedi) Io non devo parlare con nessuno.
-90. Gino: (Con le forbici in mano, calmo) Manuel. Siediti. (Pausa) Sei venuto in questa bottega a fare la prima comunione, con tuo padre. Ti ho tagliato i capelli io per il tuo matrimonio. E per il funerale di tua nonna. (Pausa) Siediti.
+90. Gino: (Con le forbici in mano, calmo) Manuel. Siediti. (Pausa) Sei venuto in questa bottega per il taglio della prima comunione, con tuo padre. Ti ho tagliato i capelli io per il tuo matrimonio. E per il funerale di tua nonna. (Pausa) Siediti.
 91. Manuel: (Sedendosi lentamente)
 92. Gino: Il ragazzo ti ha fatto una domanda. Chi ti chiamava?
 93. Manuel: (Dopo un lungo silenzio, a voce bassa) Un ufficio di Milano. Via Manzoni. Mi pagavano una provvigione del tre per cento. Mi davano una lista di terreni, con i nomi dei proprietari, e io facevo le visite. (Pausa) Era tutto legale. Il prezzo era alto. Nessuno è stato obbligato.
@@ -228,7 +228,7 @@
 | ③ 번역 | 길을 비켜라, 이 도시의 만능 해결사 나가신다. / 어서 가게로, 벌써 날이 밝았다. / … / 모두가 나를 찾고, 모두가 나를 원하지… |
 | ④ 배경 | *factotum*은 라틴어 *fac totum*('모든 걸 하라')에서 온 말로, 무엇이든 다 하는 사람이다. 피가로는 이발사이자 외과 시술사, 중매쟁이, 심부름꾼이고 동네 모든 집의 비밀을 안다. 이탈리아 동네 이발소는 지금도 남자들의 정보 교환소다. 이 노래의 "Figaro qua, Figaro là"는 누구나 아는 대목이다. |
 | ⑤ 이 화에서의 맥락 | **12턴, 프랑코("어느 동네에나 factotum이 있다")** / **110–114턴, 지노의 노래와 고백.** |
-| | 아버지 대부터 54년째 이발소를 하는 지노는 자신을 '파냐노의 피가로'라고 여겨 왔다. 누가 바람을 피우는지, 누가 빚을 안 갚는지 다 안다. 하지만 이번 일은 몰랐다. 드론 밸리 발표 1년 전(작년 10월)부터 정장 차림 남자들이 노인들의 밭을 '시세의 두 배'에 사들였다. 계약서에는 3년 안에 용도가 바뀌어도 추가 대금이 없다는 조항이 있었다. 지노의 깨달음이 이 화의 주제다. "진짜 factotum은 이발사가 아니라, 땅이 알기 전에 땅값을 정하는 사람이다."(114턴) |
+| | 아버지 대부터 58년째 이발소를 하는 지노는 자신을 '파냐노의 피가로'라고 여겨 왔다. 누가 바람을 피우는지, 누가 빚을 안 갚는지 다 안다. 하지만 이번 일은 몰랐다. 드론 밸리 발표 1년 전(작년 10월)부터 정장 차림 남자들이 노인들의 밭을 '시세의 두 배'에 사들였다. 계약서에는 3년 안에 용도가 바뀌어도 추가 대금이 없다는 조항이 있었다. 지노의 깨달음이 이 화의 주제다. "진짜 factotum은 이발사가 아니라, 땅이 알기 전에 땅값을 정하는 사람이다."(114턴) |
 | | 이 화가 연결하는 것: 매수 회사 Valle Olona Terreni의 주소는 비아 만초니(페시나·Civica Analytics·Olona Sviluppo와 같다). 작년 12월 흑단 지팡이를 짚은 노신사가 폐공장을 둘러보며 말했다. "내 어머니가 이런 곳에서 일했다. 다 빼앗겼다. 내가 되찾는다." 엘레나는 7화의 발렌티 이야기(어머니는 몬테나폴레오네 계단 청소부)와 어긋난다는 점을 짚는다. 두 이야기 중 하나는 거짓이거나, 둘 다 다른 시기의 사실이다(138턴). |
 | ⑥ 언어 포인트 | **largo a…**: '…에게 길을 비켜라'라는 관용 명령 표현. *Largo ai giovani!*(젊은이들에게 길을 비켜라!) *largo*는 형용사로 '넓은'이다(*lungo*는 '긴', 헷갈리기 쉽다). |
 | | **factotum**: 이탈리아어에서 그대로 쓰는 라틴어(복수형도 같다). 비슷한 말로 *tuttofare*(*una donna tuttofare*, 만능 가사도우미)가 있다. |

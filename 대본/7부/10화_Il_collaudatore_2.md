@@ -3,7 +3,7 @@
 ## Il collaudatore (2) — Il primo volo (테스트 파일럿 2: 첫 비행)
 
 > 유형: 🎭 잠입형 · 150턴
-> 시점: 2027년 9월 13일 월요일 ~ 9월 15일 수요일
+> 시점: 2027년 9월 13일 월요일
 > 등장인물:
 > - 레오(Leo), 토마소(Tommaso), 루카(Luca), 리치 변호사(Ricci, 전화), 프랑코(Franco, 전화)
 > - 스테파노 리기(Ing. Righi), 파올라 마이나르디(Paola Mainardi)
@@ -61,7 +61,7 @@
 36. Giada: (Seguendo il suo sguardo, piano) Il tuo amico.
 37. Leo: (Annuendo, senza muoversi) Il mio amico.
 38. Emanuele: (Dietro di loro, con il vassoio) Ragazzi, andate avanti, che si raffredda.
-39. Leo: (Camminando verso un tavolo libero, il più lontano dalla finestra, sedendosi, senza guardare il tavolo rosso. Una volta sola. Poi più)
+39. Leo: (Camminando verso un tavolo libero, il più lontano dalla finestra, sedendosi, senza guardare il tavolo rosso. Una volta sola. Poi mai più)
 40. Sam: (Dal tavolo rosso, alzando gli occhi un secondo, vedendo Leo. Nessuna espressione. Tornando al piatto)
 41. Martino: (Sedendosi accanto a Leo, piano) Quelli lì sono dell'hangar B?
 42. Giada: (Piano) Badge rosso. (Pausa) Non parlano con nessuno. (Pausa) Mangiano in quindici minuti. (Pausa) Poi tornano dentro.
@@ -92,7 +92,7 @@
 
 ---
 
-### 3장면 (67–100턴)
+### 3장면 (67–101턴)
 *오후 5시 반. 시험 비행장 허가 구역과 그 너머 회사 소유 논. 9월 오후의 기운 빛. 논물이 하늘을 비춘다. 리기가 관제 컨테이너 앞에서 무전기를 든다. 신입 넷은 각자 회사의 농업용 측량 드론을 하나씩 맡는다. 레오 차례. 교신은 짧게, 큰 소리로.*
 
 67. Righi: (Alla radio) Pellegrini. (Pausa) Lista dei controlli.
@@ -169,7 +169,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*밤 9시. 감볼로, 바 스포르트 뒤편 작은 마당. 토마소가 사흘째 여기서 기다린다. 루카가 밀라노에서 왔다. 레오가 오토바이를 세우고 헬멧을 벗는다. 9시 정각, 레오가 토마소 앞에서 휴대폰으로 그 단어를 보낸다.*
+*밤 9시. 감볼로, 바 스포르트 뒤편 작은 마당. 토마소가 아침부터 여기서 기다렸다. 루카가 밀라노에서 왔다. 레오가 오토바이를 세우고 헬멧을 벗는다. 9시 정각, 레오가 토마소 앞에서 휴대폰으로 그 단어를 보낸다.*
 
 131. Leo: (Scrivendo sul telefono, davanti a Tommaso) «Nove.»
 132. Tommaso: (Guardando il suo telefono) Ricevuto. (Pausa) Siediti. (Pausa) Mangia qualcosa. (Pausa) Hai la faccia di uno che ha visto un fantasma.
@@ -207,7 +207,7 @@
 | ⑤ 이 화에서의 맥락 | **77–87턴** / **97–101턴** / **114–118턴** / **128턴** / **150턴**. |
 | | **9/13(월) 08:00 인사과**: **3개월 기간제(수습), NDA — "변호사에게 금요일에 읽혔다" → "잘했다, 드물다. 뭐라던가?" → "평범한 계약이고 서명해도 된다. 어떤 NDA도 범죄를 숨기라고 강요할 수 없다" → "변호사가 옳다. 9조 '법적 의무는 유보된다'"**(1–6턴). **초록 배지 — 격납고 A·C, 식당, 탈의실, 비행장. B는 빨간 배지, 신입은 모두 그렇다, 어쩌면 영영**(9–11턴). 자다 "**초록은 식당에, 빨강은 사고에 들여보낸다**"(12턴). **리기: 회색 작업복(가슴에 은색 매)은 안에서만 입고 밖으로 안 나간다**(14턴). **네 번째 선발자 마르티노 가비(27, 토리노, 두꺼운 안경)**(15턴). **'민간(Civile) 팀' — 농업·하천 감시·송전선 점검용 드론, 지자체·주·조합에 파는 것을 납품 전에 매일 시험**(16턴). **"격납고 B는 다른 팀·다른 계약·다른 배지. 이번이 마지막 질문이다"**(19–21턴). **비행장 규칙: ① 허가 구역에서만 ② 비행 전 점검표를 소리 내어 ③ 이상하면 즉시 착륙, 부끄러움 없이 — "착륙한 시험원은 드론을 잃은 적이 없다. 고집한 자는 잃는다"**(22턴). 조리사는 바리 출신, 월요일엔 오레키에테(25–27턴). **창밖 한 번 — 격납고 B 앞 선팅한 흰 소형 버스. 자다: "7시 반에 와서 사람을 B에 들이고 저녁까지 안 내보낸다"**(28–30턴). |
 | | **12:40 식당(옛 외양간)**: 로잘바(60, 바리) "**멸치처럼 말랐네, 먹어라**"(31턴). **창가 빨간 배지 탁자 8명, 끝에 옆머리 민 마른 청년, 팔뚝에 날개 문신 — 샘**(34–35턴). **샘이 1초 눈을 들어 레오를 보고 다시 접시로**(40턴). 자다 "**빨간 배지는 아무와도 말 안 하고 15분에 먹고 들어간다**"(42턴). **로잘바: "날개 문신 아는 애? 늘 혼자 먹는다, 남들과 앉아 있어도. 바리의 내 아들도 빚이 있을 때 그렇게 먹었다. 빚은 빈속으론 못 갚는다"**(47–49턴). **15분 정각, 샘이 레오 탁자 옆 쟁반 카트에 쟁반을 놓으며 아주 낮게 "여기선 안 돼"**(51턴). 자다 "**'여기선 안 돼'는 '다른 곳에서'. 공군에서 상사가 그러면 '오늘 밤 식당 뒤에서'**"(56턴). **"너를 봤다, 들어올 때 한 번. 그리고 15분 동안 접시만 봤다. 보기 싫은 사람이면 접시가 아니라 다른 사람들을 본다. 기지 2천 명 속 10년, 먹는 사람을 읽게 된다"**(64–66턴). |
-| | **17:30 첫 비행(회사 논 위, 허가 구역)**: **교신 — 점검표 "배터리 충전, 프로펠러 이상 없음, 구역 비었음, 반경 내 사람 없음, 서풍 6노트, 준비" → "이륙 허가, 최고 120m, 우리 논 위로만"**(67–69턴). 논이 하늘을 비추는 거울, 티치노강, 하얀 알프스(71턴). **"레오, 고도?" "80m, 상승" … "100"**(72–75턴). 무전으로 새어 나온 첫 행(77턴) → "**죄송, 나와 버렸다**" → "**레오파르디. 「무한」. 계속해라, 나오면. 마이크는 너와 나만 쓴다**"(79–82턴). **"고교 때 나도 외웠다. 30년 만에 처음 듣는다. 어두워지기 전에 들여와라"**(87턴). **착륙(60·40·20) → 자다 "공군이었으면 무전 시로 영창"**(88–92턴). **측량 완벽, 오류 없음**(93턴). 리기의 샘 이야기 / **"16살 때 신니셀로 할아버지 차고 지붕에서 이탈리아어 구두시험 때문에 함께 외웠다"**(97–98턴). |
+| | **17:30 첫 비행(회사 논 위, 허가 구역)**: **교신 — 점검표 "배터리 충전, 프로펠러 이상 없음, 구역 비었음, 반경 내 사람 없음, 서풍 6노트, 준비" → "이륙 허가, 최고 120m, 우리 논 위로만"**(67–69턴). 논이 하늘을 비추는 거울, 티치노강, 하얀 알프스(71턴). **"레오, 고도?" "80m, 상승" … "100"**(72–75턴). 무전으로 새어 나온 첫 행(77턴) → "**죄송, 나와 버렸다**" → "**레오파르디. 「무한」. 계속해라, 나오면. 마이크는 너와 나만 쓴다**"(79–82턴). **"고교 때 나도 외웠다. 30년 동안 한 번도 읊지 않았다. 어두워지기 전에 들여와라"**(87턴). **착륙(60·40·20) → 자다 "공군이었으면 무전 시로 영창"**(88–92턴). **측량 완벽, 오류 없음**(93턴). 리기의 샘 이야기 / **"16살 때 치니셀로 할아버지 차고 지붕에서 이탈리아어 구두시험 때문에 함께 외웠다"**(97–98턴). |
 | | **19:30 직원 주차장, 카메라 없는 철망 그늘**: **샘(청바지·후드, 날개 문신): "둘러보지 마라. 여긴 카메라가 없다. 경비가 20분마다 돈다"**(102턴). **"크레모나 2위, 9번에서 안 밟았다 — 다 들었다" / "누가?" / "여기선 다 말한다. 중요한 것만 빼고"**(104–106턴). **"2년, 백 번 썼다" / "다 읽었다. 하나도 답 안 했다 — 답하면 질문할 거고, 거짓말하거나 진실을 말하게 된다. 둘 다 침묵보다 나빴다"**(107–110턴, 3형). **"오늘 무전으로 들었다. 격납고 B에서도 비행장 주파수가 들린다"**(114턴). **지붕 — "넌 늘 '초인적인 침묵(sovrumani silenzi)'을 '초인적인 공포(sovrumani spaventi)'라고 틀렸다" / "넌 웃었고 할아버지가 '내려와, 너무 높이 난다'"**(116–118턴). **세 가지: ① 3개월 채우고 착하게 굴다 떠나라, 연장 서명 마라, 빨간 배지 주면 받지 마라 ② 나는 못 떠난다 — 네가 서명 안 한 걸 서명했고 네가 안 받은 돈을 받았다, 큰 빚, 누구에게냐고 묻지 마라 ③ 9월 23일 밤 어느 기지 근처에도 가지 마라, 기자 친구들도 보내지 마라, 집에 있어라**(120–126턴). **"같이 가자" → "못 간다. 2년 전 너와 같이 떠났다면 지금 할 수 있을 텐데. 이젠 늦었다. 9번에서 밟지 마라"**(129–130턴, 혼합 가정문). |
 | | **21:00 감볼로 바 스포르트 뒷마당**: "Nove"(131턴). **"기술적인 건 말 안 한다. 비행장에서 본 것도. 사람만 말한다"**(135턴). **샘의 세 번째 말 → 토마소 "23일, 목요일" / 루카 "바사나 불빛은 늘 목요일"**(139–141턴). **토마소: "규칙 4 — 파브리에게 먼저" / 레오 "그래서 전화기 앞에서 말했다. 걸어라"**(142–143턴). **리치: "산업 기밀이 아니라 공공 위험에 대한 경고. 서명한 계약은 침묵을 강요하지 않는다 — 9조. 내일 아침 비행장 가기 전에 파브리에게 한 마디도 빼지 말고" / "샘은?" / "그는 당신을 보호하려고 경고했다. 23일의 일을 막을 수 있는 사람에게 진실을 말하는 게 그를 보호하는 길. 다른 방법은 없다"**(144–146턴). **프랑코 음성: "토마소가 'nove'를 전달해 줬다. 샘을 보면 할아버지가 아직 일요일마다 기다린다고 전해라. 90살, 이제 지붕에서 안 내려오지만 기다린다"**(147턴). 루카 "**그럼 데려다 드려야지**"(149턴). 레오의 답(150턴, → 11·16화). |
 | ⑥ 언어 포인트 | **naufragare / il naufragar**: '난파하다 / 난파함'. *naufragar*는 *naufragare*의 어미 *-e*가 떨어진 시적 형태(*troncamento*)다. 명사처럼 쓴 부정사 = '난파하는 것'. *m'è* = *mi è*. |
@@ -221,7 +221,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | L'ha letto? (1), L'ho letto… l'ho fatto leggere (2), Ha fatto bene… le ha detto (3), È scritto (5), Fatto (8), L'ho visto (30, 64), Mi è passata (46), Ha detto (54, 139), non mi ha neanche guardato (63), Ti ha guardato… sei entrato… ha guardato (64), Mi è uscito (79), l'ho imparata… Non l'ho più detta (87), Cos'hai detto (90), Mi è scappata (91), L'abbiamo imparata (98), è passato (99), non hai frenato… Me l'hanno raccontato (104), Ti ho scritto (107), Ho letto… Non ho risposto (108), Te l'ho scritto (112), ti ho sentito (114), Lo ha detto… me l'ha raccontato (119), Ho firmato… non hai firmato… Ho preso… non hai preso (124), Ho visto (133), Ho firmato (135), Mi ha aspettato… Mi ha detto (137), te l'ho detta (143), ha firmato (144), ha detto (144), le ha dato (146), Ho ricevuto… me l'ha girato… Hai visto… l'hai visto (147) / c'erano (12), aspettava (20), mangiava… aveva (49), diceva… voleva (56), non lo vedevo (63), diceva (97), saliva (97), sbagliavi… Dicevi (116), ridevi… saliva (117), Lo diceva (118), erano peggio (110), Leopardi era… non era mai stato (128), voleva (146) |
+| 근과거·반과거 | L'ha letto? (1), L'ho letto… l'ho fatto leggere (2), Ha fatto bene… le ha detto (3), È scritto (5), Fatto (8), L'ho visto (30, 64), Mi è passata (46), Ha detto (54, 139), non mi ha neanche guardato (63), Ti ha guardato… sei entrato… ha guardato (64), Mi è uscito (79), l'ho imparata… Non l'ho più detta (87), Cos'hai detto (90), Mi è scappata (91), L'abbiamo imparata (98), è passato (99), non hai frenato… Me l'hanno raccontato (104), Ti ho scritto (107), Ho letto… Non ho risposto (108), Te l'ho scritto (112), ti ho sentito (114), Lo ha detto… me l'ha raccontato (119), Ho firmato… non hai firmato… Ho preso… non hai preso (124), Ho visto (133), Ho firmato (135), Mi ha aspettato… Mi ha detto (137), te l'ho detta (143), ha firmato (144), ha detto (144), le ha dato (146), Ho ricevuto… me l'ha girato… Hai visto… l'hai visto (147) / c'erano (12), aspettava (20), mangiava… aveva (49), diceva… voleva (56), non lo vedevo (63), diceva (95), saliva (97), sbagliavi… Dicevi (116), ridevi… saliva (117), Lo diceva (118), erano peggio (110), Leopardi era… non era mai stato (128), voleva (146) |
 | 대과거 | non era mai stato in mare (128) |
 | 원과거 | Sempre caro mi fu (77, 레오파르디 인용) |
 | 미래·전미래 | faremo (15), Li collauderete (16), impareranno (18) / 전미래 Quando li avrai finiti, vattene (122) |

@@ -20,7 +20,7 @@
 5. Ricci: (Alzando la testa) Al solito posto. Alle sei. (Pausa) Ma alle sei, al solito posto, doveva vedere Fantoni.
 6. Fabbri: (Posando il foglio) Esatto. (Pausa) Ha cambiato persona. Non il luogo. Non l'ora.
 7. Elena: Perché?
-8. Tommaso: (Lentamente) Perché non si fida più di Giorgio. (Pausa) Venerdì Giorgio era sul marciapiede quando io e Neri eravamo al bar. Neri non sa chi ha scattato la foto anonima. Ma sa che Giorgio era lì.
+8. Tommaso: (Lentamente) Perché non si fida più di Giorgio. (Pausa) Quel venerdì Giorgio era sul marciapiede quando io e Neri eravamo al bar. Neri non sa chi ha scattato la foto anonima. Ma sa che Giorgio era lì.
 9. Ricci: Quindi pensa che Fantoni lo stia bruciando.
 10. Tommaso: Pensa che Fantoni giochi su due tavoli. (Pausa) E vuole le carte prima che le venda a qualcun altro.
 11. Fabbri: (Guardando Tommaso a lungo) Bertoli. Lei sa cosa le sto per chiedere.
@@ -35,11 +35,11 @@
 20. Sara: No. (Pausa) Tu sei uno che fa finta di essere Truffaldino. Per far incontrare i due padroni. (Pausa) Il vero Truffaldino è Giorgio. Serve Neri. E forse serve qualcun altro.
 21. Fabbri: (Annuendo lentamente) Il doppio gioco. (Pausa) Anche da questo lato.
 22. Elena: (A Tommaso) Te la sentiresti?
-23. Tommaso: (Dopo un momento) Dieci anni fa ho promesso una cosa su una tomba. (Pausa) Stasera vado al bar con l'uomo che ha firmato l'archiviazione di quella tomba. (Pausa) Sì. Sono sicuro.
+23. Tommaso: (Dopo un momento) Dieci anni fa ho promesso una cosa su una tomba. (Pausa) Stasera vado al bar con l'uomo che ha firmato l'archiviazione di quella tomba. (Pausa) Sì. Me la sento.
 24. Leo: (Dal fondo) Io posso stare fuori. Con il drone?
 25. Fabbri: (Secca) No. (Pausa) Nessun drone su corso di Porta Vittoria. È davanti al palazzo di giustizia. Zona vietata. (Pausa) Stasera solo finanzieri in borghese. E Bertoli.
 26. Leo: (Deluso) Va bene.
-27. Ricci: (A Tommaso) Regole. Le stesse di Galli, nella campagna. (Pausa) Non dici bugie che non servono. Non prometti niente che non puoi mantenere. E se ti chiede: «Lavori per qualcuno?»
+27. Ricci: (A Tommaso) Regole. Le stesse di Galli, nella campagna. (Pausa) Non dice bugie che non servono. Non promette niente che non può mantenere. E se le chiede: «Lavori per qualcuno?»
 28. Tommaso: Rispondo: «Per me stesso.» (Pausa) È vero da dieci anni.
 29. Fabbri: (Prendendo dalla borsa un piccolo dispositivo nero, grande come un accendino) Il registratore. Si attacca all'interno della giacca. (Pausa) Si accende così. Registra sei ore.
 30. Tommaso: (Prendendolo, girandolo fra le dita) Ai miei tempi erano grandi come una scatola di scarpe. E si sentiva il fruscio.
@@ -52,7 +52,7 @@
 ---
 
 ### 2장면 — 잠입 (36–80턴)
-*오후 5시 58분, 코르소 디 포르타 비토리아의 바. 지난 금요일과 같은 구석 자리. 바 안에는 사복 금융경찰 세 명이 손님인 척 앉아 있다. 하나는 신문을 읽고, 둘은 커플처럼 앉았다. 토마소가 먼저 와 있다. 6시 정각, 네리가 들어온다. 휴가 중이라는 사람답게 운동복 위에 짧은 외투를 걸쳤다.*
+*오후 5시 58분, 코르소 디 포르타 비토리아의 바. 그 금요일과 같은 구석 자리. 바 안에는 사복 금융경찰 세 명이 손님인 척 앉아 있다. 하나는 신문을 읽고, 둘은 커플처럼 앉았다. 토마소가 먼저 와 있다. 6시 정각, 네리가 들어온다. 휴가 중이라는 사람답게 운동복 위에 짧은 외투를 걸쳤다.*
 
 36. Neri: (Sedendosi di fronte a lui, guardandosi intorno) Tommaso. Puntuale. Come sempre.
 37. Tommaso: Sergio. Abbronzato. Come uno in ferie.
@@ -80,7 +80,7 @@
 59. Tommaso: (Dopo un lungo silenzio) E Giorgio?
 60. Neri: (Fermandosi, il sorriso che sparisce) Cosa c'entra Giorgio?
 61. Tommaso: È lui che ti ha detto delle carte. (Pausa) Lui lavora con noi. Lui sente tutto. (Pausa) Perché non le prendi da lui?
-62. Neri: (Abbassando la voce) Perché Fantoni gioca su due tavoli. (Pausa) L'ho capito venerdì. Era sul marciapiede. Con il telefono in mano. (Pausa) Credo che la foto anonima a Fabbri l'abbia mandata lui. Per bruciare te. O me. O tutti e due. (Pausa) E vendersi meglio.
+62. Neri: (Abbassando la voce) Perché Fantoni gioca su due tavoli. (Pausa) L'ho capito quel venerdì. Era sul marciapiede. Con il telefono in mano. (Pausa) Credo che la foto anonima a Fabbri l'abbia mandata lui. Per bruciare te. O me. O tutti e due. (Pausa) E vendersi meglio.
 63. Tommaso: A chi?
 64. Neri: (Guardandolo negli occhi) Fantoni ha due padroni, Tommaso. (Pausa) Uno sono io. Da dieci anni. (Pausa) L'altro paga di più.
 65. Tommaso: Lugano.
@@ -103,7 +103,7 @@
 ---
 
 ### 3장면 — 보고 (81–120턴)
-*밤 8시, 엘레나의 집 부엌. 비안카가 토마소 맞은편에서 시로니 종탑 사진을 보고 있다. 엘레나, 리치, 파브리가 식탁에 둘러앉았다. 녹음 파일이 노트북에서 재생된다.*
+*밤 8시, 엘레나의 집 부엌. 비안카가 토마소 맞은편에서 토마소가 찍은 종탑 사진을 보고 있다. 엘레나, 리치, 파브리가 식탁에 둘러앉았다. 녹음 파일이 노트북에서 재생된다.*
 
 81. Neri: (Dalla registrazione, con il rumore del bar) «Fantoni ha due padroni, Tommaso. Uno sono io. Da dieci anni. L'altro paga di più.»
 82. Fabbri: (Fermando la registrazione) Basta così. (Pausa) Questa frase, da sola, vale l'intera indagine. (Pausa) Neri ammette di essere il «padrone» di Fantoni. Da dieci anni. Registrato. Con autorizzazione.
@@ -195,7 +195,7 @@
 | ③ 번역 | 『두 주인을 섬기는 하인』 — "두 주인을 섬기면 두 번 먹는다." |
 | ④ 배경 | 늘 배고픈 하인 트루팔디노가 두 주인(사실은 서로 찾는 연인 베아트리체와 플로린도)을 동시에 섬기며 편지, 짐, 식사를 뒤섞는다. 특히 두 주인에게 한꺼번에 점심을 차려 내며 접시를 나르는 '점심 장면'이 유명하다. 비안카가 말한 '마카로니'다(94턴). 결국 두 주인이 서로를 알아보면서 속임수가 드러나지만, 희극답게 모두 짝을 맺고 트루팔디노도 용서받는다. 이탈리아 희극의 대표작이자 '이중 게임'의 문학적 원형이다. |
 | ⑤ 이 화에서의 맥락 | **16–21턴, 사라** / **94–96턴, 비안카** / **139–140, 150턴.** |
-| | 🎭 잠입 구조: ① 브리핑. 네리가 토마소에게 전화한다. "시로니의 서류를 로마가 아니라 나에게, 5만 유로, 오늘 6시, 늘 가던 곳, 혼자." 조르조와 잡았던 약속의 시간과 장소에 사람만 바꿨다. 파브리가 승인 녹음기(라이터만 한 크기, 6시간)를 준다. 리치의 규칙("누구 일을 하냐고 물으면 '나 자신'", 10년째 사실이다). ② 잠입. 지난 금요일의 바, 사복 금융경찰 셋. 네리는 고백하듯 협박한다. "장례식에서 찍지 않는 카메라를 든 너를 봤다. 믿지 않는 사람은 더 가까이 둔다."(44–46턴) "루포 때 우리는 같은 배를 탔다"(58턴). 결정적 문장: **"판토니에겐 주인이 둘 있다. 하나는 나, 10년째. 다른 하나는 돈을 더 낸다."**(64턴) 그는 2014년 산시로 경마장에서 진 마권을 붙들고 울던 조르조에게 커피를 사며 그를 알게 됐다. "커피는 첫 번째 선물이다. 다들 받는다."(72–74턴) 내일 새벽 6시 30분, 산시로 트로트 경마장 마구간 주차장, 드론이나 모르는 차가 보이면 떠난다. ③ 보고. 파브리는 이 녹음만으로도 네리를 체포할 수 있지만, '돈을 더 내는 다른 주인'을 찾으려고 미룬다. 레오의 제안은 경마장 소유 회사가 아침마다 띄우는 훈련 촬영 드론이다. 그들의 조종사, 그들의 등록 기체, 그들의 부지, 파브리의 영상 확보 영장, 레오는 화면만 본다(101–107턴). 토마소는 조카의 학교 공책을 찻물로 10년 묵은 '시로니 노트'처럼 꾸민다. ④ 훅. 23:35 조르조가 스위스 번호(아고스티니)에 전화한다. "그 친구가 안 받는다." / "그 친구는 다른 공급자를 찾았다. 당신은 테이블을 잃었다." / "그럼 당신들이 사라. 10만." / "회장님이 직접 보길 원한다… 회장님은 움직이지 않는다, 내가 간다. 내일 새벽, 경마장 마구간 주차장." 같은 장소, 같은 시각. 두 주인, 진짜 하인 하나, 가짜 하인 하나. 서로 모른다. 사라: "골도니의 피날레." 토마소: "이번엔 진짜 하인이 살아남지 못한다."(150턴) |
+| | 🎭 잠입 구조: ① 브리핑. 네리가 토마소에게 전화한다. "시로니의 서류를 로마가 아니라 나에게, 5만 유로, 오늘 6시, 늘 가던 곳, 혼자." 조르조와 잡았던 약속의 시간과 장소에 사람만 바꿨다. 파브리가 승인 녹음기(라이터만 한 크기, 6시간)를 준다. 리치의 규칙("누구 일을 하냐고 물으면 '나 자신'", 10년째 사실이다). ② 잠입. 그 금요일의 바, 사복 금융경찰 셋. 네리는 고백하듯 협박한다. "장례식에서 찍지 않는 카메라를 든 너를 봤다. 믿지 않는 사람은 더 가까이 둔다."(44–46턴) "루포 때 우리는 같은 배를 탔다"(58턴). 결정적 문장: **"판토니에겐 주인이 둘 있다. 하나는 나, 10년째. 다른 하나는 돈을 더 낸다."**(64턴) 그는 2014년 산시로 경마장에서 진 마권을 붙들고 울던 조르조에게 커피를 사며 그를 알게 됐다. "커피는 첫 번째 선물이다. 다들 받는다."(72–74턴) 내일 새벽 6시 30분, 산시로 트로트 경마장 마구간 주차장, 드론이나 모르는 차가 보이면 떠난다. ③ 보고. 파브리는 이 녹음만으로도 네리를 체포할 수 있지만, '돈을 더 내는 다른 주인'을 찾으려고 미룬다. 레오의 제안은 경마장 소유 회사가 아침마다 띄우는 훈련 촬영 드론이다. 그들의 조종사, 그들의 등록 기체, 그들의 부지, 파브리의 영상 확보 영장, 레오는 화면만 본다(101–107턴). 토마소는 조카의 학교 공책을 찻물로 10년 묵은 '시로니 노트'처럼 꾸민다. ④ 훅. 23:35 조르조가 스위스 번호(아고스티니)에 전화한다. "그 친구가 안 받는다." / "그 친구는 다른 공급자를 찾았다. 당신은 테이블을 잃었다." / "그럼 당신들이 사라. 10만." / "회장님이 직접 보길 원한다… 회장님은 움직이지 않는다, 내가 간다. 내일 새벽, 경마장 마구간 주차장." 같은 장소, 같은 시각. 두 주인, 진짜 하인 하나, 가짜 하인 하나. 서로 모른다. 사라: "골도니의 피날레." 토마소: "이번엔 진짜 하인이 살아남지 못한다."(150턴) |
 | ⑥ 언어 포인트 | **servitore / servo / padrone**: 하인(격식) / 하인·종 / 주인. *servire due padroni*(두 주인을 섬기다)는 마태복음 6장 24절 *Nessuno può servire due padroni*에서 온 관용구이기도 하다. |
 | | **doppio gioco**: '이중 게임, 양다리'. *fare il doppio gioco*(양쪽에 다 붙다), *doppiogiochista*(이중 첩자, 배신자). 비슷한 표현 *tenere il piede in due staffe*(두 등자에 발을 걸치다), *giocare su due tavoli*(두 테이블에서 놀다, 10·62턴). |
 | | 경마 어휘: *ippodromo*(경마장), *trotto / galoppo*(트로트 경주 / 구보 경주), *scuderie*(마구간, 68턴), *biglietto perdente*(진 마권, 72턴), *allenamento*(훈련, 68턴). 감시 어휘: *registratore autorizzato*(승인된 녹음기, 13턴), *in borghese*(사복으로, 2장면), *acquisire le immagini*(영상을 확보하다, 104턴), *termocamera*(열화상 카메라, 99턴). |
@@ -206,7 +206,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ho saputo (1), l'ha saputo? (1), ha risposto? (3), Ho detto… Lui ha detto (4), Ha cambiato (6), ho promesso (23), Gliel'ha insegnato (108), l'hai archiviato (43), Ti ho visto (44, 46), ho pensato (46), ti ho tenuto… Ti ho offerto… Ti ho ascoltato (46), hai portato (58), Io ti ho chiesto… Tu l'hai fatto (58), ti ha detto (61), L'ho capito (62), l'ha mandata (62), l'ho conosciuto (72), Gli ho offerto (72), Matteo mi ha detto (89), ho fatto (94, 101), Non mi hanno preso (101), è successo (91), è entrato (99), è appena arrivata (115), è uscita (98), Avete saputo? (123), ha trovato… è rimasto (127), ha lasciato (135), ha cambiato (118) / doveva (5), eravamo (8), era (8, 44, 62, 72), ti lamentavi (46), cercavi… Non sapevo (48), Ada me lo diceva (38), ti diceva (39), giocava (71), Piangeva (72), erano… si sentiva (30), Era un incidente (44), c'eri (44), c'erano (94), offriva (128), Ci andava (143), mio padre faceva (112) |
+| 근과거·반과거 | ho saputo (1), l'ha saputo? (1), ha risposto? (3), Ho detto… Lui ha detto (4), Ha cambiato (6), ho promesso (23), Gliel'ha insegnato (108), l'hai archiviato (43), Ti ho visto (44, 46), ho pensato (46), ti ho tenuto… Ti ho offerto… Ti ho ascoltato (46), hai portato (58), Io ti ho chiesto… Tu l'hai fatto (58), ti ha detto (61), L'ho capito (62), l'ha mandata (62), l'ho conosciuto (72), Gli ho offerto (72), Matteo mi ha detto (89), ho fatto (94, 101), Non mi hanno preso (101), è successo (91), è entrato (99), è appena arrivata (115), è uscita (98), Avete saputo? (123), ha trovato… è rimasto (127), ha lasciato (135), ha cambiato (118) / doveva (5), eravamo (8), era (8, 44, 62), ti lamentavi (46), cercavi… Non sapevo (48), Ada me lo diceva (38), ti diceva (39), giocava (71), Piangeva (72), erano… si sentiva (30), Era un incidente (44), c'eri (44), c'erano (94), offriva (128), Ci andava (143), mio padre faceva (112) |
 | 대과거 | Alberto ti aveva nominato (56), Aveva appena perso tutto (72) |
 | 원과거 | Lo scrisse nel quarantacinque (18) |
 | 미래·전미래 | si chiederà (56), sapremo (86), vedrà (101), lo chiamerà (116, 118), Le avrò (130), entrerà (142), ci saranno (144) |

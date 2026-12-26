@@ -71,7 +71,7 @@
 50. Luca: (Lentamente) Pensavo che fosse il frigorifero dei vicini.
 51. Leo: (Rosso in volto) Era un drone. Sopra casa tua. Per sei mesi. E io non me ne sono accorto. Io. Che faccio solo questo.
 52. Tommaso: (Mettendogli una mano sulla spalla) Non sei di guardia a casa di Luca, ragazzo.
-53. Ricci: (Dal fondo, serio) Dottoressa. Quindi abbiamo due cose. Un ufficiale pubblico che vende i dati dello Stato. E un drone che riprende la casa di un giornalista.
+53. Ricci: (Dal fondo, serio) Dottoressa. Quindi abbiamo due cose. Un pubblico ufficiale che vende i dati dello Stato. E un drone che riprende la casa di un giornalista.
 54. Fabbri: E una terza. (Guardando Elena) Il fascicolo di Galli è stato aperto con un'informazione che, secondo quello che mi ha detto l'avvocato Ricci, conoscevano soltanto cinque persone.
 55. Elena: (Dopo un momento) Sì.
 56. Fabbri: Allora vi chiedo una cosa. Non indagate da soli. (Pausa) Se uno dei cinque passa informazioni, lo scopriamo noi. Con i tabulati. Con i server. Con i mezzi della legge.
@@ -146,9 +146,9 @@
 113. Leo: (Ridendo) Quella è bella.
 114. Matteo: (Serio) Leo. Posso dirti una cosa che non ho detto stamattina?
 115. Leo: (Smettendo di ridere) Dimmi.
-116. Matteo: Quando sono entrato nella campagna... la seconda settimana, Pessina mi ha detto una frase. Mi ha detto: «Galli, lei viene da Pavia, ha fatto la tesi su Mazzini, ama la focaccia.» (Pausa) La focaccia, Leo. Era la nostra parola d'ordine.
+116. Matteo: Quando sono entrato nella campagna... la seconda settimana, Pessina mi ha detto una frase. Mi ha detto: «Galli, lei è genovese, si è laureato a Pavia con una tesi su Mazzini, ama la focaccia.» (Pausa) La focaccia, Leo. Era la nostra parola d'ordine.
 117. Leo: (Immobile) Glielo hai detto a Elena?
-118. Matteo: Gliel'ho detto. Lei ha pensato che fosse una coincidenza. Che tutti i genovesi amano la focaccia. (Pausa) Ma io sono di Genova. E la parola d'ordine l'abbiamo decisa sul tetto. Il nove luglio. (Pausa) Prima, a nessuno della campagna avevo mai parlato di focaccia.
+118. Matteo: Gliel'ho detto. Lei ha pensato che fosse una coincidenza. Che tutti i genovesi amano la focaccia. (Pausa) Sarà anche vero. Ma la parola d'ordine l'abbiamo decisa sul tetto. Il nove luglio. (Pausa) Prima, a nessuno della campagna avevo mai parlato di focaccia.
 119. Leo: (Lentamente) Quindi chi ha parlato... ha raccontato anche la parola d'ordine.
 120. Matteo: Ha raccontato tutto. (Pausa) Come se avesse preso appunti.
 121. Leo: (Guardando i palazzi intorno) O come se qualcuno avesse registrato.
@@ -203,10 +203,10 @@
 | ⑤ 이 화에서의 맥락 | **81–85턴, 루카의 낭독** / **141–145턴, 파브리의 전화** / **150턴, 루카.** |
 | | 4부의 질문 "우리 안의 두더지는 누구인가?"가 시작된다. 7월 9일 옥상 젤라토 모임에서 "모란디니가 나오면 마테오를 넣는다"는 말을 들은 사람은 다섯 명이다. 엘레나, 루카, 토마소, 마테오, 그리고 5월부터 일을 돕는 전 법원 출입기자 조르조 판토니. 루카는 시로니가 연필로 메모를 남긴 『신곡』을 꺼내 34곡을 읽는다. "배신자는 무언가를 가져가는 게 아니다. 신뢰를 가져간다."(85턴) |
 | | 마지막 전화에서 이 인용이 암호가 된다. Specula의 '사람 출처' 코드명이 바로 'GIUDA'이고, 첫 사용은 2015년 시로니 파일이다. 시로니가 죽기 전날 루카 책상에 남긴 책갈피가 왜 34곡에 꽂혀 있었는지, 그 의미가 바뀐다. 문학 수업이 아니라 경고였다(150턴). |
-| | 극적 아이러니: 시청자는 기획상 진짜 두더지가 조르조이고 핸들러가 네리라는 걸 아직 모른다. 그러나 장면 곳곳에 단서가 있다. 조르조만 Specula 조회 기록이 '0건'이다(43턴). "먼저 나서는 사람부터 보라"는 그의 말(27턴), "범인은 떠는 사람이 아니라 커피를 건네는 사람"(80턴), 그리고 135턴의 커피. 네리는 휴대폰 포렌식 사본을 '자발적으로' 요구하고(57턴), 시로니를 "멀리서" 알았다고 말한다(36턴). 마테오의 충전기는 '편집국 누군가'가 첫날 준 선물이다(131–134턴). |
+| | 극적 아이러니: 시청자는 기획상 진짜 두더지가 조르조이고 핸들러가 네리라는 걸 아직 모른다. 그러나 장면 곳곳에 단서가 있다. 조르조만 Specula 조회 기록이 '0건'이다(43턴). "먼저 나서는 사람부터 보라"는 그의 말(27턴), "범인은 떠는 사람이 아니라 커피를 건네는 사람"(80턴), 그리고 135턴의 커피. 네리는 휴대폰 포렌식 사본을 '자발적으로' 요구하고(57턴), 시로니를 "얼굴만"(*di vista*) 안다고 말한다(36턴). 마테오의 충전기는 '편집국 누군가'가 첫날 준 선물이다(131–134턴). |
 | ⑥ 언어 포인트 | **c'ha**: *che ha*의 고어·시어 축약이다(*che* → *c'*). 현대 구어의 *c'ha*(= *ci ha*, 그가 가지고 있다)와 철자는 같지만 다른 말이다. |
 | | **mena**: *menare*(이끌다, 휘두르다)의 현재 3인칭. 여기서는 '(다리를) 버둥거리다'. 현대 구어에서 *menare*는 '때리다'(*Ti meno!*, 북부·중부 구어)다. |
-| | **maggior pena**: 형용사 *grande*의 비교급 *maggiore*에서 어미가 탈락한 형태. *la maggior parte*(대부분), *per lo più*. |
+| | **maggior pena**: 형용사 *grande*의 비교급 *maggiore*에서 어미가 탈락한 형태. *la maggior parte*(대부분), *il maggior numero*(최대 다수). |
 | | 수사·감시 어휘: *banca dati / interrogazione*(데이터베이스 / 조회, 37·41턴), *Agenzia delle Entrate*(국세청), *INPS*(국민연금공단), *polizia giudiziaria*(사법경찰, 33턴), *copia forense*(포렌식 사본, 57턴), *tabulati*(통화 내역, 56턴), *segreto professionale*(직업상 비밀 유지, 60턴), *microfono direzionale*(지향성 마이크, 103턴), *fonte umana*(인적 출처, 139턴), *giudice istruttore*(예심판사, 1989년 폐지된 직위, 80턴). |
 
 ---
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | l'abbiamo (3), L'ho letto (4), non ho mai visto (4), è diventato (8), Ho controllato (21), l'abbiamo cambiata (23), Me l'ha insegnato (27), non mi sono offerto (28), sei stato fotografato (29), Ho letto… avete scritto (34), è successo (36), Abbiamo sequestrato (63), ha detto (54, 66), ho cenato… Non le ho detto (70), Ho parlato (70, 76), sono stato… Ho parlato… Gli ho detto (71), Siamo andati… Non abbiamo parlato… l'ho lasciato (72), sono andato… Ha sposato (76), ho parlato… Le ho detto… mi ha detto (77), è entrato (79), ti ha lasciato? — Me l'ha lasciato (86–87), Me l'hanno regalato… sono arrivato (99), l'avete detto (101), ci siete saliti (105), Ho visto (108), mi ha difeso (110), Mi ha insegnato (111–112), non ho detto (114), sono entrato… mi ha detto (116), Gliel'ho detto. Lei ha pensato (118), l'abbiamo decisa (118), se n'è andata (125), Non l'ho mai aperto (130), te l'ha regalato? (131), Ha detto (132), Vi ho portato (135), hanno recuperato (137), ha dato (141) / lavoravamo… Mi avevi detto… sentivi (49), Pensavo che fosse (50), Specula non pedinava… Interrogava (37), faceva… passava (39), era (7, 70), Faceva caldo (13, 105), eravamo (17), ero (14–16, 70, 72), dicevamo (20), Partoriva (15), aveva la febbre (16), conoscevano (54), mi faceva… Diceva (81), stava… Tommaso (102), guardava (108), dicevano… era colpa (125), Li distinguevo (125), non ce la faceva (127) |
+| 근과거·반과거 | l'abbiamo (3), L'ho letto (4), non ho mai visto (4), è diventato (8), Ho controllato (21), l'abbiamo cambiata (23), Me l'ha insegnato (27), non mi sono offerto (28), sei stato fotografato (29), Ho letto… avete scritto (34), è successo (36), Abbiamo sequestrato (63), ha detto (54, 66), ho cenato… Non le ho detto (70), Ho parlato (70, 76), sono stato… Ho parlato… Gli ho detto (71), Siamo andati… Non abbiamo parlato… l'ho lasciato (72), sono andato… Ha sposato (76), ho parlato… Le ho detto… mi ha detto (77), è entrato (79), ti ha lasciato? — Me l'ha lasciato (86–87), Me l'hanno regalato… sono arrivato (99), l'avete detto (101), ci siete saliti (105), Ho visto (108), mi ha difeso (110), Mi ha insegnato (111–112), non ho detto (114), sono entrato… mi ha detto (116), Gliel'ho detto. Lei ha pensato (118), l'abbiamo decisa (118), se n'è andata (125), Non l'ho mai aperto (130), te l'ha regalato? (131), Ha detto (132), Vi ho portato (135), hanno recuperato (137), ha dato (141) / lavoravamo… sentivi (49), Pensavo che fosse (50), Specula non pedinava… Interrogava (37), faceva… passava (39), era (7, 70), Faceva caldo (13, 105), eravamo (17), ero (14–16, 70, 72), dicevamo (20), Partoriva (15), aveva la febbre (16), conoscevano (54), mi faceva… Diceva (81), stava… Tommaso (102), guardava (108), dicevano… era colpa (125), Li distinguevo (125), non ce la faceva (127) |
 | 대과거 | Avevamo appena chiuso… Avevamo comprato (13), Mi avevi detto (49), non avevo mai parlato (118) |
 | 원과거 | io dissi (13), Me lo disse… nel novantatré (80), disse 'l maestro (83, 원문) |
 | 미래·전미래 | Ci arriveremo (33), Non indagheremo (66), Lo saremo (64), si candiderà (13), Lo guardo dopo (131, 현재로 미래) |

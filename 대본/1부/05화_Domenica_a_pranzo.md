@@ -21,7 +21,7 @@
 4. Luca: Si vede così tanto?
 5. Renato: Ti ho cambiato i pannolini, figliolo. Vedo tutto.
 6. Luca: (Ridendo) Va bene, hai vinto. Dove andiamo per primo?
-7. Renato: Dal Ugo. Se arriviamo dopo le undici, il pesce buono è già finito.
+7. Renato: Dall'Ugo. Se arriviamo dopo le undici, il pesce buono è già finito.
 8. Ugo: (Dietro il bancone della pescheria) Ué, Renato! E c'è anche il giornalista famoso!
 9. Luca: Famoso? Buongiorno, Ugo. Lei esagera sempre.
 10. Ugo: Esagero? Tuo padre parla solo di te. «Mio figlio ha scritto questo, mio figlio ha scritto quello.» Lo sa tutto il quartiere.
@@ -231,5 +231,5 @@
 | 조건법 | ti direbbe, ti preparerebbe (86) |
 | 접속법 4시제 | che non abbia paura (140), che si abbassi (117), che si sciolga (134), Sembra che cantino (66), lascia che evapori (70) / pensava che fosse (26), che la prendesse (132) / se fosse qui (86) |
 | 가정문 | 1형: Se arriviamo dopo le undici, il pesce è già finito (7), Se diventa marrone, si ricomincia (60), se hai fretta, viene una colla (72) / 2형: se fosse qui, ti direbbe (86) |
-| 명령법 | tu: cammina (1), Non dargli retta (11), Trita, Mettilo, lascialo (50–52), mescola (88, 92), Raccontane una (125), goditelo (148), non scrivere (145) / Lei: Glieli incarto? (43, 의문형) / noi: Facciamo ventidue (32) |
+| 명령법 | tu: cammina (1), Non dargli retta (11), Trita, Mettilo, lascialo (50–52), mescola (88, 92), Raccontane una (125), goditelo (148), non scrivere (145) / noi: Facciamo ventidue (32) |
 | 기타 | 제룬디오 mescolando sempre (66), Ridendo (6) / 수동 의미 si: si scioglie (54), si ricomincia (60), si salva (90), si mangia (94), Se ne parla (109) / 간접화법 Dice che il terreno l'hanno venduto (114) / 결합대명사 Me le pulisci, Te le pulisco (17–18), gliel'ho mai detto (56), Te la ricordi (120), Me le ricordo (123), me ne hanno mandato (138) |

@@ -37,7 +37,7 @@
 22. Elena: (Prendendo dal tavolo un cartoncino lucido) Allora hai fortuna. Questo è arrivato per posta venerdì. «Falco Systems. Open Day. Droni per la vita.» Giovedì pomeriggio, nella loro sede di Segrate. Stampa invitata.
 23. Sara: Ci hanno invitato loro?
 24. Elena: Hanno invitato tutti i giornali di Milano. Anche noi. Immagino che il loro ufficio stampa non legga quello che scriviamo.
-25. Tommaso: O perché lo legge benissimo.
+25. Tommaso: O perché lo legge benissimo, invece.
 26. Elena: Anche questo è possibile. (A Luca) Ci andate tu, Leo e Sara. Con i vostri veri nomi e il tesserino. Niente travestimenti. Siamo giornalisti invitati a una conferenza stampa.
 27. Luca: E Aerolink?
 28. Elena: Non la nominate. Non nominate il carcere. Non nominate San Siro. Guardate, ascoltate e tornate a casa.
@@ -164,7 +164,7 @@
 131. Davide: O forse è un consulente. O un investitore. O uno che passava di lì. Mille persone, ha detto la ragazza dell'ufficio stampa.
 132. Elena: Davide ha ragione. Questo non lo scriviamo. Non abbiamo una faccia, non abbiamo un nome.
 133. Luca: Abbiamo un gesto.
-134. Elena: Credo che Sara abbia visto qualcosa di vero. Ma un gesto non è una prova. (Pausa) Ma è un motivo per continuare a guardare.
+134. Elena: Credo che Sara abbia visto qualcosa di vero. Ma un gesto non è una prova. (Pausa) Però è un motivo per continuare a guardare.
 135. Leo: (Guardando la borsa di tela con il falco) E questa? La butto?
 136. Tommaso: Tienila. Le cose del nemico, ogni tanto, servono.
 137. Davide: (Tornando al suo schermo) Intanto io vi dico una cosa sicura. Ho controllato chi altro usa lo Studio Fiduciario Brera. In tutta la Lombardia compare in ventidue società.
@@ -204,7 +204,7 @@
 | | 누가, 어떻게: Falco Systems 오픈 데이를 다녀온 날 밤, 루카가 "카스텔리의 연설을 거의 믿을 뻔했다"고 하자 엘레나가 이 문장을 인용한다. 그리고 바로 현대 이탈리아어로 풀어 준다. "Tutti vedono quello che sembri. Pochi toccano quello che sei." |
 | | 의미: 2부 1화는 '보이는 것'과 '실제'의 차이로 짜여 있다. Falco는 아이들의 풍선, 알루비오네(홍수)에서 구한 여성, '빵을 자르는 칼'로 보인다(87–92턴). 하지만 전시된 'Vega 6' 드론은 1부에서 북동쪽으로 날던 대형 드론과 같은 모양이다(77–81턴). 다비데가 쫓는 회사 사슬도 마찬가지다. 밀라노에서 출발해 룩셈부르크와 루가노를 돌아 다시 밀라노의 신탁회사로 돌아온다(40턴). 보이는 주주와 '숨은 주주(socio occulto)'가 다르다. |
 | | 엘레나의 결론: "우리가 그 드문 사람들이다(Noi siamo i pochi)."(147턴) 탐사 기자의 일은 눈이 아니라 손으로 판단하는 것이다. 엘레나가 1부부터 되풀이해 온 "먼저 검증하고, 제목은 그다음"의 다른 말이다. |
-| ⑥ 언어 포인트 | **parere**: '~처럼 보이다'. 현대어에서는 *sembrare*가 더 흔하지만, *parere*는 지금도 *mi pare che…*(내가 보기엔 ~인 것 같다), *Che te ne pare?*(어떻게 생각해?), *a mio parere*(내 생각엔)처럼 쓴다. 명사 *il parere*는 '의견', 법률·행정 문서에서 *parere favorevole*(찬성 의견)처럼 쓴다. |
+| ⑥ 언어 포인트 | **parere**: '~처럼 보이다'. 현대어에서는 *sembrare*가 더 흔하지만, *parere*는 지금도 *mi pare che…*(내가 보기엔 ~인 것 같다), *Che te ne pare?*(어떻게 생각해?), *a mio parere*(내 생각엔)처럼 쓴다. 명사 *il parere*는 '의견'이라는 뜻으로, 법률·행정 문서에서 *parere favorevole*(찬성 의견)처럼 쓴다. |
 | | **sentire**: 여기서는 '듣다'가 아니라 '(손으로) 느끼다, 지각하다'. *sentire freddo*(춥다), *sentire il profumo*(향기를 맡다). 이탈리아어 *sentire*는 오감 전체에 쓴다. |
 | | 함께 배우는 표현: *visura camerale*(상업등기부 등본, 35턴), *per conto di*(~를 대신하여, 43턴), *prestanome*(명의 대여자, 44턴), *non confermo e non smentisco*(확인도 부인도 하지 않는다, 99턴), *quotazione in Borsa*(증시 상장, 98턴), *socio di minoranza*(소수 주주, 139턴), *girarsi di scatto*(홱 돌아보다, 117턴). |
 

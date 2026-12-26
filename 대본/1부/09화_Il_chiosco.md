@@ -32,7 +32,7 @@
 17. Elena: «Promesso» lo dicono tutti. Te lo dico un'altra volta: nessuna notizia.
 18. Sara: Nessuna notizia vale la mia pelle. Ripetuto.
 19. Tommaso: (Le porge un grembiule rosso con il logo di una birra) Mettilo adesso, così ti abitui. L'abito non fa il monaco. Ma aiuta.
-20. Sara: (Allacciandoselo) Allora sono un monaco che spina birre. Andiamo.
+20. Sara: (Allacciandoselo) Allora sono un monaco che spilla birre. Andiamo.
 
 ---
 
@@ -118,7 +118,7 @@
 97. Sara: (Con sincerità, quasi dimenticando la parte) Te lo giuro, Ornella. Mi ricorderò di te.
 98. Ornella: (La guarda, sorpresa) Strana ragazza, tu. (Riprende a tagliare il pane) Dai, l'intervallo.
 99. Jonny: (Mentre la folla si accalca al banco) Arrivano! Tre medie, due salamelle, un'acqua!
-100. Sara: (Servendo veloce) Trentatré! Ecco il resto!
+100. Sara: (Servendo veloce) Quarantuno! Ecco il resto!
 101. Cliente 2: Una birra piccola e un sorriso, bella!
 102. Sara: La birra cinque euro. Il sorriso è gratis, ma solo per chi fa la fila con educazione.
 103. Cliente 2: (Ridendo) Va bene, va bene. Ho capito.
@@ -219,12 +219,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ho fatto la cameriera (2), ho visto (65), è andato a fuoco (92) / Ci entrava, pagava (87), mi chiedevo (90) |
+| 근과거·반과거 | Ho fatto la cameriera (2), ho visto (65), è andato a fuoco (92) / pagava (87), mi chiedevo (90) |
 | 대과거 | un chiosco che si era ribellato (120) |
 | 원과거 | Mio padre aprì questo chiosco nel 1974 (88) |
-| 미래·전미래 | sarò, sarà (11), Ci rivediamo (75), non ti ricorderai (96), Mi ricorderò (97), L'Ornella sarà contenta (108), la proteggeremo (127), Ci sarò (140), vedrai (141) / Non sarà facile (134, 추측) |
+| 미래·전미래 | sarò, sarà (11), non ti ricorderai (96), Mi ricorderò (97), L'Ornella sarà contenta (108), la proteggeremo (127), Ci sarò (140), vedrai (141) / Non sarà facile (134, 추측) |
 | 조건법 현재·과거 | non dovrebbe darlo il Comune? (80) / le ho giurato che mi sarei ricordata di lei (128, 과거 속 미래) |
 | 접속법 4시제 | ha paura che glielo brucino (126) / credo che non mi abbia creduto (147) / Come se ne avessi bisogno (90) / Come se nessuno avesse visto (92) |
 | 가정문 | 1형: Se non mi scrivi per quaranta minuti?—Entri tu (9–10), Se senti che qualcosa non va, te ne vai (15), Se non paghi la curva, il chiosco lo danno a un altro (79), Se i soldi… passano dalla cassa, diventano «incassi» (123) |
 | 명령법 | tu: Mettilo (19), Tieni (25), non farti spaventare (29), Chiedilo (30), Pulisci (47), Rispondi (137), Stai attenta, Non ringraziarmi (149) / 직설법 현재로 하는 강한 지시: tu non lo guardi (47) / voi: smettetela (84) / noi: Ripetiamo (1), Andiamo (20) |
-| 기타 | 제룬디오 Spillando (33), Allacciandoselo (20), Pulendo (70) / si 구문 Qui non si chiede (45, 86), si pagava (88) / 간접화법 Il Biondo dice che dal mese prossimo la quota aumenta (73), Gli ho detto che non lo so (147) / 결합대명사 Te lo dico (17), sentirmelo dire (14), Me l'ha ripetuto (122), glielo brucino (126), Te lo giuro (97) |
+| 기타 | 제룬디오 Spillando (33), Allacciandoselo (20), Pulendo (68) / si 구문 Qui non si chiede (45, 86), si pagava (88) / 간접화법 Il Biondo dice che dal mese prossimo la quota aumenta (73), Gli ho detto che non lo so (147) / 결합대명사 Te lo dico (17), sentirmelo dire (14), Me l'ha ripetuto (122), glielo brucino (126), Te lo giuro (97) |

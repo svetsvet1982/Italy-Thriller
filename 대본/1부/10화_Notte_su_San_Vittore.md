@@ -4,7 +4,7 @@
 
 > 유형: 🛸 비행형 · 150턴 (브리핑 20 / 비행 91 / 영상 분석 24 / 훅 15)
 > 등장인물:
-> - Il Riflettore 팀: 레오(Leo, 조종석), 토마소(Tommaso, 지상), 다비데(Davide, 편집국), 루카(Luca), 엘레나(Elena)
+> - Il Riflettore 팀: 레오(Leo, 조종석), 토마소(Tommaso, 지상), 다비데(Davide, 편집국), 루카(Luca), 엘레나(Elena), 사라(Sara)
 > - 파올로 리치 변호사(Avv. Ricci, 62세, 미디어 전문. 이 화에서 처음 등장한다. 늘 Lei를 쓴다)
 > 인용: 자코모 레오파르디 「축제일 저녁(La sera del dì di festa)」 1행
 
@@ -225,8 +225,8 @@
 | 원과거 | scrisse (34) |
 | 미래·전미래 | Voi non li seguirete. Li guarderete (9), Ne avrete bisogno (19), Recupereranno (99), lo leggerà la polizia, vi daranno ragione (102), Che cosa farete (64) |
 | 조건법 | sarei un indovino (124), non sarei un avvocato (124) |
-| 접속법 4시제 | quante leggi esistano (1), Fate finta che non ci sia (28), che io sia la vostra coscienza (30) / che qualcuno abbia visto…, che si sia chiesto (130) / di chi fosse (130), Come se fosse arrabbiata (96), Come se avesse un tatuaggio (114) / se nel drone caduto ci fosse (101) |
+| 접속법 4시제 | quante leggi esistano (1), Fate finta che non ci sia (28), che io sia la vostra coscienza (30), Pensa che possano risalire (129) / che qualcuno abbia visto…, che si sia chiesto (130) / di chi fosse (130), Come se fosse arrabbiata (96), Come se avesse un tatuaggio (114), se nel drone caduto ci fosse (101) |
 | 가정문 | 1형: Se le vostre ipotesi sono giuste, i droni passano (9), Se vedete un pericolo, chiamate (13), Se uno dei loro droni entra…, non vi muovete (11) / 2형: Se lo sapessi, non sarei un avvocato (124) / 의문형: E se… ci fosse il controller? (101) |
 | 명령법 | tu: Chiudi, sali (145), Non guardarla (147) / Lei: Stia attento (128), Non mi ringrazi, Mi mandi (134), guardi (113) / voi: Fate finta (28, 30), Concentratevi (36), Chiamate (91), Imparatela (104), non le scrivete, scrivete (116) / noi: Spegniamo, andiamo (108) |
-| 기타 | 제룬디오 infilandosi (21), Zoomando (47), Smontando (109), Rendendosi conto (127) / si 구문 si vedono bianchi (40), Si riesce a ingrandire? (112), Si vede (118) / 간접화법 Kevin diceva che il volo più importante è sempre dopo l'una (60) / 결합대명사 Lo ripeto lo stesso (11), l'ho perso (47), Le tengo per voi (116), Imparatela (104) |
+| 기타 | 제룬디오 infilandosi (21), Zoomando (47), Smontando (109), Rendendosi conto (127) / si 구문 si vedono bianchi (40), Si riesce a ingrandire? (112), Si vede (118) / 간접화법 Kevin diceva che il volo più importante è sempre dopo l'una (60) / 결합대명사 se ne frega (57) / 직접목적 대명사 Lo ripeto lo stesso (11), l'ho perso (47), Le tengo per voi (116), Imparatela (104) |
 

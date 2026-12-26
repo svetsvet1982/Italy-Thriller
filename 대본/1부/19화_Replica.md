@@ -105,7 +105,7 @@
 78. Elena: (Senza muoversi) Tre milioni.
 79. Ferraguti: Al giornale, alla direttrice e all'autore. Personalmente. Avrete il tempo di difendervi, naturalmente. Tre, quattro, cinque anni. Le cause civili in Italia sono lunghe.
 80. Ricci: È quello che in Europa chiamano una causa temeraria, avvocato. Una causa fatta non per vincere, ma per spaventare. C'è perfino una direttiva europea apposta, adesso.
-81. Ferraguti: Le direttive europee sono bellissime, Ricci. Poi c'è il tribunale di Milano, con i suoi tempi. (A Elena) Dottoressa, quanto costa un avvocato per cinque anni? Il suo giornale ha... quanti abbonati? Ottomila? Novemila?
+81. Ferraguti: Le direttive europee sono bellissime, Ricci. Poi c'è il tribunale di Milano, con i suoi tempi. (A Elena) Dottoressa, quanto costa un avvocato per cinque anni? Il suo giornale ha... quanti abbonati? Diecimila? Dodicimila?
 82. Elena: Undicimila.
 83. Ferraguti: Undicimila. Dei piccoli eroi. E una banca, se non sbaglio, con un piccolo prestito da rinnovare a dicembre. Le banche non amano i clienti con cause da tre milioni.
 84. Luca: (Piano) Ci sta minacciando.
@@ -133,7 +133,7 @@
 106. Elena: Possono farci causa davvero?
 107. Ricci: Possono. Perderebbero, se tutto quello che scrivete è vero e verificato. Ma intanto dovreste pagare un avvocato per anni.
 108. Elena: Tu.
-109. Ricci: Io. (Sorride) Che per voi, da vent'anni, lavoro a metà prezzo. E sono anche abbastanza vecchio da non avere paura di Ferraguti.
+109. Ricci: Io. (Sorride) Che per voi, da quando esistete, lavoro a metà prezzo. E sono anche abbastanza vecchio da non avere paura di Ferraguti.
 110. Luca: Elena. Se vuoi aspettare, se vuoi parlarne con il consiglio...
 111. Elena: (Spegnendo la sigaretta a metà) Luca. Se avessi voluto un giornale tranquillo, sarei rimasta a Roma a scrivere di sondaggi.
 112. Luca: Allora?
@@ -145,7 +145,7 @@
 ---
 
 ### 4장면 (117–140턴)
-*목요일 밤 9시, 편집국. 질문을 보낸 지 48시간 가까이 지났다. 답변들이 하나씩 도착한다. 다비데가 읽고 엘레나가 기사에 넣는다.*
+*목요일 밤 9시, 편집국. 질문을 보낸 지 꼬박 하루가 지났다. 48시간 기한 전인데도 답변들이 하나씩 도착한다. 다비데가 읽고 엘레나가 기사에 넣는다.*
 
 117. Davide: Stadio Park Service ha risposto. Due pagine. Riassumo: «La società opera nella piena legalità. I rapporti con i soci sono regolari. Il contratto con il signor Bonfanti riguarda servizi di consulenza sulla sicurezza degli eventi.»
 118. Tommaso: Consulenza sulla sicurezza. Uno condannato per rissa.

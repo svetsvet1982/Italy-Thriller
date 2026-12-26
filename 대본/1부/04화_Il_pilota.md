@@ -104,7 +104,7 @@
 83. Leo: Per guardare. Con una buona telecamera, da cento metri d'altezza, nessuno ti sente e nessuno ti vede. Ma tu vedi tutti.
 84. Luca: (Pensando alla lucina rossa davanti al suo palazzo) Ho già visto qualcosa del genere. Davanti a casa mia.
 85. Leo: Davanti a casa tua? Quando?
-86. Luca: La sera in cui hanno ucciso Brivio. E mi è arrivato anche un messaggio.
+86. Luca: La sera del giorno in cui hanno trovato Brivio. E mi è arrivato anche un messaggio.
 87. Leo: (Serio) Allora non sono solo dei poveracci che portano telefoni in prigione.
 88. Luca: No. Non credo.
 89. Leo: (Guardando l'orologio) Mio padre arriva fra dieci minuti. Se mi trova con due giornalisti e la mappa di un carcere sul computer, mi sequestra di nuovo tutto per tre mesi.
@@ -166,7 +166,7 @@
 133. Luca: Ne hai ricevuto uno?
 134. Leo: Non ancora. Ma due amici sì. Uno ha risposto per curiosità, e gli hanno chiesto se sapeva volare «a lungo raggio, di notte, sopra edifici alti».
 135. Luca: Sopra edifici alti. Come le mura di un carcere.
-136. Leo: Esatto. Brivio è morto da quattro giorni e stanno già cercando qualcuno al suo posto.
+136. Leo: Esatto. Brivio è morto da cinque giorni e stanno già cercando qualcuno al suo posto.
 137. Luca: Leo, ascoltami bene. Se ti arriva quel messaggio, non rispondere da solo. Chiamami prima.
 138. Leo: Tranquillo. Non sono così folle.
 139. Luca: Hai appena detto che vuoi tatuarti «il folle volo».
@@ -194,7 +194,7 @@
 | ② 출처 | 단테 알리기에리, 『신곡』 지옥편(Inferno) 제26곡 125행. 앞뒤 구절: *e volta nostra poppa nel mattino, / de' remi facemmo ali al folle volo, / sempre acquistando dal lato mancino* (124–126행) |
 | ③ 번역 | 우리는 노를 날개 삼아 미친 비행을 했다. |
 | | 현대 이탈리아어 풀이: *usammo i remi come se fossero ali, in quel viaggio folle.* |
-| ④ 배경 | 지옥의 여덟째 고리, 남을 속인 '사기의 조언자'들이 불꽃에 갇힌 곳에서 단테는 오디세우스(이탈리아어로 Ulisse)를 만난다. 오디세우스는 늙은 동료들과 함께 '헤라클레스의 기둥'(지브롤터 해협), 곧 인간 세계의 끝을 넘어 미지의 바다로 나아간 마지막 항해를 들려준다. '미친 비행(folle volo)'은 인간의 한계를 넘으려는 용기이자 무모함이다. 끝에 그들은 거대한 산(연옥산)을 보지만 회오리바람에 배가 가라앉는다. 같은 노래에 유명한 구절 *fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza*(너희는 짐승처럼 살려고 태어난 것이 아니라 덕과 지식을 좇으려 태어났다)도 있다. 이 구절은 10부에서 다시 쓰인다. |
+| ④ 배경 | 지옥의 여덟째 고리, 남을 속인 '사기의 조언자'들이 불꽃에 갇힌 곳에서 단테는 오디세우스(이탈리아어로 Ulisse)를 만난다. 오디세우스는 늙은 동료들과 함께 '헤라클레스의 기둥'(지브롤터 해협), 곧 인간 세계의 끝을 넘어 미지의 바다로 나아간 마지막 항해를 들려준다. '미친 비행(folle volo)'은 인간의 한계를 넘으려는 용기이자 무모함이다. 끝에 그들은 거대한 산(연옥산)을 보지만 회오리바람에 배가 가라앉는다. 같은 곡에 유명한 구절 *fatti non foste a viver come bruti, / ma per seguir virtute e canoscenza*(너희는 짐승처럼 살려고 태어난 것이 아니라 덕과 지식을 좇으려 태어났다)도 있다. 이 구절은 10부에서 다시 쓰인다. |
 | ⑤ 이 화에서의 맥락 | **106–118턴, 편집국.** |
 | | 계기: 엘레나가 레오에게 "왜 나무 사이를 시속 100킬로로 나느냐"고 묻자, 레오는 "가장 아름다운 미친 짓"이라고 답한다. |
 | | 인용과 반응: 루카가 시로니의 『신곡』을 펼쳐 이 구절을 들려준다. 레오는 "이건 문신으로 새길래요"라며 반하지만, 결말이 난파라는 말을 듣자 "밑에 failsafe라고 쓸게요"라고 받아친다. failsafe는 신호를 잃으면 드론이 스스로 집으로 돌아오는 기능이다. |
@@ -216,7 +216,7 @@
 | 원과거 | facemmo (110), fecero, Usarono (111) |
 | 미래·전미래 | Te lo diremo (25), verrà controllato (99), Me lo ricorderò (40), Ti racconterò (124) / Si sarà rotto (58) |
 | 조건법 | starebbe (5), sarebbe (10), vorrei (15), potresti (49), Dovrebbe stare (57) / avrebbe potuto comprarlo (50) |
-| 접속법 4시제 | che capisca (12), un giorno che non sia (125) / la prima volta che qualcuno mi abbia chiesto (142) / Pensavo avesse cambiato (22), come se fossero ali (111), Pensavo che una redazione fosse (91), prima che arrivasse (60) / Se si fosse rotto (59) |
+| 접속법 4시제 | che capisca (12), un giorno che non sia (125) / la prima volta che qualcuno mi abbia chiesto (142) / come se fossero ali (111), Pensavo che una redazione fosse (91), prima che arrivasse (60) / Pensavo avesse cambiato (22), Se si fosse rotto (59) |
 | 가정문 | 1형: Se voli dove è vietato, qualcuno si fa male (30), Se ti arriva…, non rispondere (137), se mi trova…, mi sequestra (89) / 3형 혼합: Se si fosse rotto, ci sarebbero (59) |
 | 명령법 | tu: Spara (26), ascolta (108), Dimmi (80), non rispondere… Chiamami (137), Non te la tatuare (113, 부정 명령+대명사) / voi: Aspettate (6, 55), fatemi vedere (41), Vedete (45, 57) / noi: Non corriamo (64) |
 | 기타 | 수동태 verrà controllato (99) / si 구문 Si riconosce lo stile (45), Si chiama (10), si costruisce (81) / 제룬디오 Sbadigliando (1), Ingrandendo (43), sempre acquistando (인용 앞뒤) / 간접화법 Antonella ci ha detto che Massimo aveva visto… (76) / 결합대명사 glielo ha dato (51), me la tatuo (112), Te lo diremo (25), me lo diceva (98) |

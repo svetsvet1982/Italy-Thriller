@@ -41,7 +41,7 @@
 26. Davide: (Continuando a scorrere) E ho mandato le domande. Ieri sera alle undici. A Falco. A Stormwing. E all'ufficio del governo che si occupa del golden power. (Pausa) «La Presidenza del Consiglio ha ricevuto una notifica relativa a operazioni sul capitale di Falco?»
 27. Elena: Risposte?
 28. Davide: Falco: niente. Stormwing: risposta automatica in arabo e in inglese. «Il nostro ufficio è chiuso fino a lunedì.» (Pausa) Il governo: niente. È sabato.
-29. Elena: È sabato. (Pausa, guardando la lavagna) Abbiamo una riga sotto «Documenti». Una conversazione in un parcheggio sotto «Testimonianze». E diciassette ore prima che si aprano i seggi.
+29. Elena: È sabato. (Pausa, guardando la lavagna) Abbiamo una riga sotto «Documenti». Una conversazione in un parcheggio sotto «Testimonianze». E meno di ventiquattro ore prima che si aprano i seggi.
 30. Luca: (A bassa voce) E un uomo che ha pianto davanti a una telecamera e poi ci ha detto la verità. Forse.
 
 ---
@@ -54,7 +54,7 @@
 33. Franco: (Versando il caffè in quattro bicchierini spaiati) Zitto e bevi. (A Matteo) E tu chi sei?
 34. Matteo: Matteo. Lavoro con Leo.
 35. Franco: Un altro giornalista. (Sospirando) Questa bottega diventa una redazione.
-36. Sam: (Senza alzare gli occhi dalla ruota) Leo. Mercoledì sera. Dopo l'intervista al cotonificio.
+36. Sam: (Senza alzare gli occhi dalla ruota) Leo. Giovedì sera. Dopo l'intervista al cotonificio.
 37. Leo: (Sedendosi davanti a lui, su una cassa) Raccontami.
 38. Sam: Agostini è arrivato al capannone alle undici di sera. Con due persone che non avevo mai visto. Parlavano inglese. Con un accento... non so. Del Golfo, credo. (Pausa) Ci ha detto di copiare tutto il software dello sciame. Il codice. I dati dei voli. Tutti i test di Castello. Su un disco esterno.
 39. Matteo: (Piano) Tutto?
@@ -177,7 +177,7 @@
 138. Luca: (Guardando lo schermo) Falco non ha ancora risposto.
 139. Davide: (Improvvisamente immobile) Aspettate. (Pausa) È arrivata una mail. Dall'ufficio stampa della Presidenza del Consiglio. Alle ventitré e trentotto. Di sabato.
 140. Elena: (Avvicinandosi) Leggi.
-141. Davide: (Leggendo lentamente) «In riferimento alla Sua richiesta, si comunica che alla data odierna non è pervenuta alcuna notifica, ai sensi della normativa sui poteri speciali, relativa a operazioni sul capitale della società Falco S.p.A. o di sue controllate.»
+141. Davide: (Leggendo lentamente) «In riferimento alla Sua richiesta, si comunica che alla data odierna non è pervenuta alcuna notifica, ai sensi della normativa sui poteri speciali, relativa a operazioni sul capitale della società Falco Systems S.p.A. o di sue controllate.»
 142. Luca: (Piano) Nessuna notifica.
 143. Tommaso: (Alzandosi dal divano) Se lunedì annunciano un accordo che non hanno notificato...
 144. Ricci: (Al telefono, che Elena ha messo in vivavoce) ...è una violazione del golden power. La sanzione può arrivare fino al doppio del valore dell'operazione. E il governo può annullarla. (Pausa) E, se c'è dentro tecnologia militare, è un'altra cosa ancora.
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Ho sentito (15), Sam mi ha scritto (22), ho mandato (26), ha ricevuto? (26), ha detto (11, 68), ci ha detto (30), ha pianto (30), è arrivato… Ci ha detto (38), Gli ho chiesto. Mi ha detto (40), abbiamo… fatto (40), l'hai fatto? — L'ho fatto… sono andato (41–42), mi sono licenziato. Ho scritto… ho chiamato (46), Te l'ho promesso (51), ha parlato (53), avete sentito (59), ho promesso… mi ha detto (71), sono stato… Ho visto (72), hanno perso… hanno vinto (72), Ci hanno risposto (81), Me l'hanno fatta imparare (86), ho pubblicato… Mi hanno dato (89), avete chiamato (97), abbiamo fatto (98–99), l'ha recitata (106), L'ha imparata (108), se n'è andato… ti ho chiesto… mi hai detto (125), è stata (127), Me l'hai detta… l'hai saputa (129), È arrivata (139), non ha ancora risposto (138) / Parlavano (38), non avevo mai visto (38, 대과거), Era il mio lavoro. Avevo paura (42), Tu non ascoltavi (61), diceva… parlavo… Aveva ragione… era giusto (61), ci credevano (72), non li avevamo (89), mi aspetta (100), avevano (114), avevo dieci anni (125), ero arrabbiatissima. Volevo (127), Era meno bella (129), potevano (135) |
+| 근과거·반과거 | Ho sentito (15), Sam mi ha scritto (22), ho mandato (26), ha ricevuto? (26), ha detto (11, 68), ci ha detto (30), ha pianto (30), è arrivato… Ci ha detto (38), Gli ho chiesto. Mi ha detto (40), abbiamo… fatto (40), l'hai fatto? — L'ho fatto… sono andato (41–42), mi sono licenziato. Ho scritto… ho chiamato (46), Te l'ho promesso (51), ha parlato (53), avete sentito (59), ho promesso… mi ha detto (71), sono stato… Ho visto (72), hanno perso… hanno vinto (72), Ci hanno risposto (81), Me l'hanno fatta imparare (86), ho pubblicato… Mi hanno dato (89), avete chiamato (97), abbiamo fatto (98–99), l'ha recitata (106), L'ha imparata (108), se n'è andato… ti ho chiesto… mi hai detto (125), è stata (127), Me l'hai detta… l'hai saputa (129), È arrivata (139), non ha ancora risposto (138) / Parlavano (38), Era il mio lavoro. Avevo paura (42), Tu non ascoltavi (61), diceva… parlavo… Aveva ragione… era giusto (61), ci credevano (72), non li avevamo (89), avevano (114), avevo dieci anni (125), ero arrabbiatissima. Volevo (127), Era meno bella (129), potevano (135) |
 | 대과거 | Te l'avevo detto (31), due persone che non avevo mai visto (38), Il fascismo era arrivato tre anni prima (114) |
 | 원과거 | se ne andò… me lo ripeté (61), Lui la scrisse nel venticinque (114) |
 | 미래·전미래 | nessuno potrà rispondere (19), rileggerà (75), Lo scriverà (71), farà… Non pubblicheremo… Le verificheremo… le pubblicheremo quando saranno… quando sapremo (81–83), ci permetterà (99), Quando lo saprò, te lo dirò. Non ti dirò (125), varrà (146), succederà (146), Sarà una notte lunga (150), non dirò (120) |

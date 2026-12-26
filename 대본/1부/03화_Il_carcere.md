@@ -216,12 +216,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | è già uscito (6), ha preso (44) / poteva vedere (22), aveva detto (134) |
+| 근과거·반과거 | è già uscito (6), ha preso (44) / poteva vedere (22), era curioso (141) |
 | 대과거 | Le avevano mai parlato (39), avevamo visto (145), non aveva costruito (134) |
 | 원과거 | Fu costruito (22) |
 | 미래·전미래 | Scrivi… nessuno leggerà (10), Le manderò (125), La citerò (126) / il pacco sarà già sparito (8) |
 | 조건법 현재·과거 | vorresti, Vorrei (49–50), redigerebbe, verrebbe trasmesso, farebbero (119–122), la inviterei (111) / avrebbero trovato (40), non sarebbe piaciuto (42), avrebbero continuato (81) |
-| 접속법 4시제 | che arrivino (104), che non siano ufficiali (105), che lei abbia già scritto… e cerchi (123) / chi le abbia dato (111), la cosa più nostalgica che tu abbia mai fatto (98) / che fosse uno dei piloti (41), che i droni non volino (42), che le regole ci fossero… che venissero applicate (50), chi fossero (139), come se sapesse (81), come se volesse (147) / se uno dei piloti si fosse stancato (42), come se qualcuno gli avesse già preso (82) |
+| 접속법 4시제 | che arrivino (104), che non siano ufficiali (105), che i droni non volino (42), che siano chiusi dentro e non possano (32) / che lei abbia già scritto (123), chi le abbia dato (111), la cosa più nostalgica che tu abbia mai fatto (98) / che fosse uno dei piloti (41), che le regole ci fossero… che venissero applicate (50), chi fossero (139), come se sapesse (81), come se volesse (147) / se uno dei piloti si fosse stancato (42), come se qualcuno gli avesse già preso (82) |
 | 가정문 | 1형: Se dopo quello che le dirò… finisce, perdo (14) / 2형: Se pubblicassimo…, scoprirebbero (72), Se domani un agente le dicesse…, cosa succederebbe (118) / 3형: Se fosse stata una rissa, avrebbero trovato (40) |
-| 명령법 | tu: Spegni (2), Fidati (4), Scrivi (10), Mangiale e stai zitto (99) / Lei: Non mi ringrazi (14), Non chieda (38), Mi dica pure (103), ricordi (143), Non dica (137) / voi: Tenete (56) / noi: Corriamo? (7), andiamo (150) |
+| 명령법 | tu: Spegni (2), Fidati (4), Scrivi (10), Mangiale e stai zitto (99) / Lei: Non mi ringrazi (14), Non chieda (38), Mi dica pure (103), ricordi (143), Non dica (137) / voi: Tenete (56) / noi: andiamo (150) |
 | 기타 | 수동태 Fu costruito (22), verrebbe trasmesso (121), che venissero applicate (50) / si 구문 si parla (103) / 제룬디오 Guardando (10, 36), Sorridendo (18) / 간접화법 Si è ricordata che Massimo aveva detto di aver visto… (134) / 결합대명사 glielo (36), Te lo leggo (25), me la sta dando (124), Me lo auguro (127), Me lo ricordo (144) |

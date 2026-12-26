@@ -43,7 +43,7 @@
 29. Luca: Vuol dire che la voglia di fare una cosa viene facendola. All'inizio non hai fame, poi assaggi e non ti fermi più.
 30. Sara: Come con le inchieste. All'inizio sembra una storiella. Un morto in un parcheggio. Poi tiri un filo e ne viene fuori un altro, e un altro ancora.
 31. Davide: E alla fine ti ritrovi con un piatto pieno di falchi.
-32. Tommaso: (Alzando il bicchiere appena arriva) Niente lavoro, stasera. Lo ha detto Elena.
+32. Tommaso: (Alzando un dito) Niente lavoro, stasera. Lo ha detto Elena.
 33. Leo: Elena dov'è?
 34. Luca: Arriva. Prima doveva passare a prendere sua figlia dalla piscina.
 35. Leo: Elena ha una figlia?
@@ -221,11 +221,11 @@
 | 범주 | 예문 (턴) |
 |---|---|
 | 근과거·반과거 | è andata via (50), Ho studiato… ho lavorato (55), Gli ho scritto (57), è venuto in camerino (76) / non vedevi (2), Facevo… Pagavano… mi sentivo (74), guidava, faceva la sarta (83), volevo (83) |
-| 대과거 | Non avevi detto che non avevi fame? (22), Era venuto all'università (85), L'aveva in testa (98), Avevi detto una cosa sola (127) |
+| 대과거 | Non avevi detto che non avevi fame? (22), Era venuto all'università (85), Avevi detto una cosa sola (127) |
 | 원과거 | prese la bottiglia sbagliata (18), La macchina uscì di strada (92) |
 | 미래 | Ne parleremo domattina (148) / 미래 뜻의 현재: Domani è una giornata lunga (132), domani devo guidare (19) |
 | 조건법 현재·과거 | vorrebbe buttare (48), Potremmo (142) / sarei diventato un ragioniere (52), Che tragedia sarebbe stata (53), avrei avuto (55) |
 | 접속법 4시제 | Dicono che sia nato (18), la persona che fa più paura che io abbia mai conosciuto (37) / Se lei fosse rimasta (52), se fossi rimasto lì (55) |
 | 가정문 | 3형·혼합: Se lei fosse rimasta, forse sarei diventato (52), se fossi rimasto lì, a quarant'anni avrei avuto (55) / 1형: Se non va…, capiscono tutto (145), Se va senza documento, il Biondo ha la scusa (146), se qualcuno se ne prende cura (48) |
-| 명령법 | tu: raccontaci (47), Non dispiacerti (51), Dimmi (65), spegni (66) / Lei: Ci porta il conto? (132, 정중한 의문형) / voi: servitevi pure (20), Segnatevi (135), Chiedetelo (107) / noi: brindiamo (129), Apriamo (111) |
+| 명령법 | tu: raccontaci (47), Non dispiacerti (52), Dimmi (65), spegni (66) / Lei: Ci porta il conto? (132, 정중한 의문형) / voi: servitevi pure (20), Segnatevi (135), Chiedetelo (107) / noi: brindiamo (129), Apriamo (111) |
 | 기타 | 제룬디오 mangiando, guardando (24–25), facendola (29), Girando (74) / si 구문 si festeggia (95), non si discute (143), si facevano (124) / 간접화법 Dice che una bici non muore mai (48), il mio direttore mi ha tolto un'inchiesta perché «non era il momento» (109) / 결합대명사 Te l'ho letto (42), me la sono più tolta (76), se ne prende cura (48), ne avete dette sei (127) |

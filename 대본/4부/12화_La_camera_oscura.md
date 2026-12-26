@@ -40,7 +40,7 @@
 25. Leo: (Guardando la porta con la lampadina rossa) Cosa sviluppiamo?
 26. Tommaso: (Prendendo dalla tasca della giacca un piccolo contenitore nero di plastica, un rullino) Questo.
 27. Leo: Un rullino. (Pausa) Di chi?
-28. Tommaso: (Dopo un lungo silenzio, guardandolo nel palmo) Di Alberto. (Pausa) Me l'ha dato il quattordici febbraio del duemilasedici. Alle cinque del pomeriggio. Nove ore prima della curva. Mi ha detto: «Sviluppalo tu. Io non ho tempo. Ci vediamo domani a Sondrio.»
+28. Tommaso: (Dopo un lungo silenzio, guardandolo nel palmo) Di Alberto. (Pausa) Me l'ha dato il quattordici febbraio del duemilasedici. Alle cinque del pomeriggio. Sette ore prima della curva. Mi ha detto: «Sviluppalo tu. Io non ho tempo. Ci vediamo domani a Sondrio.»
 29. Leo: (Senza voce) E non l'hai mai sviluppato?
 30. Tommaso: (Stringendo il rullino) Dieci anni. (Pausa) Ogni volta che entravo qui dentro, lo tiravo fuori dal cassetto. E lo rimettevo dentro. (Pausa) Avevo paura di quello che c'era. E avevo paura che non ci fosse niente.
 
@@ -102,7 +102,7 @@
 75. Tommaso: È il negativo. Il bianco è nero. Il nero è bianco. (Pausa) Bisogna stamparlo per vederlo come era. (Appendendo la pellicola con le mollette) Deve asciugare. Mezz'ora.
 76. Leo: Mezz'ora.
 77. Tommaso: (Sedendosi su uno sgabello, il cane che entra e si sdraia ai suoi piedi) Mezz'ora. (Pausa) Vuoi un caffè?
-78. Leo: (Sedendosi sul bordo della vecchia vasca murata) Sì. Senza moka di Giorgio.
+78. Leo: (Sedendosi sul coperchio del gabinetto) Sì. Senza moka di Giorgio.
 79. Tommaso: (Ridendo davvero, per la prima volta da giorni) Senza moka di Giorgio. (Pausa, preparando il caffè su un fornelletto da campeggio) Allora. Mentre aspettiamo, ti spiego la differenza.
 80. Leo: Quale differenza?
 81. Tommaso: Fra la tua fotografia e la mia. (Pausa) Tu scatti mille foto con il drone. Le guardi subito. Le cancelli. Le rifai. (Pausa) Io ne avevo trentasei. E non sapevo cosa avevo fatto finché non arrivavo qui. A volte dopo giorni.
@@ -121,7 +121,7 @@
 94. Leo: (Bevendo il caffè, guardandolo) Tommaso. Posso farti una domanda che non c'entra?
 95. Tommaso: Al rosso si può.
 96. Leo: Tuo padre. Il fotografo. (Pausa) Era fiero di te? Quando sei diventato poliziotto?
-97. Tommaso: (Dopo un lungo silenzio) No. (Pausa) Voleva che prendessi lo studio. Quando sono entrato in polizia, non mi ha parlato per sei mesi. Come mia zia per la comunione. (Pausa) Poi, il giorno del mio primo arresto, era nel giornale locale. Con una foto. (Pausa) La foto l'aveva fatta lui. Si era fatto mandare dal giornale apposta. Senza dirmelo.
+97. Tommaso: (Dopo un lungo silenzio) No. (Pausa) Voleva che prendessi lo studio. Quando sono entrato in polizia, non mi ha parlato per sei mesi. Come mia zia per la comunione. (Pausa) Poi, il giorno del mio primo arresto, era sul giornale locale. Con una foto. (Pausa) La foto l'aveva fatta lui. Si era fatto mandare dal giornale apposta. Senza dirmelo.
 98. Leo: (Commosso) Era lì?
 99. Tommaso: Era lì. Dall'altra parte della strada. Con il teleobiettivo. (Pausa) Quando gliel'ho chiesto, mi ha detto: «Un fotografo va dove c'è la notizia.» (Pausa) Era il suo modo di dire che era fiero.
 100. Leo: (Sorridendo) Come mio padre. Con la scopa.
@@ -154,7 +154,7 @@
 121. Tommaso: (Terza posa) E qui la mette nella tasca interna. (Pausa) Alberto era dall'altra parte della piazza. Con il teleobiettivo. Come mio padre.
 122. Leo: Il suo migliore amico. (Pausa) L'ha fotografato.
 123. Tommaso: L'ha fotografato. (Pausa) E poi è tornato a Milano. E il quattordici febbraio mi ha dato il rullino. E alle undici e venticinque ha detto a Marta: «Se viene Giorgio a chiederti le mie scatole, non dargliele.»
-124. Leo: (Sedendosi di colpo sul bordo della vasca) Lui sapeva. Sironi sapeva. Da settimane. Credo che l'abbia capito quel giorno, a Lugano.
+124. Leo: (Sedendosi di colpo sul coperchio del gabinetto) Lui sapeva. Sironi sapeva. Da settimane. Credo che l'abbia capito quel giorno, a Lugano.
 125. Tommaso: (Mentre stampa la quarta, la quinta, la sesta, una dopo l'altra, senza fermarsi) Sapeva. (Pausa) E non l'ha scritto. Non l'ha detto. Ha scattato. (Pausa) E l'ha messo da parte.
 126. Leo: (Guardando una nuova foto, diversa, che emerge) Questa è un'altra. (Pausa) Non è Lugano. È... è un parcheggio. Di notte. Una macchina della polizia.
 127. Tommaso: (Avvicinandosi, prendendo la lente d'ingrandimento) Una macchina civetta. (Pausa) Con un uomo appoggiato alla portiera. Capelli corti. Neri, allora. (Pausa) E Giorgio che gli parla.
@@ -170,7 +170,7 @@
 ---
 
 ### 5장면 (136–150턴)
-*밤 11시. 사진 서른여섯 장이 줄에 매달려 마르고 있다. 레오가 휴대폰으로 사진을 찍으려다 멈춘다. 토마소가 고개를 젓는다. 토마소가 버튼식 휴대폰으로 엘레나에게 전화한다.*
+*밤 11시. 인화한 사진들이 줄에 매달려 마르고 있다. 레오가 휴대폰으로 사진을 찍으려다 멈춘다. 토마소가 고개를 젓는다. 토마소가 버튼식 휴대폰으로 엘레나에게 전화한다.*
 
 136. Tommaso: (Al telefono) Elena. Sono io. (Pausa) Ho sviluppato il rullino di Alberto.
 137. Elena: (Al telefono, sveglia di colpo) Quale rullino?
@@ -225,8 +225,8 @@
 | ③ 번역 | 기술을 배워 두고 한쪽에 치워 두어라. 배워 두면 언젠가 쓸모가 있다. |
 | ④ 배경 | 지금 당장 쓸모가 없어 보여도 기술은 익혀 두라는 부모 세대의 실용적인 교훈이다. *arte*는 예술이 아니라 손재주와 직업 기술이다. 이탈리아 부모가 자녀에게 요리, 바느질, 수리를 가르치며 자주 하는 말이다. 쓰임새가 달라지는 '두 번째 기회'를 예고하는 말이기도 하다. |
 | ⑤ 이 화에서의 맥락 | **43–47턴, 토마소 아버지의 말** / **88–89턴, 레오와 토마소** / **133턴, 토마소** / **150턴, 엘레나.** |
-| | 토마소의 기술: 로디 시골 사진사 아버지에게 배운 현상과 인화. 아홉 살(1979)에 사촌의 첫영성체 필름을 망쳤고, 경찰이 되자 아버지와 6개월 말을 안 했다. 그 기술은 두 번 쓸모가 있었다. 기동수사대 미행 사진, 그리고 2012년 퇴직 뒤 아버지 스튜디오 재개. 아버지는 첫 체포 사진을 몰래 찍어 신문에 실리게 했다. "사진사는 뉴스가 있는 곳에 간다."(99턴) 레오가 덧붙인다. "로디와 람브라테의 아버지들은 같은 말을 쓴다. 해낸 일의 말."(101턴) |
-| | 이 속담의 핵심 장면: 2016년 2월 14일 오후 5시, 커브 아홉 시간 전에 시로니가 "네가 현상해"라며 필름을 건넸다. 토마소는 두려움 때문에 10년 동안 서랍에 두었다. 오늘 밤 처음 현상한다. 36컷이 모두 노출돼 있었다. **2016년 1월, 눈 덮인 루가노 리포르마 광장 카페에서 조르조가 흑단 지팡이(은 손잡이)를 짚은 남자에게서 봉투를 받는다**(얼굴은 안 보인다). **밤의 비아 프레구글리아 주차장에서 조르조가 위장 경찰차에 기댄 젊은 네리와 이야기한다.** 시로니는 몇 주 전부터 알고 있었고, 쓰지도 말하지도 않고 찍어서 '치워 두었다'. "음화는 거짓말하지 않는다. 기껏해야 침묵할 뿐."(85턴) 토마소의 탄식이 이 화의 결론이다. "치워 둔 기술이 나를 기다리는데, 내가 오지 않을 때도 있다는 건 아버지가 말해 주지 않았다."(133턴) |
+| | 토마소의 기술: 로디의 동네 사진사 아버지에게 배운 현상과 인화. 아홉 살(1979)에 사촌의 첫영성체 필름을 망쳤고, 경찰이 되자 아버지와 6개월 말을 안 했다. 그 기술은 두 번 쓸모가 있었다. 기동수사대 미행 사진, 그리고 2012년 퇴직 뒤 아버지 스튜디오 재개. 아버지는 첫 체포 사진을 몰래 찍어 신문에 실리게 했다. "사진사는 뉴스가 있는 곳에 간다."(99턴) 레오가 덧붙인다. "로디와 람브라테의 아버지들은 같은 말을 쓴다. 해낸 일의 말."(101턴) |
+| | 이 속담의 핵심 장면: 2016년 2월 14일 오후 5시, 커브 일곱 시간 전에 시로니가 "네가 현상해"라며 필름을 건넸다. 토마소는 두려움 때문에 10년 동안 서랍에 두었다. 오늘 밤 처음 현상한다. 36컷이 모두 노출돼 있었다. **2016년 1월, 눈 덮인 루가노 리포르마 광장 카페에서 조르조가 흑단 지팡이(은 손잡이)를 짚은 남자에게서 봉투를 받는다**(얼굴은 안 보인다). **밤의 비아 프레구글리아 주차장에서 조르조가 위장 경찰차에 기댄 젊은 네리와 이야기한다.** 시로니는 몇 주 전부터 알고 있었고, 쓰지도 말하지도 않고 찍어서 '치워 두었다'. "음화는 거짓말하지 않는다. 기껏해야 침묵할 뿐."(85턴) 토마소의 탄식이 이 화의 결론이다. "치워 둔 기술이 나를 기다리는데, 내가 오지 않을 때도 있다는 건 아버지가 말해 주지 않았다."(133턴) |
 | | ☕ 일상형의 결: 욕조를 뜯어낸 암실(2015), 토마토 모양 주방 타이머, 20도의 현상액, "빨간 불빛 아래선 중요한 이야기를 하지 않는다"(31, 63–64턴), 아이를 재우듯 탱크 뒤집기(57턴), 아다가 원했지만 '다음에'로 미룬 아이(59턴). 디지털(1천 장 찍고 지우기)과 아날로그(36장, 한 장 한 장이 결정)의 대화(81–83턴). |
 | ⑥ 언어 포인트 | **mettere da parte**: '따로 떼어 두다, 저축하다, 제쳐 두다'. *mettere da parte i soldi*(돈을 모으다), *mettere da parte l'orgoglio*(자존심을 내려놓다). *mettila* = *metti* + *la*(arte), 명령형 + 목적격 대명사. |
 | | **l'arte**: 중세·르네상스의 '직업 조합·기술'. 남은 표현: *a regola d'arte*(규정대로, 완벽하게), *figlio d'arte*(같은 직업의 2세 — 토마소는 '사진사의 아들'), *nome d'arte*(예명). |
@@ -238,12 +238,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | l'ho tolta… Ci ho messo (2), è andata? (5), È entrato… Ha detto… abbiamo detto (6), l'ha detto (8), gli ha chiesto… ha raccontato… abbiamo riso (8), Avete riso? (9), Ha fatto… ho mangiato (10), Fabbri ha chiamato (12), Mi hai chiesto… ti ho sempre detto (22), ho detto (24), Me l'ha dato… Mi ha detto (28, 93), non l'hai mai sviluppato? (29), l'ho fatto… ho rovinato… non mi ha parlato (41), ti è servito (46), sono entrato… sono uscito… ho riaperto (47), ti ha chiamato (48), Hai appena tenuto… ha visto (53), ho avuto paura (55), ti ho sempre preso in giro (86), sei diventato (96), sono entrato… non mi ha parlato (97), gliel'ho chiesto… mi ha detto (99), l'ha fotografato… è tornato… mi ha dato… ha detto (122–123), non l'ha scritto… non l'ha detto. Ha scattato… l'ha messo (125), l'ho tenuto (131), Ho sviluppato (136), mi ha dato (138) / ero (5), scriveva (16), entravo… lo tiravo… lo rimettevo (30), Avevo paura (30), Avevo nove anni. Mio padre faceva (43), Mi diceva (43), volevo (45, 97), ero… sapeva (47), Ada voleva. Io dicevo (59), aveva… aveva fatto (113), avevo… non sapevo… arrivavo (81), Diceva (85), Scattava (83), Era sua (83), erano (87), odiava (91), sceglieva (93), Era fiero? (96), Voleva (97), era nel giornale (97), Era lì (99), era fiero (99), Alberto era (121), Sapeva (124–125), avevi (131), Non lo sapevo (132–133), avevo paura (133) |
-| 대과거 | La foto l'aveva fatta lui. Si era fatto mandare (97), non mi aveva detto (133), Non te l'avevo detto… non ti avevo detto (138), Li aveva fotografati (141–142), che aveva allora (113) |
+| 근과거·반과거 | l'ho tolta… Ci ho messo (2), è andata? (5), È entrato… Ha detto… abbiamo detto (6), l'ha detto (8), gli ha chiesto… ha raccontato… abbiamo riso (8), Avete riso? (9), Ha fatto… ho mangiato (10), Fabbri ha chiamato (12), Mi hai chiesto… ti ho sempre detto (22), ho detto (24), Me l'ha dato… Mi ha detto (28, 93), non l'hai mai sviluppato? (29), l'ho fatto… ho rovinato… non mi ha parlato (41), ti è servito (46), sono entrato… sono uscito… ho riaperto (47), ti ha chiamato (48), Hai appena tenuto… ha visto (53), ho avuto paura (55), ti ho sempre preso in giro (86), sei diventato (96), sono entrato… non mi ha parlato (97), gliel'ho chiesto… mi ha detto (99), l'ha fotografato… è tornato… mi ha dato… ha detto (122–123), non l'ha scritto… non l'ha detto. Ha scattato… l'ha messo (125), l'ho tenuto (131), Ho sviluppato (136), mi ha dato (138) / ero (5), scriveva (16), entravo… lo tiravo… lo rimettevo (30), Avevo paura (30), Avevo nove anni. Mio padre faceva (43), Mi diceva (43), volevo (45, 97), ero… sapeva (47), Ada voleva. Io dicevo (59), aveva (113), avevo… non sapevo… arrivavo (81), Diceva (85), Scattava (83), Era sua (83), erano (87), odiava (91), sceglieva (93), Era fiero? (96), Voleva (97), era nel giornale (97), Era lì (99), era fiero (99), Alberto era (121), Sapeva (124–125), avevi (131), Non lo sapevo (132–133), avevo paura (133) |
+| 대과거 | La foto l'aveva fatta lui. Si era fatto mandare (97), non mi aveva detto (133), Non te l'avevo detto… non ti avevo detto (138), Li aveva fotografati (141–142) |
 | 원과거 | imparai (45), Me la diede (83) |
 | 미래·전미래 | Un giorno ti servirà (45), l'avremo sviluppato (55, 전미래)… saprò (55), saprò (65), servirà (89) |
 | 조건법 현재·과거 | ce la farei (146) / le avrebbe già cancellate (87) |
 | 접속법 4시제 | (현재) Ci serve che faccia qualcosa (18) / (과거) Credo che l'abbia capito (124) / (반과거) Voleva che prendessi lo studio (97), che non ci fosse niente (30) / (대과거) se il programma spia avesse avuto (87) |
 | 가정문 | 1형: E se è vuoto? — Allora l'avremo sviluppato (54–55), E se… scopriamo che sono foto di gatti? (90) / 3형: se il programma spia avesse avuto le foto…, le avrebbe già cancellate (87) |
-| 명령법 | tu: Non chiedere (4), Prendi… Apri (35), Tira… Tienila… Non toccare (37), Infila… gira (39), Non forzare. Torna… Respira (41), Mettila… Chiudi (51), capovolgi (57, 61), Non dispiacerti (61), pensa (67), Prepara (103), Lascialo (107), Aspetta. Non concludere (119), Sviluppalo (28, 93), mettila (43, 150), Impara (43, 150) / voi: stampatele (150) |
-| 기타 | 수동태 non è intestato… È intestato (12), regolarmente fatturati (16), esposte (73) / si 구문 non si parla (31, 63), Si vede (106, 111, 129), si può (95), non si può modificare (85, 142), si mette da parte (89), non si conclude (119), Si incastra (40) / 제룬디오 Entrando (1, 77), guardandosi (1, 52), Ridendo (3, 42, 79, 101), Accarezzando (5), Togliendosi (6), Fermandosi (15), Annuendo (20), Guardando (25, 54, 63, 74, 84, 90, 102, 110, 135), Prendendo (26, 105, 115, 127, 149), guardandolo (28, 94), Stringendo (30), Spegnendo… accendendo (31), Armeggiando (36), Contando (62), Versando (55, 91, 104), controllando (55), Facendo (57), Capovolgendo (58, 60, 66), Sorridendo (70, 100), Tenendo (71), Avvicinandosi (72, 111, 127), Appendendo (75), Sedendosi (77, 78, 124), preparando (79), Indicando (83), Bevendo (94), Toccandola (103), tagliandola… mettendo (105), Fissando (106), Muovendo (107), Mettendo (119, 131), appoggiando… chinando (131), Mettendogli (132), Alzando (135), Respirando (143) / 간접화법 Fabbri dice: «…» (18), Diceva che i telefoni ricordano tutto (85), mi ha detto: «…» (99) / 결합대명사 Me l'ha dato (28, 93), Sviluppalo (28), Tienila (37), Mettila (51), te l'avevo detto (138), Me la diede (83), me l'ha dato (93), gliel'ho chiesto (99), Lascialo (107), ce la farei (146), glielo lascia (149), stampatele (150), mettila (150) |
+| 명령법 | tu: Non chiedere (4), Prendi… Apri (35), Tira… Tienila… Non toccare (37), Infila… gira (39), Non forzare. Torna… Respira (41), Mettila… Chiudi (51), capovolgi (57, 61), Non dispiacerti (61), pensa (67), Prepara (103), Lascialo (107), Aspetta. Non concludere (119), Sviluppalo (28, 93), mettila (43), Impara (43, 150) / voi: stampatele (150) |
+| 기타 | 수동태 non è intestato… È intestato (12), regolarmente fatturati (16), esposte (73) / si 구문 non si parla (31, 63), Si vede (106, 111, 129), si può (95), non si può modificare (85, 142), si mette da parte (89), non si conclude (119), Si incastra (40) / 제룬디오 Entrando (1), guardandosi (1, 52), Ridendo (3, 42, 79, 101), Accarezzando (5), Togliendosi (6), Fermandosi (15), Annuendo (20), Guardando (25, 54, 63, 74, 84, 90, 102, 110, 135), Prendendo (26, 105, 115, 127, 149), guardandolo (28, 94), Stringendo (30), Spegnendo… accendendo (31), Armeggiando (36), Contando (62), Versando (55, 91, 104), controllando (55), Facendo (57), Capovolgendo (58, 60, 66), Sorridendo (70, 100), Tenendo (71), Avvicinandosi (72, 111, 127), Appendendo (75), Sedendosi (77, 78, 124), preparando (79), Indicando (83), Bevendo (94), Toccandola (103), tagliandola… mettendo (105), Fissando (106), Muovendo (107), Mettendo (119, 131), appoggiando… chinando (131), Mettendogli (132), Alzando (135), Respirando (143) / 간접화법 Fabbri dice: «…» (18), Diceva che i telefoni ricordano tutto (85), mi ha detto: «…» (99) / 결합대명사 Me l'ha dato (28, 93), Sviluppalo (28), Tienila (37), Mettila (51), te l'avevo detto (138), Me la diede (83), me l'ha dato (93), gliel'ho chiesto (99), Lascialo (107), ce la farei (146), glielo lascia (149), stampatele (150), metterla (150) |

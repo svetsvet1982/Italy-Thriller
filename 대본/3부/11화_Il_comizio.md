@@ -34,7 +34,7 @@
 19. Leo: (Mostrando il telefono) Autorizzazione per trecento droni. Non cinquecento. Trecento.
 20. Luca: Quindi stasera ne volano duecento in più di quelli autorizzati?
 21. Leo: Se il volantino dice la verità, sì. O il volantino esagera, o l'autorizzazione è sbagliata. O qualcuno pensa che duecento droni in più, sopra centomila persone, siano un dettaglio.
-22. Elena: (Dopo un momento) Vai. Con Luca e Tommaso. Niente drone tuo, stasera. Il cielo è pieno abbastanza.
+22. Elena: (Dopo un momento) Vai. Con Luca e Tommaso. Niente drone tuo, stasera. Il cielo è già abbastanza pieno.
 23. Leo: Niente drone mio. Solo occhi. E il ricevitore radio.
 24. Tommaso: E la scorta di Luca. Centomila persone in piazza sono il posto peggiore per chi ha una scorta.
 25. Luca: O il migliore. In mezzo a centomila persone, nessuno ti vede.
@@ -42,7 +42,7 @@
 ---
 
 ### 2장면 (26–70턴)
-*저녁 8시, 카스텔로 스포르체스코 앞 광장. 군중 수만 명. 무대 위 대형 스크린에 'VOLTIAMO PAGINA'. 레오가 군중 가장자리에서 작은 무선 수신기를 켠다. 무대 뒤편, 차단선 너머에 'FALCO — CONTROL' 이라고 적힌 흰 트럭이 서 있다.*
+*저녁 8시, 카스텔로 스포르체스코 앞 광장. 군중 수만 명. 무대 위 대형 스크린에 'VOLTIAMO PAGINA'. 레오가 군중 가장자리에서 작은 무선 수신기를 켠다. 무대 뒤편, 차단선 너머에 'FALCO — CONTROL'이라고 적힌 흰 트럭이 서 있다.*
 
 26. Leo: (Guardando lo schermo del ricevitore) Tantissimo traffico radio. Ma la frequenza principale è questa. Criptata. Non si legge niente. Solo che c'è.
 27. Tommaso: (Guardandosi intorno) Il camion bianco dietro il palco. È lì che c'è il pilota?
@@ -50,7 +50,7 @@
 29. Luca: Cosa?
 30. Leo: Quello. Con la felpa grigia e le cuffie al collo. (Alzando la voce) Sam!
 31. Sam: (Ventiquattro anni, magro, i capelli rasati ai lati, girandosi. Poi, con un sorriso enorme) Leo? Leo Pellegrini? Il pazzo di Lambrate!
-32. Leo: (Avvicinandosi alla transenna, stringendogli la mano sopra le transenne) Samuele Rota. Il campione regionale del duemilaventuno.
+32. Leo: (Avvicinandosi alla transenna, stringendogli la mano sopra la transenna) Samuele Rota. Il campione regionale del duemilaventuno.
 33. Sam: Del ventuno e del ventidue! Non dimenticare il ventidue. (Ridendo) Cosa ci fai qui? Non dirmi che voti Morandini.
 34. Leo: Sono venuto a vedere i droni. E tu?
 35. Sam: (Indicando il camion con orgoglio) Io? Io li faccio volare. Pilota capo dello sciame. Falco Systems. Da due anni.
@@ -149,7 +149,7 @@
 116. Elena: No. Non lo sappiamo. Sappiamo che sono partiti. E che l'autorizzazione era per trecento. E che ne sono saliti cinquecento. E che ne sono scesi quattrocentottantotto.
 117. Tommaso: E sappiamo chi li pilotava.
 118. Leo: (Subito, duro) No. Sam non lo scriviamo. Gliel'ho promesso.
-119. Elena: (Guardandolo) Va bene. (Pausa) E infatti non serve. Il volantino dice «in collaborazione con Falco Systems». L'autorizzazione è intestata a Falco. Il camion aveva scritto «Falco Control». Non ci serve il nome di un pilota di ventiquattro anni.
+119. Elena: (Guardandolo) Va bene. (Pausa) E infatti non serve. Il volantino dice «in collaborazione con Falco Systems». L'autorizzazione è intestata a Falco. Sul camion c'era scritto «Falco Control». Non ci serve il nome di un pilota di ventiquattro anni.
 120. Leo: (Sollevato, poi triste) Lui è felice, Elena. Quattromila euro al mese. Una ragazza che vuole sposarsi. Fa la cosa più bella che sa fare. E non sa a cosa serve.
 121. Elena: (Piano) Lo sa. Te l'ha detto. «Domani disegna quello che gli dicono.» Lo sa, ma non vuole guardare.
 122. Leo: Come la gente in piazza.
@@ -214,7 +214,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha fatto il suo dovere (1), ha risposto (4, 7), Avete visto? (9), Ho controllato… Ho trovato (17), L'ho letta (54), ho preso… mi hai detto… mi ero venduto (49), Mi hanno detto (55), L'hanno solo adattato (59), Hai promesso (66), Ho promesso (67), si è spezzata… sono stati spinti (80), ha trovato (82), Gliel'ho promesso (118), Te l'ha detto (121), Hai contato? (137), Ho chiamato… Mi ha detto (145), Ho cancellato (147), È arrivato (149) / prendevano fuoco (37), Sei sempre stato… Volavi… Non volevi (49), decideva… voleva… lo sapevano (92), andavano (107), Io pilotavo (143), era previsto (145), Lui mi guardava (147), Diceva (92) |
+| 근과거·반과거 | ha fatto il suo dovere (1), ha risposto (4, 7), Avete visto? (9), Ho controllato… Ho trovato (17), L'ho letta (54), Sei sempre stato (49), ho preso… mi hai detto (49), Mi hanno detto (55), L'hanno solo adattato (59), Hai promesso (66), Ho promesso (67), si è spezzata… sono stati spinti (80), ha trovato (82), Gliel'ho promesso (118), Te l'ha detto (121), Hai contato? (137), Ho chiamato… Mi ha detto (145), Ho cancellato (147), È arrivato (149) / prendevano fuoco (37), Volavi… Non volevi (49), decideva… voleva… lo sapevano (92), andavano (107), Io pilotavo (143), era previsto (145), Lui mi guardava (147), Diceva (92) |
 | 대과거 | mi ero venduto (49), Non avevo mai visto… Non l'avevo mai vista (143) |
 | 원과거 | la batteria esplose (38), Tuo padre ci inseguì (39), Lo scrisse un poeta latino (92) |
 | 미래·전미래 | Il lettore farà il conto (3), disegneranno (10), Vedrai (65), si chiederà (94), non lo dirà nessuno (133), non ce lo diranno (127) |

@@ -117,7 +117,7 @@
 90. Adriana: Sei su sette è buono? Come i voti a scuola?
 91. Elena: No, mamma. Qui è al contrario. Uno è il rischio più basso. Sette il più alto. Sei vuol dire che puoi perdere molti soldi.
 92. Ivana: (Professionale) Il rischio è proporzionato al rendimento, signora.
-93. Elena: (Continuando a leggere) «Commissione di ingresso: tre per cento. Commissione di gestione annua: due virgola due per cento.» (Ad Adriana) Su trentamila euro, mamma, sono novecento euro subito, appena entri. E poi seicento sessanta ogni anno. Che tu guadagni o perda.
+93. Elena: (Continuando a leggere) «Commissione di ingresso: tre per cento. Commissione di gestione annua: due virgola due per cento.» (Ad Adriana) Su trentamila euro, mamma, sono novecento euro subito, appena entri. E poi seicentosessanta ogni anno. Che tu guadagni o perda.
 94. Adriana: (Spaventata) Novecento euro solo per entrare? Come in discoteca?
 95. Bianca: (Ridendo, nonostante tutto) Lo dice anche Leo.
 96. Elena: (Girando la pagina, leggendo le prime righe della composizione del portafoglio) E le prime dieci posizioni del fondo... (Si ferma)
@@ -137,7 +137,7 @@
 110. Elena: Grazie. Davvero.
 111. Ivana: (Mentre stampa l'ultima ricevuta, senza alzare gli occhi) Lei è giornalista. Se mai scrivesse di queste cose... le pressioni sui dipendenti, i fondi ai pensionati... non faccia il mio nome. Ma le dico una cosa. Quel fondo, «Futuro Italia», l'hanno proposto in tutte le filiali della Lombardia nello stesso mese. Una campagna. Con un premio per i direttori.
 112. Elena: Lo stesso mese di cosa?
-113. Ivana: Del mese in cui Falco ha emesso le sue obbligazioni. Primavera scorsa. (Porge la ricevuta) Ecco a lei. Buona giornata, signora. Ciao, signorina giornalista.
+113. Ivana: Lo stesso mese in cui Falco ha emesso le sue obbligazioni. Primavera scorsa. (Porge la ricevuta) Ecco a lei. Buona giornata, signora. Ciao, signorina giornalista.
 114. Bianca: (Sorridendo) Ciao.
 115. Adriana: (Alzandosi, prendendo la borsa) Elena. Questa signora è più onesta della sua banca.
 
@@ -183,7 +183,7 @@
 144. Elena: Le ha emesse. E una banca le ha messe in un fondo e le ha vendute alle nonne. Con un obiettivo di quaranta contratti al mese per filiale.
 145. Davide: (Rumore di tasti) Aspetta. «Futuro Italia Innovazione.» Lo trovo. Società di gestione... (Una pausa lunga)
 146. Elena: Davide?
-147. Davide: È gestito dalla stessa società di gestione di Porta Ovest Opportunità. Lo stesso gruppo. Lo stesso amministratore delegato.
+147. Davide: È gestito dalla stessa società di gestione di Porta Ovest Opportunità. Lo stesso gruppo. Lo stesso gestore.
 148. Elena: (Chiudendo gli occhi) Spinelli.
 149. Davide: Il fondo immobiliare compra lo stadio a metà prezzo. E il fondo per i pensionati compra i debiti di Falco, che costruisce sullo stadio con i soldi della Regione.
 150. Elena: (Guardando attraverso la vetrina sua madre e sua figlia che ridono con i gelati in mano) E i risparmi di mia madre dovevano finire lì dentro. Pecunia non olet.
@@ -202,7 +202,7 @@
 | ④ 배경 | 네로 이후 내전으로 비어 버린 국고를 채우려고 베스파시아누스는 공중 소변 항아리에 모인 오줌에 세금을 매겼다. 당시 가죽 무두장이와 세탁업자가 오줌의 암모니아를 썼기 때문이다. 아들 티투스가 품위 없는 세금이라고 항의하자, 황제는 첫 세금으로 걷힌 동전을 아들 코앞에 대고 "냄새가 나느냐?"고 물었다. 티투스가 아니라고 하자 "그런데 이건 오줌에서 왔다"고 답했다. 그 뒤로 이 말은 '돈은 출처를 따지지 않는다', 곧 더러운 돈도 돈이라는 냉소적 표현이 되었다. 이탈리아에서는 지금도 공중 소변소를 *vespasiano*라 부른다. |
 | ⑤ 이 화에서의 맥락 | **121–135턴, 젤라테리아** / **150턴, 인도.** |
 | | 누가, 어떻게: 라틴어 수업에서 이 일화를 배운 13살 비안카가 할머니에게 들려준다. 할머니 아드리아나는 로마 테스타초 시장 모퉁이의 '베스파시아노'(공중 소변소)를 떠올리며 웃는다. |
-| | 뒤집기: 아드리아나는 황제의 말을 반박한다. "베스파시아누스가 틀렸다. 돈에도 냄새가 있다. 그 돈이 나온 사람들의 냄새."(133–135턴) 은행 창구에서 연금 생활자들에게 팔리는 'Futuro Italia Innovazione' 펀드(위험 등급 6/7, 가입 수수료 3%, 운용 보수 2.2%)의 18%가 Falco Systems 회사채다. 펀드를 운용하는 회사는 경기장 부지 펀드 'Porta Ovest Opportunità'와 같은 그룹, 같은 대표(스피넬리)다. 할머니들이 40년 모은 돈이 Falco의 빚을 사는 데 쓰인다. |
+| | 뒤집기: 아드리아나는 황제의 말을 반박한다. "베스파시아누스가 틀렸다. 돈에도 냄새가 있다. 그 돈이 나온 사람들의 냄새."(133–135턴) 은행 창구에서 연금 생활자들에게 팔리는 'Futuro Italia Innovazione' 펀드(위험 등급 6/7, 가입 수수료 3%, 운용 보수 2.2%)의 18%가 Falco Systems 회사채다. 펀드를 운용하는 회사는 경기장 부지 펀드 'Porta Ovest Opportunità'와 같은 그룹, 같은 운용 책임자(스피넬리)다. 할머니들이 40년 모은 돈이 Falco의 빚을 사는 데 쓰인다. |
 | | 마지막 문장: 엘레나는 유리창 너머로 웃고 있는 어머니와 딸을 보며 격언을 되뇐다. "우리 어머니 저축도 거기로 들어갈 뻔했다. 돈에서는 냄새가 나지 않는다." 이번에는 냉소가 아니라 분노다. |
 | | 이탈리아 현안과의 연결: 은행 직원에게 금융상품 판매 목표를 강요하는 *pressioni commerciali*(영업 압박)와, 위험한 상품이 고령 고객에게 팔리는 문제는 이탈리아 은행권 노조와 소비자단체가 꾸준히 문제 삼아 온 주제다. 이 화의 은행과 펀드는 허구다. |
 | ⑥ 언어 포인트 | **olere**: 라틴어 '냄새가 나다'. 이탈리아어 *olezzo*(악취, 원래는 향기), *olfatto*(후각)가 같은 뿌리다. |
@@ -240,7 +240,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | le ho promesso (6), chi te l'ha insegnato? (13), ho aspettato (28), Me l'hai raccontato (29), è diventata (30), Te l'ha fatto (57), ho conosciuto (69), Li ho messi da parte (82), hanno spostato (107), Ho fatto… Gliel'ho proposto… ha detto (109), l'hanno proposto (111), ha emesso (113, 143), L'abbiamo fatto (123), mi hai dato (140) / lo diceva sempre (20), s'imparava (15), piangevi (30), Piangevano (32), metteva… prendeva (46), costava (48), la raccoglievano… la usavano (127), li chiamavamo… Quando ero ragazza (131), Puzzava (131) |
+| 근과거·반과거 | le ho promesso (6), chi te l'ha insegnato? (13), ho aspettato (28), Me l'hai raccontato (29), è diventata (30), Te l'ha fatto (57), ho conosciuto (69), Li ho messi da parte (82), hanno spostato (107), Ho fatto… Gliel'ho proposto… ha detto (109), l'hanno proposto (111), ha emesso (113), Le ha emesse (144), L'abbiamo fatto (123), mi hai dato (140) / lo diceva sempre (20), s'imparava (15), piangevi (30), Piangevano (32), metteva… prendeva (46), costava (48), la raccoglievano… la usavano (127), li chiamavamo… Quando ero ragazza (131), Puzzava (131) |
 | 대과거 | Nerone aveva lasciato le casse vuote (125) / 보충: Non sapevo che avesse emesso (143, 접속법 대과거) |
 | 원과거 | Una signora mi disse (30), inventò (125), la tassò (127), Lo pensò… Andò… gli disse (129), prese… gliela mise… gli chiese… disse… rispose (129) |
 | 미래·전미래 | diventerà (30), compreranno (135), Dove andremo a finire (116) |

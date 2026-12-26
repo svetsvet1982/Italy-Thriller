@@ -37,21 +37,21 @@
 22. Leo: (Sconvolto) Due per cento?
 23. Elena: Il due per cento più importante. (Dividendo una pila di fogli) Davide, i verbali. Leo, aiutalo. Cercate tutti i progetti di Orobica e chi ha votato.
 24. Davide: E se troviamo qualcosa?
-25. Elena: Se troviamo qualcosa, prima di scriverlo, la verifichiamo tre volte. La commissione è fatta di professionisti. Hanno nomi, reputazioni, famiglie. Non si accusa un architetto perché ha votato sì.
+25. Elena: Se troviamo qualcosa, prima di scriverlo, lo verifichiamo tre volte. La commissione è fatta di professionisti. Hanno nomi, reputazioni, famiglie. Non si accusa un architetto perché ha votato sì.
 
 ---
 
 ### 2장면 (26–65턴)
 *같은 날 오후 4시. 다비데와 레오가 3년 치 회의록을 정리했다. 화이트보드에 오로비카의 아홉 개 '안뜰 탑' 프로젝트와 위원들의 이름이 표로 그려져 있다.*
 
-26. Davide: Allora. La commissione ha nove membri. In tre anni ha esaminato nove progetti di Orobica. Tutte torri nei cortili.
+26. Davide: Allora. La commissione ha nove membri. In due anni ha esaminato nove progetti di Orobica. Tutte torri nei cortili.
 27. Elena: Risultato?
 28. Davide: Nove pareri favorevoli su nove.
 29. Tommaso: Nove su nove. Sembra una partita truccata.
 30. Davide: Oppure Orobica fa progetti bellissimi. (Pausa) Ma guardate questa colonna. Leo l'ha notata per primo.
 31. Leo: (Indicando la lavagna) I presenti. Non tutti i membri ci sono sempre. Alcuni mancano, altri arrivano tardi. Ma uno c'è sempre. In tutte e nove le sedute in cui si parlava di Orobica.
 32. Luca: Chi?
-33. Davide: Architetto Corrado Valsecchi. Sessant'anni. Studio in zona Magenta. Insegna al Politecnico come professore a contratto. Nella commissione da cinque anni.
+33. Davide: Architetto Corrado Valsecchi. Sessant'anni. Studio in zona Magenta. Insegna al Politecnico come professore a contratto. Nella commissione da tre anni.
 34. Elena: Essere presente non è un reato.
 35. Davide: No. E fin qui, niente. Ma poi Leo ha avuto un'idea.
 36. Leo: (Imbarazzato) Ho guardato il suo sito. Lo studio Valsecchi Associati. C'è una pagina «Progetti». Con le foto, i rendering, i nomi dei clienti.
@@ -184,7 +184,7 @@
 145. Luca: Chi l'ha scritto?
 146. Valsecchi: È arrivato già scritto. Una settimana prima della seduta. Una mail, con il testo del parere in allegato. Noi l'abbiamo solo letto e votato.
 147. Luca: (Prendendo una penna, scrivendo veloce) Una mail da chi?
-148. Valsecchi: Dalla segreteria. (Esita) Non della commissione. Dalla segreteria dell'assessore.
+148. Valsecchi: Dalla segreteria. (Esita) Non quella della commissione. Dalla segreteria dell'assessore.
 149. Luca: Architetto, lei ha ancora quella mail?
 150. Valsecchi: (Dopo un lungo silenzio) Buonanotte, Moretti. (La linea cade)
 
@@ -220,6 +220,6 @@
 | 미래·전미래 | diventerà (84), le dirò (104), basterà dirlo… lo scriveremo (115), le manderemo… Avrà… ci dirà… lo pubblicheremo (125), nessuno se ne ricorderà (126), lo verrà a sapere (140), lo vedranno (55) |
 | 조건법 현재·과거 | la commissione non avrebbe (118) / non sarebbe mai cominciata… sarebbe cominciata (91–92) |
 | 접속법 4시제 | (현재) Che piaccia o no (104), Il componente che abbia un interesse (44) / (반과거) Pensavamo fosse un ladro (75), Pochi giorni prima che la commissione esaminasse (42), prima che io entrassi (112), Se… ci astenessimo (118), Come se avesse caldo (128), Come se… stesse dicendo (130), Come se ci credessi (140) / (대과거) Se Chiesa fosse riuscito (91), come se si fosse accorto (124) |
-| 가정문 | 1형: Se troviamo qualcosa, … la verifichiamo (25), Se la commissione dice no, il progetto si ferma (11), Se la consulenza è finita…, ci mandi (115) / 2형: Se ogni volta ci astenessimo, la commissione non avrebbe (118) / 3형: Se Chiesa fosse riuscito…, Mani pulite non sarebbe mai cominciata? (91) |
+| 가정문 | 1형: Se troviamo qualcosa, … lo verifichiamo (25), Se la commissione dice no, il progetto si ferma (11), Se la consulenza è finita…, ci mandi (115) / 2형: Se ogni volta ci astenessimo, la commissione non avrebbe (118) / 3형: Se Chiesa fosse riuscito…, Mani pulite non sarebbe mai cominciata? (91) |
 | 명령법 | tu: aiutalo (23), stai zitto (58), ricordati (94), guarda (99) / voi: Cercate (23), Pubblicate (126), guardate (30) / Lei: ci mandi (115), Ce lo spieghi (117), Mi dica (137), Ascolti (142), Mi scusi (136) |
 | 기타 | 수동태 è stato autorizzato (6), è stata tolta (113), sono pubblicati (15) / si 구문 Non si accusa un architetto (25), le domande si fanno (53), le tangenti si davano… si chiamano (88), Le decisioni… si prendono (122) / 제룬디오 Dividendo (23), Indicando (31), Ridendo (74), Parcheggiando (92), Spegnendo (94), Abbottonandosi (102), Allontanandosi (126) / 간접화법 Dice che l'ha stampato e l'ha attaccato (5) / 결합대명사 Ve lo leggo (6), Me l'hai già fatta (67), me l'hai raccontato (70), Te lo ripeto (63), Ce lo spieghi (117), se ne ricorderà (126), me lo dice (139) |

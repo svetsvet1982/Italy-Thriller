@@ -68,7 +68,7 @@
 41. Spinelli: Lascio la parola all'ingegner Orsenigo, amministratore delegato di Orobica, il nostro partner costruttore.
 42. Orsenigo: (Sessant'anni, abbronzato, voce da cantiere) Io sono un bergamasco, quindi sarò breve e concreto. Noi costruiamo. Mio nonno fondò l'impresa nel cinquantacinque, con una carriola e un camion usato. Mio padre la ingrandì. Dalle case popolari agli stadi. Io i progetti li giudico così: quante gru, quanti mesi, quanti soldi. (Clic, una slide con il cronoprogramma) Demolizione dello stadio: diciotto mesi. Primo lotto residenziale: trentasei. Consegna finale: sei anni.
 43. Investitore 2: E i rischi? I ricorsi? I comitati di quartiere?
-44. Orsenigo: (Sorridendo) I comitati di quartiere sono come la pioggia. Arrivano, fanno un po' di rumore, poi smettono. Noi abbiamo l'ombrello. (Risate) Ma, sul serio: mio padre, che faceva il muratore, diceva sempre «Chi non risica non rosica». Chi non rischia non mangia. Il rischio c'è. Ma è un rischio... diciamo, ben gestito.
+44. Orsenigo: (Sorridendo) I comitati di quartiere sono come la pioggia. Arrivano, fanno un po' di rumore, poi smettono. Noi abbiamo l'ombrello. (Risate) Ma, sul serio: mio nonno, che faceva il muratore, diceva sempre «Chi non risica non rosica». Chi non rischia non mangia. Il rischio c'è. Ma è un rischio... diciamo, ben gestito.
 45. Luca: (Annuisce lentamente, labbra strette, come gli ha insegnato Davide)
 46. Spinelli: Grazie, ingegnere. E ora il cuore innovativo del progetto. L'ingegner Bruno Castelli, di Falco Systems.
 47. Castelli: (Salendo sul palco, in camicia bianca. Guarda la sala. Lo sguardo passa sulla fila di Luca, non si ferma) Buongiorno. Vi parlerò del futuro. Non del futuro lontano. Di quello che comincia fra due anni, a sud di questo nuovo quartiere.
@@ -138,7 +138,7 @@
 107. Luca: Tre volte?
 108. Sara: Tre volte.
 109. Tommaso: (Mettendo in moto) Bortolin ti ha seguito?
-110. Luca: Bortolin mi ha chiesto il numero. Vuole fare affari con me. (Ride, finalmente) È l'unica persona onesta che ho incontrato là dentro, e pensava che fossi un truffatore svizzero.
+110. Luca: Bortolin mi ha chiesto il numero. Vuole fare affari con me. (Ride, finalmente) È l'unica persona onesta che ho incontrato là dentro, e pensava che fossi un banchiere svizzero.
 
 ---
 
@@ -205,8 +205,8 @@
 | ③ 번역 | 위험을 무릅쓰지 않는 사람은 갉아 먹을 것도 없다. 모험하지 않으면 얻는 것도 없다는 뜻이다. |
 | ④ 배경 | *risicare*는 *rischiare*(위험을 무릅쓰다)의 옛 형태이고, *rosicare*는 *rosicchiare*(갉아 먹다)의 토스카나식 형태다. 두 동사의 비슷한 소리로 운율을 만들었다. 쥐가 위험을 무릅쓰고 나와야 치즈를 갉을 수 있다는 그림이다. 사업가, 투자자, 운동선수, 연애 상담까지 모든 영역에서 '과감하게 하라'는 격려로 쓴다. 영어의 *Nothing ventured, nothing gained*에 해당한다. |
 | ⑤ 이 화에서의 맥락 | **44턴, 오르세니고의 발표** / **149–150턴, 편집국.** |
-| | 누가, 어떻게: 오로비카 CEO 오르세니고가 투자자들 앞에서 "미장이였던 아버지가 늘 하던 말"이라며 이 속담을 쓴다. 주민위원회는 "비처럼 왔다가 그친다", 위험은 있지만 "잘 관리된(ben gestito)" 위험이라고 덧붙인다. 그런데 이 화에서 드러나는 '관리'는 어떤 것인가. 이미 써 둔 용도변경안, 시 위원실의 '보증', 저녁 자리에서 주는 약속, 1월에 승인될 주정부 보조금 4천만 유로다. 투자자에게는 위험이 거의 없다. 위험을 떠안는 쪽은 그늘에 남는 주민과, 반값에 땅을 판 시민이다. |
-| | 두 개의 위험: 마지막 장면에서 루카와 사라가 속담을 이어받는다. 루카는 가면을 쓰고 들어가는 위험을 감수했다. 그리고 '갉아 먹었다'. 스피넬리의 녹음(용도변경안은 이미 작성됨, 보조금 4천만, 피두차리아 지분은 '주정부 정치 일정을 아주 잘 아는 사람')을 얻었다. 하지만 녹음 끝에서 카스텔리가 '대령(Colonnello)'에게 "기자는 오지 않았다"고 보고한다. 그들은 루카 모레티를 기다리고 있었다. 사라의 말대로 "오늘은 갉아 먹었지만, 이제 누군가 우리가 위험을 무릅쓰고 있다는 걸 안다"(150턴). |
+| | 누가, 어떻게: 오로비카 CEO 오르세니고가 투자자들 앞에서 "미장이였던 할아버지가 늘 하던 말"이라며 이 속담을 쓴다. 주민위원회는 "비처럼 왔다가 그친다", 위험은 있지만 "잘 관리된(ben gestito)" 위험이라고 덧붙인다. 그런데 이 화에서 드러나는 '관리'는 어떤 것인가. 이미 써 둔 용도변경안, 시 위원실의 '보증', 저녁 자리에서 주는 약속, 1월에 승인될 주정부 보조금 4천만 유로다. 투자자에게는 위험이 거의 없다. 위험을 떠안는 쪽은 그늘에 남는 주민과, 반값에 땅을 판 시민이다. |
+| | 두 개의 위험: 마지막 장면에서 루카와 사라가 속담을 이어받는다. 루카는 가면을 쓰고 들어가는 위험을 감수했다. 그리고 '갉아 먹었다'. 스피넬리의 녹음(용도변경안은 이미 작성됨, 보조금 4천만, 신탁회사 지분은 '주정부 정치 일정을 아주 잘 아는 사람')을 얻었다. 하지만 녹음 끝에서 카스텔리가 '대령(Colonnello)'에게 "기자는 오지 않았다"고 보고한다. 그들은 루카 모레티를 기다리고 있었다. 사라의 말대로 "오늘은 갉아 먹었지만, 이제 누군가 우리가 위험을 무릅쓰고 있다는 걸 안다"(150턴). |
 | | 이탈리아 현안과의 연결: 부동산 펀드, 공공 부지 개발, 혁신 보조금이 한 사업에 겹치는 구조는 이탈리아 대도시 재개발에서 반복되는 논쟁거리다. 이 화의 펀드, 재단, 회사는 모두 허구다. |
 | ⑥ 언어 포인트 | **risicare / rosicare**: 둘 다 오늘날 일상어에서는 거의 쓰지 않고 이 속담 안에서만 산다. 이런 '화석화된' 단어는 속담에 많다. *rosicare*는 로마 방언에서 '시기하다, 배 아파하다'라는 뜻으로 지금도 쓴다(*Stai a rosicà!* 배 아프지?). |
 | | 투자·회의 어휘: *data room*(실사용 자료실, 93턴), *business plan*, *prospetto*(투자 설명서, 79턴), *cronoprogramma*(공정표, 42턴), *lotto*(공사·분양 구역, 42턴), *variante urbanistica*(도시계획 변경, 60턴), *contributo pubblico / stanziato nel bilancio*(공공 보조금 / 예산에 편성된, 50, 83턴), *veicolo*(투자 수단이 되는 회사, 89턴), *cassa di previdenza*(직능 연금기금, 35턴). |

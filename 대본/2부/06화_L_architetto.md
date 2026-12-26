@@ -15,11 +15,11 @@
 
 1. Davide: «Il Comune prende atto delle dimissioni dell'architetto Corrado Valsecchi dalla Commissione per il paesaggio, presentate per motivi personali. Lo ringrazia per il prezioso lavoro svolto.»
 2. Tommaso: «Prezioso». Hanno scelto bene l'aggettivo.
-3. Elena: E le domande che gli abbiamo mandato ieri?
+3. Elena: E le domande che gli abbiamo mandato stamattina?
 4. Davide: Nessuna risposta. Il telefono dello studio squilla a vuoto. Il sito è in manutenzione.
 5. Luca: Ha chiuso la porta. E ha lasciato la finestra aperta.
 6. Elena: La mail dell'assessore?
-7. Luca: Non l'ha mandata. Non la manderà. Quella telefonata era un uomo stanco alle undici e mezza di notte. Domattina si è svegliato e ha avuto paura.
+7. Luca: Non l'ha mandata. Non la manderà. Quella telefonata era un uomo stanco a mezzanotte meno venti. Stamattina si è svegliato e ha avuto paura.
 8. Elena: Allora quello che ha detto al telefono non lo possiamo usare. Una fonte che ritratta il giorno dopo vale meno di zero.
 9. Davide: (Guardando lo schermo) Aspettate. È arrivata una mail alla casella delle segnalazioni. Venti minuti fa. Da un indirizzo personale. Nessun nome, solo le iniziali. «g.s.»
 10. Elena: Leggi.
@@ -68,7 +68,7 @@
 47. Sormani: No. Non oggi. (Si stringe le mani) Non so ancora se voglio farla vedere a qualcuno.
 48. Elena: È giusto così. Nessuno la obbliga.
 49. Liu: (Alzando il volume della televisione) Notizie! Notizie!
-50. Voce della TV: «...e si è chiuso oggi, dopo cinque anni, il processo di primo grado per il crollo del viadotto di San Rocco, in cui persero la vita ventitré persone. Sono stati condannati sei dirigenti della società concessionaria per omicidio colposo plurimo e omissione dei controlli. Secondo i giudici, i rischi erano noti da anni, ma nessuno li aveva segnalati...»
+50. Voce della TV: «...e si è chiuso oggi, dopo tre anni, il processo di primo grado per il crollo del viadotto di San Rocco, in cui persero la vita ventitré persone. Sono stati condannati sei dirigenti della società concessionaria per omicidio colposo plurimo e omissione dei controlli. Secondo i giudici, i rischi erano noti da anni, ma nessuno li aveva segnalati...»
 51. Sormani: (Si è irrigidito, fissa lo schermo)
 52. Elena: Architetto?
 53. Sormani: (Senza staccare gli occhi dalla televisione) Mi scusi. (Pausa) Mio padre ha lavorato a quel viadotto.
@@ -98,7 +98,7 @@
 ---
 
 ### 3장면 (76–110턴)
-*같은 바, 오후 2시. 식당 손님들이 빠졌다. 소르마니가 처음으로 개인적인 이야기를 한다.*
+*같은 바, 오후 2시. 점심 손님들이 빠졌다. 소르마니가 처음으로 개인적인 이야기를 한다.*
 
 76. Sormani: Ho due figlie. Dodici e nove anni. Mia moglie insegna musica in una scuola privata. Abbiamo un mutuo di venticinque anni su un appartamento a Città Studi. Ne mancano diciannove.
 77. Elena: Capisco.
@@ -122,7 +122,7 @@
 95. Elena: (Dopo un silenzio) E lei cosa gli risponderebbe?
 96. Sormani: Non lo so ancora. (Si passa una mano sul viso) Se avessi parlato sei mesi fa, quando ho visto quella mail, sarebbe stato più facile. Adesso ho firmato altri due pareri. Altri due. Sapendo dove andavano.
 97. Luca: Questo non cambia il valore di quello che sa.
-98. Sormani: Cambia quello che sono io. (Guardando la televisione spenta) L'ingegnere del viadotto ha aspettato tre anni prima di parlare. Io ne ho aspettati sei mesi. Sei mesi è meno di tre anni. Ma è comunque troppo.
+98. Sormani: Cambia quello che sono io. (Guardando la televisione spenta) L'ingegnere del viadotto ha aspettato anni prima di parlare. Io ho aspettato sei mesi. Sei mesi è meno di tanti anni. Ma è comunque troppo.
 99. Elena: Nessuno qui le chiede di essere un eroe.
 100. Sormani: E allora cosa mi chiedete?
 101. Luca: Di non mentire. A noi e a sé stesso. Il resto lo decide lei.
@@ -176,7 +176,7 @@
 137. Elena: Già? Ha deciso?
 138. Luca: (Leggendo, il viso che cambia) No. Leggo. «Stamattina alle sette e mezza mi ha chiamato il direttore generale. Mi ha detto di non andare in ufficio. "Ferie forzate per qualche settimana, ti riposi, sei stanco." Alle otto è venuto a casa mia un ragazzo dell'ufficio informatico. Si è portato via il computer portatile e il telefono aziendale. Mia figlia piccola gli ha aperto la porta.»
 139. Tommaso: (Duro) Sapevano.
-140. Davide: Ma come? Ieri eravamo in un bar cinese, in mezzo a nessuno.
+140. Davide: Ma come? Ieri eravate in un bar cinese, in mezzo a nessuno.
 141. Tommaso: Non serve vederlo con noi. Basta vedere che ieri ha letto il nostro articolo dal computer aziendale. O che ha scritto da casa all'ora di pranzo, invece di andare in cantiere.
 142. Elena: (Piano) O che qualcuno, in Orobica, ha ricevuto le nostre domande a Valsecchi e ha cominciato a chiudere le finestre. Una per una.
 143. Luca: C'è ancora un pezzo. (Legge) «Mi sono ricordato di quello che mi aveva detto il suo collega, il poliziotto lento. Avevano il mio portatile. Il mio telefono. Ma non sapevano della chiavetta.»
@@ -202,7 +202,7 @@
 | ④ 배경 | 연옥 산을 오르던 단테는 그림자가 없는 영혼들이 자기 그림자를 보고 수군대자 걸음을 늦추며 뒤를 돌아본다. 스승 베르길리우스가 그를 꾸짖는다. "왜 마음이 흐트러져 걸음을 늦추느냐? 남들이 수군대는 게 너와 무슨 상관이냐? 나를 따라오고, 사람들은 떠들게 두어라. 굳건한 탑처럼 서 있어라." 남의 말에 흔들리지 말고 목표를 향해 가라는 이 구절은 이탈리아에서 꿋꿋함과 지조를 말할 때 가장 자주 인용되는 단테 구절 가운데 하나다. *Lascia dir le genti*만 따로 쓰기도 한다. |
 | ⑤ 이 화에서의 맥락 | **86–94턴, 차이나타운의 바** / **146–150턴, 편집국.** |
 | | 누가, 어떻게: 오로비카의 프로젝트 책임자 소르마니가, 제노바의 측량기사였던 아버지가 늘 외던 구절로 소개한다. 아버지는 1960년대 산 로코 고가교 건설에 참여했고, 일요일이면 아이들을 다리 밑 풀밭에 데려가 "저건 너희 아버지도 만든 거다"라고 했다. 아버지의 해석: "잘 지은 탑은 바람에 쓰러지지 않고, 정직한 사람은 뒷말에 쓰러지지 않는다."(88턴) |
-| | 아이러니: 소르마니는 '진짜 탑', 즉 콘크리트 고층 건물을 짓는다. 탑은 꼿꼿이 서 있지만, 그 자신은 이사, 시 위원, 대출이라는 '바람'에 매번 굽힌다(90턴). 그는 경관위원회가 '써야 할' 의견서를 직접 써 왔고, 그 글이 시 위원 비서실을 거쳐 위원회로 그대로 넘어간 메일을 갖고 있다. |
+| | 아이러니: 소르마니는 '진짜 탑', 즉 콘크리트 고층 건물을 짓는다. 탑은 꼿꼿이 서 있지만, 그 자신은 총괄 이사, 시 위원, 대출이라는 '바람'에 매번 굽힌다(90턴). 그는 경관위원회가 '써야 할' 의견서를 직접 써 왔고, 그 글이 시 위원 비서실을 거쳐 위원회로 그대로 넘어간 메일을 갖고 있다. |
 | | 다리와 침묵: 바의 TV에서 산 로코 고가교 붕괴(23명 사망, 가상의 사건) 1심 판결이 나온다. "2015년에 균열을 봤지만 일자리를 잃을까 봐 침묵했다"는 엔지니어의 증언을 소르마니가 그대로 따라 한다(58–59턴). "나는 그 사람이다. 다리 대신 탑이 있을 뿐이다." 이 장면이 18화의 증언 "누군가 입을 다물었기 때문에 다리가 무너졌어요"로 이어진다. |
 | | 결말: 다음 날 아침 회사가 그의 노트북과 휴대폰을 가져가지만, 그는 USB를 따로 갖고 있었다. 그리고 결심한다. 변호사, 검찰, 그다음에 기자. 마지막 문장에서 꿈속의 아버지가 단테를 고쳐 말한다. "바람을 보지 말고, 꼭대기를 봐라." |
 | ⑥ 언어 포인트 | **già mai**: 옛 표기로, 현대어의 *giammai*(결코 ~ 않다)다. *non… già mai* = *non… mai*. 현대어에서는 문어체나 강조할 때만 쓴다. *Giammai!*(절대로 안 돼!) |
@@ -223,5 +223,5 @@
 | 조건법 현재·과거 | non mi fiderei (72), Non sarebbe vero (81), cosa mi direbbe… Mi direbbe… mi chiederebbe (92–94), cosa gli risponderebbe (95), come funzionerebbe (102), Mio padre sarebbe d'accordo (119) / avrebbe dovuto scrivere (37), Non l'avrebbe sopportato (57), ci avrebbe fatto venire gli incubi (84), sarebbe stato più facile (96) |
 | 접속법 4시제 | (현재) che l'intervento si inserisca (39), Dove e quando preferisce lei (16) / (반과거) Pensavo che la usasse (41), Se mio padre fosse vivo (92), Se decidessi (102, 113) / (대과거) Se avessi parlato sei mesi fa (96) |
 | 가정문 | 1형: Se parlo, Orobica mi licenzia (78), Se lei segnala…, la legge la protegge (105), E se parlo con voi? (106), Se ci ripensa, è un suo diritto (133), se sarò ancora capace…, parlerò (145) / 2형: Se mio padre fosse vivo, cosa mi direbbe? (92), Se decidessi di parlare… come funzionerebbe? (102) / 3형(혼합): Se avessi parlato sei mesi fa…, sarebbe stato più facile (96) |
-| 명령법 | tu: Leggi (10, 149), Rispondigli (16), aggiungi (16), non guardare… Guarda (150), Guardate (55) / voi: Non mi ringraziate (29), Aspettate (9) / Lei: Ce lo dica (75), Mi dica (104), non mi dica… Non lo dica (126), stia tranquillo (80), Mi scusi (53) / noi: aspettiamo (133) |
-| 기타 | 수동태 Sono stati condannati sei dirigenti (50), presentate per motivi personali (1, 분사) / si 구문 si è chiuso il processo (50), A Milano si sa tutto (78), Si chiama whistleblowing (105) / 제룬디오 fingendo (20), Abbassando (35, 64), Alzando (49), Ripiegando (69), Sapendo dove andavano (96), Guardandolo (80, 127), Impallidendo (123) / 간접화법 Mi ha detto di non andare in ufficio (138), Virgilio dice a Dante di non distrarsi (86), mi chiederebbe: «…» (94) / 결합대명사 se ce l'ha (22), Ce la può far vedere (46), Ce lo dica (75), glielo nascondo (79), dirglielo (81), Si è portato via (138), farcelo vedere (135) |
+| 명령법 | tu: Leggi (10, 149), Rispondigli (16), aggiungi (16), non guardare… Guarda (150) / voi: Non mi ringraziate (29), Aspettate (9), Guardate (55) / Lei: Ce lo dica (75), Mi dica (104), non mi dica… Non lo dica (126), stia tranquillo (80), Mi scusi (53) / noi: aspettiamo (133) |
+| 기타 | 수동태 Sono stati condannati sei dirigenti (50), presentate per motivi personali (1, 분사) / si 구문 si è chiuso il processo (50), A Milano si sa tutto (78), Si chiama whistleblowing (105) / 제룬디오 fingendo (20), Abbassando (35, 64), Alzando (49), Ripiegando (69), Sapendo dove andavano (96), Guardandolo (80, 127), Impallidendo (123) / 간접화법 Mi ha detto di non andare in ufficio (138), Virgilio dice a Dante di non distrarsi (86), mi chiederebbe: «…» (94) / 결합대명사 se ce l'ha (22), Ce la può far vedere (46), Ce lo dica (75), glielo nascondo (79), dirglielo (81), farcelo vedere (135) |

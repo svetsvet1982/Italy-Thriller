@@ -131,7 +131,7 @@
 ### 4장면 (101–135턴)
 *월요일 오전 9시, 편집국. 아무도 자지 않았다. 9시 정각에 Falco의 보도자료가 들어온다.*
 
-101. Davide: (Leggendo) «Falco S.p.A. annuncia un accordo strategico con il gruppo Stormwing. Stormwing acquisirà il cinquantuno per cento di Falco International Holding SA, veicolo nel quale sono stati conferiti tutti gli asset tecnologici e immobiliari del gruppo. L'operazione è stata perfezionata il...» (Pausa) La data. Diciotto giorni fa.
+101. Davide: (Leggendo) «Falco Systems S.p.A. annuncia un accordo strategico con il gruppo Stormwing. Stormwing acquisirà il cinquantuno per cento di Falco International Holding SA, veicolo nel quale sono stati conferiti tutti gli asset tecnologici e immobiliari del gruppo. L'operazione è stata perfezionata il...» (Pausa) La data. Diciotto giorni fa.
 102. Luca: (Con la barba lunga, la voce roca) Tutto. Come ha detto Morandini.
 103. Elena: (In piedi, calma) Pubblicate. Adesso. (Pausa) Il pezzo di Luca sulla holding di sabato, aggiornato. La risposta di Palazzo Chigi delle ventitré e trentotto. Integrale. Con l'ora. (Pausa) Titolo: «Falco a Dubai. Il governo non sapeva niente.»
 104. Davide: (Digitando veloce) Online fra cinque minuti.
@@ -172,7 +172,7 @@
 ### 5장면 (136–150턴)
 *월요일 오후 6시. 다들 반쯤 잠들어 있다. 리치가 서류 봉투를 들고 다시 들어온다. 얼굴이 굳어 있다.*
 
-136. Ricci: (Chiudendo la porta) Svegliatevi. Tutti. (Pausa) Stamattina alle sei, mentre voi guardavate il comunicato di Falco, la Guardia di Finanza è entrata in corso Venezia. Negli uffici di Specula. Su ordine della procura. Dopo la testimonianza di Noemi.
+136. Ricci: (Chiudendo la porta) Svegliatevi. Tutti. (Pausa) Stamattina alle nove, mentre voi guardavate il comunicato di Falco, la Guardia di Finanza è entrata in corso Venezia. Negli uffici di Specula. Su ordine della procura. Dopo la testimonianza di Noemi.
 137. Elena: (Alzandosi di colpo) Una perquisizione.
 138. Ricci: Una perquisizione. Hanno sequestrato i server. (Pausa) Testori mi ha chiamato un'ora fa. Matteo è parte offesa. Quindi, come avvocato di Matteo, ho potuto vedere l'estratto che lo riguarda.
 139. Matteo: (Pallido) Cosa c'è scritto?
@@ -201,8 +201,8 @@
 | ③ 번역 | 이탈리아 공화국이 태어났다. |
 | ④ 배경 | 2차 대전과 파시즘이 끝난 뒤, 이탈리아인은 군주제냐 공화제냐를 투표로 정했다. 같은 날 제헌의회 선거도 치렀다. 여성이 전국 단위 투표에 처음 참여한 선거다(그해 3월 지방선거가 처음이었다). 결과는 공화제 약 1,270만 표(54.3%), 군주제 약 1,070만 표(45.7%). 남부는 군주제, 북부는 공화제가 우세했다. 군주제 쪽이 개표 부정을 주장해 이의 신청과 소요가 이어졌고, 6월 13일 국왕 움베르토 2세가 포르투갈로 망명하면서 상황이 정리됐다. 6월 2일은 지금 '공화국의 날'(*Festa della Repubblica*) 국경일이다. |
 | ⑤ 이 화에서의 맥락 | **16–25턴, 게치 선생님·엘레나·비안카** / **58턴, 리치("46년에도 이틀 동안 그랬다")** / **100턴, 다비데의 패러디.** |
-| | 투표소가 된 비안카의 학교에서 두 할머니 이야기가 나온다. 게치의 할머니는 주일 옷에 모자를 쓰고 두 시간 줄을 섰다. 엘레나의 할머니(비테르보)는 서른여덟 살에 처음 투표했는데 손이 떨려 표시를 잘못할까 봐 겁냈다. 무엇을 찍었는지는 엘레나가 스무 살이 되어서야 말해 주었다. 게치가 엘레나에게 당부한다. "오늘 밤 표를 셀 때, 투표용지 한 장 한 장이 표시를 잘못할까 봐 겁냈던 사람이라는 걸 기억하세요."(27턴) 개표에서는 47.5 대 47.5 동률이 나오고, 새벽 2시에 아르나볼디 49.7, 모란디니 46.0으로 끝난다. 다비데가 지친 목소리로 말한다. "롬바르디아 공화국이 태어났다."(100턴) |
-| | 1946년과 2026년: 1946년에도 결과가 나온 뒤 '숫자가 틀렸다'는 주장으로 일주일이 흔들렸다. 이 화의 진짜 결과도 개표 다음 날 나온다. 9시 Falco-Stormwing 51% 발표, 9시 20분 리플레토 보도(총리실 답신), 11시 총리실의 직권 특별권한 절차 개시와 거래 정지. 엘레나의 깨달음: 토요일에 보도했다면 Falco는 일요일 하루 동안 소급 신고로 수습할 수 있었다(122턴). |
+| | 투표소가 된 비안카의 학교에서 두 할머니 이야기가 나온다. 게치의 할머니는 주일 옷에 모자를 쓰고 두 시간 줄을 섰다. 엘레나의 할머니(비테르보)는 서른여덟 살에 처음 투표했는데 손이 떨려 표시를 잘못할까 봐 겁냈다. 무엇을 찍었는지는 엘레나가 스무 살이 되어서야 말해 주었다. 게치가 엘레나에게 당부한다. "오늘 밤 표를 셀 때, 투표용지 한 장 한 장이 표시를 잘못할까 봐 겁냈던 사람이라는 걸 기억하세요."(27턴) 개표에서는 47.5 대 47.5 동률이 나오고, 새벽 2시에 승부가 갈린다. 최종 결과는 아르나볼디 49.7, 모란디니 46.0이다. 다비데가 지친 목소리로 말한다. "롬바르디아 공화국이 태어났다."(100턴) |
+| | 1946년과 지금: 1946년에도 결과가 나온 뒤 '숫자가 틀렸다'는 주장으로 일주일이 흔들렸다. 이 화의 진짜 결과도 개표 다음 날 나온다. 9시 Falco-Stormwing 51% 발표, 9시 20분 리플레토 보도(총리실 답신), 11시 총리실의 직권 특별권한 절차 개시와 거래 정지. 엘레나의 깨달음: 토요일에 보도했다면 Falco는 일요일 하루 동안 소급 신고로 수습할 수 있었다(122턴). |
 | ⑥ 언어 포인트 | **È nata**: *nascere*의 근과거. 조동사는 *essere*이고 과거분사는 주어(*la Repubblica*, 여성)에 맞춘다. *È nato un bambino / È nata una bambina*. |
 | | **spoglio**: *spogliare*(벗기다, 펼치다)에서 온 말로 '개표'다. *lo spoglio delle schede*. *scrutinio*(개표·집계, 학교에서는 '성적 사정')와 비슷한 말이다. |
 | | 선거 어휘: *seggio*(투표소), *scrutatore / scrutatrice*(개표 참관인), *tessera elettorale*(유권자 카드), *scheda*(투표용지), *cabina*(기표소), *urna*(투표함), *scheda nulla*(무효표, 5턴), *affluenza*(투표율, 16턴), *sezioni scrutinate*(개표 완료 투표구, 39턴), *testa a testa*(박빙, 31턴), *exit poll*. 법률·수사 어휘: *perquisizione*(압수수색, 137턴), *sequestrare*(압수하다, 138턴), *parte offesa*(피해자, 138턴), *committente*(의뢰인, 140턴), *avviare d'ufficio*(직권으로 개시하다, 118턴), *retrodatato*(소급 날짜를 적은, 122턴). |

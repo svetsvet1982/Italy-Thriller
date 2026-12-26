@@ -118,7 +118,7 @@
 87. Davide: (Al telefono) Numero di serie diverso. Non è lei.
 88. Leo: (Fuori dalla seconda, a Dergano) Due.
 89. Davide: Diverso.
-90. Leo: (Fuori dalla terza, a Affori) Tre.
+90. Leo: (Fuori dalla terza, ad Affori) Tre.
 91. Davide: (Dopo un momento) Diverso. Resta l'ultima.
 92. Tommaso: (Davanti alla quarta, a Quarto Oggiaro, a trecento metri dalla piazza di Rosa) «Copisteria Lampo. Stampe, timbri, fotocopie.» (A Leo) A trecento metri. Ovvio.
 93. Leo: (Entrando con il foglio del menu) Buongiorno. Una stampa a colori, per favore.
@@ -183,10 +183,10 @@
 140. Rosa: (Chiudendo gli occhi. Dopo un lungo silenzio) Ci siamo presi un caffè insieme la settimana scorsa. Mi ha detto che ero bravissima. Che era orgoglioso di stare nella stessa lista con me. (Pausa) Mi ha chiesto scusa tre volte perché era in ritardo.
 141. Tommaso: (Piano) Chi si scusa...
 142. Rosa: (Riaprendo gli occhi, quasi ridendo) ...s'accusa. Mia madre lo diceva a mio fratello. (Pausa) Cosa devo fare?
-143. Tommaso: Una denuncia per diffamazione, se vuole. Con un avvocato. E domani esce il nostro articolo. Con il suo nome, se lo vuole. O senza.
+143. Tommaso: Una denuncia per diffamazione, se vuole. Con un avvocato. E fra due giorni esce il nostro articolo. Con il suo nome, se lo vuole. O senza.
 144. Rosa: (Alzandosi, decisa) Con il mio nome. È il mio nome che hanno sporcato. (Pausa) E Martinelli?
 145. Tommaso: Martinelli ha ricevuto le nostre domande ieri sera. Ha quarantotto ore.
-146. Elena: (Più tardi, in redazione, leggendo dal computer, a voce alta) È arrivata la risposta di Martinelli. Stamattina alle nove. Ascoltate. «Mi scuso profondamente con la signora Carnevali. Si è trattato di un errore di valutazione. Non era mia intenzione danneggiarla. Mi scuso con i suoi familiari, con i suoi colleghi e con tutti gli elettori. Mi scuso anche con la lista.»
+146. Elena: (Più tardi, in redazione, leggendo dal computer, a voce alta) È arrivata la risposta di Martinelli. Stamattina alle nove. Ascoltate. «Mi scuso profondamente con la signora Carnevali. Mi scuso per i volantini. Si è trattato di un errore di valutazione. Non era mia intenzione danneggiarla. Mi scuso con i suoi familiari e con i suoi colleghi. Mi scuso con tutti gli elettori. Mi scuso anche con la lista.»
 147. Sara: (Contando sulle dita) Cinque «mi scuso».
 148. Davide: In un paragrafo solo.
 149. Leo: E un'ora dopo, sul sito della lista: «Diego Martinelli ha ritirato la sua candidatura.»
@@ -209,7 +209,7 @@
 | | 작은 이야기의 의미: 엘레나는 이 제보를 일부러 맡는다. "우리가 작은 것들을 더는 못 보면, 큰 것만 쓰고 사람은 못 보는 사람들처럼 된다. 발렌티처럼."(10턴) 범인은 거대한 음모가 아니라 같은 명부에서 선호 투표를 다투는 이웃 후보였다. 이탈리아 지방선거의 *voto di preferenza*(선호 투표)는 같은 당 후보끼리 가장 치열하게 경쟁하게 만든다. 기사는 마르티넬리 고발로 끝나지 않고 '익명 전단에 맞서는 방법'이라는 실용 기사가 된다(131턴). 2부 15화의 가짜 카라비니에리 사기 기사와 같은 방식이다. |
 | | 노란 점: 많은 컬러 레이저 프린터가 인쇄물마다 눈에 거의 보이지 않는 노란 점 격자(*Machine Identification Code*)로 일련번호와 인쇄 시각을 남긴다는 사실은 연구자들이 공개한 내용이다. 2부 14화에서 정보를 빼돌리던 프린터가 이번에는 진실을 알려 주는 쪽으로 쓰인다. 다비데는 피자 가게 메뉴를 인쇄해 대조하는 방식으로 사적 정보에 접근하지 않고 출처를 찾는다. |
 | ⑥ 언어 포인트 | **scusarsi / accusarsi**: 재귀동사. *Mi scuso*(사과합니다), *Scusa / Mi scusi*(미안해 / 죄송합니다), *Si è accusato da solo*(혼자 자백한 꼴이 됐다). *s'accusa*는 *si accusa*의 모음 생략. |
-| | 선거 어휘: *voto di preferenza*(선호 투표, 43턴), *lista civica*(시민 명부), *circoscrizione*(선거구, 41턴), *ritirare la candidatura*(후보를 사퇴하다, 149턴), *diffamazione*(명예훼손, 115턴), *volantino anonimo*(익명 전단). |
+| | 선거 어휘: *voto di preferenza*(선호 투표, 43턴), *lista civica*(시민 후보 명단), *circoscrizione*(선거구, 41턴), *ritirare la candidatura*(후보를 사퇴하다, 149턴), *diffamazione*(명예훼손, 115턴), *volantino anonimo*(익명 전단). |
 | | 가게 어휘: *copisteria*(복사 가게, 68턴), *stampa a colori*(컬러 인쇄), *timbri*(도장, 92턴), *chiavetta*(USB, 110턴), *verbale dell'assemblea di condominio*(관리 회의록, 112턴), *amministratore di condominio*(공동주택 관리인, 46턴). |
 | | 함께 배우는 표현: *un fondo di vero*(일말의 진실, 34턴), *avere un padre*(출처가 있다, 49턴), *a occhio nudo*(맨눈으로, 61턴), *errore di valutazione*(판단 착오, 146턴). |
 
@@ -222,7 +222,7 @@
 | 근과거·반과거 | Ho lavorato… Ho visto (4), Li ho staccati (28), si è candidata (30), mi ha chiesto (31), è sparita… C'è stata… sono stata ascoltata… Hanno trovato… È stato licenziato (33), ha scritto (35), L'ho detto (41), abbiamo preso (17), Lo hanno messo (65), Ho cercato (71), ha stampato (100), È entrato… Mi ha detto… Mi ha pagato… Non ho guardato (110), Ci siamo presi… Mi ha detto… Mi ha chiesto (140), ha ricevuto (145), È arrivata (146), ha ritirato (149) / rubava… vendeva (1), Non ero io. Era un infermiere (33), Sapeva (35), lavorava (48), aveva la lettera «e» storta (17), parlava troppo (21), era in terapia intensiva… le teneva… potevo (108), Stavo per chiudere (110), C'era tanto lavoro (110), rompevo… arrivavo (85), diceva (85, 120, 142) |
 | 대과거 | c'era stata un'indagine (35), Non ci avevo mai pensato (48), che non gli avevamo ancora contestato (83) |
 | 원과거 | il ricattatore scrisse… Si scusò… si accusò (83) |
-| 미래·전미래 | Non vincerò mai (31), a lei chiederanno (115), / 현재로 미래: ve lo dico (80), esce il nostro articolo (143), Lo faccio io. Domattina (130) |
+| 미래·전미래 | Non vincerò mai (31), a lei chiederanno (115) / 현재로 미래: ve lo dico (80), esce il nostro articolo (143), Lo faccio io. Domattina (130) |
 | 조건법 현재·과거 | Sarei come loro (39) / Avrei dovuto capirlo (118), ci avremmo messo tre anni (81) |
 | 접속법 4시제 | (현재) Prima che legga il nome (129) / (과거) non credo che gliel'abbia ordinato nessuno (126) / (반과거) Non pensavo che qualcuno rispondesse (26), qualcuno… dovesse sapere (31), volevo che qualcuno lo dicesse (31), prima ancora che lei se ne accorgesse (85) / (대과거) Se l'avessimo fatto ai miei tempi (81) |
 | 가정문 | 1형: se noi non vediamo…, diventiamo (10), se domani la signora… lo denuncia, … chiederanno (115), Se Martinelli torna, stampi (121), se succede a un'altra Rosa, sa cosa fare (131) / 3형: Se l'avessimo fatto ai miei tempi…, ci avremmo messo tre anni (81) |

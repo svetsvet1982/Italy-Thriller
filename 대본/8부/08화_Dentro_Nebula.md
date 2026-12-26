@@ -84,7 +84,7 @@
 60. Ricci: (Sedendosi) Quello forse sì. (Pausa) Diffamazione. (Pausa) Se lo dimostri. (Pausa) Se trovi la velina. (Pausa) E se la velina dice: «Scrivete che la Pardo è pagata.» (Pausa) Ma le veline vere si bruciano. (Pausa) Le hai viste quelle della Stanza Blu?
 61. Sara: (Scuotendo la testa) Solo quella della pasta.
 62. Ricci: (Con calma) Allora per ora abbiamo una pasta.
-63. Elena: (Alzandosi) Sara. (Pausa) Regole. (Pausa) Le ripeto. (Pausa) Non entri nella Stanza Blu senza invito. (Pausa) Non fotografi. (Pausa) Non registri. (Pausa) Non scrivi niente di falso, neanche per la pasta. (Pausa) E se qualcuno ti riconosce, dici chi sei. (Pausa) E esci.
+63. Elena: (Alzandosi) Sara. (Pausa) Regole. (Pausa) Le ripeto. (Pausa) Non entri nella Stanza Blu senza invito. (Pausa) Non fotografi. (Pausa) Non registri. (Pausa) Non scrivi niente di falso, neanche per la pasta. (Pausa) E se qualcuno ti riconosce, dici chi sei. (Pausa) Ed esci.
 64. Sara: (Annuendo, seria) Regola cinque.
 65. Tommaso: (Piano) Regola cinque. (Pausa) E sinistra o destra. (Pausa) Ogni sera.
 66. Sara: (Alzandosi, togliendosi finalmente il cappotto, con un mezzo sorriso) Ogni sera. (Pausa) Come in teatro. (Pausa) Si esce sempre dalla stessa quinta.
@@ -94,13 +94,13 @@
 ### 3장면 (67–100턴)
 *1월 7일 금요일. Nebula 오픈 스페이스. 첫 주의 끝. 사라는 이제 커피 머신 앞의 얼굴들을 다 안다. 오후 4시, 자다가 사라의 책상 옆에 앉는다. 다리를 꼬고, 연한 분홍 손톱으로 태블릿을 두드린다.*
 
-67. Giada: (Con un tono confidenziale) Sara. (Pausa) Ti devo dire una cosa. (Pausa) Sei la più brava del gruppo nuovo. (Pausa) Di lontano.
+67. Giada: (Con un tono confidenziale) Sara. (Pausa) Ti devo dire una cosa. (Pausa) Sei la più brava del gruppo nuovo. (Pausa) Di gran lunga.
 68. Sara: (Con modestia) Grazie, Giada.
 69. Giada: (Abbassando la voce) E quindi ti faccio una prova. (Pausa) Speciale. (Pausa) Prima della fine del mese. (Pausa) Me l'hanno chiesto dalla Stanza Blu.
 70. Sara: (Con la mano che va in tasca, al bottone) Che prova?
 71. Giada: (Girando il tablet verso di lei. Sullo schermo, una foto di Hamid nella sua vetrina, quella vera, con la torta, pubblicata dal Riflettore) Questo lo conosci?
 72. Sara: (Dopo un mezzo secondo, con la voce perfettamente neutra) Il signore dei telefoni. (Pausa) Di via Padova. (Pausa) L'ho letto.
-73. Giada: (Annuendo) Il Riflettore l'ha trasformato in un eroe. (Pausa) Una settimana fa. (Pausa) «Il drone era rosa.» (Pausa) Molto toccante. (Pausa) Bravi, quelli. (Pausa) Il cliente non è contento.
+73. Giada: (Annuendo) Il Riflettore l'ha trasformato in un eroe. (Pausa) Tre settimane fa. (Pausa) «Il drone era rosa.» (Pausa) Molto toccante. (Pausa) Bravi, quelli. (Pausa) Il cliente non è contento.
 74. Sara: (Piano) Quale cliente?
 75. Giada: (Con un sorriso) Non lo so. (Pausa) Davvero. (Pausa) Non lo sa nessuno qui fuori. (Pausa) Nella Stanza Blu lo chiamano «il Professore». (Pausa) Comunque. (Pausa) La prova. (Pausa) Scrivi tre post. (Pausa) Sul signore dei telefoni. (Pausa) Non dire niente di falso. (Pausa) Mai. (Pausa) Noi non diciamo mai il falso. (Pausa) Fai solo delle domande.
 76. Sara: (Immobile) Delle domande.
@@ -128,6 +128,11 @@
 98. Sara: (Dopo un lungo silenzio) Tommaso. (Pausa) Andrea ha detto che la clinica di sua madre la paga una fondazione. (Pausa) Il primo giorno. (Pausa) Non ha mai detto quale. (Pausa) Se fosse quella...
 99. Tommaso: (Con calma) Se fosse quella, sarebbe una coincidenza. (Pausa) O no. (Pausa) Milano è piena di fondazioni.
 100. Sara: (Piano, guardando il bottone nella sua mano) Non così tante.
+
+---
+
+### 4장면 (101–126턴)
+*1월 10일 월요일 오전 9시. 연휴가 끝나고 편집국이 다시 문을 연 첫날. 레오가 토리노에서 스피커폰으로 전화를 건다. 안드레아는 자기 책상에, 토마소는 창가에 있다.*
 
 101. Leo: (Al vivavoce, allegro, con rumore di vento) Buongiorno, redazione! (Pausa) Vi avviso che registro. (Pausa) Come sempre. (Pausa) Sono a Torino. (Pausa) Al corso.
 102. Elena: (Sorridendo) Come va il corso, Leo?
@@ -221,7 +226,7 @@
 | 원과거 | Si chiamò così dal trentasette (49), quando il suo giornale chiuse, andò a lavorare (51) |
 | 미래·전미래 | Le porterò… saranno (88), Torno il ventuno (103, 현재로 미래), Ti cacciano (91, 현재로 미래), vi dirò (115) / 전미래 Quando l'avrò aperta (115) |
 | 조건법 현재·과거 | sarebbe una coincidenza (99), Farei lo stesso (118) / neanch'io l'avrei scritta (145) |
-| 접속법 4시제 | (현재) Prima che sia troppo tardi (146), prima che lei abbia chiuso (135, 과거) / (과거) prima che lei abbia chiuso (135) / (반과거) Perché non ne restasse traccia (51), Se fosse quella (98–99) / (대과거) Se me l'avessero chiesto (145) |
+| 접속법 4시제 | (현재) Prima che sia troppo tardi (146) / (과거) prima che lei abbia chiuso (135) / (반과거) Perché non ne restasse traccia (51), Se fosse quella (98–99) / (대과거) Se me l'avessero chiesto (145) |
 | 가정문 | 1형: Se a fine mese sei brava, ti propongo io (15), Se sono buone, la Stanza Blu ti apre la porta (79), se qualcuno ti riconosce, dici chi sei (63), Ti do il numero, se vuoi (120) / 2형: Se fosse quella, sarebbe una coincidenza (99) / 3형: Se me l'avessero chiesto un anno fa, neanch'io l'avrei scritta (145) |
 | 명령법 | tu: Dimmi (35), Scrivi… Non dire… Fai (75), Cambiala… controlla (114), Non la cancellare… Non aprirla… Copiala… metti (117), Non lo dire (141), Tienti (146) / voi: Non apritela (103) / Lei: Continui così (132) |
-| 기타 | si 구문 di cosa si parla (3), come si entra (14), si guadagna… si impara (15, 22), Si dormiva (27), Si esce (66), non si vede… si vede (127), le veline vere si bruciano (60) / 제룬디오 Posando… girando (2, 47), Camminando (3), Seguendola (4), Ridendo (5, 23, 27, 91), Sedendosi (6, 60), Annuendo (7, 16, 26, 39, 49, 64, 73, 87, 94, 118), Leggendo (8, 21, 45, 77), Indicando (12), Abbassando (13, 69), Toccandole (15, 79), andando (17), Guardando (19, 30, 78, 80, 85, 90, 97, 100, 110, 113, 126, 137–138, 145), Scrivendo (20, 122), Passando (21, 147), premendo (25), Prendendo (29, 81, 123, 128), chiamandola (31), Tornando (32, 126), Aprendo (33, 40, 135, 150), Salendo, chiudendo, appoggiando (34, 150), Partendo (35), recitando (36), Ripetendo… guida (37), Continuando (38, 148), togliendosi (47, 66), Scuotendo (61, 88), Alzandosi (63, 66, 79), Girando (71, 82, 134), Togliendo (81), uscendo, fermandosi (82, 134), Fermandosi (85), ripartendo (93), Girandosi (96, 120–121, 140), Sorridendo (102), bevendo (104), Battendo (115), porgendoglielo (122), mettendolo (123), Stringendo (127), Arrivando (128), Lasciandole (132), vedendola, accendendo (135), Guidando (137), capendo (140), Attraversando (147), ripetendo (148) / 결합대명사 Me l'hanno chiesto (69), Me lo dai (121), porgendoglielo (122), Ce l'hai nel sangue (21), me l'avessero chiesto (145) |
+| 기타 | si 구문 di cosa si parla (3), come si entra (14), si guadagna… si impara (15, 22), Si dormiva (27), Si esce (66), non si vede… si vede (127), le veline vere si bruciano (60) / 제룬디오 Posando… girando (2, 47), Camminando (3), Seguendola (4), Ridendo (5, 23, 27, 91), Sedendosi (6, 60), Annuendo (7, 16, 26, 39, 49, 64, 73, 87, 94, 118), Leggendo (8, 21, 45, 77), Indicando (12), Abbassando (13, 69), Toccandole (15, 79), andando (17), Guardando (19, 30, 78, 80, 85, 90, 97, 100, 110, 113, 126, 137–138, 145), Scrivendo (20, 122), Passando (21, 147), premendo (25), Prendendo (29, 81, 123, 128), chiamandola (31), Tornando (32, 126), Aprendo (33, 40, 135, 150), Salendo, chiudendo, appoggiando (34, 150), Partendo (35), recitando (36), Ripetendo… guida (37), Continuando (38, 148), togliendosi (47, 66), Scuotendo (61, 88), Alzandosi (63, 66, 79), Girando (71, 82), Togliendo (81), uscendo, fermandosi (82, 134), Fermandosi (85), ripartendo (93), Girandosi (96, 120–121, 140), Sorridendo (102), bevendo (104), Battendo (115), porgendoglielo (122), mettendolo (123), Stringendo (127), Arrivando (128), Lasciandole (132), vedendola, accendendo (135), Guidando (137), capendo (140), Attraversando (147), ripetendo (148) / 결합대명사 Me l'hanno chiesto (69), Me lo dai (121), porgendoglielo (122), Ce l'hai nel sangue (21), me l'avessero chiesto (145) |

@@ -22,7 +22,7 @@
 7. Davide: Ho scelto di non abitare dentro un'inchiesta. Mia madre sarà contenta.
 8. Elena: Brava la signora Pina. (Alzando un foglio) Adesso ascoltate questa. È arrivata venerdì alla nostra casella delle segnalazioni. «Gentile redazione, siamo un comitato di residenti di un cortile in zona Ghisolfa. Dentro il nostro cortile, al posto di un laboratorio di un piano, stanno costruendo una torre di venticinque piani. Nessuno ci ha chiesto niente. Nessuno ci risponde. Il Comune dice che è tutto regolare. Vi preghiamo di venire a vedere.»
 9. Luca: Venticinque piani. In un cortile.
-10. Elena: Firmato: Gemma Ripamonti, ottantuno anni. E sotto, scritto a mano e scansionato: «Ho votato per la prima volta nel quarantasei. Non ho intenzione di smettere di farmi sentire adesso.»
+10. Elena: Firmato: Gemma Ripamonti, ottantuno anni. E sotto, scritto a mano e scansionato: «Ho votato per la prima volta nel sessantotto. Non ho intenzione di smettere di farmi sentire adesso.»
 11. Tommaso: Questa signora mi piace già.
 12. Davide: Chi costruisce?
 13. Elena: È questo il punto. (Gira il foglio) Hanno allegato la foto del cartello di cantiere. Impresa costruttrice: Gruppo Edile Orobica S.p.A., Bergamo.
@@ -64,7 +64,7 @@
 43. Walter: Con la ristrutturazione paghi molto meno. E nessuno deve chiedere niente ai vicini.
 44. Gemma: Nessuno ci ha chiesto niente. Quando ce ne siamo accorti, avevano già scavato le fondamenta.
 45. Tommaso: (Fotografando la colonna di cemento) E il sole?
-46. Gemma: (Ride amaramente) Il sole? Venga qui, al mio balcone. Alle due del pomeriggio, in giugno, qui c'era il sole fino a sera. Adesso, a metà ottobre, alle undici è già ombra. Quando la torre sarà finita, il sole lo vedrò in fotografia.
+46. Gemma: (Ride amaramente) Il sole? Venga qui, al mio balcone. A giugno, qui c'era il sole fino a sera. Adesso, a metà ottobre, alle undici è già ombra. Quando la torre sarà finita, il sole lo vedrò in fotografia.
 47. Walter: Abbiamo fatto fare uno studio a un architetto in pensione, gratis. Con la torre finita, questo cortile avrà sole diretto quaranta minuti al giorno. D'inverno, zero.
 48. Leo: Zero.
 49. Gemma: Settantacinque anni in questo cortile, ragazzo. Mi sono sposata da qui. Ho cresciuto due figli da qui. Mio marito è uscito da quella porta in una bara. E adesso mi dicono che posso vedere il cielo solo se mi sporgo.
@@ -75,7 +75,7 @@
 54. Gemma: Se avessimo saputo prima, avremmo fatto ricorso prima. Ma chi poteva immaginare che dietro un cartello con scritto «ristrutturazione» ci fosse un grattacielo?
 55. Luca: Chi venderà gli appartamenti della torre?
 56. Walter: (Tirando fuori un depliant patinato) Già in vendita. «Torre Ghisolfa. Vivere sopra Milano.» Dodicimila euro al metro quadro. Dal ventesimo piano in su, quindicimila.
-57. Leo: Quindicimila al metro? Il bilocale che ha visto Davide, al quindicesimo piano, costerebbe...
+57. Leo: Quindicimila al metro? Un bilocale come quello che ha visto Davide, al ventesimo piano, costerebbe...
 58. Tommaso: Più di quanto io guadagnerò in tutta la vita. Non fare il conto, Leo. Fa male.
 59. Walter: E la cosa più bella è nel retro del depliant. (Lo gira) Guardate le foto. «Vista sul cortile storico.»
 60. Gemma: Il cortile storico siamo noi. Vendono la vista su di noi. Su di me, che stendo le lenzuola.
@@ -155,7 +155,7 @@
 122. Davide: Oggi? La torre della Ghisolfa. La storia della signora Ripamonti, la SCIA, il ricorso al TAR, il depliant con la vista sul «cortile storico». E il fatto che il costruttore è il primo socio della cordata dello stadio. Tutto documentato.
 123. Elena: E la cooperativa?
 124. Tommaso: La paga di cinque euro e trenta l'ha detta un ragazzo di ventitré anni che ha paura. Senza nome. Una sola voce.
-125. Elena: Allora la paga no. Non ancora. Prima troviamo altre tre guardie che lo confermano. Una sola voce, senza nome, su un numero preciso, non regge.
+125. Elena: Allora la paga no. Non ancora. Prima troviamo altre tre guardie che lo confermino. Una sola voce, senza nome, su un numero preciso, non regge.
 126. Luca: D'accordo.
 127. Elena: (A Luca) Il pezzo lo scrivi tu?
 128. Luca: Lo scrive Leo. Con me.
@@ -182,7 +182,7 @@
 143. Leo: Perché dovrebbero pagare il doppio per le case che stanno rovinando?
 144. Walter: Perché se compri tutto il cortile, il ricorso al TAR non lo fa più nessuno. I ricorrenti diventano venditori. E il cortile storico diventa il giardino privato della torre.
 145. Luca: (Lentamente) E la signora Gemma?
-146. Walter: Gemma li ha fatti entrare, ha offerto loro il caffè, li ha ascoltati fino in fondo. Poi ha detto: «Ho votato per la prima volta nel quarantasei, signori. Non vendo il mio voto. E nemmeno la mia ombra.» E ha chiuso la porta.
+146. Walter: Gemma li ha fatti entrare, ha offerto loro il caffè, li ha ascoltati fino in fondo. Poi ha detto: «Ho votato per la prima volta nel sessantotto, signori. Non vendo il mio voto. E nemmeno la mia ombra.» E ha chiuso la porta.
 147. Leo: (Ride, con gli occhi lucidi) Grande.
 148. Luca: Hanno lasciato un biglietto? Un nome?
 149. Walter: Un biglietto da visita a ogni porta. (Una pausa, un fruscio di carta) Glielo leggo. «Ovest Residenze Srl. Sviluppo e valorizzazione immobiliare.»
@@ -202,7 +202,7 @@
 | ④ 배경 | 칼비노는 도시를 돌과 길이 아니라 그 안에 사는 사람들의 기억, 욕망, 두려움, 교환의 관계로 그렸다. 모든 도시 이름이 여성 이름(디오미라, 이시도라, 자이라…)이고, 책 전체가 결국 베네치아에 대한 이야기라는 해석도 있다. 출간 이후 건축과 도시계획 분야의 고전이 되어, 지금도 이탈리아 건축학과에서 필독서로 읽힌다. 이 인용 다음 문장은 "비록 그 담론의 실은 비밀스럽고, 그 규칙은 부조리하며, 원근법은 기만적이고, 모든 것이 다른 것을 숨기고 있다 해도"로 이어진다. |
 | ⑤ 이 화에서의 맥락 | **62턴, 기솔파의 링기에라 주택 복도.** |
 | | 누가, 어떻게: 중학교 국어 교사이자 주민인 발테르가 "이 일을 설명해 주는 책이 있느냐"는 루카의 물음에 칼비노를 꺼낸다. 그리고 바로 풀이한다. "전망을 사는 사람의 욕망, 그늘에 남는 사람의 두려움."(64턴) |
-| | 의미: 1952년 젬마의 아버지가 자전거를 고치던 1층 작업장이 '재건축'이라는 이름으로 25층(80m) 탑이 된다. 분양 전단은 '역사적 안뜰 조망'을 ㎡당 1만2천~1만5천 유로에 판다. 그 안뜰에서 젬마는 75년을 살았고, 탑이 완성되면 겨울에는 해가 하루에 0분 든다. 발테르는 덧붙인다. "여기엔 꿈이 거의 보이지 않아요. 사업이 보이죠." 칼비노가 말한 '모든 것이 다른 것을 숨기는' 도시다. 재건축이라는 단어가 신축을, 협동조합 경비원의 유니폼이 1부의 주차장을, 전망이 경기장 남쪽의 드론 센터를 숨긴다. |
+| | 의미: 1952년 젬마의 아버지가 자전거를 고치던 1층 작업장이 '재건축'이라는 이름으로 25층(80m) 탑이 된다. 분양 전단은 '역사적 안뜰 조망'을 ㎡당 1만2천~1만5천 유로에 판다. 그 안뜰에서 젬마는 75년을 살았고, 탑이 완성되면 겨울에는 해가 아예 들지 않는다. 발테르는 덧붙인다. "여기엔 꿈이 거의 보이지 않아요. 사업이 보이죠." 칼비노가 말한 '모든 것이 다른 것을 숨기는' 도시다. 재건축이라는 단어가 신축을, 협동조합 경비원의 유니폼이 1부의 주차장을, 전망이 경기장 남쪽의 드론 센터를 숨긴다. |
 | | 이탈리아 현안과의 연결: 밀라노에서는 최근 몇 년 동안 '안뜰 속 고층 건물'이 큰 논란이 되었다. 간단한 착공 신고(SCIA)와 '철거 후 재건축'으로 사실상의 신축을 허가해, 세부 계획(piano attuativo)과 기반시설 부담금을 피했다는 의혹으로 검찰이 여러 현장을 수사했다. 이 화의 오로비카와 기솔파 탑은 그 구조만 빌린 허구다. |
 | ⑥ 언어 포인트 | **costruite di**: '~로 지어진'. 재료를 말할 때 보통은 *costruito con*이나 *fatto di*를 쓰지만, 칼비노는 *di*로 '구성 요소'의 느낌을 준다. *Una casa costruita di pietra*(돌로 지은 집). |
 | | 도시·건축 어휘: *ballatoio / casa di ringhiera*(복도식 발코니 / 그런 구조의 밀라노 노동자 주택, 26턴), *cantiere / capocantiere / gru / ruspa*(공사장 / 현장 소장 / 크레인 / 굴착기), *SCIA*(착공 신고, 37턴), *ristrutturazione edilizia*(건축물 보수·재건축, 39턴), *piano attuativo*(세부 시행 계획, 41턴), *ricorso al TAR*(지방행정법원에 소송, 51턴), *rogito*(부동산 매매 공증 계약, 140턴), *valorizzazione immobiliare*(부동산 가치 증대, 149턴). |
@@ -222,4 +222,4 @@
 | 접속법 4시제 | (현재) prima che il piano venga approvato (2), che ti possa far riconoscere (90) / (반과거) ci fosse un grattacielo (54), come se lo scrivesse (67), dovesse saperla (136) / (대과거) Se avessimo saputo prima (54) |
 | 가정문 | 1형: se mi sporgo (49), Se tutto è legale, perché…? (103), se compri tutto il cortile, il ricorso… non lo fa più nessuno (144) / 3형: Se avessimo saputo prima, avremmo fatto ricorso prima (54) / 비교 가정: come se lo scrivesse per lei (67) |
 | 명령법 | voi: ascoltate (8), Andate… Parlate… Fotografate (21), Salite… state attenti (26), Guardate (59), Andate via (97) / tu: Vai a vedere (20), Chiedi (23), Guarda (76), Non fare il conto (58), Dagli le chiavi (71), Mettila (134) / Lei: fotografi (30), Venga qui (46), scriva (67), Mi dica (137), Scusi (136) / noi: usiamo le gambe (70), Ricapitoliamo (118) |
-| 기타 | 수동태 è stato venduto (32), sono costruite (62), è stato rinnovato (100), venga approvato (2) / si 구문 Se ne parla (16), si può fare (40), Qui non si può stare (79), Si vede tutto (107) / 제룬디오 Alzando (8, 14), Distribuendo (35), Fotografando (45), Tirando fuori (56), Esitando (85), Allontanandosi (100), Pensandoci (104) / 간접화법 Dicevano di rappresentare… Offrivano di comprare (140), ha detto: «…» (146) / 결합대명사 Mi sono preso (33), ce ne siamo accorti (44), Ce l'avevo (66), Dagli le chiavi (71), Glielo leggo (149) |
+| 기타 | 수동태 è stato venduto (32), sono costruite (62), è stato rinnovato (100), venga approvato (2) / si 구문 Se ne parla (16), si può fare (40), Qui non si può stare (79), Si vede tutto (107) / 제룬디오 Alzando (8, 14), Distribuendo (35), Fotografando (45), Tirando fuori (56), Esitando (85), Allontanandosi (100), Pensandoci (104) / 간접화법 Dicevano di rappresentare… Offrivano di comprare (140), ha detto: «…» (146) / 결합대명사 ce ne siamo accorti (44), Ce l'avevo (66), Glielo leggo (149) |

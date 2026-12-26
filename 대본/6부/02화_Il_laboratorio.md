@@ -108,7 +108,7 @@
 80. Sara: (Senza fare domande, guardando le mani di Pina)
 81. Pina: (Guardandola guardare le sue mani) Le guardi le mani, signorina?
 82. Sara: (Sorpresa) Mia madre dice che le mani non mentono.
-83. Pina: (Ridendo, tendendo le mani verso di lei: le dita storte, i calli, una cicatrice lunga sul pollice) Tua madre è una sarta vera. (Pausa) Queste sono quarantacinque anni. (Pausa) Questa cicatrice è una forbice del settantanove. Me la feci da sola. (Pausa) Le mani di quelli che arrivano di notte... (Pausa) Non le ho mai viste. (Pausa) Ma vedo le borse. (Pausa) E ti dico una cosa. (Pausa) Le borse che arrivano di notte sono cucite meglio delle mie.
+83. Pina: (Ridendo, tendendo le mani verso di lei: le dita storte, i calli, una cicatrice lunga sul pollice) Tua madre è una sarta vera. (Pausa) Queste sono quarantacinque anni. (Pausa) Questa cicatrice è di una forbice del settantanove. Me la feci da sola. (Pausa) Le mani di quelli che arrivano di notte... (Pausa) Non le ho mai viste. (Pausa) Ma vedo le borse. (Pausa) E ti dico una cosa. (Pausa) Le borse che arrivano di notte sono cucite meglio delle mie.
 84. Lidia: (Piano) Pina.
 85. Pina: (Senza ascoltarla) Meglio. (Pausa) Più dritte. Più veloci. (Pausa) Le cuciono ragazzi di vent'anni che non hanno mai visto una Lario in vetrina. (Pausa) E noi ci mettiamo la targhetta. (Pausa) Con il nome di Marisa Rota, che è morta.
 86. Sara: (Abbassando gli occhi sul panino)
@@ -166,7 +166,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*같은 날 저녁 6시. 주유소의 볼보 안. 토마소가 운전석에서 기다렸다. 사라가 조수석에 앉아 숨을 내쉰다. 토마소는 시동을 걸기 전에 묻는다.*
+*같은 날 오후 5시 30분. 주유소의 볼보 안. 토마소가 운전석에서 기다렸다. 사라가 조수석에 앉아 숨을 내쉰다. 토마소는 시동을 걸기 전에 묻는다.*
 
 131. Tommaso: (Senza guardarla) Parola d'ordine.
 132. Sara: (Dopo un momento) «Grandine.» (Pausa) Uscita a sinistra. (Pausa) Nessuno mi ha seguita.
@@ -182,7 +182,7 @@
 142. Sara: (Dopo un silenzio, guardando i campi piatti della bassa che scorrono) Tommaso. (Pausa) Oggi ho mangiato seduta. (Pausa) Lidia si è seduta con me. (Pausa) Pina mi ha fatto vedere le mani.
 143. Tommaso: (Annuendo, senza guardarla) E?
 144. Sara: (Con la voce che si incrina) E mia madre ha detto di scegliere prima. (Pausa) Se ferirle o tradirle. (Pausa) E io oggi non ho scelto. (Pausa) Mi sono affezionata in un giorno.
-145. Tommaso: (Dopo un lungo silenzio) Nella questura, il primo giorno di un infiltrato, gli dicevamo una cosa. (Pausa) «Non è il tuo lavoro non affezionarti. È il tuo lavoro ricordarti chi sei, anche quando ti affezioni.»
+145. Tommaso: (Dopo un lungo silenzio) In questura, il primo giorno di un infiltrato, gli dicevamo una cosa. (Pausa) «Il tuo lavoro non è non affezionarti. Il tuo lavoro è ricordarti chi sei, anche quando ti affezioni.»
 146. Sara: (Piano) Chi sono?
 147. Tommaso: (Indicando con il mento la radio, dove il notiziario della sera sta dicendo qualcosa su un caso di revisione a Brescia) Sei quella che ha portato Leopardi a una madre a Valdorsa. (Pausa) Senza taccuino. (Pausa) E poi ha scritto quello che doveva. (Pausa) Nessuno è stato tradito.
 148. Sara: (Chiudendo gli occhi) L'Italia è una Repubblica fondata sul lavoro.
@@ -210,7 +210,7 @@
 | ⑥ 언어 포인트 | **fondata su**: '…에 기초한'. *fondare*(세우다) → *fondamento*(기초), *fondatore*(창업자, 1화). |
 | | **ti sei seduta / Mi sono seduta**: 재귀동사 근과거는 *essere* + 과거분사, 주어와 성·수가 일치한다(66, 69턴). *Lei si è seduta*, *Loro si sono sedute*. |
 | | **Sarù**: 시칠리아식 애칭. 이름 끝을 *-ù*로 줄인다(*Sara → Sarù*, *Turi* < *Salvatore*). 남부 가정 대화에서 흔하다. |
-| | 작업장 어휘: *contratto a chiamata*(호출제 계약, 49턴), *lordo / netto*(세전 / 세후), *periodo di prova*(수습, 49턴), *straordinari*(초과 근무, 124턴), *camice*(작업복, 99턴), *pressa*(프레스, 52턴), *cassone*(큰 상자, 91턴), *bollino*(작은 스티커, 92턴), *rifiuti speciali*(특수 폐기물, 102턴), *stagnato*(주석 도금된, 101턴), *mensa*(구내식당, 62턴), *mutuo*(주택 대출, 75턴). |
+| | 작업장 어휘: *contratto a chiamata*(호출제 계약, 49턴), *lordo / netto*(세전 / 세후), *settimana di prova*(일주일 수습, 49턴), *straordinari*(초과 근무, 124턴), *camice*(작업복, 99턴), *pressa*(프레스, 52턴), *cassone*(큰 상자, 91턴), *bollino*(작은 스티커, 92턴), *rifiuti speciali*(특수 폐기물, 102턴), *stagnato*(주석 도금된, 101턴), *mensa*(구내식당, 62턴), *mutuo*(주택 대출, 75턴). |
 
 ---
 

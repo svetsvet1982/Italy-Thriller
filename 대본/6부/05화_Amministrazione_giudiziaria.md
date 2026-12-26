@@ -12,7 +12,7 @@
 ---
 
 ### 1장면 (1–30턴)
-*4월 27일 화요일 밤 11시 20분. 카살푸스테를렌고 공업 지구 진입로. 공공 도로변 가로등 아래 토마소의 볼보가 서 있다. 시동은 꺼졌고 라이트도 껐다. 300m 앞 Due Ponti 창고에 불이 켜져 있다. 루카가 조수석에서 쌍안경을 들었다. 사라는 밀라노의 리리 식당에 남았다.*
+*4월 27일 화요일 밤 11시 20분. 카살푸스테를렌고 공업 지구 진입로. 공공 도로변 가로등 아래 토마소의 볼보가 서 있다. 시동도 라이트도 꺼져 있다. 300m 앞 Due Ponti 창고에 불이 켜져 있다. 루카가 조수석에서 쌍안경을 들었다. 사라는 밀라노의 리리 식당에 남았다.*
 
 1. Tommaso: (Con le mani sul volante spento) Regola uno. (Pausa) Siamo su una strada pubblica. (Pausa) Guardiamo. Non entriamo. Non ci avviciniamo.
 2. Luca: (Con il binocolo) Regola due?
@@ -83,7 +83,7 @@
 61. Lili: (Guardandola) Tu sei della stampa, Sara. (Pausa) Stanotte non è una storia. (Pausa) Stanotte sono sei ragazzi.
 62. Sara: (Dopo un momento, togliendosi la giacca, appoggiandola sulla sedia) Stanotte non sono della stampa. (Pausa) Sono una che sa piegare le coperte. (Pausa) Mia madre è sarta.
 63. Lili: (Con un mezzo sorriso stanco) Allora vieni.
-64. Elena: (Messaggio sul telefono di Luca, alle due e venti) «Nessuno scrive niente su stanotte. Niente nomi, niente foto, niente luogo. Neanche fra di noi in chat. Domani alle undici da me.»
+64. Elena: (Messaggio sul telefono di Luca, alle due e venti) «Nessuno scrive niente su stanotte. Niente nomi, niente foto, niente luogo. Neanche fra di noi in chat. Venerdì alle undici da me.»
 65. Luca: (Mostrando il messaggio a Tommaso, che annuisce) Niente.
 
 ---
@@ -95,7 +95,7 @@
 67. Luca: (Sorpreso) Non sono il fidanzato.
 68. Pina: (Accendendo la sigaretta) Peccato. (Pausa) Tanto lo dicono tutti. (Pausa) Lidia ha detto che l'ha visto nella foto del giornale. Con la lettera.
 69. Luca: (Dopo un momento) Allora sa chi sono.
-70. Pina: (Soffiando il fumo) Lo so da lunedì scorso. (Pausa) Ma ai sessantasei anni si impara a non sapere le cose finché non servono.
+70. Pina: (Soffiando il fumo) Lo so da lunedì scorso. (Pausa) Ma a sessantasei anni si impara a non sapere le cose finché non servono.
 71. Luca: E oggi servono?
 72. Pina: (Guardando il capannone, le auto dei carabinieri) Oggi sì. (Pausa) Sono entrati alle nove. (Pausa) Una signora con un cappotto blu. Un maresciallo. Due carabinieri con la tuta. (Pausa) Hanno chiesto di aprire tutto.
 73. Luca: (Piano) Anche la stanza?
@@ -109,9 +109,9 @@
 81. Luca: (Alzando la testa)
 82. Pina: (Con la voce ferma) Lidia è diventata bianca. (Pausa) La segretaria ha fatto cadere il telefono. (Pausa) Il maresciallo mi ha guardata. Mi ha chiesto il nome. (Pausa) Gliel'ho detto. Nome e cognome. (Pausa) Giuseppina Locatelli. Nata a Codogno il diciotto marzo sessantuno. (Pausa) E ha scritto.
 83. Luca: (Piano) Pina...
-84. Pina: (Spegnendo la sigaretta sotto la scarpa) Le ho detto la settimana scorsa che io non ho paura di niente. (Pausa) Pensava che fosse un modo di dire?
+84. Pina: (Spegnendo la sigaretta sotto la scarpa) L'ho detto alla Ventura la settimana scorsa, che io non ho paura di niente. (Pausa) Pensava che fosse un modo di dire?
 85. Luca: No.
-86. Pina: (Guardando lontano, oltre i capannoni, verso i campi) Mio padre faceva il tornitore alla Montedison. A Codogno. (Pausa) Nel sessantanove fece lo sciopero. Quello dell'autunno caldo. (Pausa) Nel settanta hanno fatto la legge. Lo Statuto. (Pausa) Io avevo nove anni. (Pausa) Mi ha portata in piazza a vedere la festa. (Pausa) Mi ha messo sulle spalle. (Pausa) Mi ha detto: «Pinuccia, da oggi in fabbrica non si entra più come pecore.»
+86. Pina: (Guardando lontano, oltre i capannoni, verso i campi) Mio padre faceva il tornitore alla Montedison. A Codogno. (Pausa) Nel sessantanove fece lo sciopero. Quello dell'autunno caldo. (Pausa) Nel settanta hanno fatto la legge. Lo Statuto. (Pausa) Io avevo nove anni. (Pausa) Mi ha portata in piazza a vedere la festa. (Pausa) Mi ha messa sulle spalle. (Pausa) Mi ha detto: «Pinuccia, da oggi in fabbrica non si entra più come pecore.»
 87. Luca: (Commosso) Lo Statuto dei lavoratori.
 88. Pina: (Annuendo) Articolo uno. (Pausa) Me l'ha fatto imparare a memoria. (Pausa) «I lavoratori, senza distinzione di opinioni politiche, sindacali e di fede religiosa, hanno diritto, nei luoghi dove prestano la loro opera, di manifestare liberamente il proprio pensiero.» (Pausa) Nei luoghi dove prestano la loro opera. (Pausa) Stamattina ho manifestato. (Pausa) Nel luogo dove presto la mia opera.
 89. Luca: (Dopo un momento) E adesso?
@@ -158,7 +158,7 @@
 124. Vigorelli: (Prendendo la borsa, alzandosi) Di allargare il decreto. (Pausa) Dalla filiera della pelle... alla filiera di tutto quello che viaggia nelle scatole della pelle.
 125. Pina: (Guardandola andare verso la porta) Dottoressa.
 126. Vigorelli: (Voltandosi)
-127. Pina: Il mio babbo diceva che in fabbrica non si entra più come pecore. (Pausa) Nel settanta. (Pausa) Poi sono passati cinquant'anni. (Pausa) E siamo tornate pecore. (Pausa) Ma questa volta il pastore lo paga la Francia.
+127. Pina: Il mio papà diceva che in fabbrica non si entra più come pecore. (Pausa) Nel settanta. (Pausa) Poi sono passati cinquant'anni. (Pausa) E siamo tornate pecore. (Pausa) Ma questa volta il pastore lo paga la Francia.
 128. Vigorelli: (Dopo un momento, con il cappotto blu sulla soglia) Signora Locatelli. (Pausa) Lo Statuto dei lavoratori dice che lei può manifestare liberamente il suo pensiero nel luogo dove presta la sua opera. (Pausa) Non dice niente su dove è la sede del padrone. (Pausa) Vale anche per i padroni francesi. (Pausa) E lussemburghesi.
 129. Rosetta: (Piano, a Pina, quando la porta si è chiusa) Le è piaciuta.
 130. Pina: (Accendendo un'altra sigaretta, sorridendo) Mi è piaciuta. (Pausa) È una che conta le ore. (Pausa) Non i soldi.
@@ -166,12 +166,12 @@
 ---
 
 ### 5장면 (131–150턴)
-*4월 30일 금요일 오전 11시, 리플레토 편집국 엘레나의 유리방. 엘레나, 루카, 사라, 토마소, 리치. 왕쥔은 어제 아침 변호인과 검찰에 갔다. 여섯 청년은 협회 숙소에 있다. 아페이가 그날 밤 리리 식당에서 그린 연필 그림이 사라의 책상 위에 있다. 문이 열린 방, 원탁, 국그릇 여섯 개.*
+*4월 30일 금요일 오전 11시, 리플레토 편집국 엘레나의 유리방. 엘레나, 루카, 사라, 토마소, 리치. 왕쥔은 수요일 아침 변호인과 검찰에 갔다. 여섯 청년은 협회 숙소에 있다. 아페이가 그날 밤 리리 식당에서 그린 연필 그림이 엘레나의 책상 위에 있다. 문이 열린 방, 원탁, 국그릇 여섯 개.*
 
 131. Elena: (Con il disegno di A Fei in mano) Allora. (Pausa) Cosa possiamo scrivere?
 132. Ricci: (Contando sulle dita) Possiamo scrivere che la Varenna è in amministrazione giudiziaria. È pubblico. (Pausa) Possiamo scrivere che l'amministratrice è entrata alla Due Ponti. Pubblico. (Pausa) Possiamo scrivere che una lavoratrice, con nome e cognome, ha detto a verbale che nella stanza «di ottone» si lavorava di notte. (Pausa) Se lei vuole.
-133. Sara: Pina vuole. (Pausa) Ha detto: «Scrivete Giuseppina Locatelli, nata a Codogno. Il mio babbo lo leggerà dal cielo.»
-134. Elena: (Annuendo) Non possiamo scrivere?
+133. Sara: Pina vuole. (Pausa) Ha detto: «Scrivete Giuseppina Locatelli, nata a Codogno. Il mio papà lo leggerà dal cielo.»
+134. Elena: (Annuendo) Cosa non possiamo scrivere?
 135. Ricci: Non possiamo scrivere dei sei ragazzi. Niente. (Pausa) Non possiamo scrivere di Wang. Niente. (Pausa) Non possiamo scrivere «motori per droni» finché non lo dice un atto. (Pausa) Non possiamo scrivere «Falco».
 136. Tommaso: (Piano) Possiamo scrivere «sei rettangoli più chiari sul pavimento».
 137. Elena: (Guardandolo, poi annuendo lentamente) Quello sì. (Pausa) È un fatto. L'hanno visto in sei.
@@ -218,7 +218,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha detto (5, 12, 27, 68, 78, 82, 122, 133), Ha appena chiamato (27), mi ha dato (27, 122), ha detto (43), Hai fatto… Ho fatto (48–49), li ho lasciati (49), l'hai rubato (52), ha avuto (54), Le ho già trovato (56), Ha studiato (56), Ho già scritto (58), Sono entrati (72), Hanno chiesto (72), l'ha visto (68), Si è inginocchiata… Li ha toccati… Ha fatto fotografare… ha chiesto (78), sono andata… gli ho detto (80), è diventata… ha fatto cadere (82), mi ha guardata. Mi ha chiesto (82), Gliel'ho detto (82), ha scritto (82), Le ho detto (84), hanno fatto (86), Mi ha portata… Mi ha messo… Mi ha detto (86), Me l'ha fatto imparare (88), ho manifestato (88), Lo ha firmato (90), ha parlato (93), ho capito (95), Ho scritto (107), ho visto (122), sono passati… siamo tornate (127), è piaciuta (129–130), è entrata (132), L'hanno visto (137), Sono andati (140), ha preso (144) / c'era (99, 120), Pensava (84), faceva (86), avevo (86), diceva (107, 117, 127), era (101), aveva (108, 118), si lavorava (132), si saldava (122), stavo cercando (91) |
+| 근과거·반과거 | ha detto (5, 12, 27, 68, 78, 122, 133), Ha appena chiamato (27), mi ha dato (27, 122), Hai fatto… Ho fatto (48–49), li ho lasciati (49), l'hai rubato (52), ha avuto (54), Le ho già trovato (56), Ha studiato (56), Ho già scritto (58), Sono entrati (72), Hanno chiesto (72), l'ha visto (68), Si è inginocchiata… Li ha toccati… Ha fatto fotografare… ha chiesto (78), sono andata… gli ho detto (80), è diventata… ha fatto cadere (82), mi ha guardata. Mi ha chiesto (82), Gliel'ho detto (82), ha scritto (82), L'ho detto (84), hanno fatto (86), Mi ha portata… Mi ha messa… Mi ha detto (86), Me l'ha fatto imparare (88), ho manifestato (88), Lo ha firmato (90), ha parlato (93), ho capito (95), Ho scritto (107), ho visto (122), sono passati… siamo tornate (127), è piaciuta (129–130), è entrata (132), L'hanno visto (137), Sono andati (140), ha preso (144) / c'era (78, 140), Pensava (84), faceva (86), avevo (86), diceva (107, 117, 127), era (101), aveva (108, 118), si lavorava (132), si saldava (122), stavo cercando (91) |
 | 대과거 | l'aveva ridipinta (74) |
 | 원과거 | fece lo sciopero (86) |
 | 미래·전미래 | Dovrà mettersi (30), lo leggerà (133), scriverò… la leggeranno (114) / 전미래 Quando avrò finito (114) |
@@ -226,4 +226,4 @@
 | 접속법 4시제 | (현재) che parli la loro lingua (58), dove non ci sia (93) / (과거) Spero che sia servito (107) / (반과거) Pensava che fosse (84), come se aspettasse (66), Vorrei che parlasse (93), Se venissi (33) / (대과거) Se Jun avesse obbedito (28) |
 | 가정문 | 1형: Se succede qualcosa…, chiamiamo (3), se volete, vi spiego (40), Se non volete, potete andare via (40), solo se qualcuno… sa (54), se vuole (108, 132), Se alla fine dell'anno la filiera è pulita, la restituisco (114), Se non è pulita, il Tribunale decide (114), Se la stanza… è vuota, … adesso è lì (140), se mi riconoscono, esco (150) / 2형: Se venissi in giacca e cravatta, scapperebbero (33) / 3형: Se Jun avesse obbedito, stanotte sarebbero rimasti su una panchina (28) |
 | 명령법 | Lei: Mi traduca (35), gli dica (45), Faccia (112), Lo tenga (109), Dica (143) / voi: Mangiate (47) / tu: Chiama (25, 30), vieni (63), Dimmi (139) / noi: andiamo (30) |
-| 기타 | 수동태 deve essere allargato (141), è intestata (144) / si 구문 Stanotte si mangia. E si dorme (37), si impara (70), Si sente (74), si può dare (76), non si entra (86, 127), non si scrive (107), si mette (117), si lavorava (132), si saldava (122) / 제룬디오 Guardando (5, 31, 35, 37, 40, 57, 61, 66, 72, 78, 86, 91, 94, 99, 102, 111, 116, 120, 125, 147, 150), Regolando (8), Scrivendo (9, 77), Spostando (14), Prendendo (15, 17, 124, 150), Abbassando (16), restituendogli (19), Accendendo (25, 30, 66, 130), Componendo (26), Chiudendo (28, 108, 148), uscendo (30), Togliendosi (31, 62), Avvicinandosi (32, 50, 59, 91), Sedendosi (35, 66), Annuendo (36, 65, 76, 88, 134, 137, 141), Traducendo (38, 41, 46), portandosi (44), posandolo (47), Alzandosi (50, 60, 96, 124, 150), Girandosi (51), prendendogli (59), appoggiandola (62), Mostrando (65), Uscendo (66, 91), attraversando (66), Soffiando (70), Spegnendo (84), sistemandosi (90), riconoscendolo (95), Posando (101), Aprendo… scorrendo (102), Ridendo (105, 118), Scuotendo (114), Tornando (120), Voltandosi (126), sorridendo (130), Contando (132) / 간접화법 Wang ha detto che la macchina scura arriva (5), Dice che fa meno paura (33), Chiede se domani li mandano (39), Dice che la porta della stanza era chiusa… E che è la prima porta (43), Lidia ha detto che l'ha visto (68), una signora mi ha detto che lì si saldava (122), Il decreto dice (99), Lo Statuto… dice che lei può (128) / 결합대명사 Gliel'ho detto (82), Me l'ha fatto imparare (88), ce l'ho (109) |
+| 기타 | 수동태 deve essere allargato (141), è intestata (144) / si 구문 Stanotte si mangia. E si dorme (37), si impara (70), Si sente (74), si può dare (76), non si entra (86, 127), non si scrive (107), si mette (117), si lavorava (132), si saldava (122) / 제룬디오 Guardando (5, 31, 37, 40, 57, 61, 72, 78, 86, 91, 94, 99, 111, 116, 120, 125, 147, 150), Regolando (8), Scrivendo (9, 77), Spostando (14), Prendendo (15, 17, 124, 150), Abbassando (16), restituendogli (19), Accendendo (25, 30, 68, 130), Componendo (26), Chiudendo (28, 108, 148), uscendo (30), Togliendosi (31, 62), Avvicinandosi (32, 50, 59, 91), Sedendosi (35, 66), Annuendo (36, 76, 88, 134, 137, 141), Traducendo (38, 41, 46), portandosi (44), posandolo (47), Alzandosi (50, 60, 96, 124, 150), Girandosi (51), prendendogli (59), appoggiandola (62), Mostrando (65), Uscendo (66, 91), attraversando (66), Soffiando (70), Spegnendo (84), sistemandosi (90), riconoscendolo (95), Posando (101), Aprendo… scorrendo (102), Ridendo (105, 118), Scuotendo (114), Tornando (120), Voltandosi (126), sorridendo (130), Contando (132) / 간접화법 Wang ha detto che la macchina scura arriva (5), Dice che fa meno paura (33), Chiede se domani li mandano (39), Dice che la porta della stanza era chiusa… E che è la prima porta (43), Lidia ha detto che l'ha visto (68), una signora mi ha detto che lì si saldava (122), Il decreto dice (99), Lo Statuto… dice che lei può (128) / 결합대명사 Gliel'ho detto (82), Me l'ha fatto imparare (88), ce l'ho (109) |

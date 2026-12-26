@@ -2,9 +2,9 @@
 
 ## La cena elettorale (2) — Il discorso (선거 만찬 2: 연설)
 
-> 유형: 🎭 잠입형 · 150턴 (긴급 대응 15 / 서재의 대화 90 / 탈출 20 / 보고·훅 25)
+> 유형: 🎭 잠입형 · 150턴 (긴급 대응 15 / 서재의 대화 70 / 탈출 20 / 보고 30 / 훅 15)
 > 등장인물:
-> - 마테오(Matteo), 토마소(Tommaso), 사라(Sara, 전화), 엘레나(Elena, 전화)
+> - 마테오(Matteo), 토마소(Tommaso), 사라(Sara, 전화), 엘레나(Elena, 전화), 루카(Luca), 다비데(Davide)
 > - 리치 변호사(Ricci, 전화), 아우구스토 발렌티(Valenti), '소맷부리의 남자' 아고스티니(Agostini), 지배인 괄티에로(Gualtiero), 일라리아(Ilaria, 문자)
 > 인용: 속담 "Tanto fumo e poco arrosto"
 
@@ -116,7 +116,7 @@
 91. Matteo: (Prendendo la busta) Cosa gli è successo?
 92. Gualtiero: Niente. Si è trasferito a Lugano. Così dicono. (Aprendo la porta di servizio) Vai. Da questa parte non c'è la guardia. La porta delle cucine dà sul vicolo.
 93. Matteo: (Fermandosi sulla soglia) Grazie, Gualtiero.
-94. Gualtiero: Non ringraziarmi. Io non ti ho mai visto. (Pausa, poi, quasi sorridendo) E la nonna genovese... il forno, il fumo. Bella frase. Anche mia nonna era di Sampierdarena.
+94. Gualtiero: Non ringraziarmi. Io non ti ho mai visto. (Pausa, poi, quasi sorridendo) E la nonna genovese... il forno, il fumo. Bella frase. Anche mia nonna era genovese. Di Sampierdarena.
 95. Matteo: (Sorpreso) Davvero?
 96. Gualtiero: Vai.
 97. Matteo: (Uscendo nel vicolo buio. Il freddo. Si gira a sinistra, come gli ha insegnato Tommaso)
@@ -143,7 +143,7 @@
 112. Elena: (Immobile) Ha detto così?
 113. Matteo: Così.
 114. Sara: (Guardando Elena)
-115. Elena: (Dopo un momento, senza espressione) Va avanti, Matteo.
+115. Elena: (Dopo un momento, senza espressione) Va' avanti, Matteo.
 116. Matteo: Ha detto che portava le valigie alla stazione Centrale, nel settantasei. Che sua madre lavava le scale in via Montenapoleone. E che un giorno «le valigie diventano nostre».
 117. Davide: Questa la posso controllare. Se è vero, c'è da qualche parte. Un'intervista vecchia, una biografia della fondazione.
 118. Matteo: E poi il messaggio. «Dica a chi la manda che le domande hanno un prezzo. E che il prezzo, a volte, lo pagano i più giovani. Le persone come lei. Come Ilaria. Come il figlio di qualcuno.»
@@ -174,14 +174,14 @@
 137. Elena: (Dal tavolo, dove non ha dormito) Leggi.
 138. Matteo: (Leggendo ad alta voce) «Matteo!!! Buongiorno! Non ci crederai. Stamattina il dottor Pessina mi ha chiamato. Ha detto che il presidente Valenti è rimasto colpitissimo da te ieri sera.»
 139. Sara: (Svegliandosi anche lei) Colpitissimo.
-140. Matteo: (Continuando) «E sai cosa ha deciso? Da lunedì non fai più i volantini. Lavori con me e con il dottor Pessina. Alle relazioni con i donatori! I grandi donatori, quelli delle cene! Ti rendi conto? Il terzo giorno!»
+140. Matteo: (Continuando) «E sai cosa ha deciso? Da mercoledì non fai più i volantini. Lavori con me e con il dottor Pessina. Alle relazioni con i donatori! I grandi donatori, quelli delle cene! Ti rendi conto? Il terzo giorno!»
 141. Davide: (Svegliato del tutto) Lo promuovono.
 142. Tommaso: (Dalla poltrona, con gli occhi chiusi) Non lo promuovono. Lo avvicinano.
-143. Matteo: (Leggendo l'ultima riga) «Pessina dice che un ragazzo che pensa deve stare dove si pensa. E che gli piacerebbe molto conoscere anche i tuoi amici di Isola. Ahahah, non so cosa voglia dire, l'ha detto ridendo. A lunedì!!!»
+143. Matteo: (Leggendo l'ultima riga) «Pessina dice che un ragazzo che pensa deve stare dove si pensa. E che gli piacerebbe molto conoscere anche i tuoi amici di Isola. Ahahah, non so cosa voglia dire, l'ha detto ridendo. A mercoledì!!!»
 144. Sala: (Silenzio)
 145. Luca: «I tuoi amici di Isola.»
 146. Elena: (Alzandosi, andando alla lavagna, dove il giorno prima aveva scritto «Valenti — presidente onorario Lumen») Sanno. Sanno e non lo dicono. E invece di cacciarti, ti tirano dentro.
-147. Matteo: (Piano) Allora cosa faccio, lunedì?
+147. Matteo: (Piano) Allora cosa faccio, mercoledì?
 148. Elena: (Scrivendo sotto il nome di Valenti, in piccolo, «tanto fumo») Non lo so ancora, Matteo. Ma ieri sera Valenti ha detto che il giornalismo è tanto fumo e poco arrosto.
 149. Matteo: Sì.
 150. Elena: (Posando il pennarello) Allora noi apriamo il forno. Piano. Con i guanti. E guardiamo cosa sta bruciando.
@@ -202,7 +202,7 @@
 | | 누가, 어떻게: 발렌티가 언론을 깎아내릴 때 쓴다. "요즘 저널리즘이 그렇소. 연기만 많지. 큰 제목, 사진. 그런데 가 보면 고기는 조금이오. 자기 일 하는 형, 시내에 사무실 있는 세무사. 평범한 일들이지."(48턴) 리플레토의 보도(비아 만초니, 후보의 형, 회계책임자)를 '연기'로 만드는 전략이다. |
 | | 마테오의 반격: 마테오는 즉석에서 '할머니의 말'을 지어내 속담을 뒤집는다. "연기가 많으면 오븐을 열어 봐야 한다. 연기는 뭔가 타고 있다는 뜻이니까."(51턴) 이 말에 아고스티니가 반응하고, 발렌티는 "할머니가 현명하셨군"이라며 처음으로 경계를 드러낸다. 나중에 마테오는 고백한다. "그건 지어낸 말이에요. 오늘 밤 한 유일한 거짓말이에요." 리치의 답: "할머니에 관한 거짓말은 법적 문제가 아니라 문학이오."(130턴) |
 | | 엘레나의 결론: "우리는 오븐을 열 거야. 천천히, 장갑을 끼고. 그리고 뭐가 타는지 보자."(150턴) 서두르지 않고 검증하는 이 팀의 방식을 비유로 다시 말한다. |
-| | 발렌티라는 인물: 이 화에서 그의 화법이 드러난다. 그는 마테오가 기자냐고 **일부러 묻지 않는다**. "묻는다면 당신은 진실을 말하고 떠나거나, 거짓말을 하고 남아야 하오. 나는 둘 다 강요하고 싶지 않소."(34턴) 리플레토의 규칙을 알고, 그것으로 상대를 묶는다. 마치니가 '조르조 브라운'이라는 가명으로 죽었다는 일화로 '변장'을 정당화하고, 스테이션 짐꾼이던 소년 시절("어느 날 가방이 우리 것이 된다")로 자신을 설명한다. 그리고 "질문엔 대가가 있고, 대가는 때로 가장 어린 사람들이 치른다"는 말로 위협한다. 리치의 말처럼 법적으로는 아무것도 아니다. "모든 걸 말하면서 아무것도 말하지 않는다."(122턴) |
+| | 발렌티라는 인물: 이 화에서 그의 화법이 드러난다. 그는 마테오가 기자냐고 **일부러 묻지 않는다**. "묻는다면 당신은 진실을 말하고 떠나거나, 거짓말을 하고 남아야 하오. 나는 둘 다 강요하고 싶지 않소."(34턴) 리플레토의 규칙을 알고, 그것으로 상대를 묶는다. 마치니가 '조르조 브라운'이라는 가명으로 죽었다는 일화로 '변장'을 정당화하고, 중앙역 짐꾼이던 소년 시절("어느 날 가방이 우리 것이 된다")로 자신을 설명한다. 그리고 "질문엔 대가가 있고, 대가는 때로 가장 어린 사람들이 치른다"는 말로 위협한다. 리치의 말처럼 법적으로는 아무것도 아니다. "모든 걸 말하면서 아무것도 말하지 않는다."(122턴) |
 | ⑥ 언어 포인트 | **arrosto**: 구운 고기(로스트). *arrosto di vitello*(송아지 로스트), *castagne arrosto*(군밤). 형용사로도 쓴다(*pollo arrosto*). |
 | | **fumo**: 연기. *andare in fumo*(연기처럼 사라지다, 수포로 돌아가다), *vendere fumo*(허풍을 팔다), *Non c'è fumo senza arrosto*(아니 땐 굴뚝에 연기 나랴, 이 속담의 반대말 격). |
 | | 역사 일화: 마치니는 1872년 피사의 친구 집에서 '조르조 브라운 박사(dottor Giorgio Brown)'라는 영국인 가명으로 숨어 지내다 죽었다. 자신이 바라던 통일 이탈리아 왕국에서 여전히 수배 중이었기 때문이다. |
@@ -214,12 +214,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | È arrivato (1), L'ho visto (2), Ricci ha detto (6), Gliel'ho detto (9), ho parlato… Ha sentito? (40), non ho detto (42), ho fatto (46), Ha scritto (70), ho detto (73, 129), mi hanno pagato (101), Non ho registrato (106), Non me l'ha chiesto (108), Ha parlato… Ha detto (111), l'ha fermato (123), Hai fatto… hai detto… hai rifiutato… hai lasciato (126), me la sono inventata (127), L'ho comprata (135), mi ha chiamato. Ha detto (138), ha deciso (140) / Lo sapevo (29), era lì… Ero lì (40–41), c'era (41, 48), Lo diceva… prometteva… dava (48), Era genovese (54), facevo domande (55), Io portavo… lavava… Le portavo… ascoltavo (57), capivo (59), Avevo paura (106), Conosceva (108), restava (110), Voleva (123), diceva sempre (132) |
-| 대과거 | lui aveva voluto (28), Mio padre era morto da un anno (57), ti avevo detto (88), Non le avevo (89), aveva scritto (146) |
+| 근과거·반과거 | È arrivato (1), L'ho visto (2), Ricci ha detto (6), Gliel'ho detto (9), ho parlato… Ha sentito? (40), non ho detto (42), ho fatto (46), Ha scritto (70), ho detto (123, 129), mi hanno pagato (101), Non ho registrato (106), Non me l'ha chiesto (108), Ha parlato… Ha detto (111), l'ha fermato (123), Hai fatto… hai detto… hai rifiutato… hai lasciato (126), me la sono inventata (127), L'ho comprata (135), mi ha chiamato. Ha detto (138), ha deciso (140) / Lo sapevo (29), era lì… Ero lì (40–41), c'era (41, 48), Lo diceva… prometteva… dava (48), Era genovese (54), facevo domande (55), Io portavo… lavava… Le portavo… ascoltavo (57), capivo (59), Avevo paura (106), Conosceva (108), restava (110), Voleva (123), diceva sempre (132) |
+| 대과거 | lui aveva voluto (28), Mio padre era morto da un anno (57), ti avevo detto (88), aveva scritto (146) |
 | 원과거 | morì (26, 28) |
 | 미래·전미래 | non le porterò via (18), Non le chiederò (32), vincerà (44), ci saranno (44), porterà un messaggio (61), Lo dirò (64), Lo incontrerà (65), Ci penserò… Non ci penserà (84–85), Non ci crederai (138) |
 | 조건법 현재·과거 | nessuna saprebbe (22), non dovrebbero essere (30), vedrebbe (122), gli piacerebbe (143) / non avrei saputo dire (126), saresti dovuto uscire (126) |
 | 접속법 4시제 | (현재) che si lavori (46), è giusto che lo dica (85), cosa voglia dire (143), Prima che la memoria cominci (107) / (과거) Se lei pensa che io abbia fatto qualcosa (73) / (반과거) Se glielo chiedessi (34), E se l'arrosto ci fosse? (49), Se un giorno si stancasse (83), Avevo paura che il telefono facesse rumore (106) / (대과거) Se te l'avesse chiesto direttamente (126) |
 | 가정문 | 1형: Se entri, sei un ex poliziotto… Domani è su tutti i giornali (4), se lo riconoscono, dice chi è (6), se non esce, chiamo (11), Se gli dico…, la sua giornata migliora (18), Se lei pensa…, può chiamare (73) / 2형: Se glielo chiedessi, lei avrebbe due possibilità (34) / 3형: Se te l'avesse chiesto direttamente, saresti dovuto uscire (126) |
-| 명령법 | tu: Ascoltami. Non entrare (4), Vai (92, 96), Non tornare (90), Non ringraziarmi (94), Sali (102), Portalo… guarda (104), Scrivilo (107), Va avanti (115), Leggi (137), mangia (132) / Lei: Si sieda (16, 18), Me lo faccia vedere (70), Lasci stare (77), Vada pure (79), Ci pensi (83), Dica (63) / noi: Diamogli (6), aspettiamo (10) |
+| 명령법 | tu: Ascoltami. Non entrare (4), Vai (92, 96), Non tornare (90), Non ringraziarmi (94), Sali (102), Portalo… guarda (104), Scrivilo (107), Va' avanti (115), Leggi (137), mangia (132) / Lei: Si sieda (16, 18), Me lo faccia vedere (70), Lasci stare (77), Vada pure (79), Ci pensi (83), Dica (63) / noi: Diamogli (6), aspettiamo (10) |
 | 기타 | 수동태 era ancora ricercato dalla polizia (28) / si 구문 si dicono le cose (42), si impara (59), si è bravi (59), non si mente (34), non si spreca (54), Si è trasferito (92), Non si sa mai (135) / 제룬디오 Guardando (13), indicando (16), Restando (17), Sedendosi (19), Sostenendo (31), Rimettendo (42), Tornando (44), toccandosi (52), ridendo (53), Alzando (55), facendosi chiamare (28), Portando (59), abbassando (61), Stringendogli (66), Facendo… bloccando (68), tenendo (71), Avvicinandosi (74), spostandosi (78), Passando (80), Prendendogli (86), tirando fuori (90), Aprendo (92), saltando… correndogli (98), Mettendo in moto (105), Scrivendo (108), Svegliandosi (136) / 간접화법 Agostini mi dice che lei viene da Genova. Che ha studiato… E che conosce (20), Ha detto che Pessina ti conosce… Che eri «meno severa» (111), Ha detto che portava le valigie (116), Ha detto che il presidente… è rimasto colpitissimo (138) / 결합대명사 Gliel'ho detto (9), glielo chiedessi (34), Me lo faccia vedere (70), Me lo ripeto (106), Non me l'ha chiesto (108), me la sono inventata… Te la sei inventata (127–128) |

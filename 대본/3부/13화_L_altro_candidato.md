@@ -42,7 +42,7 @@
 27. Elena: Diranno che, dopo il pezzo di stamattina, attacchiamo Arnaboldi per sembrare imparziali. Per farci perdonare.
 28. Luca: E se non ci mettiamo su questa storia?
 29. Elena: Diranno che proteggiamo Arnaboldi. Che siamo il giornale dell'opposizione. (Pausa) Quindi non conta cosa diranno. Conta se è vero.
-30. Elena: Sara, Tommaso: andate a Monza. Luca: le carte del processo del duemiladodici. Davide: tutto quello che Bettoni ha fatto da allora. Fra dieci anni di silenzio, qualcosa c'è sempre.
+30. Elena: Sara, Tommaso: andate a Monza. Luca: le carte del processo del duemiladodici. Davide: tutto quello che Bettoni ha fatto da allora. In dieci anni di silenzio, qualcosa c'è sempre.
 
 ---
 
@@ -59,7 +59,7 @@
 38. Tommaso: Quella del cugino.
 39. Graziella: Quella del cugino. (Pausa) Io testimoniai al processo. Mi costò molto. Due colleghi non mi salutarono più per anni. E lui... lui patteggiò e tornò a casa.
 40. Sara: E adesso?
-41. Graziella: Adesso, tre settimane fa, una mia ex collega, che lavora ancora all'ufficio acquisti, mi ha chiamata. Piangeva. (Prendendo un foglio) Mi ha raccontato che un uomo era andato a trovare il nuovo direttore dell'ospedale. Un uomo che si presentava come «consulente della futura presidente». E che aveva chiesto informazioni sulla prossima gara per le pulizie. Quella che scade fra sei mesi.
+41. Graziella: Adesso, tre settimane fa, una mia ex collega, che lavora ancora all'ufficio acquisti, mi ha chiamata. Piangeva. (Prendendo un foglio) Mi ha raccontato che un uomo era andato a trovare il nuovo direttore dell'ospedale. Un uomo che si presentava come «consulente della futura presidente». E che aveva chiesto informazioni sulla prossima gara per le pulizie. Quella per l'appalto che scade fra sei mesi.
 42. Tommaso: Bettoni.
 43. Graziella: Bettoni. Lei l'ha riconosciuto. Era lì, nel corridoio, quando è uscito dall'ufficio del direttore. (Pausa) E ha detto al direttore, davanti alla segretaria: «Fra due mesi le cose cambiano. Conviene a tutti che la gara sia scritta bene.»
 44. Sara: (Prendendo appunti) «Scritta bene.»
@@ -88,7 +88,7 @@
 67. Graziella: Lavorava per un giornale che allora era vicino a un certo partito. E il partito, allora, era quello di Bettoni. (Pausa) Chiedete a Pessina. Era lui che gli passava le notizie.
 68. Sara: (Fermandosi) Pessina?
 69. Graziella: Nel duemiladodici Pessina e Bettoni erano nello stesso partito. Poi Pessina cambiò. Bettoni no. (Pausa) Ma i lupi si conoscono tutti. Anche quando cambiano bosco.
-70. Tommaso: (Dopo che se n'è andata, ad Sara) Pessina. Di nuovo.
+70. Tommaso: (Dopo che se n'è andata, a Sara) Pessina. Di nuovo.
 
 ---
 
@@ -101,7 +101,7 @@
 74. Davide: «Supporto alla redazione dei capitolati di gara.» (Pausa) Scriveva i bandi. Per gli ospedali. Da consulente esterno.
 75. Tommaso: Il lupo che scrive le regole del pollaio.
 76. Elena: Era legale?
-77. Luca: Era legale. L'interdizione era finita. Nessuno l'aveva vietato. (Pausa) Ma nessuno ce l'aveva chiesto, se fosse una buona idea.
+77. Luca: Era legale. L'interdizione era finita. Nessuno l'aveva vietato. (Pausa) Ma nessuno si era chiesto se fosse una buona idea.
 78. Sara: E adesso c'è la mail della collega. «Fra due mesi le cose cambiano. Conviene a tutti che la gara sia scritta bene.»
 79. Elena: Che è una frase. Non un reato.
 80. Tommaso: Non un reato. Una frase. Detta da un condannato per bandi truccati, al direttore di un ospedale, in nome di una candidata che non ha ancora vinto. (Pausa) Se l'avesse detta un uomo di Morandini, l'avremmo scritta?
@@ -131,7 +131,7 @@
 ### 4장면 (101–135턴)
 *다음 날 토요일 오전 10시, 이솔라 지구의 아르나볼디 캠프 사무소. 후보가 직접 만나겠다고 했다. 엘레나는 오지 않고 루카와 사라가 간다.*
 
-101. Arnaboldi: (In piedi, vicino alla finestra, giacca blu, capelli corti grigi) Moretti. Ho letto i suoi articoli su Dubai. Bravo. (Pausa) E ho letto l'articolo della sua direttrice ieri. Coraggioso. (Pausa) E adesso vengono da me. Era inevitabile.
+101. Arnaboldi: (In piedi, vicino alla finestra, giacca blu, capelli corti grigi) Moretti. Ho letto i suoi articoli su Dubai. Bravo. (Pausa) E ho letto l'articolo della sua direttrice ieri. Coraggioso. (Pausa) E adesso venite da me. Era inevitabile.
 102. Luca: Non era inevitabile. È arrivata una segnalazione. L'abbiamo verificata.
 103. Arnaboldi: (Sedendosi) Mi dica.
 104. Luca: (Posando sul tavolo la copia della lettera) Questa lettera è arrivata alla sua segreteria il dodici giugno. Raccomandata. Firmata dalla sua segretaria. Dice che Renzo Bettoni fu condannato per bandi truccati e che non dovrebbe avere ruoli nella sua campagna.
@@ -142,10 +142,10 @@
 109. Luca: (Spingendo un secondo foglio: la trascrizione della mail della collega, senza nomi) Il diciannove settembre il dottor Bettoni è andato dal direttore dell'ospedale di Monza. Si è presentato come consulente della futura presidente. Ha parlato della prossima gara per le pulizie. Ha detto: «Conviene a tutti che la gara sia scritta bene.»
 110. Arnaboldi: (Leggendo. Il viso si irrigidisce) Chi l'ha scritto?
 111. Luca: Una persona che era lì. Non possiamo dire chi.
-112. Arnaboldi: (Dopo un lungo silenzio) Lo sapevate che fra cinque giorni c'è il dibattito in televisione? Che sono a quattro punti? Che se uscite con questo, domani tutti i giornali di destra titolano «Anche Arnaboldi ha il suo Pessina»?
+112. Arnaboldi: (Dopo un lungo silenzio) Lo sapevate che fra due settimane c'è il dibattito in televisione? Che sono a quattro punti? Che se uscite con questo, domani tutti i giornali di destra titolano «Anche Arnaboldi ha il suo Pessina»?
 113. Luca: Lo sappiamo.
 114. Arnaboldi: E uscite lo stesso.
-115. Luca: Usciamo lo stesso. (Pausa) Abbiamo pubblicato i bonifici di Morandini due settimane prima del suo comizio. Pubblichiamo questo una settimana prima del suo dibattito. Non scegliamo le date in base a chi conviene.
+115. Luca: Usciamo lo stesso. (Pausa) Abbiamo pubblicato i bonifici di Morandini due settimane prima del suo comizio. Pubblichiamo questo due settimane prima del suo dibattito. Non scegliamo le date in base a chi conviene.
 116. Arnaboldi: (Guardandolo, poi ridendo amaramente) La par condicio del Riflettore.
 117. Sara: Una domanda. Solo una. (Pausa) Se Bettoni avesse fatto la stessa cosa nella campagna di Morandini, lei cosa avrebbe detto?
 118. Arnaboldi: (Lentamente) Avrei detto che Morandini doveva cacciarlo. Subito. Prima del dibattito. (Pausa) E avrei avuto ragione.
@@ -153,7 +153,7 @@
 120. Arnaboldi: (Alzandosi, andando alla finestra) Renzo mi ha aiutata quando non mi conosceva nessuno. Nel duemilasei. Mi ha portata in giro per le sezioni della Brianza con la sua macchina. Mi ha presentata a tutti. (Pausa) Non ho mai pensato che lui... Ho pensato che fosse cambiato. Volevo che fosse cambiato.
 121. Luca: Le persone, a volte, non sanno quello che non vogliono sapere.
 122. Arnaboldi: (Girandosi di scatto) Chi l'ha detto?
-123. Luca: La mia direttrice. Due notti fa. Di sé stessa.
+123. Luca: La mia direttrice. L'altra notte. Di sé stessa.
 124. Arnaboldi: (Dopo un lungo silenzio, prendendo il telefono) Restate. Voglio che sentiate. (Componendo il numero) Renzo. Sono Silvia. (Pausa) No, ascoltami tu. Sei andato a Monza il diciannove? (Pausa) Non mi interessa se era un amico. (Pausa) Renzo. Da questo momento non fai più parte della campagna. Né del comitato. Né di niente. (Pausa) No. Ti avevo dato una seconda possibilità. Te la sei giocata in un corridoio d'ospedale. (Chiude)
 125. Sara: (Piano) Lo scriviamo.
 126. Arnaboldi: (Sedendosi, stanca) Scrivetelo. Scrivete tutto. Anche che ho ricevuto la lettera a giugno e non ho fatto niente. Anche quello. (Pausa) Scrivete che ho sbagliato per tre mesi. E che l'ho capito oggi, grazie a voi. Non ve lo dico per farvi piacere. Ve lo dico perché altrimenti lo scriverete lo stesso. E preferisco che lo scriviate con le mie parole.
@@ -173,7 +173,7 @@
 *일요일 아침 8시, 편집국. 기사 「아르나볼디, 2012년 유죄 판결 받은 고문을 해임」이 올라간다. 엘레나는 따로 쓴 글 한 편을 읽고 있다.*
 
 136. Davide: Pubblicato. Titolo: «Arnaboldi licenzia il consulente condannato. "Ho sbagliato per tre mesi."»
-137. Elena: (Leggendo) Bene. Equilibrato. (Pausa) E il pezzo di Morandini sui droni di Castello resta in prima pagina. Non lo spostiamo.
+137. Elena: (Leggendo) Bene. Equilibrato. (Pausa) E il pezzo su Morandini e i droni del Castello resta in prima pagina. Non lo spostiamo.
 138. Luca: Non lo spostiamo.
 139. Tommaso: (Entrando con il cane, con il telefono in mano) Indovinate chi ha già commentato. Dieci minuti dopo la pubblicazione.
 140. Elena: Morandini.
@@ -201,7 +201,7 @@
 | ③ 번역 | 늑대는 털은 갈아도 버릇은 못 버린다. 제 버릇 개 못 준다. |
 | ④ 배경 | 늑대는 계절마다 털갈이를 하지만 사냥 본능은 그대로다. 겉모습(직함, 소속, 말투)은 바뀌어도 본성은 바뀌지 않는다는 뜻으로, 전과자나 상습범을 두고 자주 쓴다. 반대편에 서는 말은 "사람은 변할 수 있다"이다. 아르나볼디가 유세에서 늘 하는 "유죄 판결은 문신이 아니다"(107턴)가 그쪽이다. |
 | ⑤ 이 화에서의 맥락 | **23–24턴, 사라와 엘레나** / **35턴, 그라치엘라** / **69턴, "숲을 바꿔도"** / **75턴, 토마소** / **146턴, 그라치엘라의 문자** / **150턴, 토마소.** |
-| | 이 화의 질문은 이 속담이 맞는지, 그리고 그것을 누가 판단하는지다. ① 사라가 속담을 꺼내자 엘레나가 묻는다. "우리가 그걸 아는 거야, 생각하는 거야?"(24턴) 기자에게 속담은 가설일 뿐 증거가 아니다. ② 2012년 입찰 조작으로 유죄를 받은 베토니가 10년 동안 '입찰서 작성 지원' 컨설턴트로 일했다. 합법이었다. 토마소의 말로는 "닭장 규칙을 쓰는 늑대"(75턴)다. ③ 결정적 증거는 사건 당일 동료가 자기에게 보낸 메일 속 문장 하나다. "두 달 뒤엔 상황이 바뀝니다. 입찰서는 잘 쓰는 게 모두에게 좋겠죠." 2011년에 쓴 표현과 똑같다(45턴). ④ 마지막 반전은 베토니가 아니라 페시나다. 두 진영의 늑대를 모두 알고 언제 우리 문을 열지 고르는 사람이다(148턴). "어떤 늑대는 털조차 갈지 않는다."(150턴) |
+| | 이 화의 질문은 이 속담이 맞는지, 그리고 그것을 누가 판단하는지다. ① 사라가 속담을 꺼내자 엘레나가 묻는다. "우리가 그걸 아는 거야, 생각하는 거야?"(24턴) 기자에게 속담은 가설일 뿐 증거가 아니다. ② 2012년 입찰 조작으로 유죄를 받은 베토니가 그 뒤 '입찰서 작성 지원' 컨설턴트로 일했다. 합법이었다. 토마소의 말로는 "닭장 규칙을 쓰는 늑대"(75턴)다. ③ 결정적 증거는 사건 당일 동료가 자기에게 보낸 메일 속 문장 하나다. "두 달 뒤엔 상황이 바뀝니다. 입찰서는 잘 쓰는 게 모두에게 좋겠죠." 2011년에 쓴 표현과 똑같다(45턴). ④ 마지막 반전은 베토니가 아니라 페시나다. 두 진영의 늑대를 모두 알고 언제 우리 문을 열지 고르는 사람이다(148턴). "어떤 늑대는 털조차 갈지 않는다."(150턴) |
 | | 균형 보도: 엘레나의 원칙은 "누가 뭐라 할지가 아니라 사실인지가 중요하다"(29턴)이다. 시험 질문은 "모란디니 쪽 사람이 했어도 우리가 썼을까?"(80–81턴). 반론권은 두 사람에게 각각 정확한 질문으로 행사하게 하고(83턴), 보도 시점은 유리한 쪽을 골라 정하지 않는다(115턴). 아르나볼디도 같은 질문을 받는다. "모란디니 캠프였다면 뭐라고 하셨겠어요?"(117턴) 그녀는 자기 대답으로 자기를 심판한다. |
 | ⑥ 언어 포인트 | **perdere il pelo / il vizio**: *pelo*는 동물의 털(사람 머리카락은 *capelli*), *vizio*는 버릇·악습(*vizio del fumo*, 흡연 습관). 관련 관용구: *non avere peli sulla lingua*(거침없이 말하다), *cercare il pelo nell'uovo*(흠을 잡다), *per un pelo*(간발의 차로). |
 | | 사법·행정 어휘: *patteggiare / patteggiamento*(유죄협상하다 / 유죄협상, 19·71턴), *pena sospesa*(집행유예, 71턴), *interdizione dai pubblici uffici*(공직 자격 정지, 71턴), *gara / bando / capitolato*(입찰 / 공고 / 입찰 조건서, 37·74턴), *requisito*(자격 요건, 37턴), *raccomandata*(등기우편, 59·104턴), *diritto di replica*(반론권, 82턴), *fuori registro / fuori dal registratore*(오프더레코드, 128턴). |
@@ -213,12 +213,12 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha scritto (3, 14), hai scritto (6), Ha telefonato (10), mi ha scritto (14), Avete scritto (14), ha già rubato (16), vi ho scritto (35, 53), mi ha chiamata… Mi ha raccontato (41), l'ha riconosciuto… è uscito (43), Ha scritto… me l'ha girata (47), ha detto (43), Ho votato (53), gliel'hanno già detto… Gliel'ho detto (57), Non mi ha mai risposto (57), ve l'ho data (65), L'ho letta… ho pensato (107), è andato… Si è presentato… Ha parlato (109), Abbiamo pubblicato (115), mi ha aiutata… portata… presentata (120), Ho pensato (120), Sei andato (124), ho sbagliato… l'ho capito (126), è venuto… Mi ha detto (130), ha già commentato (139) / guardavano (14), Lo conoscevo… Era assessore (19), Sapeva (22), lavoravo (37), aggiungevano… poteva (37), Piangeva (41), si presentava (41), Era lì (43), Ero all'ospedale (91), Scriveva (74), Era legale (76–77), Lavorava… era vicino… gli passava (67), erano (69, 130), pensavo (132), chiamavano (143) |
-| 대과거 | era andato… aveva chiesto (41), Nessuno l'aveva vietato… nessuno ce l'aveva chiesto (77), Ti avevo dato (124) |
+| 근과거·반과거 | ha scritto (14), hai scritto (6), Ha telefonato (10), mi ha scritto (14), Avete scritto (14), ha già rubato (16), vi ho scritto (35, 53), mi ha chiamata… Mi ha raccontato (41), l'ha riconosciuto… è uscito (43), Ha scritto… me l'ha girata (47), ha detto (43), Ho votato (53), gliel'hanno già detto… Gliel'ho detto (57), Non mi ha mai risposto (57), ve l'ho data (65), L'ho letta… ho pensato (107), è andato… Si è presentato… Ha parlato (109), Abbiamo pubblicato (115), mi ha aiutata… portata… presentata (120), Ho pensato (120), Sei andato (124), ho sbagliato… l'ho capito (126), è venuto… Mi ha detto (130), ha già commentato (139) / guardavano (14), Lo conoscevo… Era assessore (19), Sapeva (22), lavoravo (37), aggiungevano… poteva (37), Piangeva (41), si presentava (41), Era lì (43), Ero all'ospedale (91), Scriveva (74), Era legale (76–77), Lavorava… era vicino… gli passava (67), erano (69, 130), pensavo (132), chiamavano (143) |
+| 대과거 | era andato… aveva chiesto (41), Nessuno l'aveva vietato… nessuno si era chiesto (77), Ti avevo dato (124) |
 | 원과거 | mi consegnò… Li verificai. Li pubblicai. Vinsi… non scrissi… evitai… Nessuno me lo chiese. Lo decisi… Fu una scelta. E fu sbagliata (7), Fu condannato… Patteggiò. Non fece (19), preparai… vidi… la cambiarono (37), testimoniai… Mi costò… non mi salutarono… patteggiò e tornò (39), la usò (45), Quando testimoniai… scrisse (63), Pessina cambiò (69), fu condannato (104) |
 | 미래·전미래 | ruberà (16), sarà lei sui giornali (55), Lo faremo (62), lo scriverete (126), Lo scriveremo (127), lo cercheremo (135), vincerà comunque (149) |
 | 조건법 현재·과거 | non dovrebbe avere ruoli (104) / avrebbero scritto… avremmo avuto (55), l'avremmo scritta (80, 81), cosa avrebbe detto? (117), Avrei detto… avrei avuto ragione (118) |
-| 접속법 4시제 | (현재) Conviene… che la gara sia scritta bene (43, 78), Io non voglio che Arnaboldi perda. Voglio che si liberi (55), Voglio che qualcuno glielo dica (57), Voglio che sentiate (124), preferisco che lo scriviate (126) / (과거) Non so se gliel'abbiano fatta leggere (61) / (반과거) se fosse una buona idea (77), Volevo che fosse cambiato (120), pensavo che fosse un consiglio… che fosse un avvertimento. Che sapesse… E che aspettasse (132) / (대과거) Se l'avessi mandata (55), Se l'avesse detta (80), Se Bettoni avesse fatto (117), Ho pensato che fosse cambiato (120) |
+| 접속법 4시제 | (현재) Conviene… che la gara sia scritta bene (43, 78), Io non voglio che Arnaboldi perda. Voglio che si liberi (55), Voglio che qualcuno glielo dica (57), Voglio che sentiate (124), preferisco che lo scriviate (126) / (과거) Non so se gliel'abbiano fatta leggere (61) / (반과거) se fosse una buona idea (77), pensavo che fosse un consiglio… che fosse un avvertimento. Che sapesse… E che aspettasse (132) / (대과거) Se l'avessi mandata (55), Se l'avesse detta (80), Se Bettoni avesse fatto (117), Ho pensato che fosse cambiato… Volevo che fosse cambiato (120) |
 | 가정문 | 1형: se ci mettiamo su questa storia… Diranno (26–27), se non ci mettiamo… Diranno (28–29), se dicono «no comment»? — Scriviamo (84–85), Se vince lei, ruberà (16), Se vince con lui dentro, … sarà lei (55), se uscite con questo, … titolano (112) / 3형: Se l'avessi mandata a un giornale di destra, avrebbero scritto (55), Se l'avesse detta un uomo di Morandini, l'avremmo scritta? (80), Se Bettoni avesse fatto la stessa cosa…, lei cosa avrebbe detto? (117) |
 | 명령법 | tu: Non dirmi… Dimmi (2), Leggimi (6), ascoltami (124), Leggila (145) / voi: abbiate il coraggio (14), andate (30), Chiedete (67), Parlate (99), Restate (124), Scrivetelo. Scrivete (126), Indovinate (139) / Lei: Ascolti (97), Mi dica (103), Dica (129) |
-| 기타 | 수동태 Fu condannato (19, 104), sia scritta (43) / si 구문 Si vede (33), Non si perde l'abitudine (34), si frequentano (91), si organizza (22) / 제룬디오 Scorrendo (3), Entrando (2, 10), Leggendo (7, 50, 110), Ascoltando (8), togliendosi (12), Posando (14, 104), Cercando (20), Guardandola (24), Stringendo (31), Sorridendo (34, 147), Aprendo (37), Prendendo (41, 44, 59, 124), Scuotendo (47), Girando (49), ridendo (53, 116), Chiudendo (63), Alzandosi (65, 120, 135), Componendo (86, 124), Spingendo (109), Sedendosi (103, 126), Spegnendo (129), Riaccendendo (133), Accarezzando (150) / 간접화법 Mi ha raccontato che un uomo era andato… E che aveva chiesto (41), ha detto al direttore… (43), un giornalista scrisse che ero (63) / 결합대명사 Me lo chiese (7), me l'ha girata (47), gliel'hanno già detto… Gliel'ho detto (57), gliel'abbiano fatta (61), ve l'ho data (65), ce l'aveva chiesto (77), glielo abbiamo chiesto (85), gliel'ha detto (95), Te la sei giocata (124), te le presentano (130) |
+| 기타 | 수동태 Fu condannato (19, 104), sia scritta (43) / si 구문 Si vede (33), Non si perde l'abitudine (34), si frequentano (91), si organizza (22) / 제룬디오 Scorrendo (3), Entrando (2, 10), Leggendo (7, 50, 110), Ascoltando (8), togliendosi (12), Posando (14, 104), Cercando (20), Guardandola (24), Stringendo (31), Sorridendo (34, 147), Aprendo (37), Prendendo (41, 44, 59, 124), Scuotendo (47), Girando (49), ridendo (53, 116), Chiudendo (63), Alzandosi (65, 120, 135), Componendo (86, 124), Spingendo (109), Sedendosi (103, 126), Spegnendo (129), Riaccendendo (133), Accarezzando (150) / 간접화법 Mi ha raccontato che un uomo era andato… E che aveva chiesto (41), ha detto al direttore… (43), un giornalista scrisse che ero (63) / 결합대명사 Me lo chiese (7), me l'ha girata (47), gliel'hanno già detto… Gliel'ho detto (57), gliel'abbiano fatta (61), ve l'ho data (65), glielo abbiamo chiesto (85), gliel'ha detto (95), Te la sei giocata (124), te le presentano (130) |

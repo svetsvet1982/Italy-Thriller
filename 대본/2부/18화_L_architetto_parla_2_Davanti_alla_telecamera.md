@@ -47,7 +47,7 @@
 
 26. Sormani: Mi chiamo Giovanni Sormani. Ho quarantasei anni. Sono architetto. Da sei anni sono il responsabile dei progetti di Milano per il Gruppo Edile Orobica. (Pausa) O almeno lo ero, fino a tre settimane fa.
 27. Luca: Cosa è successo tre settimane fa?
-28. Sormani: Mi hanno messo in ferie forzate. Il giorno dopo il mio primo incontro con un giornalista. Il vostro. La mattina dopo, un tecnico dell'azienda è venuto a casa mia a prendere il computer e il telefono di lavoro. Ha aperto mia figlia di nove anni.
+28. Sormani: Mi hanno messo in ferie forzate. Il giorno dopo il mio primo incontro con un giornalista. Il vostro. E giovedì scorso, un tecnico dell'azienda è venuto a casa mia a prendere il computer e il telefono di lavoro. Ha aperto mia figlia di nove anni.
 29. Luca: Ci racconta cosa faceva, nel suo lavoro, che ora considera sbagliato?
 30. Sormani: (Respirando) Ogni progetto edilizio che cambia l'aspetto della città deve passare dalla Commissione per il paesaggio del Comune. È una commissione di esperti. Deve dare un parere indipendente. Il progettista prepara una relazione tecnica. Questo è normale. Io facevo questo.
 31. Luca: E poi?
@@ -67,7 +67,7 @@
 45. Luca: (Leggendo dallo schermo) «La commissione, esaminato il progetto, ritiene che l'intervento si inserisca armoniosamente nel contesto urbano e costituisca un'occasione di riqualificazione...»
 46. Sormani: L'ho scritto io. In un pomeriggio di marzo. Nel mio ufficio, con la finestra sulla circonvallazione.
 47. Luca: Il dottor Pirovano le ha mai detto perché lo faceste?
-48. Sormani: Una volta gliel'ho chiesto. Gli ho detto: «Direttore, non è un po' strano che scriviamo noi il parere?» Mi ha risposto: «Giovanni, è per facilitare. Le commissioni sono lente. Noi li aiutiamo.» (Pausa) E poi ha aggiunto una frase che non ho mai dimenticato.
+48. Sormani: Una volta gliel'ho chiesto. Gli ho detto: «Direttore, non è un po' strano che scriviamo noi il parere?» Mi ha risposto: «Giovanni, è per facilitare. Le commissioni sono lente. Noi le aiutiamo.» (Pausa) E poi ha aggiunto una frase che non ho mai dimenticato.
 49. Luca: Quale?
 50. Sormani: «E poi, lo vuole il consigliere.»
 51. Luca: Quale consigliere?
@@ -88,7 +88,7 @@
 66. Sormani: La fiducia. La fiducia che le regole valgano per tutti. Che una commissione di esperti sia davvero una commissione di esperti. Che un terreno pubblico venga venduto al prezzo giusto. Quando quella fiducia crolla, non muore nessuno subito. Ma la gente smette di credere che valga la pena rispettare le regole. E allora, piano piano, crolla tutto il resto.
 67. Luca: (Piano) Lei ha due figlie.
 68. Sormani: Ho due figlie. Dodici e nove anni.
-69. Luca: Venerdì sera, a casa vostra, qualcuno ha infilato sotto la porta una foto delle sue figlie davanti alla scuola. Con un messaggio: «Domani resti a casa.»
+69. Luca: Ieri sera, a casa vostra, qualcuno ha infilato sotto la porta una foto delle sue figlie davanti alla scuola. Con un messaggio: «Domani resti a casa.»
 70. Sormani: (Annuendo, con la mascella serrata) Sì.
 71. Luca: E lei è qui.
 72. Sormani: Sono qui. (Pausa) Non per coraggio. Mia moglie, quando ha visto quella foto, ha detto una cosa che io non avevo capito. Che quelle persone non si fermano perché stai zitto. Si fermano solo quando tutti sanno chi sono.
@@ -144,8 +144,8 @@
 116. Elena: E adesso?
 117. Cristina: Adesso ho capito che sei mesi fa, quando Giovanni mi ha mostrato quella mail e io gli ho detto «fai finta di niente», ero io l'indifferente. Non lui. Io. (Pausa) Gramsci dice una cosa che allora non capivo. Che l'indifferenza pesa sulla storia. Che quello che succede non succede perché pochi lo vogliono, ma perché la massa degli uomini lascia fare.
 118. Elena: «Lascia fare», sì.
-119. Cristina: Io ho lasciato fare. Per sei mesi. (Guardando Elena) Sabato, quando ho visto la foto delle mie figlie, ho capito che lasciare fare non mi aveva protetto. Aveva solo dato tempo a loro.
-120. Elena: (Dopo un momento) Gramsci lo scrisse quando aveva ventisei anni. Dieci anni dopo lo misero in carcere. Ci restò fino a poco prima di morire. Scrisse trenta quaderni in una cella.
+119. Cristina: Io ho lasciato fare. Per sei mesi. (Guardando Elena) Ieri sera, quando ho visto la foto delle mie figlie, ho capito che lasciare fare non mi aveva protetto. Aveva solo dato tempo a loro.
+120. Elena: (Dopo un momento) Gramsci lo scrisse quando aveva ventisei anni. Dieci anni dopo lo misero in carcere. Ci restò fino a poco prima di morire. Scrisse più di trenta quaderni in una cella.
 121. Cristina: Lo so. La professoressa piangeva quando ce lo raccontava. Noi ridevamo di lei.
 122. Elena: (Sorridendo) Forse oggi le scriverebbe una lettera.
 123. Cristina: Forse. (Si alza, sentendo voci nel corridoio) Chi arriva?
@@ -217,7 +217,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ha mandato (2), Mi ha chiamato (3), L'abbiamo consegnata… Hanno preso (4), Le ho lette (6), ha già parlato (11), Mi hanno sequestrato (20), Mi hanno messo… è venuto… Ha aperto (28), mi ha chiesto (32), mi ha inoltrato (36), L'ho consegnata (42), L'ho scritto (46), gliel'ho chiesto… Mi ha risposto… ha aggiunto (48), ho capito… ho continuato. Ho firmato (56), ha ammesso (60), Mi sono riconosciuto (62), ha visto… ha detto (72), Ho aspettato (77), mi ha mostrato… ho detto (117), ho visto… ho capito (119), Abbiamo incrociato (144), hanno ricevuto (148) / lo ero (26), faceva… facevo (29–30), Le mandavo… servissero (36), Lo scrivevamo (32), andavano (35, 56), Avevo paura (56), Era il suo orgoglio (60), Io lo odiavo. Mi sembrava (109), c'era sempre qualcuno (114), non capivo (117), piangeva… ridevamo (121), riparava… mi diceva (134) |
+| 근과거·반과거 | ha mandato (2), Mi ha chiamato (3), L'abbiamo consegnata… Hanno preso (4), Le ho lette (6), ha già parlato (11), Mi hanno sequestrato (20), Mi hanno messo… è venuto… Ha aperto (28), mi ha chiesto (32), mi ha inoltrato (36), L'ho consegnata (42), L'ho scritto (46), gliel'ho chiesto… Mi ha risposto… ha aggiunto (48), ho capito… ho continuato. Ho firmato (56), ha ammesso (60), Mi sono riconosciuto (62), ha visto… ha detto (72), Ho aspettato (77), mi ha mostrato… ho detto (117), ho visto… ho capito (119), Abbiamo incrociato (144), hanno ricevuto (148) / lo ero (26), faceva… facevo (29–30), Le mandavo (36), Lo scrivevamo (32), andavano (35, 56), Avevo paura (56), Era il suo orgoglio (60), Io lo odiavo. Mi sembrava (109), c'era sempre qualcuno (114), non capivo (117), piangeva… ridevamo (121), riparava… mi diceva (134) |
 | 대과거 | io non avevo capito (72), Le avevo promesso (99), qualcuno che lo aveva attaccato (114), non mi aveva protetto. Aveva solo dato tempo (119) |
 | 원과거 | lavorò (60), ci fece imparare (109), Lo scrisse (111, 120), lo misero… Ci restò… Scrisse (120) |
 | 미래·전미래 | Non crolleranno (64), quando sarà architetto…, saprà (74), Quando questa storia finirà, … potrà… dovrà (77), le manderemo (93), Margherita sarà contenta (98), mi ucciderà (99), lo andrò a cercare (136) |

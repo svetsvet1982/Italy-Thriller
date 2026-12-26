@@ -104,7 +104,7 @@
 77. Luca: È il mio lavoro.
 78. Sara: Non lì dentro. Un investitore non prende appunti. Ha qualcuno che li prende per lui. Le tue mani restano ferme. Una sopra l'altra. O una sul bracciolo. Mai una penna.
 79. Luca: E come ricordo tutto?
-80. Sara: (Indicando il colletto della sua camicia) Leo ti preparerà una penna che registra. Nel taschino. Tu non la tocchi mai. Ricordi solo i numeri. Le frasi le ascolteremo dopo.
+80. Sara: (Indicando il taschino della sua camicia) Leo ti preparerà una penna che registra. Nel taschino. Tu non la tocchi mai. Ricordi solo i numeri. Le frasi le ascolteremo dopo.
 81. Luca: (Guardandola, serio) Sara. Quando eri Lisa... come facevi a non dimenticarti chi eri?
 82. Sara: (Si siede di fronte a lui, per la prima volta senza recitare) Hai letto Il fu Mattia Pascal?
 83. Luca: A scuola. Tanti anni fa.
@@ -187,7 +187,7 @@
 144. Davide: «Intervento sul futuro della logistica urbana: Ing. Bruno Castelli, Falco Systems.»
 145. Leo: (Scattando in piedi) Castelli ti ha visto all'Open Day! Ti ha chiamato «dottor Moretti» davanti a tutti!
 146. Elena: (Molto calma) Allora non si va. Ricci è stato chiaro. Se ti riconoscono...
-147. Sara: (Interrompendola, guardando Luca come si guarda un attore prima di uno spettacolo) Castelli l'ha visto per dieci secondi. Da un palco. In una sala con mille persone. Con la barba di tre giorni, la giacca di velluto e la faccia da giornalista.
+147. Sara: (Interrompendola, guardando Luca come si guarda un attore prima di uno spettacolo) Castelli l'ha visto per dieci secondi. Da un palco. Davanti a mille persone. Con la barba di tre giorni, la giacca di velluto e la faccia da giornalista.
 148. Luca: E quindi?
 149. Sara: (Prendendo un paio di occhiali dalla borsa e un rasoio, e posandoli sul tavolo davanti a lui) Quindi Mattia Pascal si taglia la barba e si mette gli occhiali.
 150. Luca: (Guardando il rasoio, poi gli occhiali, poi Sara) E diventa Adriano Meis.

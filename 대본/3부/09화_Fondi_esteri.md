@@ -23,7 +23,7 @@
 8. Tommaso: Pessina era la tua fonte.
 9. Elena: Pessina era la mia fonte. E io sapevo che me li dava per colpire i suoi avversari. Lo sapevo. Ma i documenti erano veri, e la notizia era vera. Mi sono detta che non importava perché me li dava.
 10. Luca: (Lentamente) E il partito di Pessina?
-11. Elena: (Guardando la finestra) Il partito di Pessina aveva gli stessi problemi. Lo sapevo anche quello. Avevo delle voci. Due nomi. Non li verificai mai fino in fondo. Non li cercai abbastanza. (Pausa) Ho detto la settimana scorsa che, se avessi scritto tutto quello che sapevo allora, ci sarebbe finito anche lui. Era vero. Non l'ho scritto.
+11. Elena: (Guardando la finestra) Il partito di Pessina aveva gli stessi problemi. Lo sapevo anche quello. Avevo delle voci. Due nomi. Non li verificai mai fino in fondo. Non li cercai abbastanza. (Pausa) Tre settimane fa ho detto che, se avessi scritto tutto quello che sapevo allora, ci sarebbe finito anche lui. Era vero. Non l'ho scritto.
 12. Sara: Perché?
 13. Elena: Perché una fonte che ti dà documenti veri, tu non la bruci. È la regola. E perché avevo ventisei anni, e un premio, e una carriera che cominciava. (Si gira verso di loro) «Ci siamo fatti dei favori. Tutti e due.» Me l'ha detto al telefono. Ha ragione. Lui mi ha dato una notizia. Io gli ho dato il mio silenzio su di lui.
 14. Leo: (Piano) Ma non è illegale.
@@ -70,7 +70,7 @@
 49. Davide: Non sappiamo se i soldi di Al-Noor vengono davvero da Stormwing. Non sappiamo se Morandini sa che l'associazione è pagata da Dubai. E non sappiamo da dove vengono i soldi di Stormwing.
 50. Ricci: (Al telefono, in vivavoce) E vi dico una cosa che non sapete, dal punto di vista legale. I finanziamenti esteri alla politica, in Italia, non sono vietati del tutto. Ma ci sono regole molto severe per i partiti. Un'associazione «indipendente» che paga sondaggi e messaggi per un candidato... sta in una zona grigia. Molto grigia.
 51. Elena: Grigia, ma non bianca.
-52. Ricci: Grigia. E poi c'è un'altra cosa. Se Falco e Stormwing fanno un'azienda insieme, nel settore dei droni, quella è una tecnologia sensibile. Il governo deve dare il suo via libera. Si chiama potere speciale. Golden power. Il governo può dire di no, o dire di sì con condizioni.
+52. Ricci: Grigia. E poi c'è un'altra cosa. Se Falco e Stormwing fanno un'azienda insieme, nel settore dei droni, quella è una tecnologia sensibile. Il governo deve dare il suo via libera. Si chiamano poteri speciali. Golden power. Il governo può dire di no, o dire di sì con condizioni.
 53. Leo: Quindi qualcuno a Roma deve firmare.
 54. Ricci: Qualcuno a Roma deve firmare. E di solito, prima di firmare, guarda chi c'è dietro.
 55. Luca: E se chi deve firmare è lo stesso partito che sostiene Morandini?
@@ -100,7 +100,7 @@
 ### 3장면 (76–115턴)
 *오후 3시, 산타 마리아 델레 그라치에. 휴대폰을 모두 사물함에 넣고, 20명이 어두운 식당 안으로 들어간다. 레오나르도의 「최후의 만찬」 앞. 엘레나, 루카, 시모네가 맨 뒷줄에 나란히 선다. 모두 속삭인다.*
 
-76. Simone: (Sottovoce, guardando l'affresco) Nove anni che vivo a cinquanta chilometri da qui. Non ero mai entrato.
+76. Simone: (Sottovoce, guardando l'affresco) Trentaquattro anni che vivo a cinquanta chilometri da qui. Non ero mai entrato.
 77. Elena: (Sottovoce) Nemmeno io, per i primi dieci anni a Milano. È così. Le cose vicine non si vedono.
 78. Simone: (Guardando le figure dell'affresco) Il traditore è quello con il sacchetto in mano, no? Giuda.
 79. Luca: Con i trenta denari.
@@ -114,7 +114,7 @@
 87. Elena: (Chiudendo gli occhi un istante)
 88. Simone: E c'era anche un'altra persona, all'aeroporto. Che non aveva viaggiato con noi. Era arrivato da solo. E ripartì con noi.
 89. Luca: Chi?
-90. Simone: Il dottor Pessina. (Pausa) Era la prima volta che lo vedevo. A Dubai. Quattro mesi prima che arrivasse in ufficio.
+90. Simone: Il dottor Pessina. (Pausa) Era la prima volta che lo vedevo. A Dubai. Più di un anno prima che arrivasse in ufficio.
 91. Guida del museo: (Sottovoce, avvicinandosi) Signori, silenzio, per favore. Mancano cinque minuti.
 92. Elena: (Sottovoce, alla guida) Mi scusi.
 93. Simone: (Ancora più piano, quando la guida si allontana) Ho fatto la tesi su Dante, vi ricordate? C'è un verso che quella sera, in albergo, a Dubai, mi è tornato in mente. Non so perché. Me lo sono ripetuto tutta la notte.
@@ -155,7 +155,7 @@
 122. Luca: (Guardando) È lui.
 123. Davide: E la delibera del Comune. Missione istituzionale, quattro giorni. Partecipanti ufficiali: il sindaco, il capo della segreteria, un autista. Tre persone. Pessina non era nella delegazione. Non è nella delibera. Non ha viaggiato con i soldi del Comune.
 124. Tommaso: Ma era all'aeroporto. Al ritorno. Nella foto.
-125. Davide: (Annuendo) E ha preso lo stesso volo. Ho guardato il numero del volo nella delibera. (Pausa) Non posso sapere chi c'era a bordo. Ma è nella foto, all'imbarco, con la delegazione.
+125. Davide: (Annuendo) E forse ha preso lo stesso volo. Ho guardato il numero del volo nella delibera. (Pausa) Non posso sapere chi c'era a bordo. Ma è nella foto, all'imbarco, con la delegazione.
 126. Elena: Allora questo lo possiamo scrivere. Tutto pubblico. La foto del Comune. La delibera. Il logo di Stormwing. Il consiglio di Al-Noor. Il milione e due all'associazione del sondaggio. E le domande a Morandini, a Pessina, a Stormwing e ad Al-Noor.
 127. Luca: E la cena di Dubai?
 128. Elena: La cena di Dubai la sappiamo da Simone. E non credo che Simone l'abbia mai detta a nessun altro. E Simone non esiste. (Pausa) Quindi la cena non esiste. Per adesso.
@@ -208,7 +208,7 @@
 | ⑥ 언어 포인트 | **ostello**: 옛말로 '여인숙, 숙소'. 현대어에서는 *ostello della gioventù*(유스호스텔)로 남아 있다. |
 | | **nocchiere**: '조타수, 키잡이'(현대어 *timoniere*). **sanza** = *senza*(옛 형태). |
 | | **serva / servo**: 하인. *servile*(비굴한), *servitù*(예속, 하인들), *servizio*(서비스)와 같은 뿌리다. |
-| | 자금·법률 어휘: *finanziamento estero*(해외 자금, 50턴), *zona grigia*(회색 지대, 50턴), *golden power / potere speciale*(정부의 외국인 투자 거부·조건부 승인권, 52턴), *via libera*(허가, 52턴), *missione istituzionale*(공식 출장, 82턴), *delibera*(의결서, 107턴), *delegazione*(대표단, 123턴), *payload*(탑재물, 39턴). |
+| | 자금·법률 어휘: *finanziamento estero*(해외 자금, 50턴), *zona grigia*(회색 지대, 50턴), *golden power / poteri speciali*(정부의 외국인 투자 거부·조건부 승인권, 52턴), *via libera*(허가, 52턴), *missione istituzionale*(공식 출장, 82턴), *delibera*(의결서, 107턴), *delegazione*(대표단, 123턴), *payload*(탑재물, 39턴). |
 | | 함께 배우는 표현: *fare i furbi*(꾀를 부리다, 28턴), *Era ora!*(진작 그랬어야지, 24–25턴), *un passo alla volta*(한 걸음씩, 57턴), *fare fretta*(재촉하다, 114턴). |
 
 ---
@@ -217,7 +217,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | mi ha detto (3, 13), l'hai sentita (3), sono salita… sono scesa (5), Mi sono detta (9), Ho detto (11), Non l'ho scritto (11), Mi hai insegnato (23), hai sbagliato (24), ha trovato (25), Ho guardato (26, 125), è stata creata (28), Hanno fatto (28), Ho letto (80), mi è tornato (93), Me lo sono ripetuto (93), ha pagato… Le ha pubblicate (107), Nessuno ha mai guardato (109), L'ho confrontato… Ho confrontato (118, 120), ha preso (125), Hai detto (132, 135) / faceva concorrenza (7), sapevo… me li dava (9), aveva gli stessi problemi… Avevo delle voci (11), Era ancora sindaco (82), Ero con lui (82), Non era nel programma (84), aveva in mano (86), Era la prima volta che lo vedevo (90), voleva riparare… stava diventando (99), non trovava (112), Che gli faceva fretta (114), Era una foto (109) |
+| 근과거·반과거 | mi ha detto (3, 13), l'hai sentita (3), sono salita… sono scesa (5), Mi sono detta (9), Ho detto (11), Non l'ho scritto (11), Mi hai insegnato (23), hai sbagliato (24), ha trovato (25), Ho guardato (26, 125), è stata creata (28), Hanno fatto (28), Ho letto (80), mi è tornato (93), Me lo sono ripetuto (93), ha pagato… Le ha pubblicate (107), Nessuno ha mai guardato (109), L'ho confrontato… Ho confrontato (118, 120), ha preso (125), ha detto (132), L'hai detto (135) / faceva concorrenza (7), sapevo… me li dava (9), aveva gli stessi problemi… Avevo delle voci (11), Era ancora sindaco (82), Ero con lui (82), Non era nel programma (84), aveva in mano (86), Era la prima volta che lo vedevo (90), voleva riparare… stava diventando (99), non trovava (112), Che gli faceva fretta (114), Era una foto (109) |
 | 대과거 | non l'avevo mai visto (84), Che non aveva viaggiato… Era arrivato (88), Non ero mai entrato (76), Nessuno l'aveva mai guardata (138) |
 | 원과거 | me li diede… li verificai… li pubblicai… finì… vinsi (7), Non li verificai… Non li cercai (11), andò (82), organizzai (82), ci fu… non fui invitato… Mi dissero… tornò… Mi disse (84), ripartì (88), Leonardo lo dipinse… ci mise (112), la trovò?… usò (113–114) |
 | 미래·전미래 | Pessina userà questa storia (15), un presidente della Regione amico potrà dire (62), Pubblichiamo giovedì (137, 현재로 미래) |
@@ -225,4 +225,4 @@
 | 접속법 4시제 | (현재) voglio che la sappiate (15), che nessuno sappia chi è (148) / (과거) non credo che Simone l'abbia mai detta (128) / (반과거) perché li pubblicassi (7), Se tu dovessi scegliere (19), Prima che arrivasse (90), Se lo dicessi (103) / (대과거) se avessi scritto (11) |
 | 가정문 | 1형: Se Falco e Stormwing fanno un'azienda…, quella è (52), E se chi deve firmare è…? — Allora avete (55–56) / 2형: Se tu dovessi scegliere…, chi lasceresti fuori? (19), Se lo dicessi a un magistrato, domani Carlo saprebbe (103) / 3형: se avessi scritto…, ci sarebbe finito anche lui (11) / 혼합: se vinceva lui, sarebbe diventata serva (99, 구어의 반과거 가정) |
 | 명령법 | tu: vieni (66) / Lei: Mi scusi (92) / voi: Guardate (37), silenzio, per favore (91) / 부정 명령: non fermateci (62) / noi: Lavoriamo (25) |
-| 기타 | 수동태 è stata creata (28), non fui invitato (84) / si 구문 Le cose vicine non si vedono (77), si fanno la guerra (95), si riconoscono (95), Si chiama potere speciale (52) / 제룬디오 Smettendo (2), Guardando (11, 61, 76, 99, 133), Alzando (19), Ridendo (25), Riprendendosi… girando (26), Indicando (30), Leggendo (35, 138), cercando (37, 58), Scrivendo… tracciando (43), Fermandosi (57), Prendendo (64, 137), avvicinandosi (91), Recitando (97), traducendo (98), Scuotendo (101), Girandosi (112), Ingrandendo (116), Spostando (120), Annuendo (125, 136) / 간접화법 Mi dissero di restare in albergo (84), Mi disse: «…» (84), Dicono che non trovava una faccia (112), Dice che Dubai è il lavandino (147) / 결합대명사 me li diede (7), me li dava (9), Me l'ha detto (13), me lo permettete (22), Me lo sono ripetuto (93) |
+| 기타 | 수동태 è stata creata (28), non fui invitato (84) / si 구문 Le cose vicine non si vedono (77), si fanno la guerra (95), si riconoscono (95), Si chiamano poteri speciali (52) / 제룬디오 Smettendo (2), Guardando (11, 61, 76, 99, 133), Alzando (19), Ridendo (25), Riprendendosi… girando (26), Indicando (30), Leggendo (35, 138), cercando (37, 58), Scrivendo… tracciando (43), Fermandosi (57), Prendendo (64, 137), avvicinandosi (91), Recitando (97), traducendo (98), Scuotendo (101), Girandosi (112), Ingrandendo (116), Spostando (120), Annuendo (125, 136) / 간접화법 Mi dissero di restare in albergo (84), Mi disse: «…» (84), Dicono che non trovava una faccia (112), Dice che Dubai è il lavandino (147) / 결합대명사 me li diede (7), me li dava (9), Me l'ha detto (13), me lo permettete (22), Me lo sono ripetuto (93) |

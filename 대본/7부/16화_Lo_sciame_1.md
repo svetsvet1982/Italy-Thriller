@@ -109,7 +109,7 @@
 74. Franco: (Piano, verso il microfono) Buonasera a tutti. (Pausa) Sono il padre. (Pausa) Porto i panini. (Pausa) Non dico niente.
 75. Elena: (Con un sorriso nella voce) Buonasera, signor Franco. (Pausa) Benvenuto nella torre.
 76. Sara: (Accanto a Leo, piano) Davide. (Pausa) I voli?
-77. Davide: (Guardando lo schermo) Redazione. (Pausa) Venti e trentadue. (Pausa) Traffico normale su Linate e Malpensa. (Pausa) Nessun avviso ai piloti nuovo. (Pausa) Su Bassana niente. (Pausa) Ovviamente niente. (Pausa) È una base militare. (Pausa) I loro voli non li vediamo.
+77. Davide: (Guardando lo schermo) Redazione. (Pausa) Venti e trentadue. (Pausa) Traffico normale su Linate e Malpensa. (Pausa) Nessun nuovo avviso ai piloti. (Pausa) Su Bassana niente. (Pausa) Ovviamente niente. (Pausa) È una base militare. (Pausa) I loro voli non li vediamo.
 78. Luca: (In macchina, con il telefono) Provinciale. (Pausa) I social? (Pausa) Il gruppo di Bassana?
 79. Matteo: (Dalla redazione) Redazione. (Pausa) «Sei di Bassana se...» (Pausa) Ultimo post: un gatto smarrito. (Pausa) Si chiama Briciola. (Pausa) È rosso.
 80. Tommaso: (Con un mezzo sorriso) Se lo vediamo, lo segnaliamo.
@@ -159,7 +159,7 @@
 118. Davide: (Già scrivendo) Lo diciamo alla Fabbri?
 119. Elena: (Dopo un momento) Lo sa già. (Pausa) Se è stata brava, li sta già seguendo. (Pausa) Ma mandale la foto. (Pausa) Adesso. (Pausa) Quando l'avrà ricevuta, forse ci dirà qualcosa.
 120. Davide: (Premendo «invio») Mandata.
-121. Tommaso: (Provinciale) Vanno verso ovest della base. (Pausa) Verso i campi. (Pausa) Dove la signora Ghidini vedeva arrivare le luci. (Pausa) I campi della Bonfanti.
+121. Tommaso: (Provinciale) Vanno a ovest della base. (Pausa) Verso i campi. (Pausa) Dove la signora Ghidini vedeva arrivare le luci. (Pausa) I campi della Bonfanti.
 122. Ernesta: (Al telefono, dal suo balcone, piano) Ho visto passare un pullmino. (Pausa) Sulla strada dei campi. (Pausa) Senza fari. (Pausa) Come quella sera di giugno.
 123. Luca: (Piano) Signora Ghidini. (Pausa) Resti sul balcone. (Pausa) Non scenda.
 124. Ernesta: (Con calma) Non scendo. (Pausa) Ho settantaquattro anni. (Pausa) Scendo solo per il medico. (Pausa) E per il funerale degli altri.
@@ -232,5 +232,5 @@
 | 조건법 현재·과거 | diventerebbe… vedrebbe… lo farebbe annullare (3), non sarebbe… Sarebbe (4), Vorrei (33), lo faresti (50) / ti avremmo bocciato (109) |
 | 접속법 4시제 | (현재) che possa capitare (4), Senza che se ne accorgano (60, 92) / (과거) Spero che… l'abbia visto (117) / (반과거) Se lo facesse (3), Come se uno solo tenesse (143) / (대과거) Se non fossi tornato (109) |
 | 가정문 | 1형: se qualcuno di voi si avvicina…, lo faccio fermare (10), Se lo fa, ha un motivo (42), Se non lo faccio io, lo fa un altro (58), Se lo vediamo, lo segnaliamo (80), Se è stata brava, li sta già seguendo (119), se il primo pilota sbaglia, lo sciame sbaglia (97), Se sbaglia la curva, cadono (98) / 2형: Se lo facesse, diventerebbe (3) / 3형: Se non fossi tornato, ti avremmo bocciato (109) |
-| 명령법 | tu: Non chiedermelo (52), Non farlo (57), Mangia (126), Sbaglia (148), mandale (119), Scrivi… non pubblicare (142), Dormici (87) / Lei: Lo saluti (35), Resti… Non scenda (123) / voi: Mi sentite? (63) |
+| 명령법 | tu: Non chiedermelo (52), Non farlo (57), Mangia (126), Sbaglia (148), mandale (119), Scrivi… non pubblicare (142), Dormici (87) / Lei: Lo saluti (35), Resti… Non scenda (123) / voi: — |
 | 기타 | si 구문 Si fotografa (20), si parlava (47), Si chiamava (107), si alzano (139), si muovono (143, 145), si stacca (150) / 제룬디오 Annuendo (4, 7, 18, 21, 25, 28, 41, 66, 95), Andando, scrivendo (15), Indicando (17, 19, 22), Ridendo (11, 110), Chiudendo, guardando (37), Togliendosi (38, 104), Guardando (42, 69, 71, 77, 87, 88, 92, 115, 125, 133, 136–137, 148), Girandosi (46, 99), Mettendosi (47), continuando (48, 114), Interrompendolo (52), Girando (54), smettendo (56), Alzandosi, pulendosi (60), andando (62), Posando (72), raddrizzandosi (113, 131), Abbassando (116), scrivendo (118, 141), Premendo (120), strofinandosi (104), Scuotendo (106), contando (134, 139), scendendo… andando (136–137), Alzandosi (144) / 간접화법 La signora Mainardi… dice cose precise (1), Il giornalista mi ha detto di chiamare (83), Ha detto che è una dimostrazione… E che lui è il primo pilota. E che sa sbagliare (92), Mio marito diceva: … (85) / 결합대명사 dirglielo (3), Glielo dirò (36), chiedermelo (52), se ne accorgano (60), ce lo porta (89), te lo spiego (97), mandale (119), Dormici (87) |

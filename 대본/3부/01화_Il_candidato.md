@@ -17,7 +17,7 @@
 2. Leo: (Sbadigliando) Io di politica non so niente. L'ultima volta che ho votato è stato... mai.
 3. Elena: Allora oggi impari. Lezione numero uno. In Lombardia il presidente della Regione si elegge direttamente. Un solo turno. Chi prende un voto in più degli altri, vince. Niente ballottaggio.
 4. Davide: E il premio di maggioranza.
-5. Elena: Esatto. Chi vince il presidente, si porta dietro anche la maggioranza dei seggi in consiglio. Quindi non si sceglie solo un uomo. Si sceglie chi governerà la sanità, i trasporti, i fondi europei per cinque anni.
+5. Elena: Esatto. Chi vince la presidenza si porta dietro anche la maggioranza dei seggi in consiglio. Quindi non si sceglie solo un uomo. Si sceglie chi governerà la sanità, i trasporti, i fondi europei per cinque anni.
 6. Sara: E i quaranta milioni per i droni.
 7. Elena: E i quaranta milioni per i droni. (Si gira verso la lavagna) Nel fine settimana si sono presentati tre candidati. Tre. In quarantotto ore. Come se fossero già pronti nel cassetto.
 8. Tommaso: Lo erano.
@@ -35,7 +35,7 @@
 20. Elena: Nessuno. È proprio quello che intendevo.
 21. Luca: Stamattina alle dieci Morandini presenta la candidatura. In una vecchia fabbrica a Sesto San Giovanni. Stampa ammessa.
 22. Elena: Ci vado io. Con te, Luca.
-23. Davide: Tu? Di persona? Non mandi mai te stessa alle conferenze stampa.
+23. Davide: Tu? Di persona? Tu alle conferenze stampa non vai mai.
 24. Elena: Questa volta sì. (Prende il cappotto) Vent'anni di politica a Roma, Davide. I candidati li so leggere dalla prima frase. E voglio vedere chi sta in prima fila.
 25. Tommaso: E la scorta di Luca?
 26. Luca: Viene anche lei. Alla politica fa bene vedere che i giornalisti hanno la scorta.
@@ -186,7 +186,7 @@
 147. Pessina: Non ho niente da dirle, dottoressa. Volevo solo salutarla. E ricordarle una cosa che lei sa meglio di me. Nel duemilacinque, a Roma, ci siamo fatti dei favori. Tutti e due.
 148. Elena: (Dopo un silenzio lunghissimo) Buonanotte.
 149. Pessina: Buonanotte, Elena. Voltiamo pagina. (Chiude)
-150. Elena: (Posando il telefono sul davanzale, guardando la finestra della stanza di Bianca, poi la lavagnetta del frigo, dove qualcuno ha scritto con un magnete «D-59») Ha già cominciato.
+150. Elena: (Posando il telefono sul davanzale, guardando la finestra della stanza di Bianca, poi la lavagnetta del frigo, dove qualcuno ha composto con le lettere magnetiche «D-59») Ha già cominciato.
 
 ---
 
@@ -203,10 +203,10 @@
 | ⑤ 이 화에서의 맥락 | **36턴, 출마 선언장** / **86–98턴, 편집국** / **126–130턴, 옥상.** |
 | | 누가, 어떻게: 옛 제철소에서 소매를 걷은 새 얼굴 모란디니가 "페이지를 넘기자(Voltiamo pagina)"고 외치는 순간, 엘레나가 혼잣말로 탄크레디의 문장 앞부분을 읊는다. 무대 위는 '변화'인데, 맨 앞줄에는 Fondazione Lumen과 경기장 컨소시엄의 감사인 페시나가 회계책임자로 앉아 있다. 편집국에서 엘레나는 레오에게 소설을 원과거로 들려주고 결론짓는다. "모든 것이 바뀐다. 아무것도 바뀌지 않도록." |
 | | 신중함: 엘레나는 모란디니를 단정하지 않는다. "모란디니가 탄크레디일 수도 있고, 벽에 걸린 탄크레디의 초상화일 뿐이고 누군가 그걸 이용하는 것일 수도 있다."(98턴) 선거 기간에는 모든 후보를 똑같이 다룬다는 원칙(18턴)과 함께 3부의 보도 태도를 정한다. |
-| | 마지막 반전: 밤에 페시나가 전화해 2005년 로마를 꺼낸다. "그때 우리는 서로 신세를 졌죠. 둘 다." 그리고 엘레나의 말투를 흉내 내듯 "Voltiamo pagina"로 끊는다. 엘레나의 과거는 8부 18화 「엘레나의 비밀」로 이어지는 복선이다. |
+| | 마지막 반전: 밤에 페시나가 전화해 2005년 로마를 꺼낸다. "그때 우리는 서로 신세를 졌죠. 둘 다." 그리고 모란디니의 구호를 흉내 내듯 "Voltiamo pagina"로 끊는다. 엘레나의 과거는 8부 18화 「엘레나의 비밀」로 이어지는 복선이다. |
 | ⑥ 언어 포인트 | **rimanga / cambi**: *volere che* + 접속법 현재(*rimanga*), *bisogna che* + 접속법 현재(*cambi*). '원하다', '~해야 한다'는 표현 뒤의 *che*절은 접속법을 쓴다. *Voglio che tu venga*, *Bisogna che tu parta*. |
 | | **gattopardo / gattopardesco**: 원래는 서벌(아프리카 살쾡이)을 뜻하는데, 소설 덕분에 '겉만 바꾸는 보수주의자'라는 뜻을 얻었다. *Una riforma gattopardesca*(겉만 바꾼 개혁). |
-| | 선거 어휘: *eleggere direttamente*(직선하다, 3턴), *turno unico / ballottaggio*(단일 투표 / 결선 투표, 3턴), *premio di maggioranza*(다수당 보너스, 4–5턴), *lista civica*(시민 명부, 13턴), *candidato di testimonianza*(상징적 후보, 11턴), *tesoriere*(회계책임자), *revisore dei conti / sindaco effettivo*(회계 감사 / 정감사, 78–80턴), *voltare pagina*(새 출발을 하다). |
+| | 선거 어휘: *eleggere direttamente*(직선하다, 3턴), *turno unico / ballottaggio*(단일 투표 / 결선 투표, 3턴), *premio di maggioranza*(다수당 보너스, 4–5턴), *lista civica*(시민 후보 명단, 13턴), *candidato di testimonianza*(상징적 후보, 11턴), *tesoriere*(회계책임자), *revisore dei conti / sindaco effettivo*(회계 감사 / 정감사, 78–80턴), *voltare pagina*(새 출발을 하다). |
 | | 함께 배우는 표현: *nuovo di zecca*(갓 만든, 13턴), *non sono il Papa*(교황도 아닌데, 32턴, 겸손한 농담), *la porta è aperta*(문은 열려 있다, 52턴), *farsi dei favori*(서로 신세를 지다, 147턴). |
 
 ---
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | ho votato (2), si sono presentati (7), l'ha scritto (16), Ho scelto (34), ho riparato (39), ha accettato (44), Ha risposto (62), ha scritto (66), ho sentito (75), hai detto (85, 113), Ho visto (87), hai visto… non hai detto… Hai aspettato (115), Ho imparato (117), Ho saputo (143), L'ha scritto (145), ci siamo fatti (147) / lavoravano (34), Lo erano (8), prometteva (42), aveva… avevo (73), scrivevo… Era il vice (102), Era gentile… Mi spiegava (104), non finiva mai (104), vedeva (90), stava crollando (90), Lo avevo (139) |
+| 근과거·반과거 | ho votato (2), si sono presentati (7), l'ha scritto (16), Ho scelto (34), ho riparato (39), ha accettato (44), Ha risposto (62), ha scritto (66), ho sentito (75), hai detto (85, 113), Ho visto (87), hai visto… non hai detto… Hai aspettato (115), Ho imparato (117), Ho saputo (143), L'ha scritto (145), ci siamo fatti (147) / lavoravano (34), Lo erano (8), prometteva (42), aveva (73), avevo… scrivevo… era il vice (102), Era gentile… Mi spiegava (104), non finiva mai (104), vedeva (90), stava crollando (90), Lo avevo (139) |
 | 대과거 | Nessun editore lo aveva voluto (88), Tancredi aveva capito (94), aveva preparato (58) |
 | 원과거 | la fabbrica chiuse… sembrò (34), Lo scrisse… Uscì (88), Garibaldi sbarcò (90), fece? Andò… gli disse (92), pensò (94), Lo intervistai (104) |
 | 미래·전미래 | governerà (5), sarà pubblicato (47), Lo vedremo (49), vorrà (52), Non lo sarà mai (59), farà parte (60), potranno (61), guarderemo (98), Lo faremo (107), lo pubblicherò (146) |

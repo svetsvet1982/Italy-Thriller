@@ -73,7 +73,7 @@
 52. Elena: E se non la accetto?
 53. Ivana: Se non la accetti, lui non viene. Dice che è «un tribunale mediatico». E io ho novanta minuti con un candidato solo e una sedia vuota.
 54. Elena: (Guardandola) E tu cosa vuoi?
-55. Ivana: (Bevendo il caffè) Io voglio il dibattito. Ho venduto gli spazi pubblicitari. Ho un editore che mi chiama tre volte al giorno. (Pausa) Ma più di tutto voglio che, fra dieci anni, quando qualcuno guarderà la registrazione, non pensi che Antenna Lombarda abbia fatto da tappeto a un candidato.
+55. Ivana: (Bevendo il caffè) Io voglio il dibattito. Ho venduto gli spazi pubblicitari. Ho un editore che mi chiama tre volte al giorno. (Pausa) Ma più di tutto voglio che, fra dieci anni, quando qualcuno guarderà la registrazione, non pensi che Antenna Lombarda abbia fatto da zerbino a un candidato.
 56. Elena: Allora scriviamo i patti. Chiari. Adesso. E li mandiamo a tutti e due.
 57. Ivana: (Prendendo una penna) Detta.
 58. Elena: (Dettando) «Le domande possono riguardare qualsiasi fatto pubblicato da testate giornalistiche, incluse le inchieste in corso. I giornalisti non potranno citare atti coperti da segreto istruttorio. I candidati potranno rifiutarsi di rispondere a una domanda. Il rifiuto sarà annunciato in diretta.»
@@ -121,7 +121,7 @@
 94. Luca: (Dopo un momento) Signora Bossi. Possiamo fotografare la scheda?
 95. Teresa: Potete. È un archivio pubblico. (Pausa) Ma scrivete bene la storia di Angela. Non scrivete soltanto quella del figlio. (Pausa) Era una ragazza di quindici anni che filava di notte. E l'hanno buttata fuori per aver chiesto quello che le spettava. Se fosse nata trent'anni dopo, sarebbe diventata sindacalista. O sindaca.
 96. Leo: (Fotografando la scheda, con cura) La scriveremo.
-97. Teresa: E un'altra cosa. (Rimettendo il registro sullo scaffale) Quando l'ho visto toccare quella riga rossa... ho avuto pena per lui. Un uomo vecchio, ricco, con un bastone d'argento. Che piangeva senza lacrime davanti a una scheda.
+97. Teresa: E un'altra cosa. (Rimettendo il registro sullo scaffale) Quando l'ho visto toccare quella riga rossa... ho avuto pena per lui. Un uomo vecchio, ricco, con un bastone dal pomo d'argento. Che piangeva senza lacrime davanti a una scheda.
 98. Luca: E adesso?
 99. Teresa: Adesso ho meno pena. (Pausa) Se ha comprato il cotonificio per vendicare sua madre, va bene. Ma se per farlo ha tolto la terra ad altre venti vecchie come lei... allora non ha vendicato sua madre. Ha fatto lo stesso mestiere dei Borsani.
 100. Leo: (Piano, a Luca) Questa la mettiamo alla fine del pezzo.
@@ -152,12 +152,12 @@
 119. Elena: (Dopo un lungo silenzio) Matteo.
 120. Luca: (Spegnendo il registratore) Lo sa. L'ha sempre saputo, forse. E adesso vuole che noi sappiamo che lo sa.
 121. Davide: (Pallido) Perché?
-122. Elena: Perché un infiltrato che sa di essere scoperto non è più un infiltrato. È un ostaggio. (Prendendo il telefono) Lo tiriamo fuori. Stasera.
+122. Elena: Perché un infiltrato che sa di essere stato scoperto non è più un infiltrato. È un ostaggio. (Prendendo il telefono) Lo tiriamo fuori. Stasera.
 123. Leo: Elena. Aspetta. (Pausa) Se lo tiriamo fuori stasera, Pessina capisce che abbiamo avuto paura. E Matteo perde l'ultimo accesso. Il libro mastro. Quello scritto a mano.
 124. Elena: Il libro mastro non vale la sicurezza di un ragazzo di ventiquattro anni.
 125. Leo: Lo so. (Pausa) Ma decidiamo con lui. Non per lui. Sei stata tu a dirlo, il primo giorno. «Il ragazzo decide.»
 126. Elena: (Dopo un momento) Hai ragione. (Pausa) Lo chiamiamo. Con la parola d'ordine. E decidiamo con lui.
-127. Ricci: (Dall'altra parte del telefono, che Elena ha chiamato nel frattempo) Sala. Sento la sua voce. Cosa c'è?
+127. Ricci: (Dall'altra parte del telefono, che Elena ha chiamato nel frattempo) Sala. Ti sento dalla voce. Cosa c'è?
 128. Elena: Pessina sa di Matteo. Ce l'ha detto lui. Registrato.
 129. Ricci: (Subito serio) Allora le regole cambiano. Da adesso Matteo non tocca più niente. Non fotografa. Non copia. Non prende appunti. Se domani gli chiedono qualcosa, risponde «non lo so». E se gli chiedono chi è... dice la verità ed esce. Come avevamo deciso.
 130. Elena: Come avevamo deciso.
@@ -176,13 +176,13 @@
 137. Elena: (Leggendo ad alta voce) «Focaccia ricevuta. Sto bene. Sono a casa. Non posso parlare, il mio coinquilino dorme.»
 138. Luca: Coinquilino?
 139. Leo: Ha un coinquilino. Uno di Bergamo. Studia ingegneria.
-140. Elena: (Scrivendo) «Pessina sa. Ce l'ha fatto capire. Domani non vai in sede. Ci vediamo alle otto. Dal solito posto.»
+140. Elena: (Scrivendo) «Pessina sa. Ce l'ha fatto capire. Domani non vai in sede. Ci vediamo alle otto. Al solito posto.»
 141. Davide: (Aspettando la risposta) Scrive. Cancella. Scrive.
 142. Elena: (Leggendo) «Lo so che sa. Lo so da oggi pomeriggio.»
 143. Luca: Da oggi pomeriggio?
 144. Elena: (Continuando a leggere, la voce che si abbassa) «Alle cinque mi ha chiamato nel suo ufficio. C'era anche l'uomo del polsino. Sul tavolo c'era una cartellina. Dentro c'erano le mie foto. Io che entro in redazione. Io che esco con Leo. Mia nonna a Genova, davanti a casa sua.»
 145. Leo: (In piedi) Sua nonna.
-146. Elena: (Leggendo) «Pessina mi ha detto: Matteo, non preoccuparti. Non ti succederà niente. Hai lavorato bene. Hai scritto bene i nomi nel libro. Adesso ti chiedo solo un ultimo favore. Domani, a mezzogiorno, vieni in sede. E porti con te il tuo telefono. Quello vero.»
+146. Elena: (Leggendo) «Pessina mi ha detto: Matteo, non preoccuparti. Non ti succederà niente. Hai lavorato bene. Hai scritto bene i nomi nel libro. Adesso ti chiedo solo un ultimo favore. Domani, a mezzogiorno, vieni in sede. E porta con te il tuo telefono. Quello vero.»
 147. Davide: (Piano) Vogliono il suo telefono.
 148. Luca: Vogliono le nostre chat. I nostri nomi. Le nostre fonti. Simone. Noemi. Tutti.
 149. Elena: (Scrivendo, con le mani ferme) «Il telefono lo distruggi stanotte. Adesso. E alle otto sei qui. Ti veniamo a prendere noi.» (Inviando) (Pausa) Leo. Prendi la macchina di Tommaso.
@@ -218,7 +218,7 @@
 | 원과거 | la fabbrica chiuse… portarono (66), Mia madre entrò (72), ne licenziarono dodici (74), Cosa successe dopo? (79), Alcune trovarono… andarono (80), Borsani morì… La chiusero… lo lasciarono (85) |
 | 미래·전미래 | scriveranno (11), avremo sbagliato (18, 전미래), Ti piaceranno (39), Sarà l'unico confronto (33), Risponderò (49), guarderà (55), non potranno… potranno… sarà annunciato (58), capiranno (62), li verificheremo (105, 113), lo scriverò (111), li pubblicheremo… uscirà quando sarà verificato (113), Non ce ne sarà un secondo (115), Non ti succederà niente (146), La scriveremo (96) |
 | 조건법 현재·과거 | ne scriveremmo (14), non sarebbe… Sarebbe… risponderebbe (50), ve li darei (106), comincerei (118) / sarebbe diventata (95) |
-| 접속법 4시제 | (현재) Che i lettori leggano… e decidano (16), Vogliono che le domande le faccia (26), Che nessuna domanda riguardi (45), voglio che… non pensi (55), Che il pezzo su Pagnano aspetti (108), vuole che noi sappiamo (120) / (과거) non pensi che Antenna Lombarda abbia fatto da tappeto (55), Che Pessina ve l'abbia detto (131) / (반과거) Se domani Arnaboldi avesse (14), Se accettassi (50), chiedevano che il turno… fosse pagato (74), Volevano che qualcuno se ne ricordasse (66), Ho pensato che parlasse… penso che parlasse (93), se fossi in lei (118) / (대과거) Se fosse nata trent'anni dopo (95) |
+| 접속법 4시제 | (현재) Che i lettori leggano… e decidano (16), Vogliono che le domande le faccia (26), Che nessuna domanda riguardi (45), voglio che… non pensi (55), Che il pezzo su Pagnano aspetti (108), vuole che noi sappiamo (120) / (과거) non pensi che Antenna Lombarda abbia fatto da zerbino (55), Che Pessina ve l'abbia detto (131) / (반과거) Se domani Arnaboldi avesse (14), Se accettassi (50), chiedevano che il turno… fosse pagato (74), Volevano che qualcuno se ne ricordasse (66), Ho pensato che parlasse… penso che parlasse (93), se fossi in lei (118) / (대과거) Se fosse nata trent'anni dopo (95) |
 | 가정문 | 1형: E se i lettori decidono…? — Allora avremo sbagliato (17–18), E se non la accetto? — Se non la accetti, lui non viene (52–53), Se non vuole rispondere, è un suo diritto (60), Se non viene, mettete (62), Se ha documenti, li mandi (105), Se sono veri, li pubblicheremo (113), Se lo tiriamo fuori…, Pessina capisce (123), se gli chiedono…, risponde (129) / 2형: Se domani Arnaboldi avesse…, ne scriveremmo (14), Se accettassi…, il dibattito non sarebbe (50), se fossi in lei, comincerei (118) / 3형: Se fosse nata trent'anni dopo, sarebbe diventata sindacalista (95) |
-| 명령법 | tu: Detta (57), Aspetta (123), Prendi (149), non preoccuparti… vieni… porti (146, 직접화법 안) / voi: mettete la sedia vuota (62), scrivete bene… Non scrivete (95), Fatemi (49) / Lei: Registri (102), li mandi (105, 113), Ascolti (113), Controlli (116) |
+| 명령법 | tu: Detta (57), Aspetta (123), Prendi (149), non preoccuparti… vieni… porta (146, 직접화법 안) / voi: mettete la sedia vuota (62), scrivete bene… Non scrivete (95), Fatemi (49) / Lei: Registri (102), li mandi (105, 113), Ascolti (113), Controlli (116) |
 | 기타 | 수동태 sarà annunciato (58), sarà verificato (113), vengono mostrate (39), fosse pagato (74), esposto archiviato (11) / si 구문 si chiama par condicio (21), si fanno per telefono (116) / 제룬디오 Posando (1, 46), Leggendo (2, 39, 42, 137, 142, 146), Aprendo (4), Digitando (6), Sedendosi (9, 33), Sorridendo (13, 59, 68), Uscendo (23), Versando (31), Ridendo (36, 63), Prendendo (39, 57, 122, 150), Bevendo (55), Dettando (58), Scrivendo (59, 140, 149), Firmando… porgendoglielo (65), Soffiando (66), Sfogliando (70), Trovando (70), Continuando (72, 144), Girando (76), Guardandolo (78), Chiudendo (83), Andando (91), guardandovi (93), Fotografando (96), Rimettendo (97), Mettendo… accendendo (101), Guardando (109, 115, 136), Spegnendo (120), Aspettando (141), Inviando (149) / 간접화법 Dicono che… avete pubblicato… E che questo «altera» (3), Mi ha chiesto se potevo fargliene una fotocopia (89) / 결합대명사 L'ho già sentita (13), Me lo ricordo (74), se ne ricordasse (66), fargliene… Gliel'ho fatta (89), ve li darei (106), Ce l'ha detto (128), ve l'abbia detto (131), Me lo segno (135), Ce l'ha fatto capire (140), porgendoglielo (65) |

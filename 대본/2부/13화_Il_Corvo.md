@@ -122,12 +122,12 @@
 95. Davide: (Abbassando le mani dalla tastiera) Hai ragione.
 96. Elena: Abbiamo una cosa vera: una società in cui c'era un'assistente del Consiglio regionale ha venduto alla fiduciaria la quota che il Corvo dice pagata da un conto personale. Il resto lo scopriremo dai documenti pubblici del Consiglio. Chi ha assunto quella ragazza. Per quale gruppo lavora. Sono atti pubblici, i contratti degli assistenti.
 97. Luca: Lo fai tu?
-98. Elena: Lo faccio io. Ho fatto vent'anni di politica a Roma. Gli assistenti parlamentari li conosco. So dove cercare i contratti. E so che quando un consigliere mette la sua assistente come socia di una società, lo fa perché si fida di lei più che di sua moglie.
+98. Elena: Lo faccio io. Ho seguito la politica a Roma per vent'anni. Gli assistenti parlamentari li conosco. So dove cercare i contratti. E so che quando un consigliere mette la sua assistente come socia di una società, lo fa perché si fida di lei più che di sua moglie.
 99. Sara: (Ridendo amaramente) O perché sua moglie non firmerebbe.
 100. Elena: (Sorride appena) Anche.
 101. Leo: Quanto ci vuole?
 102. Elena: Una settimana. Forse due. Il Consiglio pubblica i contratti, ma li mette in posti dove nessuno li trova. (Pausa) E nel frattempo, nessuno di voi dice una parola su questa pista. A nessuno. Né al telefono, né in un bar, né a vostra madre.
-103. Davide: La mia madre parla con la signora Pina ogni sera. Si sono conosciute al telefono.
+103. Davide: Mia madre parla con la signora Pina ogni sera. Si sono conosciute al telefono.
 104. Tommaso: Allora meno che mai a tua madre.
 105. Luca: (Guardando la lettera stampata sulla lavagna) E il Corvo? Lo lasciamo lì?
 106. Elena: Lo lasciamo lì. Non gli rispondiamo. Ma lo teniamo d'occhio. (Prende un pennarello e scrive accanto alla mail, in alto, una parola sola) Il Corvo.
@@ -157,7 +157,7 @@
 124. Luca: Per un momento, un momento solo, ho pensato di dirgli la verità. Di dirgli: «Sì, sono Luca Moretti. E lei è un uomo che fa volare droni su un terreno pubblico per un euro all'anno.»
 125. Sara: (Seria) E perché non l'hai fatto?
 126. Luca: Perché mi sono ricordato di Ricci. E del ragazzo di Tommaso. E di te, nella curva, con il dottore che ti fotografava.
-127. Sara: (Guardandolo a lungo) Hai sentito la maschera piacerti.
+127. Sara: (Guardandolo a lungo) La maschera ti è piaciuta.
 128. Luca: Per un secondo. Avere davanti uno come Castelli, e lui che non sa chi sei. È una specie di potere.
 129. Sara: È il potere più pericoloso del mondo. (Pausa) Ti sei lavato la faccia tre volte, quella sera?
 130. Luca: Due.
@@ -215,7 +215,7 @@
 
 | 범주 | 예문 (턴) |
 |---|---|
-| 근과거·반과거 | Arrivata stanotte (3), le ho scritto (5), è partito (7), ha ricevuto (9), è successo (18), è andato (63), Ho trovato l'atto (70), ha venduto (96), Ho fatto vent'anni (98), Ho smesso (111), mi ha chiesto (122), ho pensato (124), mi sono ricordato (126), Hai sentito (127), è arrivata (137), Avete trovato (141) / Erano gli uomini (32), Accusavano (34), Le lettere arrivavano… non si trovava (38), che usciva (71), possedeva (85), aveva un padre che gli leggeva (116), mi fotografava (126), le stavano bene (147), Era pulito (144) |
+| 근과거·반과거 | Arrivata stanotte (3), le ho scritto (5), è partito (7), ha ricevuto (9), è successo (18), è andato (63), Ho trovato l'atto (70), ha venduto (96), Ho seguito la politica (98), Ho smesso (111), mi ha chiesto (122), ho pensato (124), mi sono ricordato (126), La maschera ti è piaciuta (127), è arrivata (137), Avete trovato (141) / Erano gli uomini (32), Accusavano (34), Le lettere arrivavano… non si trovava (38), che usciva (71), possedeva (85), aveva un padre che gli leggeva (116), mi fotografava (126), le stavano bene (147), Era pulito (144) |
 | 대과거 | aveva appena fatto il maxiprocesso (32), qualcuno aveva messo una borsa di esplosivo (40) |
 | 원과거 | ci fu il Corvo (30), la studiammo (32), arrivarono (34), si chiesero… ne parlarono… dovette difendersi (36), Lo chiamarono… Ci furono… non fu provato… restò (38), fu… fu indebolito (40), Non esplose… capirono (40) |
 | 미래·전미래 | la troverete (13), la troveremo (56), non sarà più… Sarà la nostra (56), Il resto lo scopriremo (96), se un giorno vorrà mostrarsi, sarà lui a deciderlo (65) |
@@ -223,4 +223,4 @@
 | 접속법 4시제 | (현재) Qualcuno vuole che andiamo (24), vuole che crediamo che sappia (16), Pensi che il Corvo sia (113), Speriamo che sia (109) / (과거) la cosa più pericolosa che ci sia arrivata (22), che non abbia fatto la fine (110) / (반과거) si chiesero se fosse vero (36), prima che noi stessi capissimo quale fosse quella giusta (59) / (대과거) come se fosse stato qui con noi (143) |
 | 가정문 | 1형: Se la data e il prezzo corrispondono, il Corvo sa di cosa parla (51), Se siete bravi come scrivete, la troverete (13), Se cominciate a dargli la caccia, lui sparisce (65), E se ci chiede qualcosa? — Allora vi preoccupate (66–67), se lo sa lui, chi altro lo sa? (135), Se è vera, la troveremo (56) |
 | 명령법 | tu: Leggi (4, 138, 140), Racconta (31), Cerca (88), Fermati (92), Lavatela (131), Dimmela (146), di' a Leo (150), Fammela leggere (20) / voi: ascoltatemi (22), Non rispondete. Non cercate… Lasciatelo… Verificate (65) / noi: Chiamiamo (25), facciamo… Seguiamo (81) |
-| 기타 | 수동태 fu indebolito (40), non fu provato niente (38), Pagati contestualmente (73), Sciolta (82), Depositato (71) / si 구문 non si possono usare (43), si può controllare (47), Si sono conosciute (103) / 제룬디오 Leggendo (5, 9, 141), Guardandolo (17, 38, 127), togliendosi (20), Girando (21), Illuminandosi (50), digitando (52, 89), Scorre (71), Cercando (84), Abbassando (95), Ridendo (99, 131), Chiudendo (150) / 간접화법 le ho scritto che la sua domanda… era buona, ma sbagliata (5), Accusavano Falcone… di aver usato (34), Il codice… dice che gli scritti anonimi non si possono usare (43) / 결합대명사 Fammela leggere (20), Dimmela (146), Lavatela (131), se ne accorgono (65), ce l'ha (15), la stanno già guardando (141) |
+| 기타 | 수동태 fu indebolito (40), non fu provato niente (38), Pagati contestualmente (73), Sciolta (82), Depositato (71) / si 구문 non si possono usare (43), si può controllare (47), Si sono conosciute (103) / 제룬디오 Leggendo (5, 9, 141), Guardandolo (17, 38, 127), togliendosi (20), Girando (21), Illuminandosi (50), digitando (52, 89), Cercando (84), Abbassando (95), Ridendo (99, 131), Chiudendo (150) / 간접화법 le ho scritto che la sua domanda… era buona, ma sbagliata (5), Accusavano Falcone… di aver usato (34), Il codice… dice che gli scritti anonimi non si possono usare (43) / 결합대명사 Fammela leggere (20), Dimmela (146), Lavatela (131), se ne accorgono (65), ce l'ha (15) |

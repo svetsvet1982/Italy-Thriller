@@ -65,7 +65,7 @@
 ### 3장면 (41–60턴)
 *오후 6시, 경기 시작 직전. 2층 관중석. 루카 옆자리의 70대 노인 알도는 50년째 시즌권을 가진 열성 팬이다. 쿠르바 노르드가 거대한 카드 퍼포먼스를 준비한다.*
 
-41. Aldo: (Al vicino) Lei è nuovo, qui. Non l'ho mai vista.
+41. Aldo: (Al vicino) Lei è nuovo, qui. Non l'ho mai visto.
 42. Luca: Un amico mi ha prestato l'abbonamento. Io di solito guardo le partite da mio padre.
 43. Aldo: Allora si goda lo spettacolo. Io vengo qui da cinquant'anni. Ho visto vincere tutto e perdere tutto.
 44. Luca: Cinquant'anni. Chissà quante ne ha viste.

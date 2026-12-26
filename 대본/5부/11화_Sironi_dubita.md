@@ -93,7 +93,7 @@
 *오전 10시 30분. 지방도 182호선, Logistica Padana 창고 철문 앞. 하역장에서 지게차가 움직인다. 시로니와 루카가 철문 앞에 서 있다. 털 칼라 재킷의 30대 남자가 하역장에서 내려와 천천히 다가온다.*
 
 66. Tano: (Fermandosi dall'altra parte del cancello, con le mani in tasca, con un forte accento calabrese) Cercate qualcuno?
-67. Sironi: Il responsabile. (Pausa) Sironi, de «Il Giorno».
+67. Sironi: Il responsabile. (Pausa) Sironi, de «Il Diario Ambrosiano».
 68. Tano: (Sorridendo appena) Il responsabile è a Milano. Il sabato non viene. (Pausa) E dei giornali non ha bisogno.
 69. Luca: (Guardando il giubbotto, il bordo di pelliccia)
 70. Sironi: Allora parlo con lei. (Pausa) Lei che fa qui?
@@ -167,7 +167,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*2010년 2월 26일 금요일 밤 11시, 비알레 모란티의 「Il Giorno」 편집국. 석 달이 지났다. 저녁 TV 뉴스가 파비아 검찰이 파올로 만테가차를 피의자로 입건했다고 전했다. 사회부에는 시로니와 루카만 남아 있다. 시로니는 검은 수첩에 무언가를 쓰고 있다.*
+*2010년 2월 26일 금요일 밤 11시, 비알레 모란티의 「Il Diario Ambrosiano」 편집국. 석 달이 지났다. 저녁 TV 뉴스가 파비아 검찰이 파올로 만테가차를 피의자로 입건했다고 전했다. 사회부에는 시로니와 루카만 남아 있다. 시로니는 검은 수첩에 무언가를 쓰고 있다.*
 
 131. Luca: (Avvicinandosi alla scrivania di Sironi, con il giubbotto già addosso) È ufficiale. (Pausa) Indagato. (Pausa) La procura dice che ci sono «gravi indizi».
 132. Sironi: (Senza alzare gli occhi, continuando a scrivere) Lo so. (Pausa) Ho sentito.

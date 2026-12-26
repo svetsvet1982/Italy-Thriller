@@ -61,7 +61,7 @@
 40. Sara: Chi te lo diceva?
 41. Giorgio: (Dopo un momento) Alberto. Alberto Sironi. (Pausa) Era il mio migliore amico. Lo sapevi?
 42. Sara: (Sinceramente sorpresa) No. Non lo sapevo.
-43. Giorgio: Non lo sa quasi nessuno in redazione. Neanche Luca, credo. (Pausa) Abbiamo cominciato insieme. Ottantatré. Due ragazzi di provincia al Giorno. Lui di Sondrio, io di Lodi. Dividevamo una stanza in via Lecco. (Pausa) Poi lui è diventato Sironi. E io sono rimasto Fantoni.
+43. Giorgio: Non lo sa quasi nessuno in redazione. Neanche Luca, credo. (Pausa) Abbiamo cominciato insieme. Ottantatré. Due ragazzi di provincia al Diario Ambrosiano. Lui di Sondrio, io di Lodi. Dividevamo una stanza in via Lecco. (Pausa) Poi lui è diventato Sironi. E io sono rimasto Fantoni.
 44. Sara: (Fermandosi davanti a una finestra sul cortile) Perché non lo dici a Luca?
 45. Giorgio: (Guardando il cortile, le macchine parcheggiate con i contrassegni sul cruscotto) Perché Luca ha di Alberto un'immagine. Un maestro. Un santo laico. (Pausa) Io ho di Alberto un'altra immagine. Uno che russava. Che non pagava mai il gas. Che piangeva ai film di Totò. (Pausa) Non voglio rovinargli la sua.
 46. Sara: Forse gli farebbe bene sapere che il suo maestro russava.
@@ -202,7 +202,7 @@
 | ④ 배경 | 적은 경계하니 스스로 막을 수 있지만, 친구는 믿으니 막을 수 없다. 그래서 신의 보호가 필요하다는 기도 형식의 속담이다. *guardare da*는 '…로부터 지키다'(*guardarsi da*, …을 조심하다), *mi guardi*는 기원의 접속법이다. 1화의 단테 '은인 배신자'(주데카)와 곧장 이어진다. |
 | ⑤ 이 화에서의 맥락 | **39–41턴, 조르조가 사라에게** / **91–94턴, 리치와 엘레나** / **132–134턴, 조르조와 루카.** |
 | | '용의자 2, 조르조'. 공개 자료에서 모순 두 가지가 나온다. 2016년 2월(시로니가 죽은 달) 51세 조기퇴직과 반년 뒤 대출 없이 사들인 카모글리 바닷가 집. 그리고 "3월 21일 루가노 손자 생일"이라던 알리바이와 달리, 딸의 게시물에 19:02 "밀라노에서 할아버지가 안아 준다"는 댓글이 있다. 사라는 연기자의 눈으로 그를 관찰한다. 거짓말 없이, 그저 본다. 작은 덫(손자 이름 '토비아', 7월 옥상에 자기는 없었다)에 조르조가 "이 나이엔 옥상이 헷갈린다"고 둘러대자, 사라가 묻는다. "도시도요?" 조르조가 답한다. "도시도."(64–67턴) |
-| | 친구 시로니: 1983년 「Il Giorno」에서 함께 시작해 비아 레코에서 3년 방을 나눈 단짝이었다. 시로니가 늘 이 속담을 말했다고 한다. 리치의 해석: "시로니가 이 말을 조르조에게 했다면, 누구를 조심해야 할지 이미 알았던 걸지도 모른다."(93턴) |
+| | 친구 시로니: 1983년 「Il Diario Ambrosiano」에서 함께 시작해 비아 레코에서 3년 방을 나눈 단짝이었다. 시로니가 늘 이 속담을 말했다고 한다. 리치의 해석: "시로니가 이 말을 조르조에게 했다면, 누구를 조심해야 할지 이미 알았던 걸지도 모른다."(93턴) |
 | | 반전: 조르조가 먼저 루카에게 털어놓는다. 1994년 크리스마스 헌사가 적힌 『신곡』은 그가 시로니에게 준 선물이고, 34곡 책갈피도 그가 농담으로 꽂은 것이다. 그날 시로니는 웃으며 말했다. "그래야 친구도 그 입에 들어갈 수 있다는 걸 기억하지."(124턴) 1화에서 루카가 '경고'로 읽은 단서가 '오래된 농담'으로 바뀐다. 그러고 나서 조르조는 묻지도 않았는데 3월 21일 알리바이를 스스로 고친다. "밀라노, 정의궁에 늦게까지 있었다."(136턴) 엘레나가 예측한 대로다. "그가 그런 사람이라면, 자기 방식으로 먼저 말할 것이다."(105턴) 루카와 조르조의 대결 대사: "넌 아직 떠는 쪽이다." / "당신은 커피를 건네는 쪽이고요."(134–135턴) |
 | | 마지막: 루포의 '선물받은' 정보원은 선불폰을 썼고, 늘 정의궁과 비아 프레구글리아를 덮는 기지국 하나에만 잡혔다. 비아 프레구글리아는 조르조가 판다를 대는 곳이다. 그리고 루포가 파브리에게만 말한 '선배 동료'는 "기자가 아니다". 엘레나가 정리한다. "그럼 둘이다."(150턴) |
 | ⑥ 언어 포인트 | **mi guardi Dio**: 기원·소망의 접속법 현재(3인칭). 주어가 동사 뒤에 온다. *Dio ce ne scampi*(신이여 우리를 구하소서), *Che Dio ti benedica*, *Viva l'Italia*. |

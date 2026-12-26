@@ -6,7 +6,7 @@
 > 시점: 2027년 3월 15일 월요일 ~ 17일 수요일
 > 등장인물:
 > - 루카(Luca), 엘레나(Elena), 리치 변호사(Ricci), 사라(Sara), 토마소(Tommaso), 다비데(Davide), 마테오(Matteo), 레오(Leo)
-> - 오타비오 피롤라(Ottavio Pirola, 72, 전 「Il Giorno」 당직 편집장), 일라리아 상갈리 교수(Ilaria Sangalli, 62, 범죄학자), 레나토(Renato, 72, 루카의 아버지), 카르카노 변호사(Carcano, 전화)
+> - 오타비오 피롤라(Ottavio Pirola, 72, 전 「Il Diario Ambrosiano」 당직 편집장), 일라리아 상갈리 교수(Ilaria Sangalli, 62, 범죄학자), 레나토(Renato, 72, 루카의 아버지), 카르카노 변호사(Carcano, 전화)
 > 인용: 라틴 격언 "Errare humanum est, perseverare autem diabolicum"
 
 ---
@@ -28,10 +28,10 @@
 12. Elena: Fino al sei aprile, niente. (Pausa) Grazie, avvocata.
 13. Carcano: (Chiudendo) Buon lavoro. E Moretti... (Pausa) Si prepari. Dopo il sei aprile, la chiameranno tutti.
 14. Elena: (Spegnendo il vivavoce, alzandosi, andando alla lavagna, toccando la riga scritta) Allora. (Pausa) Il deposito è il sei aprile. (Pausa) Abbiamo tre settimane per decidere una cosa. (Pausa) L'errore.
-15. Davide: (Piano) Quale errore? (Pausa) L'articolo non era nostro. Era del «Giorno». Nel duemilanove. (Pausa) Il Riflettore non esisteva.
+15. Davide: (Piano) Quale errore? (Pausa) L'articolo non era nostro. Era del «Diario Ambrosiano». Nel duemilanove. (Pausa) Il Riflettore non esisteva.
 16. Elena: (Guardandolo) Esatto. (Pausa) Ed è il primo problema. (Pausa) Luca lavora qui. (Pausa) L'errore l'ha fatto quando lavorava là.
-17. Matteo: Allora la rettifica la deve fare il «Giorno».
-18. Ricci: (Con calma) Giuridicamente sì. (Pausa) La legge sulla stampa dice che la rettifica la pubblica chi ha pubblicato. (Pausa) Ma qui non parliamo di legge. (Pausa) Il fatto è stato giudicato e il «Giorno» non è mai stato chiamato a rettificare niente. (Pausa) Non c'è un obbligo.
+17. Matteo: Allora la rettifica la deve fare il «Diario Ambrosiano».
+18. Ricci: (Con calma) Giuridicamente sì. (Pausa) La legge sulla stampa dice che la rettifica la pubblica chi ha pubblicato. (Pausa) Ma qui non parliamo di legge. (Pausa) Il fatto è stato giudicato e il «Diario Ambrosiano» non è mai stato chiamato a rettificare niente. (Pausa) Non c'è un obbligo.
 19. Leo: (Confuso) Allora perché ne parliamo?
 20. Sara: (Piano, guardando Luca) Perché lui ne parla da tre mesi. (Pausa) Senza parlarne.
 21. Luca: (Voltandosi dalla finestra) Perché c'è un ragazzo in carcere che ha letto il mio nome in un libro di criminologia. (Pausa) E perché ho promesso a sua madre e a lui di chiedere scusa per la parte giusta. (Pausa) In pubblico. Non in un parlatorio.
@@ -89,7 +89,7 @@
 ---
 
 ### 3장면 (66–100턴)
-*3월 16일 화요일 오전 11시, 레코. 호숫가 낡은 아파트 4층. 오타비오 피롤라(72)가 꺼진 시가를 입에 물고 문을 연다. 거실 벽에 「Il Giorno」 1면 액자가 수십 개 걸려 있다. 그 사이에 2009년 11월 21일 자 3면도 있다.*
+*3월 16일 화요일 오전 11시, 레코. 호숫가 낡은 아파트 4층. 오타비오 피롤라(72)가 꺼진 시가를 입에 물고 문을 연다. 거실 벽에 「Il Diario Ambrosiano」 1면 액자가 수십 개 걸려 있다. 그 사이에 2009년 11월 21일 자 3면도 있다.*
 
 66. Pirola: (Riconoscendolo subito, senza sorridere) Moretti. (Pausa) Il ragazzo di Valdorsa. (Pausa) Sapevo che saresti venuto. Da quando ho letto della torcia.
 67. Luca: Buongiorno, dottor Pirola.
@@ -166,7 +166,7 @@
 ---
 
 ### 5장면 (131–150턴)
-*3월 17일 수요일 밤 10시, 산시로. 레나토의 부엌. 재봉틀 옆 '중요한 것 서랍'이 열려 있다. 연금 수첩, 결혼사진, 그리고 노랗게 바랜 2009년 11월 21일 「Il Giorno」 3면. 레나토가 그것을 식탁 위에 편다. 루카는 노트북을 열어 두었다. 화면에 'Lettera ai lettori — bozza 4'.*
+*3월 17일 수요일 밤 10시, 산시로. 레나토의 부엌. 재봉틀 옆 '중요한 것 서랍'이 열려 있다. 연금 수첩, 결혼사진, 그리고 노랗게 바랜 2009년 11월 21일 「Il Diario Ambrosiano」 3면. 레나토가 그것을 식탁 위에 편다. 루카는 노트북을 열어 두었다. 화면에 'Lettera ai lettori — bozza 4'.*
 
 131. Renato: (Lisciando il foglio ingiallito con le mani da sarto) Tua madre l'ha messo qui. (Pausa) Sotto le foto del matrimonio. (Pausa) Diceva: «Le cose importanti stanno insieme. Le belle e le brutte.»
 132. Luca: (Guardando il titolo, «L'amico di ghiaccio», e sotto la sua firma) Papà. Te lo ricordi cosa mi hai detto a dicembre? Quando te l'ho chiesto?
@@ -186,7 +186,7 @@
 146. Luca: (Dopo un lungo silenzio) Tre punti prima. (Pausa) Una telefonata alle sei del pomeriggio. A un caporedattore.
 147. Renato: (Senza capire, ma capendo) Allora scrivi anche quella.
 148. Luca: (Scrivendo) La scrivo.
-149. Elena: (Al telefono, in vivavoce, alle dieci e venti di sera) Luca. (Pausa) Mi ha appena chiamata il direttore del «Giorno». Quello di adesso. (Pausa) Ha saputo della visita a Pirola. (Pausa) Vuole pubblicare la tua lettera anche lui. Lo stesso giorno. Il sette aprile. (Pausa) A pagina tre. (Pausa) Dove c'era il titolo.
+149. Elena: (Al telefono, in vivavoce, alle dieci e venti di sera) Luca. (Pausa) Mi ha appena chiamata il direttore del «Diario Ambrosiano». Quello di adesso. (Pausa) Ha saputo della visita a Pirola. (Pausa) Vuole pubblicare la tua lettera anche lui. Lo stesso giorno. Il sette aprile. (Pausa) A pagina tre. (Pausa) Dove c'era il titolo.
 150. Renato: (Guardando il figlio, che non riesce a rispondere, prendendo il vecchio giornale dal tavolo e piegandolo con cura, come una giacca finita) Pagina tre. (Pausa) Allora la cucitura la rifai nello stesso punto. (Pausa) Così si vede da fuori e da dentro.
 
 ---
@@ -203,10 +203,10 @@
 | ④ 배경 | 이탈리아어 일상에서 앞 절만 *Errare è umano*로 흔히 쓴다. 실수를 너그럽게 넘길 때 쓰는 말이다. 하지만 원래 무게는 뒷절에 있다. 아우구스티누스의 원문에는 '**오만 때문에**(*per animositatem*, 직역하면 '혈기·고집으로')' 실수 안에 머무르는 것이 악마적이라는 조건이 붙는다. 모르고 반복하는 건 어리석음이고, **인정하는 비용이 커서 버티는 것**이 죄다. |
 | ⑤ 이 화에서의 맥락 | **26–29턴(엘레나·리치)** / **78–84턴(피롤라)** / **113–123턴(상갈리)** / **143턴(레나토)**. |
 | | **DVD(3월 12일 파비아 법원, 검사·검찰 감정인·올다니 입회 4시간)**: 네리의 설명과 일치한다. 23:37 창고 대문 → 23:45 마당 안 → 00:48 밝은 점퍼의 남자가 뒤에서 뛰어나와 트럭 → 00:50 출발. **농가 대문은 18:00~06:10 닫혀 있음**, 06:10 잔(커피)을 든 노인 — 카르카노가 정지를 요청(1–5턴). 검찰 감정인: "**이 카세트는 2009년에 재판을 바꿨을 것**"(7턴). **재심 청구: 4월 6일, 브레시아 항소법원**(밀라노 판결에 대한 재심 관할). DVD·올다니·탈리아부에·브루사·돈 루이지·제를리 부인(손전등)·드론, **그리고 파올로의 진술 전부 — 자신에게 불리한 부분(다섯 시간)까지, 본인이 원했다**(9–11턴). |
-| | **편집 회의 — 누가, 어떻게, 언제**. 2009년 기사는 「Il Giorno」의 것이었고 법적 정정 의무는 없다(15–18턴). 루카: "**교도소 면회실이 아니라 공개적으로**"(21턴). 그러나 "나는 중립이 아니다" → 여덟 명이 정하고, 갈리면 엘레나가 정한다(23–26턴). **누가**: 토마소 "틀린 자가 자기 판사가 될 순 없다" / 사라 "그가 쓰지 않으면 신문이 그를 숨기는 것, 2009년에 서명한 사람이 오늘 서명한다" / 다비데 "그가 쓰고 외부인이 검토" / **마테오 "기사가 아니라 독자에게 보내는 1인칭 편지 — 기사는 사실을, 편지는 그것을 틀린 사람을 말한다. 틀린 건 사실이 아니라 그 형용사"** → 리치 "**정정(rettifica)은 거짓 사실을 고치는 것. 판단은 정정되지 않고 철회(ritrattare)된다, 1인칭으로**"(31–38턴). **어떻게**: 자기 연민 없이, 영웅인 척 없이, **'스물한 살이었다' 금지**("스물한 살에도 전화는 할 수 있다"), 제출 문서에 없는 말 금지, **파올로가 무죄라고 쓰지 않는다 — '유죄였더라도 그 제목은 틀렸다'**(42–48턴). **언제**: 4월 6일은 파올로의 날 → **4월 7일 1면, 단독**(50–58턴). 그 전에 "**함께 쓴 사람들에게 — 사과하러가 아니라 함께 사과할지 물으러**"(59–63턴). 거절하면 "**편지에 고집에 관한 한 줄이 더 붙을 뿐**"(65턴). |
+| | **편집 회의 — 누가, 어떻게, 언제**. 2009년 기사는 「Il Diario Ambrosiano」의 것이었고 법적 정정 의무는 없다(15–18턴). 루카: "**교도소 면회실이 아니라 공개적으로**"(21턴). 그러나 "나는 중립이 아니다" → 여덟 명이 정하고, 갈리면 엘레나가 정한다(23–26턴). **누가**: 토마소 "틀린 자가 자기 판사가 될 순 없다" / 사라 "그가 쓰지 않으면 신문이 그를 숨기는 것, 2009년에 서명한 사람이 오늘 서명한다" / 다비데 "그가 쓰고 외부인이 검토" / **마테오 "기사가 아니라 독자에게 보내는 1인칭 편지 — 기사는 사실을, 편지는 그것을 틀린 사람을 말한다. 틀린 건 사실이 아니라 그 형용사"** → 리치 "**정정(rettifica)은 거짓 사실을 고치는 것. 판단은 정정되지 않고 철회(ritrattare)된다, 1인칭으로**"(31–38턴). **어떻게**: 자기 연민 없이, 영웅인 척 없이, **'스물한 살이었다' 금지**("스물한 살에도 전화는 할 수 있다"), 제출 문서에 없는 말 금지, **파올로가 무죄라고 쓰지 않는다 — '유죄였더라도 그 제목은 틀렸다'**(42–48턴). **언제**: 4월 6일은 파올로의 날 → **4월 7일 1면, 단독**(50–58턴). 그 전에 "**함께 쓴 사람들에게 — 사과하러가 아니라 함께 사과할지 물으러**"(59–63턴). 거절하면 "**편지에 고집에 관한 한 줄이 더 붙을 뿐**"(65턴). |
 | | **오타비오 피롤라(72, 레코, 폐기종)**: 판매 30% 이상 오른 1면 31장을 액자로 걸었다. 2009.11.21도 그중 하나(+38%). "**우리는 틀리지 않았다. 마을이 하던 말을 옮겼을 뿐, 따옴표는 암묵적**", "Errare humanum est, 하지만 이건 오류가 아니라 저널리즘이었다"(76–78턴). 루카가 뒷절을 잇자 "내 집에서 나를 악마라 부르나" / "**저도 17년을 고집했다. 쓰지 않았을 뿐 같다**"(81–83턴). "**한 장을 떼면 벽이 무너진다**"(84턴). 루카가 쓸 한 줄: "**그와 함께 그 제목을 쓴 당직 편집장은 오류가 아니었다고 본다**" — 이름만, 형용사 없이. "형용사보다 나쁘다" / "복수가 아니라 사실"(87–89턴). 그리고 **결정적 사실: 11월 19일 18시, 루카가 첫 기사를 들고 오기 전 '오래 알던, 사건 기사 제보를 주던' 밀라노 경위의 전화 — "오타비오, 내일 발도르사에선 동업자를 봐라. 장례식에서 울지 않을 거다. 난 아무 말도 안 했다."** — **장례 전날 목요일 18시**, 루카는 아직 발도르사에서 트럭을 묻고 있었다. "**그 애는 봐야 할 것을 봤군**", "**나는 틀린 게 아니라 복종했다. 일흔둘에 네 악마를 거실에 들이고서야 안다**"(94–100턴) → 13화 네리의 "너는 제목으로, 나는 카세트로"는 절반만 맞았다. 그는 제목에도 손을 댔다. |
 | | **일라리아 상갈리(62)**: 4초 영상을 12초로 늘려 음악을 깔고 '공허한 시선'이라 말했다. 그 장을 쓰면서 파올로를 한 번도 만나지 않았다. "**그날 아침 무슨 약을 먹었는지 아무에게도 묻지 않았다**". 벤조디아제핀 20방울은 표정을 평평하게 만든다 — "**모든 약리학 교과서에, 내 책 세 장 뒤에도 있다**"(107–111턴). **23판에 걸친 17년의 오류**. 교정쇄 첫 장에 빨간 대각선 → 9월 새 판에서 장 삭제, 대신 「**발도르사 사건: 한 오류의 해부 — 내 것을 포함하여**」, 첫 줄은 루카의 새 편지 인용(113–117턴). "녹음기 없이 온 사람은 기사가 아니라 **공범**을 찾는 것"(119턴). 아우구스티누스: "**무지로 고집하면 어리석은 것, 인정하는 대가가 커서 고집하면 악마. 나는 17년 동안 오만했다. 18년째는 아니다**"(121–123턴). 네리의 사전 전화를 듣고: "**무정동성이 아니라 각본이었다. 우리는 모두 그걸 연기했다 — 당신, 나, 벨로티, 편집장**" / "그리고 관객은 박수를 쳤다"(129–130턴). |
-| | **레나토의 부엌**: 조반나가 '중요한 것 서랍'에 결혼사진 아래 넣어 둔 3면("좋은 것과 나쁜 것은 함께 둔다"). 12월에 "언젠가 그 위에 '틀림, 정정'이라 써라"(133턴, 1화). 편지 첫 줄: "**2009년 11월 21일 나는 한 남자가 얼음이라고 썼다. 그는 수조였다.**"(136턴). 그날 조반나: "**우리 애는 잘 썼어요. 하지만 바느질이 비뚤었어요**" — 겉은 곧고 안은 비뚤어서 옷을 뒤집어야만 보인다(139–141턴). 레나토의 로디 시절 스승은 단춧구멍 하나 틀리면 **곧은 부분까지 재킷 전체를 뜯게 했다. "비뚤어짐은 보이는 곳에서 시작하지 않는다. 세 땀 앞에서 시작한다"**(143–145턴) → "세 땀 앞 = 오후 6시 편집장에게 걸려 온 전화" → "그것도 써라"(146–147턴). **훅: 지금 「Il Giorno」 국장이 편지를 같은 날 4월 7일 3면, 그 제목이 있던 자리에 싣고 싶어 한다**(149턴). 레나토: "**같은 자리에서 다시 꿰매라. 겉에서도 안에서도 보이게**"(150턴). |
+| | **레나토의 부엌**: 조반나가 '중요한 것 서랍'에 결혼사진 아래 넣어 둔 3면("좋은 것과 나쁜 것은 함께 둔다"). 12월에 "언젠가 그 위에 '틀림, 정정'이라 써라"(133턴, 1화). 편지 첫 줄: "**2009년 11월 21일 나는 한 남자가 얼음이라고 썼다. 그는 수조였다.**"(136턴). 그날 조반나: "**우리 애는 잘 썼어요. 하지만 바느질이 비뚤었어요**" — 겉은 곧고 안은 비뚤어서 옷을 뒤집어야만 보인다(139–141턴). 레나토의 로디 시절 스승은 단춧구멍 하나 틀리면 **곧은 부분까지 재킷 전체를 뜯게 했다. "비뚤어짐은 보이는 곳에서 시작하지 않는다. 세 땀 앞에서 시작한다"**(143–145턴) → "세 땀 앞 = 오후 6시 편집장에게 걸려 온 전화" → "그것도 써라"(146–147턴). **훅: 지금 「Il Diario Ambrosiano」 국장이 편지를 같은 날 4월 7일 3면, 그 제목이 있던 자리에 싣고 싶어 한다**(149턴). 레나토: "**같은 자리에서 다시 꿰매라. 겉에서도 안에서도 보이게**"(150턴). |
 | ⑥ 언어 포인트 | **errare / sbagliare**: *errare*는 문어('헤매다, 잘못하다'). 일상어는 *sbagliare*. 명사 *errore / sbaglio*. 성경·법률 문체에는 *errore*, 일상에는 *sbaglio*. *Ho fatto uno sbaglio*. |
 | | **rettificare / ritrattare / scusarsi**: *rettificare*(사실을 바로잡다 — 언론법상 *rettifica*), *ritrattare*(진술·주장을 철회하다), *scusarsi / chiedere scusa*(사과하다). 리치가 38턴에서 구별한다. |
 | | **dare del + 명사 (a qualcuno)**: '누구를 …라고 부르다(욕하다)'. *Mi stai dando del diavolo*(82턴), *dare del bugiardo*. *dare del tu / del Lei*(반말 / 존댓말 하다)와 같은 구조다. |

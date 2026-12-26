@@ -5,7 +5,7 @@
 > 유형: 🔍 취재형 · 150턴
 > 시점: 2009년 11월 15일 일요일
 > 등장인물:
-> - 루카 모레티(Luca, 21, 「일 조르노」 신참), 알베르토 시로니(Alberto Sironi, 47, 같은 신문 사회부 선임)
+> - 루카 모레티(Luca, 21, 「일 디아리오 암브로시아노」 신참), 알베르토 시로니(Alberto Sironi, 47, 같은 신문 사회부 선임)
 > - 오레스테 란프랑키 원사(Maresciallo Oreste Lanfranchi, 58, 발도르사 카라비니에리 분소장), 세르조 네리 경위(Sergio Neri, 38, 밀라노에서 파견된 사법경찰), 피누차 그로시(Pinuccia Grossi, 82, 이웃), 파올로 만테가차(Paolo, 27, 멀리서)
 > 인용: 속담 "La gatta frettolosa fa i gattini ciechi"
 
@@ -51,7 +51,7 @@
 *오전 10시, 카시나 제를리 앞. 붉은 벽돌 농가, 안마당, 오래된 건초 창고. 차단 테이프. 카라비니에리 차량 두 대, 사복 차량 한 대. 지방도 건너편 50미터 지점에 회색 대형 창고가 있다. 간판은 'Logistica Padana S.r.l.' 하역장 위에 작은 감시 카메라가 달려 있다.*
 
 31. Lanfranchi: (Fermandoli al nastro, con il cappello in mano, la faccia stanca) Signori. Stampa? (Pausa) Più in là. Dietro il nastro.
-32. Sironi: (Mostrando il tesserino) Sironi. Il Giorno. (Pausa) Maresciallo Lanfranchi, vero? Ci siamo visti a Mortara. Per la storia del mulino.
+32. Sironi: (Mostrando il tesserino) Sironi. Il Diario Ambrosiano. (Pausa) Maresciallo Lanfranchi, vero? Ci siamo visti a Mortara. Per la storia del mulino.
 33. Lanfranchi: (Riconoscendolo, con un sospiro) Sironi. (Pausa) Sì. Il mulino. (Pausa) Allora sa come funziona. Non posso dirle niente.
 34. Sironi: Lo so. (Pausa) Non le chiedo niente. Le chiedo solo: come sta il padre?
 35. Lanfranchi: (Sorpreso dalla domanda, abbassando la voce) Male. (Pausa) È dentro. In cucina. Con il medico. Ha trovato il figlio lui, stamattina. Andava a dare il fieno alle mucche. (Pausa) Le mucche non le hanno più da dieci anni. Ma lui ogni mattina va nel fienile. Per abitudine.
@@ -63,7 +63,7 @@
 41. Luca: (Imbarazzato) Ho mangiato i pistacchi.
 42. Lanfranchi: (Quasi sorridendo) Bravo. Sironi ti insegna bene.
 43. Neri: (Uscendo dal cortile, in borghese, giacca di pelle, capelli corti neri, una sigaretta fra le dita, con passo sicuro) Maresciallo. Chi sono questi?
-44. Lanfranchi: (Raddrizzandosi) Stampa, ispettore. Il Giorno.
+44. Lanfranchi: (Raddrizzandosi) Stampa, ispettore. Il Diario Ambrosiano.
 45. Neri: (Guardando Sironi, poi Luca, con un sorriso cortese) Ispettore Neri. Polizia giudiziaria. Da Milano. (Pausa) Mi hanno mandato a dare una mano alla procura di Pavia.
 46. Sironi: (Stringendogli la mano, studiandolo) Da Milano. Per un omicidio in Lomellina. (Pausa) Strano.
 47. Neri: (Con lo stesso sorriso) Strano perché?

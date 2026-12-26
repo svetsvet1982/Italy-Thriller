@@ -24,7 +24,7 @@
 9. Elena: (Con un tono più serio) Te lo sei guadagnato. Cinque settimane dentro una campagna. Un fascicolo con il tuo nome. Tua nonna fotografata. (Pausa) E non hai mai detto una bugia.
 10. Matteo: (Abbassando gli occhi) Ho taciuto una verità.
 11. Elena: Che è un'altra cosa. Lo hai scritto tu. (Pausa) Oggi pomeriggio sei libero. Vai a fare la spesa. Paga l'affitto. Manda qualcosa a casa. (Pausa) È il primo stipendio. Si festeggia.
-12. Giorgio: (Dal suo angolo, alzando la tazza) Il primo stipendio non si dimentica mai. (Pausa) Il mio fu di cinquecentomila lire, nell'ottantatré. Al Giorno. Li spesi tutti in una sera. Una cena per dieci amici e un giradischi.
+12. Giorgio: (Dal suo angolo, alzando la tazza) Il primo stipendio non si dimentica mai. (Pausa) Il mio fu di cinquecentomila lire, nell'ottantatré. Al Diario Ambrosiano. Li spesi tutti in una sera. Una cena per dieci amici e un giradischi.
 13. Matteo: Un giradischi?
 14. Giorgio: Un giradischi. Ce l'ho ancora. Funziona. (Pausa) Le cose che compri con il primo stipendio durano tutta la vita. Scegli bene.
 15. Luca: (Arrivando, con il suo telefono a tasti) Io col mio comprai un dizionario Devoto-Oli e una giacca. La giacca è quella che mi ha sistemato mio padre.

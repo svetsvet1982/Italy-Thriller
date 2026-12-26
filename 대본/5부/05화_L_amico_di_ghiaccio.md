@@ -6,7 +6,7 @@
 > 시점: 2009년 11월 20일 금요일 ~ 21일 토요일
 > 등장인물:
 > - 루카 모레티(Luca, 21), 알베르토 시로니(Sironi, 전화)
-> - 오타비오 피롤라(Ottavio Pirola, 55, 「일 조르노」 당직 편집장), 돈 루이지(Don Luigi, 70, 발도르사 본당 신부), 티치아나 코바(Tiziana Cova, 40, TV 「Ore 21 — Il Processo」 작가), 조반나 모레티(Giovanna, 52, 루카의 어머니), 레나토(Renato, 55)
+> - 오타비오 피롤라(Ottavio Pirola, 55, 「일 디아리오 암브로시아노」 당직 편집장), 돈 루이지(Don Luigi, 70, 발도르사 본당 신부), 티치아나 코바(Tiziana Cova, 40, TV 「Ore 21 — Il Processo」 작가), 조반나 모레티(Giovanna, 52, 루카의 어머니), 레나토(Renato, 55)
 > 인용: 알레산드로 만초니 『치욕의 기둥 이야기』(1840) 첫 문장
 > "Ai giudici che, in Milano, nel 1630, condannarono a supplizi atrocissimi alcuni accusati d'aver propagata la peste con certi ritrovati sciocchi non men che orribili…"
 
@@ -51,7 +51,7 @@
 ### 2장면 (31–65턴)
 *낮 12시, 성당 앞 광장. 운구 행렬이 묘지로 향하자 사람들이 무리 지어 수군거린다. 「Ore 21 — Il Processo」의 작가 티치아나 코바가 루카에게 다가온다. 붉은 코트에 귀에 휴대폰을 대고 있다.*
 
-31. Tiziana: (Chiudendo il telefono, sorridendo) Tu sei quello del Giorno. Moretti. (Pausa) Ho letto le trenta righe di domenica. Con Sironi.
+31. Tiziana: (Chiudendo il telefono, sorridendo) Tu sei quello del Diario Ambrosiano. Moretti. (Pausa) Ho letto le trenta righe di domenica. Con Sironi.
 32. Luca: (Sorpreso) Sì.
 33. Tiziana: Trenta righe molto... prudenti. (Pausa) Sironi è un grande. Ma è della vecchia scuola. (Pausa) Tu invece eri in chiesa. Ti ho visto scrivere. (Pausa) Cosa hai scritto?
 34. Luca: (Imbarazzato) Appunti.
@@ -90,7 +90,7 @@
 ---
 
 ### 3장면 (66–100턴)
-*같은 날 저녁 9시, 밀라노 비알레 모란티 「일 조르노」 편집국. 금요일 밤 마감 시간. 당직 편집장 오타비오 피롤라가 루카의 모니터 뒤에 서서 초고를 읽는다. 루카의 책상 위 휴대폰 화면에 '시로니' 번호가 떠 있다. 걸지 않았다.*
+*같은 날 저녁 9시, 밀라노 비알레 모란티 「일 디아리오 암브로시아노」 편집국. 금요일 밤 마감 시간. 당직 편집장 오타비오 피롤라가 루카의 모니터 뒤에 서서 초고를 읽는다. 루카의 책상 위 휴대폰 화면에 '시로니' 번호가 떠 있다. 걸지 않았다.*
 
 66. Pirola: (Leggendo sullo schermo, con il sigaro spento in bocca) Bene. Bene. (Pausa) Il funerale. La madre sulla bara. Il socio immobile. (Pausa) I debiti della farmacia. Ottantamila. Le cambiali. La lite in piazza. (Pausa) Bene.
 67. Luca: (Nervoso) Ho verificato tutto. Le cambiali in camera di commercio. La lite con tre testimoni. (Pausa) Il funerale l'ho visto io.
@@ -131,7 +131,7 @@
 ---
 
 ### 4장면 (101–130턴)
-*11월 21일 토요일 오전 11시, 「일 조르노」 편집국. 신문이 나왔다. 루카의 책상에 축하 메시지와 전화가 쏟아진다. 판매 부수 보고서를 든 피롤라가 박수를 친다.*
+*11월 21일 토요일 오전 11시, 「일 디아리오 암브로시아노」 편집국. 신문이 나왔다. 루카의 책상에 축하 메시지와 전화가 쏟아진다. 판매 부수 보고서를 든 피롤라가 박수를 친다.*
 
 101. Pirola: (Agitando un foglio) Ragazzi! Un attimo di attenzione! (Pausa) Edizione di stamattina. In Lombardia, più undici per cento. In provincia di Pavia, più trentotto. (Pausa) Il record dell'anno. (Pausa) Grazie a Valdorsa. Grazie a Moretti.
 102. Redazione: (Applausi sparsi, qualcuno fischia per gioco)

@@ -52,7 +52,7 @@
 ### 2장면 (31–65턴)
 *밤 9시 22분. 생방송. 둥근 스튜디오, 파란 조명, 객석 80명. 가운데 테이블에 건초 창고 축소 모형. 화면 뒤에는 약국 사진, 스테파노의 웃는 얼굴, 장례식장을 나오는 파올로의 굳은 얼굴이 번갈아 뜬다. 진행자 코라도 벨로티가 회색 정장을 입고 서 있다.*
 
-31. Bellotti: (Alla telecamera, con la voce calda) E adesso, signore e signori, il giovane giornalista che per primo ha guardato negli occhi questo mistero. (Pausa) Ventun anni. Il suo articolo, sabato, ha fatto il giro d'Italia. (Pausa) Luca Moretti, de «Il Giorno». Benvenuto.
+31. Bellotti: (Alla telecamera, con la voce calda) E adesso, signore e signori, il giovane giornalista che per primo ha guardato negli occhi questo mistero. (Pausa) Ventun anni. Il suo articolo, sabato, ha fatto il giro d'Italia. (Pausa) Luca Moretti, de «Il Diario Ambrosiano». Benvenuto.
 32. Luca: (Sedendosi, con la luce in faccia, cercando dove guardare) Buonasera.
 33. Bellotti: (Sedendosi di fronte, con le carte in mano) Lei era al funerale di Stefano Zerli. Venerdì scorso. (Pausa) Cosa ha visto?
 34. Luca: (Dopo un momento) Ho visto una chiesa piena. (Pausa) Una bara bianca. Una madre che è caduta sulla bara.

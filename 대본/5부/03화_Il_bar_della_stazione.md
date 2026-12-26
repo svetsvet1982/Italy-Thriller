@@ -54,7 +54,7 @@
 32. Luca: (Assaggiando, sinceramente sorpreso) È buonissimo.
 33. Norma: (Soddisfatta) Lo so. (Pausa) È la ricetta di mia suocera. Che era di Novara. Lì il risotto è una religione.
 34. Sironi: (Mangiando lentamente) Signora. Questo risotto vale il viaggio.
-35. Norma: (Sedendosi senza chiedere permesso, accanto a Luca) Voi siete quelli del Giorno, vero? Quelli che domenica hanno scritto trenta righe senza dire che è stato Paolo.
+35. Norma: (Sedendosi senza chiedere permesso, accanto a Luca) Voi siete quelli del Diario Ambrosiano, vero? Quelli che domenica hanno scritto trenta righe senza dire che è stato Paolo.
 36. Luca: (Fermandosi con la forchetta a mezz'aria) Sì.
 37. Norma: (Guardando Sironi) L'ho letto. (Pausa) Gli altri giornali hanno scritto «il socio», «il misterioso amico», «i debiti». (Pausa) Voi no. Voi avete scritto l'ora, il fienile, il padre. (Pausa) Mi è piaciuto.
 38. Sironi: Grazie.

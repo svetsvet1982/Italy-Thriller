@@ -172,7 +172,7 @@
 132. Luca: (Piano) Nel duemilanove ero uno dei tre.
 133. Elena: E oggi?
 134. Luca: (Guardando la sua tazza) Oggi sono uno che guarda da dietro un vetro. (Pausa) Come Paolo.
-135. Elena: (Dopo un momento) Domani esci dal vetro. (Pausa) Pagina uno. E pagina tre del «Giorno».
+135. Elena: (Dopo un momento) Domani esci dal vetro. (Pausa) Pagina uno. E pagina tre del «Diario Ambrosiano».
 136. Luca: (Tirando fuori dalla tasca un foglio piegato: le sette regole di Fabbri, fotocopiate) Le ho rilette stanotte. (Pausa) Sette volte.
 137. Elena: (Con un mezzo sorriso) Una per regola.
 138. Luca: (Leggendo l'ultima riga) «Nomi, non categorie.» (Pausa) Nella lettera ci sono undici nomi. (Pausa) Il primo è Stefano. L'ultimo è il mio.

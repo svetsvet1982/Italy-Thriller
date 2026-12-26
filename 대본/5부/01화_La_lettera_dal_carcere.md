@@ -47,7 +47,7 @@
 ---
 
 ### 2장면 (31–65턴)
-*정오. 루카가 편집국 기록 상자를 연다. 2009년 11월 「일 조르노」 복사본 묶음이다. 그 위에 2009년 11월 21일 자 기사가 놓여 있다. 루카 모레티의 이름이 적힌 그의 첫 대형 기사다. 리치가 안경을 쓰고 기사를 읽는다.*
+*정오. 루카가 편집국 기록 상자를 연다. 2009년 11월 「일 디아리오 암브로시아노」 복사본 묶음이다. 그 위에 2009년 11월 21일 자 기사가 놓여 있다. 루카 모레티의 이름이 적힌 그의 첫 대형 기사다. 리치가 안경을 쓰고 기사를 읽는다.*
 
 31. Ricci: (Leggendo il titolo) «L'amico di ghiaccio. A Valdorsa il socio della vittima non versa una lacrima. E i conti della farmacia non tornano.» (Pausa) Firmato: Luca Moretti. (Pausa) Ventun anni.
 32. Luca: (In piedi, vicino alla finestra) Ventuno. (Pausa) Era il mio primo pezzo in pagina. Non in cronaca locale. In pagina nazionale.
@@ -88,7 +88,7 @@
 ---
 
 ### 3장면 (66–100턴)
-*오후 4시, 산시로 서민 아파트 4층, 레나토의 부엌. 식탁 위에 2009년 11월 21일 자 「일 조르노」 원본이 비닐 파일에 담겨 있다. 레나토가 17년 동안 보관해 온 것이다.*
+*오후 4시, 산시로 서민 아파트 4층, 레나토의 부엌. 식탁 위에 2009년 11월 21일 자 「일 디아리오 암브로시아노」 원본이 비닐 파일에 담겨 있다. 레나토가 17년 동안 보관해 온 것이다.*
 
 66. Renato: (Tirando fuori il giornale dalla busta di plastica, con cura, come una reliquia) Eccolo. (Pausa) Lo tengo nel cassetto delle cose importanti. Con il libretto della pensione. E la foto del matrimonio.
 67. Luca: (Guardando la pagina ingiallita, il suo nome stampato) Papà. Lo hai tenuto tutto questo tempo?
